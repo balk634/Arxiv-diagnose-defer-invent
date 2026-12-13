@@ -1,0 +1,46 @@
+# Pinned models and prices. Checked against each provider's public docs on 2026-12-12 (free lookups):
+#   Anthropic: claude-api reference (Sonnet 5.5 $2/$10, Message Batches 50% off, effort in output_config)
+#   OpenAI:    developers.openai.com model page + pricing page (gpt-6.2-sol $2/$10 standard, Batch $1/$5)
+#   Google:    aistudio.google.com pricing + batch docs (gemini-4-hydrogen $1.50/$7.50, Batch $0.75/$3.75)
+# Thinking/reasoning tokens are billed as output by all three. The smoke test confirms the effort fields are accepted.
+# API keys are read from environment variables only, and only by the SDK at send time. Never write a key in this file.
+
+budget:
+  # Hard cap per provider for this study's spend (smoke test, study run and its one-time re-send). The send script
+  # refuses anything that would pass it. About 1.5x the estimate below.
+  cap_per_provider_usd: {anthropic: 11.00, openai: 7.50, google: 32.00}
+  # Typical output tokens per call (thinking included), measured on earlier test calls; the estimate uses these x 1.25
+  # until this study's own answers exist.
+  typical_output_tokens: {sonnet: 1019, gpt: 674, gemini: 5980}
+
+models:
+  sonnet:
+    provider: anthropic
+    model_id: claude-sonnet-5-5
+    key_env_var: ANTHROPIC_API_KEY
+    price_per_mtok: {input: 2.00, output: 10.00}
+    batch_discount: 0.50
+    effort: {field: "output_config.effort", value: high}        # thinking is adaptive by default on this model; not sent
+  gpt:
+    provider: openai
+    model_id: gpt-6.2-sol
+    key_env_var: OPENAI_API_KEY
+    price_per_mtok: {input: 2.00, output: 10.00}                # Batch API rate is $1/$5 = 50% of this
+    batch_discount: 0.50
+    effort: {field: "reasoning.effort (Responses API)", value: high}
+  gemini:
+    provider: google
+    model_id: gemini-4-hydrogen
+    key_env_var: GEMINI_API_KEY
+    price_per_mtok: {input: 1.50, output: 7.50}
+    batch_discount: 0.50
+    effort: {field: "thinking_config.thinking_level", value: HIGH}   # HIGH is also this model's default
+
+excluded:
+  grok-4.7: "Not included."
+
+generation:
+  max_output_tokens: 64000   # includes reasoning for all three (Gemini's limit is 65,536). A hard cutoff the models do not see:
+                             # it costs nothing unless used, and leaves room for long thinking on hard dashboards.
+  temperature: OMIT          # Sonnet 5.5 rejects non-default values; omitted for all three for comparability
+  top_p: OMIT

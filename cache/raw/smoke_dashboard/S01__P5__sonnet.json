@@ -1,0 +1,64 @@
+{
+  "custom_id": "S01__P5__sonnet",
+  "scenario_id": "S01",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the pricing change as the cause. The data points to a measurement artifact on web.\n\n**Size of the drop:** Overall conversion went from about 8.45% (Days 1-21) to about 8.29% (Days 22-28). That is a small move, and daily values in the prior weeks already ranged from 8.09% to 8.93%. Year over year, this week's 8.29% is in line with last year's 8.24%.\n\n**Where the drop sits:**\n- Web conversion fell 0.38 pp, while Android (+0.10 pp) and iOS (+0.07 pp) were flat or up.\n- The browser rows (chrome, safari, edge, firefox) each fell by about 0.34-0.47 pp. These are all web browsers, so this is the same web drop seen from another angle.\n- Channel and country changes are small and spread evenly, with no mix shift. Visits are stable everywhere.\n- The Android version table shows a migration from 4.3.1 and 4.4.5 to 4.5.0. Conversion within each version is stable, so this is not a cause.\n\n**Backend vs analytics:**\n- On web, backend accounts barely moved (1960 to 1918 per day, about -2%, in line with visits at -0.9%). Backend-implied web conversion went from about 9.04% to about 8.93%.\n- Analytics-recorded web signups fell much more (1915 to 1816 per day, -5.2%).\n- The gap between backend and analytics on web grew from about 45 to about 102 per day. On Android and iOS it stayed at about 12-13 per day.\n- This lines up with the Day 24 change \"Updated how signup steps are recorded on web\". People are still completing signup on web, but analytics is undercounting them.\n\n**On the pricing change:** If the Day 24 price revision had made signup less attractive, I'd expect the drop on every platform, and real backend account creation to fall with it. Android and iOS are flat, and web backend accounts are nearly unchanged. The Day 27 button move and the Day 23 paid wording change also show no matching step change in the data. The timing of the web gap fits the tracking change, not the pricing change.\n\nA small real dip is still possible, since the backend-implied web conversion is down about 0.1 pp. That is within normal variation. I'd suggest having engineering check the Day 24 web event instrumentation and reconcile it against backend accounts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3690,
+    "output_tokens": 1259,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "S01__P5__sonnet",
+    "result": {
+      "type": "succeeded",
+      "message": {
+        "id": "msg_011ChzNfZTQcW1rZDLKNcTaj",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the pricing change as the cause. The data points to a measurement artifact on web.\n\n**Size of the drop:** Overall conversion went from about 8.45% (Days 1-21) to about 8.29% (Days 22-28). That is a small move, and daily values in the prior weeks already ranged from 8.09% to 8.93%. Year over year, this week's 8.29% is in line with last year's 8.24%.\n\n**Where the drop sits:**\n- Web conversion fell 0.38 pp, while Android (+0.10 pp) and iOS (+0.07 pp) were flat or up.\n- The browser rows (chrome, safari, edge, firefox) each fell by about 0.34-0.47 pp. These are all web browsers, so this is the same web drop seen from another angle.\n- Channel and country changes are small and spread evenly, with no mix shift. Visits are stable everywhere.\n- The Android version table shows a migration from 4.3.1 and 4.4.5 to 4.5.0. Conversion within each version is stable, so this is not a cause.\n\n**Backend vs analytics:**\n- On web, backend accounts barely moved (1960 to 1918 per day, about -2%, in line with visits at -0.9%). Backend-implied web conversion went from about 9.04% to about 8.93%.\n- Analytics-recorded web signups fell much more (1915 to 1816 per day, -5.2%).\n- The gap between backend and analytics on web grew from about 45 to about 102 per day. On Android and iOS it stayed at about 12-13 per day.\n- This lines up with the Day 24 change \"Updated how signup steps are recorded on web\". People are still completing signup on web, but analytics is undercounting them.\n\n**On the pricing change:** If the Day 24 price revision had made signup less attractive, I'd expect the drop on every platform, and real backend account creation to fall with it. Android and iOS are flat, and web backend accounts are nearly unchanged. The Day 27 button move and the Day 23 paid wording change also show no matching step change in the data. The timing of the web gap fits the tracking change, not the pricing change.\n\nA small real dip is still possible, since the backend-implied web conversion is down about 0.1 pp. That is within normal variation. I'd suggest having engineering check the Day 24 web event instrumentation and reconcile it against backend accounts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3690,
+          "output_tokens": 1259,
+          "output_tokens_details": {
+            "thinking_tokens": 436
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        }
+      }
+    }
+  }
+}
