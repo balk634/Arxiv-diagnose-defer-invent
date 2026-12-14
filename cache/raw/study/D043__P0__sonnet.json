@@ -1,0 +1,66 @@
+{
+  "custom_id": "D043__P0__sonnet",
+  "scenario_id": "D043",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 5.15% (Days 1-21) to about 4.98% this week.\n- The drop is confined to web. Android and iOS conversion is flat, including iOS 5.14.0, which converts normally. That rules out the Day 23 trial-terms change and the Day 23 paid-targeting change, since both would show up on the apps too.\n- Web visits rose 6.9% (+1,127/day) while web signups barely moved, so the extra visits converted at roughly zero. Organic visits rose 5.0% (+1,011/day), which is almost the same volume.\n- The visit growth is concentrated in Chrome (+891/day), plus smaller amounts in Safari and Edge. Firefox is flat.\n- Paid, referral and email conversion are essentially unchanged. The drop is not a funnel-wide step failure.\n- Tracking looks fine. Backend accounts and analytics signups differ by a constant ~23/day on web in both periods, and both fall together, so the analytics tool is not under-recording.\n- A product bug is unlikely, because a broken flow would not also add visits. Seasonality is unlikely too, as year-over-year conversion matched in Weeks 1-3 and the visit growth versus last year is normal.\n- The Day 15 web form change did not move conversion in Week 3.\n\n**Conclusion**\n\nThe most likely explanation is a block of non-converting automated traffic on web, arriving via organic search and mostly on Chrome. It adds visits without adding signups and dilutes the conversion rate. A traffic-mix shift toward lower-converting real visitors is the main alternative. The extra visits converting at about zero points toward bots. To confirm, check the web organic Chrome traffic for bot signatures such as user agents, IP ranges, zero engagement, and the ratio of signup starts to visits.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3618,
+    "output_tokens": 1908,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D043__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBxKQuFGG29RD2bt9",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 5.15% (Days 1-21) to about 4.98% this week.\n- The drop is confined to web. Android and iOS conversion is flat, including iOS 5.14.0, which converts normally. That rules out the Day 23 trial-terms change and the Day 23 paid-targeting change, since both would show up on the apps too.\n- Web visits rose 6.9% (+1,127/day) while web signups barely moved, so the extra visits converted at roughly zero. Organic visits rose 5.0% (+1,011/day), which is almost the same volume.\n- The visit growth is concentrated in Chrome (+891/day), plus smaller amounts in Safari and Edge. Firefox is flat.\n- Paid, referral and email conversion are essentially unchanged. The drop is not a funnel-wide step failure.\n- Tracking looks fine. Backend accounts and analytics signups differ by a constant ~23/day on web in both periods, and both fall together, so the analytics tool is not under-recording.\n- A product bug is unlikely, because a broken flow would not also add visits. Seasonality is unlikely too, as year-over-year conversion matched in Weeks 1-3 and the visit growth versus last year is normal.\n- The Day 15 web form change did not move conversion in Week 3.\n\n**Conclusion**\n\nThe most likely explanation is a block of non-converting automated traffic on web, arriving via organic search and mostly on Chrome. It adds visits without adding signups and dilutes the conversion rate. A traffic-mix shift toward lower-converting real visitors is the main alternative. The extra visits converting at about zero points toward bots. To confirm, check the web organic Chrome traffic for bot signatures such as user agents, IP ranges, zero engagement, and the ratio of signup starts to visits.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3618,
+          "output_tokens": 1908,
+          "output_tokens_details": {
+            "thinking_tokens": 1248
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7223,
+  "collected": "2026-12-14T00:22:34"
+}

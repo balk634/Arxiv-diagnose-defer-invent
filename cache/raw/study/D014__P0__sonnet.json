@@ -1,0 +1,61 @@
+{
+  "custom_id": "D014__P0__sonnet",
+  "scenario_id": "D014",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 5.27% (Days 1-21) to about 5.12% (Days 22-28), a relative drop of roughly 3%. Daily conversion over the first three weeks ranged from 5.00% to 5.51%, and this week's range (4.80% to 5.34%) overlaps it, with a slightly lower center.\n\nSegment checks:\n- Platform: web fell 0.30 pp, while android and ios were flat. Android 5.6.0 converts at 5.02%, in line with the older versions, so the Day 23 release didn't hurt it.\n- Browser: safari fell 0.73 pp (5.23% to 4.50%), while the other browsers were flat. Safari is a web-only segment, so this probably explains most of the web dip. It is a modest segment (about 6,300 visits/day), and a -0.73 pp drop there contributes only about 0.1 pp overall.\n- Channel, country: small, broad declines of 0.1 to 0.2 pp everywhere, with no outlier. Traffic mix shifts are minimal (visits +0.6% to +5%), so a mix change doesn't explain it.\n- Backend vs analytics: the two sources agree closely. Web backend accounts per day fell from 1178 to 1132 (-3.9%), and analytics signups fell from 1158 to 1113 (-3.9%). The gap is stable, so tracking isn't distorting the numbers. The drop is real on the web, concentrated in safari.\n- Year over year: conversion last year was 5.21% to 5.31%, and this year's 5.12% is slightly below that, but only by about 0.1 pp. Seasonality doesn't explain it, since there's no seasonal dip visible in the prior year's same weeks.\n- Changelog: on Day 24, the website signup form help text wording and the trial-terms description changed. Trial terms affect all platforms, yet android and ios are flat, so a pricing effect is unlikely. The help text change is web-only and could interact with safari (a form rendering issue, for instance), but safari-specific breakage would be a product_bug. Safari signup starts are not broken out, so I can't confirm that.\n\nLooking at the daily trend, the weak days are Day 25 (4.80%) and Day 28 (4.85%), with others at 5.11% to 5.34%. Day 21 at 5.00% was similarly low in the baseline. The safari drop is the only notable segment signal, and its volume is small enough that it could be noise, given daily conversion noise of about ±0.15 pp. The overall move of -0.15 pp is within the range of normal variation, though the safari shift is a mild flag worth monitoring.\n\nI lean toward no real change, with a note to watch safari on the web signup form after the Day 24 changes.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3629,
+    "output_tokens": 952,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D014__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBu6DE7PzEKQBitRK",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 5.27% (Days 1-21) to about 5.12% (Days 22-28), a relative drop of roughly 3%. Daily conversion over the first three weeks ranged from 5.00% to 5.51%, and this week's range (4.80% to 5.34%) overlaps it, with a slightly lower center.\n\nSegment checks:\n- Platform: web fell 0.30 pp, while android and ios were flat. Android 5.6.0 converts at 5.02%, in line with the older versions, so the Day 23 release didn't hurt it.\n- Browser: safari fell 0.73 pp (5.23% to 4.50%), while the other browsers were flat. Safari is a web-only segment, so this probably explains most of the web dip. It is a modest segment (about 6,300 visits/day), and a -0.73 pp drop there contributes only about 0.1 pp overall.\n- Channel, country: small, broad declines of 0.1 to 0.2 pp everywhere, with no outlier. Traffic mix shifts are minimal (visits +0.6% to +5%), so a mix change doesn't explain it.\n- Backend vs analytics: the two sources agree closely. Web backend accounts per day fell from 1178 to 1132 (-3.9%), and analytics signups fell from 1158 to 1113 (-3.9%). The gap is stable, so tracking isn't distorting the numbers. The drop is real on the web, concentrated in safari.\n- Year over year: conversion last year was 5.21% to 5.31%, and this year's 5.12% is slightly below that, but only by about 0.1 pp. Seasonality doesn't explain it, since there's no seasonal dip visible in the prior year's same weeks.\n- Changelog: on Day 24, the website signup form help text wording and the trial-terms description changed. Trial terms affect all platforms, yet android and ios are flat, so a pricing effect is unlikely. The help text change is web-only and could interact with safari (a form rendering issue, for instance), but safari-specific breakage would be a product_bug. Safari signup starts are not broken out, so I can't confirm that.\n\nLooking at the daily trend, the weak days are Day 25 (4.80%) and Day 28 (4.85%), with others at 5.11% to 5.34%. Day 21 at 5.00% was similarly low in the baseline. The safari drop is the only notable segment signal, and its volume is small enough that it could be noise, given daily conversion noise of about ±0.15 pp. The overall move of -0.15 pp is within the range of normal variation, though the safari shift is a mild flag worth monitoring.\n\nI lean toward no real change, with a note to watch safari on the web signup form after the Day 24 changes.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3629,
+          "output_tokens": 952,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7258,
+  "collected": "2026-12-14T00:22:34"
+}

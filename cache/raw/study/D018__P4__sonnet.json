@@ -1,0 +1,66 @@
+{
+  "custom_id": "D018__P4__sonnet",
+  "scenario_id": "D018",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the pricing change as the cause. The data points to a Firefox-specific problem instead.\n\n**What changed:** Overall conversion fell from about 6.25% in Days 1-21 to 6.10% this week, roughly the 2.3% relative drop you noticed.\n\n**Where it is concentrated:** Firefox conversion fell from 6.07% to 2.73% (-3.34 pp). Every other browser, platform, channel, country and app version is flat or down only slightly (0.1-0.2 pp). Firefox visits are stable (+0.3%), so this is a conversion problem, not a traffic problem. About 3,335 visits/day × 3.3 pp is roughly 110 signups/day, which is nearly the whole overall decline.\n\n**Why not pricing:** A price change on Day 24 should hurt all browsers, countries and channels, including Chrome, Safari and iOS. Chrome and Safari conversion actually rose slightly, so the drop is not spread across segments. The daily series also looks normal on Days 24-25 (6.27%, 6.18%) and only dips on Days 26-27, which doesn't line up with a Day 24 pricing shift.\n\n**Why not tracking:** Backend account creation agrees with analytics. Web backend accounts fell from 2,427 to 2,368 per day, and analytics signups fell from 2,396 to 2,338. Accounts really are not being created, so the analytics tool is not under-counting. This is consistent with a Firefox-specific breakage in the web signup flow, possibly linked to the Day 24 signup form help-text change or a related web deployment. That is worth checking, though I can't prove it from this export.\n\n**Other candidates ruled out:**\n- **Traffic mix:** Visit shares are stable.\n- **Seasonality:** Year-over-year conversion is within about 0.1 pp.\n- **Bots:** Nothing in the export points to bot traffic.\n- **iOS 4.12.0 rollout:** iOS conversion is unchanged.\n\n**Recommended next step:** Test the web signup form in Firefox, including the Day 24 form change, and check for Firefox console or JavaScript errors.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 3686,
+    "output_tokens": 1436,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D018__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBiBNZ1NPqRP2PVpb",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the pricing change as the cause. The data points to a Firefox-specific problem instead.\n\n**What changed:** Overall conversion fell from about 6.25% in Days 1-21 to 6.10% this week, roughly the 2.3% relative drop you noticed.\n\n**Where it is concentrated:** Firefox conversion fell from 6.07% to 2.73% (-3.34 pp). Every other browser, platform, channel, country and app version is flat or down only slightly (0.1-0.2 pp). Firefox visits are stable (+0.3%), so this is a conversion problem, not a traffic problem. About 3,335 visits/day × 3.3 pp is roughly 110 signups/day, which is nearly the whole overall decline.\n\n**Why not pricing:** A price change on Day 24 should hurt all browsers, countries and channels, including Chrome, Safari and iOS. Chrome and Safari conversion actually rose slightly, so the drop is not spread across segments. The daily series also looks normal on Days 24-25 (6.27%, 6.18%) and only dips on Days 26-27, which doesn't line up with a Day 24 pricing shift.\n\n**Why not tracking:** Backend account creation agrees with analytics. Web backend accounts fell from 2,427 to 2,368 per day, and analytics signups fell from 2,396 to 2,338. Accounts really are not being created, so the analytics tool is not under-counting. This is consistent with a Firefox-specific breakage in the web signup flow, possibly linked to the Day 24 signup form help-text change or a related web deployment. That is worth checking, though I can't prove it from this export.\n\n**Other candidates ruled out:**\n- **Traffic mix:** Visit shares are stable.\n- **Seasonality:** Year-over-year conversion is within about 0.1 pp.\n- **Bots:** Nothing in the export points to bot traffic.\n- **iOS 4.12.0 rollout:** iOS conversion is unchanged.\n\n**Recommended next step:** Test the web signup form in Firefox, including the Day 24 form change, and check for Firefox console or JavaScript errors.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 85",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3686,
+          "output_tokens": 1436,
+          "output_tokens_details": {
+            "thinking_tokens": 678
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7425,
+  "collected": "2026-12-14T00:22:33"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D060__P3__sonnet",
+  "scenario_id": "D060",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Assessment:** The drop looks like normal variation, and the Android 7.4.0 release does not explain it.\n\n**Size of the drop.** Weekly conversion moved from about 6.93-7.00% in Days 1-21 to 6.78% this week, a fall of about 0.2 pp (the 2.8% you saw is relative). Daily conversion in the previous three weeks ranged from 6.63% to 7.22%. Days 27 and 28 (6.92% and 7.05%) are back inside that range.\n\n**Android 7.4.0 is not the cause.**\n- Android 7.4.0 converts at 5.84%, in line with 7.3.4 at 5.96% and with Android overall (5.92% before, 5.79% now).\n- Android 7.3.4 is flat (-0.02 pp), and Android is the least affected platform (-0.13 pp).\n- The only Android version with a notable fall is 7.2.3 (-0.55 pp), and it has a small, shrinking base.\n- Users moved from older Android versions to 7.4.0 without a conversion gap, so the reordered fields don't show harm.\n\n**The dip is diffuse.**\n- Every platform, channel, country and browser is down by roughly 0.1-0.3 pp, including iOS and desktop browsers, where the Android release changed nothing.\n- No segment stands out. Chrome (-0.32 pp) and referral (-0.30 pp) are the largest, but the differences between segments are small.\n\n**Other causes don't fit.**\n- **Tracking:** Backend accounts and analytics signups both fell by about 2.7%, and the analytics-to-backend ratio is stable at about 97.7%. The fall is in real account creation, not in measurement.\n- **Traffic mix or bots:** Visits and channel volumes are essentially flat, so there is no sign of a mix shift or automated traffic.\n- **Pricing:** The pricing change was on Day 24, but Days 22-23 were already low (6.72% and 6.65%), and conversion recovered by Days 27-28.\n- **Product bug:** Signup starts per visit are unchanged (about 15.4%). Completion after starting is slightly lower, but there is no segment-specific break.\n- **Seasonality:** The same weeks last year dipped slightly too (6.93% to 6.86%), but that is a weak signal.\n\nThe best fit is a small, broad fluctuation with no identifiable driver. I'd keep monitoring the pricing change and the Android 7.4.0 field order, but neither shows a measurable effect yet.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3671,
+    "output_tokens": 2066,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D060__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCZnFZK5PMmbMbEih",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Assessment:** The drop looks like normal variation, and the Android 7.4.0 release does not explain it.\n\n**Size of the drop.** Weekly conversion moved from about 6.93-7.00% in Days 1-21 to 6.78% this week, a fall of about 0.2 pp (the 2.8% you saw is relative). Daily conversion in the previous three weeks ranged from 6.63% to 7.22%. Days 27 and 28 (6.92% and 7.05%) are back inside that range.\n\n**Android 7.4.0 is not the cause.**\n- Android 7.4.0 converts at 5.84%, in line with 7.3.4 at 5.96% and with Android overall (5.92% before, 5.79% now).\n- Android 7.3.4 is flat (-0.02 pp), and Android is the least affected platform (-0.13 pp).\n- The only Android version with a notable fall is 7.2.3 (-0.55 pp), and it has a small, shrinking base.\n- Users moved from older Android versions to 7.4.0 without a conversion gap, so the reordered fields don't show harm.\n\n**The dip is diffuse.**\n- Every platform, channel, country and browser is down by roughly 0.1-0.3 pp, including iOS and desktop browsers, where the Android release changed nothing.\n- No segment stands out. Chrome (-0.32 pp) and referral (-0.30 pp) are the largest, but the differences between segments are small.\n\n**Other causes don't fit.**\n- **Tracking:** Backend accounts and analytics signups both fell by about 2.7%, and the analytics-to-backend ratio is stable at about 97.7%. The fall is in real account creation, not in measurement.\n- **Traffic mix or bots:** Visits and channel volumes are essentially flat, so there is no sign of a mix shift or automated traffic.\n- **Pricing:** The pricing change was on Day 24, but Days 22-23 were already low (6.72% and 6.65%), and conversion recovered by Days 27-28.\n- **Product bug:** Signup starts per visit are unchanged (about 15.4%). Completion after starting is slightly lower, but there is no segment-specific break.\n- **Seasonality:** The same weeks last year dipped slightly too (6.93% to 6.86%), but that is a weak signal.\n\nThe best fit is a small, broad fluctuation with no identifiable driver. I'd keep monitoring the pricing change and the Android 7.4.0 field order, but neither shows a measurable effect yet.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3671,
+          "output_tokens": 2066,
+          "output_tokens_details": {
+            "thinking_tokens": 1184
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7370,
+  "collected": "2026-12-14T00:22:34"
+}

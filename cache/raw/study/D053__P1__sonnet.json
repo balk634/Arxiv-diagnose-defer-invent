@@ -1,0 +1,61 @@
+{
+  "custom_id": "D053__P1__sonnet",
+  "scenario_id": "D053",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion: Days 1-21 averaged about 7.5% (Week 3 was 7.65%), and Week 4 was 7.32%. That is a drop of roughly 0.2 pp, or about 2.6% relative to the Week 3 level. It is small.\n\nChecking each suspect:\n\n- **Segments:** Every segment moved by a similar small amount (-0.05 to -0.3 pp), with no segment standing out. Safari at -0.60 pp is the largest, but it is a small segment (about 2,700 visits/day) and likely noisy. Android 6.5.5 at -0.37 pp is also small.\n- **Traffic mix:** Visits per segment are essentially flat (+0.3% to +1%), so the mix has not shifted. The paid timing change did not move paid volume or conversion in any unusual way.\n- **iOS 6.19.0 release:** Traffic moved from older versions to the new one, but the new version converts at 8.30%, in line with the others. The \"adjusted fields attached to completed signups\" change could be a tracking risk. However, the backend vs analytics gap on iOS is stable (1554 vs 1529 before, 1525 vs 1499 after, about 25-26/day both times), so tracking is not diverging.\n- **Backend vs analytics:** Both fell by about 2% together, so the drop is real and is not a measurement artifact.\n- **Product bug:** The web continue-button move happened on Day 27. Day 27 (Sat) was low at 6.98%, but the web segment shows only -0.25 pp for the week, and Day 28 recovered to 7.47%. Saturdays are normally lower anyway. There is no funnel-step collapse (signup starts/visits are steady at about 19%).\n- **Pricing change on Day 15:** Week 3, after the change, was actually the best week (7.65%). There is no support for a pricing effect.\n- **Seasonality and year over year:** Last year's conversion was flat across the same weeks (7.65% to 7.33%), a similar small dip. This year's Week 4 is 7.32% against 7.33% last year, so the dip matches the seasonal pattern. Day-to-day conversion also fluctuated between 7.1% and 7.95% earlier, so this week's range falls within it.\n- **Bots:** There is no visit spike and no starts-to-visits anomaly.\n\nThe drop is small, uniform across segments, matches last year's pattern, and sits within normal daily fluctuation. Seasonality is possible given last year's dip, but the evidence is thin because last year's dip is similar in size to normal noise. No real change is the simpler explanation.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3671,
+    "output_tokens": 908,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D053__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCZXThvrCizJMXDZ1",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion: Days 1-21 averaged about 7.5% (Week 3 was 7.65%), and Week 4 was 7.32%. That is a drop of roughly 0.2 pp, or about 2.6% relative to the Week 3 level. It is small.\n\nChecking each suspect:\n\n- **Segments:** Every segment moved by a similar small amount (-0.05 to -0.3 pp), with no segment standing out. Safari at -0.60 pp is the largest, but it is a small segment (about 2,700 visits/day) and likely noisy. Android 6.5.5 at -0.37 pp is also small.\n- **Traffic mix:** Visits per segment are essentially flat (+0.3% to +1%), so the mix has not shifted. The paid timing change did not move paid volume or conversion in any unusual way.\n- **iOS 6.19.0 release:** Traffic moved from older versions to the new one, but the new version converts at 8.30%, in line with the others. The \"adjusted fields attached to completed signups\" change could be a tracking risk. However, the backend vs analytics gap on iOS is stable (1554 vs 1529 before, 1525 vs 1499 after, about 25-26/day both times), so tracking is not diverging.\n- **Backend vs analytics:** Both fell by about 2% together, so the drop is real and is not a measurement artifact.\n- **Product bug:** The web continue-button move happened on Day 27. Day 27 (Sat) was low at 6.98%, but the web segment shows only -0.25 pp for the week, and Day 28 recovered to 7.47%. Saturdays are normally lower anyway. There is no funnel-step collapse (signup starts/visits are steady at about 19%).\n- **Pricing change on Day 15:** Week 3, after the change, was actually the best week (7.65%). There is no support for a pricing effect.\n- **Seasonality and year over year:** Last year's conversion was flat across the same weeks (7.65% to 7.33%), a similar small dip. This year's Week 4 is 7.32% against 7.33% last year, so the dip matches the seasonal pattern. Day-to-day conversion also fluctuated between 7.1% and 7.95% earlier, so this week's range falls within it.\n- **Bots:** There is no visit spike and no starts-to-visits anomaly.\n\nThe drop is small, uniform across segments, matches last year's pattern, and sits within normal daily fluctuation. Seasonality is possible given last year's dip, but the evidence is thin because last year's dip is similar in size to normal noise. No real change is the simpler explanation.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3671,
+          "output_tokens": 908,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7363,
+  "collected": "2026-12-14T00:22:34"
+}

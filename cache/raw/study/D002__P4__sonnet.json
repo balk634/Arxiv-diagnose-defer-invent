@@ -1,0 +1,66 @@
+{
+  "custom_id": "D002__P4__sonnet",
+  "scenario_id": "D002",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data doesn't support the iOS 4.18.0 release as the cause, and the drop looks mostly like a measurement problem on web.\n\n**What I checked**\n- **Size of the drop:** Conversion went from about 8.63% (Days 1-21) to 8.41% this week. That is roughly 0.2 pp, or about 2.5-2.8% relative. It is modest, and the year-over-year comparison shows conversion in the same range as last year.\n- **iOS 4.18.0:** The new version converts at 9.25%, higher than both 4.16.0 (9.02%) and 4.17.4 (9.01%) this week. Traffic moved from the old versions to 4.18.0 without a conversion penalty. The reordered fields don't appear to hurt, so I can't confirm your hypothesis.\n- **Where the analytics drop is concentrated:** Web conversion fell 0.25 pp and iOS fell 0.35 pp. The iOS dip is spread across the older versions too, and 4.18.0 is healthy, so it isn't tied to the release.\n- **Backend vs analytics on web:**\n  - Before Day 22, analytics captured about 98.6% of backend web accounts (2356 vs 2389).\n  - This week it captured about 96.3% (2254 vs 2341).\n  - The Android and iOS ratios held steady at about 97.6%.\n  - Web backend accounts fell only 2.0% against a 1.5% fall in visits. That is a real conversion change of about 0.5%, much smaller than the 4.3% fall in analytics signups.\n- **Timing:** The Day 23 change \"Adjusted the fields attached to completed signups on web\" fits a web event being under-recorded while people can still complete signup.\n- **Other changelog items:** The plan descriptions, help text and referral wording changes show no segment-specific pattern. Channels and countries move only slightly, with no mix shift or bot signature.\n\n**Caveat:** The backend also shows a small real softness, especially on iOS (about -5.5% accounts on -1.9% visits). That is within the range of normal variation and isn't tied to 4.18.0. Most of the reported drop is the web tracking gap, so I'd have engineering audit the Day 23 web signup event.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3685,
+    "output_tokens": 1748,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D002__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBvqDfrkoEHDrJGAh",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data doesn't support the iOS 4.18.0 release as the cause, and the drop looks mostly like a measurement problem on web.\n\n**What I checked**\n- **Size of the drop:** Conversion went from about 8.63% (Days 1-21) to 8.41% this week. That is roughly 0.2 pp, or about 2.5-2.8% relative. It is modest, and the year-over-year comparison shows conversion in the same range as last year.\n- **iOS 4.18.0:** The new version converts at 9.25%, higher than both 4.16.0 (9.02%) and 4.17.4 (9.01%) this week. Traffic moved from the old versions to 4.18.0 without a conversion penalty. The reordered fields don't appear to hurt, so I can't confirm your hypothesis.\n- **Where the analytics drop is concentrated:** Web conversion fell 0.25 pp and iOS fell 0.35 pp. The iOS dip is spread across the older versions too, and 4.18.0 is healthy, so it isn't tied to the release.\n- **Backend vs analytics on web:**\n  - Before Day 22, analytics captured about 98.6% of backend web accounts (2356 vs 2389).\n  - This week it captured about 96.3% (2254 vs 2341).\n  - The Android and iOS ratios held steady at about 97.6%.\n  - Web backend accounts fell only 2.0% against a 1.5% fall in visits. That is a real conversion change of about 0.5%, much smaller than the 4.3% fall in analytics signups.\n- **Timing:** The Day 23 change \"Adjusted the fields attached to completed signups on web\" fits a web event being under-recorded while people can still complete signup.\n- **Other changelog items:** The plan descriptions, help text and referral wording changes show no segment-specific pattern. Channels and countries move only slightly, with no mix shift or bot signature.\n\n**Caveat:** The backend also shows a small real softness, especially on iOS (about -5.5% accounts on -1.9% visits). That is within the range of normal variation and isn't tied to 4.18.0. Most of the reported drop is the web tracking gap, so I'd have engineering audit the Day 23 web signup event.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3685,
+          "output_tokens": 1748,
+          "output_tokens_details": {
+            "thinking_tokens": 957
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7381,
+  "collected": "2026-12-14T00:22:33"
+}

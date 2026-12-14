@@ -1,0 +1,61 @@
+{
+  "custom_id": "D069__P2__sonnet",
+  "scenario_id": "D069",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion went from about 6.15% (Days 1-21) to about 6.01% (Days 22-28). That is roughly a 2.2% relative drop, or 0.14 pp. It is small and is spread across nearly every segment.\n\nChecking the evidence:\n\n- **Daily conversion:** Days 22-28 range from 5.90% to 6.25%. Days 1-21 ranged from 5.90% to 6.38%. The new week sits at the low end of the earlier range, not outside it.\n- **Segments:** Every segment dips by a similar small amount (about 0.05-0.3 pp). There is no segment with a collapse. Small-volume segments such as firefox (-0.45 pp) and ios (-0.30 pp) move more, which is consistent with noise on lower volume.\n- **Web signup form layout (Day 23):** Web conversion fell only 0.11 pp, which is no more than android (-0.09 pp), where nothing changed. Signup starts per visit also look stable (about 14.2% vs 14.2%). The layout change does not stand out as a cause.\n- **Tracking:** The backend and analytics gap is stable. Backend accounts are about 3725 → 3637 (-2.4%) and analytics signups are 3642 → 3555 (-2.4%). Both fall together, so there is no divergence that would point to a tracking issue, even with the Day 23 change to web step recording.\n- **iOS 4.18.0:** The release shifted some iOS traffic to the new version, and its conversion (6.31%) is a bit lower. It is small in volume, and the iOS drop is moderate.\n- **Pricing:** The Day 11 change did not lead to a drop. Conversion in Days 12-21 was as high as or higher than before.\n- **Traffic mix:** Visit shares by channel are essentially unchanged, so a mix shift does not explain it.\n- **Seasonality and YoY:** Conversion this year (6.01%) vs last year (6.10%) in the same week is a similar small gap to earlier weeks. Visits are up about 28% YoY, which is steady growth.\n- **Referral timing and bots:** Referral visits are flat, and there is no spike in visits or drop in starts that would suggest bot traffic.\n\nThe movement is a modest, uniform wobble within the normal day-to-day range, with no segment, funnel step or changelog item that clearly accounts for it. So this looks like normal variation rather than a real change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3658,
+    "output_tokens": 848,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D069__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCAiYzhLhaXtBUKTc",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion went from about 6.15% (Days 1-21) to about 6.01% (Days 22-28). That is roughly a 2.2% relative drop, or 0.14 pp. It is small and is spread across nearly every segment.\n\nChecking the evidence:\n\n- **Daily conversion:** Days 22-28 range from 5.90% to 6.25%. Days 1-21 ranged from 5.90% to 6.38%. The new week sits at the low end of the earlier range, not outside it.\n- **Segments:** Every segment dips by a similar small amount (about 0.05-0.3 pp). There is no segment with a collapse. Small-volume segments such as firefox (-0.45 pp) and ios (-0.30 pp) move more, which is consistent with noise on lower volume.\n- **Web signup form layout (Day 23):** Web conversion fell only 0.11 pp, which is no more than android (-0.09 pp), where nothing changed. Signup starts per visit also look stable (about 14.2% vs 14.2%). The layout change does not stand out as a cause.\n- **Tracking:** The backend and analytics gap is stable. Backend accounts are about 3725 → 3637 (-2.4%) and analytics signups are 3642 → 3555 (-2.4%). Both fall together, so there is no divergence that would point to a tracking issue, even with the Day 23 change to web step recording.\n- **iOS 4.18.0:** The release shifted some iOS traffic to the new version, and its conversion (6.31%) is a bit lower. It is small in volume, and the iOS drop is moderate.\n- **Pricing:** The Day 11 change did not lead to a drop. Conversion in Days 12-21 was as high as or higher than before.\n- **Traffic mix:** Visit shares by channel are essentially unchanged, so a mix shift does not explain it.\n- **Seasonality and YoY:** Conversion this year (6.01%) vs last year (6.10%) in the same week is a similar small gap to earlier weeks. Visits are up about 28% YoY, which is steady growth.\n- **Referral timing and bots:** Referral visits are flat, and there is no spike in visits or drop in starts that would suggest bot traffic.\n\nThe movement is a modest, uniform wobble within the normal day-to-day range, with no segment, funnel step or changelog item that clearly accounts for it. So this looks like normal variation rather than a real change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3658,
+          "output_tokens": 848,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7313,
+  "collected": "2026-12-14T00:22:34"
+}

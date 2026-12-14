@@ -1,0 +1,61 @@
+{
+  "custom_id": "D006__P2__sonnet",
+  "scenario_id": "D006",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 7.0% to about 6.77% this week, with the drop concentrated on Android. Web and iOS are flat (web +0.02 pp, iOS -0.03 pp). Android fell 0.63 pp, and the small declines in other segments (channel, country) are mostly Android's share spread across them.\n\nKey evidence:\n- The trial-terms wording change on Day 22 would affect all platforms equally, but web and iOS didn't move. That makes a pricing or plan explanation unlikely.\n- Android's backend account creation is nearly stable (843 to 808 per day, -4%), while analytics signups fell much more (824 to 741, -10%). Web and iOS show a stable gap between backend and analytics. The Android gap widened from about 19 to about 67 per day, so the analytics tool is under-recording completed signups that really happened.\n- The Day 22 changelog entry \"Updated how signup steps are recorded on Android\" lines up with the timing of that divergence.\n- The drop appears across all Android versions, including the old 4.6.2 and 4.7.2, not only the new 4.8.0 release. That points to a recording change rather than the new form layout. If the 4.8.0 form had a bug, the older versions would be unaffected.\n- Visits are flat, and the year-over-year conversion pattern is consistent with last year, so traffic mix, bots and seasonality don't fit.\n\nThe Android backend still shows a small real decline (-35 accounts per day), which may be the 4.8.0 layout or normal noise. But the bulk of the measured drop is a tracking artifact on Android.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3660,
+    "output_tokens": 571,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D006__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBmf6q9LqAhuiWgjT",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 7.0% to about 6.77% this week, with the drop concentrated on Android. Web and iOS are flat (web +0.02 pp, iOS -0.03 pp). Android fell 0.63 pp, and the small declines in other segments (channel, country) are mostly Android's share spread across them.\n\nKey evidence:\n- The trial-terms wording change on Day 22 would affect all platforms equally, but web and iOS didn't move. That makes a pricing or plan explanation unlikely.\n- Android's backend account creation is nearly stable (843 to 808 per day, -4%), while analytics signups fell much more (824 to 741, -10%). Web and iOS show a stable gap between backend and analytics. The Android gap widened from about 19 to about 67 per day, so the analytics tool is under-recording completed signups that really happened.\n- The Day 22 changelog entry \"Updated how signup steps are recorded on Android\" lines up with the timing of that divergence.\n- The drop appears across all Android versions, including the old 4.6.2 and 4.7.2, not only the new 4.8.0 release. That points to a recording change rather than the new form layout. If the 4.8.0 form had a bug, the older versions would be unaffected.\n- Visits are flat, and the year-over-year conversion pattern is consistent with last year, so traffic mix, bots and seasonality don't fit.\n\nThe Android backend still shows a small real decline (-35 accounts per day), which may be the 4.8.0 layout or normal noise. But the bulk of the measured drop is a tracking artifact on Android.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3660,
+          "output_tokens": 571,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7370,
+  "collected": "2026-12-14T00:22:33"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D093__P4__sonnet",
+  "scenario_id": "D093",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the Day 23 paid campaign timing change caused the drop. The data points to a small decline that is mostly normal variation.\n\n**Size of the drop**\n- Overall conversion went from about 7.25% (Days 1-21) to 7.10% in Week 4, a decline of 0.15 pp, or roughly 2.1% relative.\n- Daily conversion in Days 1-21 ranged from 6.83% to 7.69%. Week 4 daily values (6.76% to 7.30%) mostly sit inside that range. Only Day 27 (6.76%) is slightly below it, and it's a Saturday.\n- Weekly conversion before this week was 7.20%, 7.24% and 7.32%. Week 4 at 7.10% is a bit low, but the day-to-day noise is large enough that this is only about 1.5 to 2 standard deviations.\n- Year over year, visits are up about 14% and conversion is roughly flat (7.10% against 7.24% last year).\n\n**Segments**\n- Visits are stable in every segment, so there is no traffic mix shift and no sign of bot or spam surges.\n- Almost every segment is down slightly (about 0.1 to 0.2 pp), and AE is up. That is a diffuse pattern, not one broken segment.\n- Paid is down 0.41 pp, the largest drop among the big segments. Paid visits didn't change, and 0.41 pp on a noisy segment is only about 2 standard deviations. With around 19 segments being compared, one segment that size is expected by chance. It is weak evidence for the campaign timing change, not confirmation.\n- Firefox is down 0.72 pp, but it is a tiny segment (about 1,650 visits/day) and contributes only about 12 signups/day.\n- iOS 6.12.0 converts at 7.65%, a little lower than the older iOS versions (about 8.1%). This is a small effect, and iOS overall is down only 0.19 pp, similar to Android.\n\n**Tracking and other causes**\n- Backend accounts and analytics signups differ by a stable gap of about 1.5% on every platform in both periods. Backend accounts fell by about 2.1% too, so the drop is real in the database and not a tracking artifact.\n- There is no sign of a broken flow, since no funnel step collapsed on any platform.\n- Nothing points to a pricing or plan effect: the plan table change on Day 23 isn't concentrated in any segment.\n\nOverall, the data is most consistent with ordinary fluctuation. If you want to test the paid timing idea, check paid conversion by campaign and hour over another week or two.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 2138,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D093__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBqNpntJDneLihYxn",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the Day 23 paid campaign timing change caused the drop. The data points to a small decline that is mostly normal variation.\n\n**Size of the drop**\n- Overall conversion went from about 7.25% (Days 1-21) to 7.10% in Week 4, a decline of 0.15 pp, or roughly 2.1% relative.\n- Daily conversion in Days 1-21 ranged from 6.83% to 7.69%. Week 4 daily values (6.76% to 7.30%) mostly sit inside that range. Only Day 27 (6.76%) is slightly below it, and it's a Saturday.\n- Weekly conversion before this week was 7.20%, 7.24% and 7.32%. Week 4 at 7.10% is a bit low, but the day-to-day noise is large enough that this is only about 1.5 to 2 standard deviations.\n- Year over year, visits are up about 14% and conversion is roughly flat (7.10% against 7.24% last year).\n\n**Segments**\n- Visits are stable in every segment, so there is no traffic mix shift and no sign of bot or spam surges.\n- Almost every segment is down slightly (about 0.1 to 0.2 pp), and AE is up. That is a diffuse pattern, not one broken segment.\n- Paid is down 0.41 pp, the largest drop among the big segments. Paid visits didn't change, and 0.41 pp on a noisy segment is only about 2 standard deviations. With around 19 segments being compared, one segment that size is expected by chance. It is weak evidence for the campaign timing change, not confirmation.\n- Firefox is down 0.72 pp, but it is a tiny segment (about 1,650 visits/day) and contributes only about 12 signups/day.\n- iOS 6.12.0 converts at 7.65%, a little lower than the older iOS versions (about 8.1%). This is a small effect, and iOS overall is down only 0.19 pp, similar to Android.\n\n**Tracking and other causes**\n- Backend accounts and analytics signups differ by a stable gap of about 1.5% on every platform in both periods. Backend accounts fell by about 2.1% too, so the drop is real in the database and not a tracking artifact.\n- There is no sign of a broken flow, since no funnel step collapsed on any platform.\n- Nothing points to a pricing or plan effect: the plan table change on Day 23 isn't concentrated in any segment.\n\nOverall, the data is most consistent with ordinary fluctuation. If you want to test the paid timing idea, check paid conversion by campaign and hour over another week or two.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 2138,
+          "output_tokens_details": {
+            "thinking_tokens": 1235
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7330,
+  "collected": "2026-12-14T00:22:34"
+}

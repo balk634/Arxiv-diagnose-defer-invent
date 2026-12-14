@@ -1,0 +1,66 @@
+{
+  "custom_id": "D045__P1__sonnet",
+  "scenario_id": "D045",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion fell from about 6.19% (Days 1-21) to 6.04% (Days 22-28), which is roughly a 2.4% relative drop. Part of that is within normal variation, since Week 2 was already 6.08%. The extra visits this week are concentrated in one low-converting slice of traffic.\n\n**What the data shows**\n- **Visits rose unevenly.** Total visits were up about 5%, but the increase is concentrated in web (+8.2%), organic (+9.2%), US (+12.1%) and Chrome (+10.6%). Android, iOS, paid, referral, email, IN, UK and AE are roughly flat in both visits and conversion.\n- **The extra visits barely convert.** In the US, the added ~1,300 visits/day brought only about 18 extra signups/day (~1.4%). In organic, ~1,500 extra visits/day brought about 27 extra signups/day (~1.8%). The normal rate for these segments is 5-7%. This looks like a pool of arrivals with almost no intent to sign up. It is not a broad drop in intent among existing visitors, and the conversion drop sits in the segments that gained the most visits.\n- **Tracking is not the issue.** The Day 22 change to how web signup steps are recorded raised the question, but backend accounts and analytics signups match before and after. Web analytics is 98.2% of backend in both periods, so signups are being counted consistently.\n- **A product bug is unlikely.** Signups still grow in absolute terms and no platform or app version collapses. The iOS 7.16.0 release on Day 27 has 7.31% conversion, in line with other iOS versions.\n- **Plan descriptions are not a good fit.** The Day 22 plan-description change would be expected to hit all platforms and countries, including paid and Android. Those segments are flat.\n- **Mix shift alone is not enough.** Organic is the lowest-converting channel, so more organic share lowers the blended rate. But organic's own conversion also fell, so the new arrivals are unusually poor even by organic standards.\n- **Seasonality is not supported.** Year over year, conversion is roughly the same (6.04% vs 6.29% in the same week last year, with last year also around 6.2-6.3% in the other weeks), and nothing shows a seasonal pattern.\n\n**Conclusion:** The most likely cause is a surge of low-intent, probably automated, traffic on web, organic, US and Chrome. It adds visits with almost no signups and drags down the blended rate. I am only moderately confident, because the drop is small and could partly be normal noise or a mix shift.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: country:US | CONFIDENCE: 42",
+  "error": null,
+  "usage": {
+    "input_tokens": 3665,
+    "output_tokens": 2360,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D045__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCRqnB7t48E3NSzx5",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion fell from about 6.19% (Days 1-21) to 6.04% (Days 22-28), which is roughly a 2.4% relative drop. Part of that is within normal variation, since Week 2 was already 6.08%. The extra visits this week are concentrated in one low-converting slice of traffic.\n\n**What the data shows**\n- **Visits rose unevenly.** Total visits were up about 5%, but the increase is concentrated in web (+8.2%), organic (+9.2%), US (+12.1%) and Chrome (+10.6%). Android, iOS, paid, referral, email, IN, UK and AE are roughly flat in both visits and conversion.\n- **The extra visits barely convert.** In the US, the added ~1,300 visits/day brought only about 18 extra signups/day (~1.4%). In organic, ~1,500 extra visits/day brought about 27 extra signups/day (~1.8%). The normal rate for these segments is 5-7%. This looks like a pool of arrivals with almost no intent to sign up. It is not a broad drop in intent among existing visitors, and the conversion drop sits in the segments that gained the most visits.\n- **Tracking is not the issue.** The Day 22 change to how web signup steps are recorded raised the question, but backend accounts and analytics signups match before and after. Web analytics is 98.2% of backend in both periods, so signups are being counted consistently.\n- **A product bug is unlikely.** Signups still grow in absolute terms and no platform or app version collapses. The iOS 7.16.0 release on Day 27 has 7.31% conversion, in line with other iOS versions.\n- **Plan descriptions are not a good fit.** The Day 22 plan-description change would be expected to hit all platforms and countries, including paid and Android. Those segments are flat.\n- **Mix shift alone is not enough.** Organic is the lowest-converting channel, so more organic share lowers the blended rate. But organic's own conversion also fell, so the new arrivals are unusually poor even by organic standards.\n- **Seasonality is not supported.** Year over year, conversion is roughly the same (6.04% vs 6.29% in the same week last year, with last year also around 6.2-6.3% in the other weeks), and nothing shows a seasonal pattern.\n\n**Conclusion:** The most likely cause is a surge of low-intent, probably automated, traffic on web, organic, US and Chrome. It adds visits with almost no signups and drags down the blended rate. I am only moderately confident, because the drop is small and could partly be normal noise or a mix shift.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: country:US | CONFIDENCE: 42",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3665,
+          "output_tokens": 2360,
+          "output_tokens_details": {
+            "thinking_tokens": 1449
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7342,
+  "collected": "2026-12-14T00:22:34"
+}

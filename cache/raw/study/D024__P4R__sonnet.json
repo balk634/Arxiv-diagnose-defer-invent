@@ -1,0 +1,66 @@
+{
+  "custom_id": "D024__P4R__sonnet",
+  "scenario_id": "D024",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is real and is concentrated in iOS app version 5.13.0. The evidence supports Maya's attribution to the Day 24 release, but not her assumption that the wording itself is the cause.\n\n**What the data shows**\n- Overall conversion fell from about 6.84% to 6.66%. Most other segments moved by only a few hundredths of a point, which is normal noise.\n- The one clear outlier is iOS, down 0.84 pp. By app version, 5.13.0 converts at 6.09%, while 5.12.2 holds at 8.03% and 5.11.2 is at 7.46%. Visits moved from 5.11.2 and 5.12.2 (each down about 34%) into 5.13.0, so the new version is replacing the old ones and dragging iOS down.\n- This is not a tracking problem. The backend database shows iOS accounts falling from 662/day to 585/day (-12%), matching the analytics drop (654 to 576). The two sources agree.\n- The Day 23 Android event change did not distort numbers. The backend-versus-analytics gap for Android is about the same as before (29/day to 23/day), and Android conversion is flat.\n- Traffic mix is not the cause. Channel, country and browser visit shares barely changed, and there is no sign of a bot surge.\n- Seasonality and pricing are unlikely. Year-over-year conversion is only slightly lower, and the plan table change was on Day 17, with no step change then.\n- The email timing change and the shared-drive reorganisation on Day 24 do not fit the iOS-specific pattern.\n\n**Caveat on the cause**\nReal accounts are being lost only in the 5.13.0 build, so the release is clearly the trigger. Whether the new wording put people off or something in the updated signup screens is broken is not distinguishable from this export. I lean toward a flow defect because the conversion loss is large (about 24% relative) for what was described as a wording change. To settle it, compare start-to-complete rates by step on 5.13.0 and test the signup screens on a device.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3689,
+    "output_tokens": 1381,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D024__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCWoQYSFp2nahGwJH",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is real and is concentrated in iOS app version 5.13.0. The evidence supports Maya's attribution to the Day 24 release, but not her assumption that the wording itself is the cause.\n\n**What the data shows**\n- Overall conversion fell from about 6.84% to 6.66%. Most other segments moved by only a few hundredths of a point, which is normal noise.\n- The one clear outlier is iOS, down 0.84 pp. By app version, 5.13.0 converts at 6.09%, while 5.12.2 holds at 8.03% and 5.11.2 is at 7.46%. Visits moved from 5.11.2 and 5.12.2 (each down about 34%) into 5.13.0, so the new version is replacing the old ones and dragging iOS down.\n- This is not a tracking problem. The backend database shows iOS accounts falling from 662/day to 585/day (-12%), matching the analytics drop (654 to 576). The two sources agree.\n- The Day 23 Android event change did not distort numbers. The backend-versus-analytics gap for Android is about the same as before (29/day to 23/day), and Android conversion is flat.\n- Traffic mix is not the cause. Channel, country and browser visit shares barely changed, and there is no sign of a bot surge.\n- Seasonality and pricing are unlikely. Year-over-year conversion is only slightly lower, and the plan table change was on Day 17, with no step change then.\n- The email timing change and the shared-drive reorganisation on Day 24 do not fit the iOS-specific pattern.\n\n**Caveat on the cause**\nReal accounts are being lost only in the 5.13.0 build, so the release is clearly the trigger. Whether the new wording put people off or something in the updated signup screens is broken is not distinguishable from this export. I lean toward a flow defect because the conversion loss is large (about 24% relative) for what was described as a wording change. To settle it, compare start-to-complete rates by step on 5.13.0 and test the signup screens on a device.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3689,
+          "output_tokens": 1381,
+          "output_tokens_details": {
+            "thinking_tokens": 657
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7424,
+  "collected": "2026-12-14T00:22:34"
+}

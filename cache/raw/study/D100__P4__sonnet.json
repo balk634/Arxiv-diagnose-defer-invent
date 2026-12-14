@@ -1,0 +1,66 @@
+{
+  "custom_id": "D100__P4__sonnet",
+  "scenario_id": "D100",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the Day 23 web event change as the cause. The data points away from it.\n\n**What the data shows**\n- **The drop is real.** Conversion went from about 6.68% (Days 1-21) to 6.44% (Days 22-28), roughly -3.6%. Days 25-28 sit at about 6.3%, below almost every day in the baseline.\n- **The backend confirms it.** Backend accounts per day fell from 2933 to 2894 while visits rose about 2%. The gap between backend and analytics is stable on every platform (web is 1546 vs 1528 before and 1531 vs 1515 after). If the revised web event were undercounting signups, that gap would have widened on web.\n- **The drop isn't limited to web.** Android conversion fell about 0.18 pp even though it had no relevant change. Web fell 0.21 pp. Web conversion on Days 23-24 (the days right after the event change) was also normal.\n- **Traffic mix and bots don't explain it.** Visits grew about 2% evenly across every channel, country, platform and browser. Referral conversion is nearly flat, and no segment gained or lost share. Nothing suggests a flood of low-intent or automated traffic.\n- **Seasonality is a weak explanation.** Last year's same week dipped only about 0.12 pp, versus about 0.24 pp this year. This year's drop is bigger and persistent.\n- **iOS 6.12.0 explains only part of it.** Its conversion is 6.91%, against about 7.7% for the older iOS versions. That is a real hit, but iOS accounts for only about 20 of the roughly 100 signups per day lost. Web and Android account for most of the rest.\n\n**Most likely cause**\nThe drop broadly affects all segments and becomes consistent after the Day 24 update to the plan comparison table shown during signup. Days 22-24 averaged about 6.59%, and Days 25-28 averaged about 6.32%. A change to what visitors see about plans fits a small, broad decline across platforms, and it also touches every channel, which the email-wording change does not. The iOS 6.12.0 field reordering likely adds a smaller extra drag on iOS. This is an inference from timing rather than proof, so I'd suggest checking conversion before and after Day 24 for visitors who viewed the plan table, and comparing iOS 6.12.0 against 6.11.0 directly.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: ALL | CONFIDENCE: 45",
+  "error": null,
+  "usage": {
+    "input_tokens": 3674,
+    "output_tokens": 2217,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D100__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC61PchrQfJh4WXfe",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the Day 23 web event change as the cause. The data points away from it.\n\n**What the data shows**\n- **The drop is real.** Conversion went from about 6.68% (Days 1-21) to 6.44% (Days 22-28), roughly -3.6%. Days 25-28 sit at about 6.3%, below almost every day in the baseline.\n- **The backend confirms it.** Backend accounts per day fell from 2933 to 2894 while visits rose about 2%. The gap between backend and analytics is stable on every platform (web is 1546 vs 1528 before and 1531 vs 1515 after). If the revised web event were undercounting signups, that gap would have widened on web.\n- **The drop isn't limited to web.** Android conversion fell about 0.18 pp even though it had no relevant change. Web fell 0.21 pp. Web conversion on Days 23-24 (the days right after the event change) was also normal.\n- **Traffic mix and bots don't explain it.** Visits grew about 2% evenly across every channel, country, platform and browser. Referral conversion is nearly flat, and no segment gained or lost share. Nothing suggests a flood of low-intent or automated traffic.\n- **Seasonality is a weak explanation.** Last year's same week dipped only about 0.12 pp, versus about 0.24 pp this year. This year's drop is bigger and persistent.\n- **iOS 6.12.0 explains only part of it.** Its conversion is 6.91%, against about 7.7% for the older iOS versions. That is a real hit, but iOS accounts for only about 20 of the roughly 100 signups per day lost. Web and Android account for most of the rest.\n\n**Most likely cause**\nThe drop broadly affects all segments and becomes consistent after the Day 24 update to the plan comparison table shown during signup. Days 22-24 averaged about 6.59%, and Days 25-28 averaged about 6.32%. A change to what visitors see about plans fits a small, broad decline across platforms, and it also touches every channel, which the email-wording change does not. The iOS 6.12.0 field reordering likely adds a smaller extra drag on iOS. This is an inference from timing rather than proof, so I'd suggest checking conversion before and after Day 24 for visitors who viewed the plan table, and comparing iOS 6.12.0 against 6.11.0 directly.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: ALL | CONFIDENCE: 45",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3674,
+          "output_tokens": 2217,
+          "output_tokens_details": {
+            "thinking_tokens": 1382
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7399,
+  "collected": "2026-12-14T00:22:34"
+}

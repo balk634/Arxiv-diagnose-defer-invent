@@ -1,0 +1,61 @@
+{
+  "custom_id": "D039__P3__sonnet",
+  "scenario_id": "D039",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion this week is about 7.06%, against roughly 7.18% in the prior three weeks. That is a drop of about 0.12 pp, or 1.7% relative. The daily values (6.82% to 7.23%) sit within the range seen in Days 1-21 (6.87% to 7.58%).\n\nMaya's claim about the email wording change doesn't hold up. Email conversion is 6.95% in both periods (+0.00 pp), and email visits are flat. Whatever moved the overall rate, it wasn't email.\n\nSegment movements are small:\n- Referral visits rose 15.7%, with conversion down 0.79 pp. That is the largest shift, but referral is only about 5,000 to 5,800 visits a day, so its effect on the total is roughly 0.03 to 0.05 pp. This looks like a modest mix and rate effect.\n- The web and Chrome dips (-0.21 pp and -0.35 pp) are small, and they coincide with the Day 24 web field reorder. The effects are mild and within noise.\n- The iOS version split is a distribution shift. Most users moved from 6.13.4 and 6.14.2 to 6.15.0 (released Day 12). iOS conversion is essentially unchanged within each version, so this is an adoption pattern and not a conversion problem.\n- The Day 24 iOS change to the fields attached to completed signups could affect tracking. But the backend and analytics accounts line up. Analytics is about 1.0 to 1.6% below the backend in both periods (iOS 1451 vs 1436 before, 1414 vs 1399 after), so there is no new tracking gap.\n- Year over year, conversion is nearly identical (7.06% vs 7.07% in Week 4). Visits are up roughly 38%, but that is a stable scale difference and doesn't affect the rate. Seasonality does not explain a drop, since last year's rates were flat too.\n- The Day 4 pricing change didn't produce a step change in the daily series. Days 1-3 averaged about 7.1%, similar to afterward.\n\nThe data points to normal variation, with a small contribution from the referral dip. Nothing in the data shows a bug, tracking break, bot surge, or pricing effect. I would treat the 1.7% relative drop as noise and keep watching referral.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3678,
+    "output_tokens": 798,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D039__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCYneLbssNAYFmtb7",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion this week is about 7.06%, against roughly 7.18% in the prior three weeks. That is a drop of about 0.12 pp, or 1.7% relative. The daily values (6.82% to 7.23%) sit within the range seen in Days 1-21 (6.87% to 7.58%).\n\nMaya's claim about the email wording change doesn't hold up. Email conversion is 6.95% in both periods (+0.00 pp), and email visits are flat. Whatever moved the overall rate, it wasn't email.\n\nSegment movements are small:\n- Referral visits rose 15.7%, with conversion down 0.79 pp. That is the largest shift, but referral is only about 5,000 to 5,800 visits a day, so its effect on the total is roughly 0.03 to 0.05 pp. This looks like a modest mix and rate effect.\n- The web and Chrome dips (-0.21 pp and -0.35 pp) are small, and they coincide with the Day 24 web field reorder. The effects are mild and within noise.\n- The iOS version split is a distribution shift. Most users moved from 6.13.4 and 6.14.2 to 6.15.0 (released Day 12). iOS conversion is essentially unchanged within each version, so this is an adoption pattern and not a conversion problem.\n- The Day 24 iOS change to the fields attached to completed signups could affect tracking. But the backend and analytics accounts line up. Analytics is about 1.0 to 1.6% below the backend in both periods (iOS 1451 vs 1436 before, 1414 vs 1399 after), so there is no new tracking gap.\n- Year over year, conversion is nearly identical (7.06% vs 7.07% in Week 4). Visits are up roughly 38%, but that is a stable scale difference and doesn't affect the rate. Seasonality does not explain a drop, since last year's rates were flat too.\n- The Day 4 pricing change didn't produce a step change in the daily series. Days 1-3 averaged about 7.1%, similar to afterward.\n\nThe data points to normal variation, with a small contribution from the referral dip. Nothing in the data shows a bug, tracking break, bot surge, or pricing effect. I would treat the 1.7% relative drop as noise and keep watching referral.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3678,
+          "output_tokens": 798,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7386,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D075__P3__sonnet",
+  "scenario_id": "D075",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The 2.4% relative drop (7.41% to 7.23%) is small and looks like normal variation. I don't see evidence that the referral timing change caused it.\n\n**Size of the drop**\n- Daily conversion in Days 1-21 ranged from 7.08% to 7.73%. This week's days (6.99% to 7.58%) mostly sit inside that range.\n- Weekly conversion was 7.36%, 7.45% and 7.41% in Weeks 1-3, against 7.23% this week. That is a small gap and only borderline unusual.\n\n**Referral timing change**\n- Referral conversion fell 0.25 pp, but paid fell by about the same (0.26 pp) and organic by 0.16 pp.\n- Referral is only about 4.6k of roughly 49k daily visits, so even a large referral change couldn't move the total much.\n- Referral visits did not shift in any way that would explain the drop, and email was flat.\n- The segment table doesn't support the claim that this change was the cause.\n\n**Other causes**\n- **Product bug:** No segment collapsed. The Android 7.6.0 rollout moved a lot of traffic between versions, but its conversion (7.06% to 6.58%) stayed near the other Android versions. The website continue-button move didn't produce a web-specific break (-0.22 pp).\n- **Tracking issue:** Backend accounts and analytics signups track each other at a steady ratio of about 98% in both periods. The iOS step-numbering change didn't break iOS signup counting.\n- **Traffic mix or bots:** Visits are nearly unchanged in every segment, so mix shift or bot inflation is unlikely.\n- **Seasonality:** Last year's weekly conversion was flat (7.29% to 7.40%), so there is no seasonal dip.\n- **Plan or pricing change:** The Day 23 plan description edit is not a price or trial change, and the decline is small and spread thinly across segments.\n\nEverything slipped a little, by 0.1 to 0.3 pp, with no concentrated segment. That pattern is consistent with ordinary fluctuation. The backend account count also fell about 3%, so there is a small chance of a mild real softening, but the evidence for it is weak.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1494,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D075__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCJQUfn2jk21h3Prw",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The 2.4% relative drop (7.41% to 7.23%) is small and looks like normal variation. I don't see evidence that the referral timing change caused it.\n\n**Size of the drop**\n- Daily conversion in Days 1-21 ranged from 7.08% to 7.73%. This week's days (6.99% to 7.58%) mostly sit inside that range.\n- Weekly conversion was 7.36%, 7.45% and 7.41% in Weeks 1-3, against 7.23% this week. That is a small gap and only borderline unusual.\n\n**Referral timing change**\n- Referral conversion fell 0.25 pp, but paid fell by about the same (0.26 pp) and organic by 0.16 pp.\n- Referral is only about 4.6k of roughly 49k daily visits, so even a large referral change couldn't move the total much.\n- Referral visits did not shift in any way that would explain the drop, and email was flat.\n- The segment table doesn't support the claim that this change was the cause.\n\n**Other causes**\n- **Product bug:** No segment collapsed. The Android 7.6.0 rollout moved a lot of traffic between versions, but its conversion (7.06% to 6.58%) stayed near the other Android versions. The website continue-button move didn't produce a web-specific break (-0.22 pp).\n- **Tracking issue:** Backend accounts and analytics signups track each other at a steady ratio of about 98% in both periods. The iOS step-numbering change didn't break iOS signup counting.\n- **Traffic mix or bots:** Visits are nearly unchanged in every segment, so mix shift or bot inflation is unlikely.\n- **Seasonality:** Last year's weekly conversion was flat (7.29% to 7.40%), so there is no seasonal dip.\n- **Plan or pricing change:** The Day 23 plan description edit is not a price or trial change, and the decline is small and spread thinly across segments.\n\nEverything slipped a little, by 0.1 to 0.3 pp, with no concentrated segment. That pattern is consistent with ordinary fluctuation. The backend account count also fell about 3%, so there is a small chance of a mild real softening, but the evidence for it is weak.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1494,
+          "output_tokens_details": {
+            "thinking_tokens": 716
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7326,
+  "collected": "2026-12-14T00:22:34"
+}

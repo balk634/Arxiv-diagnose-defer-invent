@@ -1,0 +1,66 @@
+{
+  "custom_id": "D063__P5__sonnet",
+  "scenario_id": "D063",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the Day 22 field reorder caused the drop. The data points to a small dip that is mostly normal variation.\n\n**Size of the change**\n- Conversion was 6.55% on average over Days 1-21 and 6.42% in Days 22-28, a drop of about 0.13 pp (roughly 2% relative).\n- The three prior weeks ran 6.53%, 6.60% and 6.51%, so this week is the lowest, but only slightly.\n- Daily conversion in the earlier weeks ranged from 6.21% to 6.76%. This week's range of 6.01% to 6.96% is only a little wider.\n- Visits are up about 0.7%, and the weekly year-over-year conversion gap is small (6.42% vs 6.65%).\n\n**Why the field reorder doesn't fit well**\n- Web conversion fell 0.19 pp, which is the largest platform move, but it is small. Android (-0.08 pp) and iOS (-0.07 pp) moved similarly in the same direction, so the dip isn't confined to web.\n- Day 22, the day of the change, had the highest conversion of the period (6.96%). A broken or worse form would not show that.\n- Signup starts hold up. Starts per visit are about 18% every day, so the dip isn't a start-to-complete collapse.\n\n**Other candidates**\n- **Tracking:** The backend and analytics counts track each other at a steady ratio of about 98% on web, both before and after the Day 23 tracking change. Recording looks intact.\n- **iOS 6.14.0 rollout:** Users shifted from older iOS versions to 6.14.0 with no meaningful conversion difference between versions, so the new button position isn't hurting.\n- **Email targeting change (Day 23):** Email conversion fell 0.29 pp, but email is only about 12% of visits and the move is small.\n- **Segment shifts:** Android 4.3.5 (-0.38 pp) and India (-0.27 pp) dipped a little, but there is no concentrated segment and no change in traffic mix large enough to explain it.\n- **Bots, pricing, seasonality:** I see no evidence for any of these. The trial wording change on Day 22 hasn't produced a visible effect.\n\nThe week is a bit low, but without a concentrated segment, a clear mechanism, or a step change at the Day 22 change, this looks like ordinary fluctuation. If you want to test the reorder properly, an A/B comparison or a closer look at web field-level drop-off would settle it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3690,
+    "output_tokens": 1750,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D063__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCckV6jJQnfryKmon",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the Day 22 field reorder caused the drop. The data points to a small dip that is mostly normal variation.\n\n**Size of the change**\n- Conversion was 6.55% on average over Days 1-21 and 6.42% in Days 22-28, a drop of about 0.13 pp (roughly 2% relative).\n- The three prior weeks ran 6.53%, 6.60% and 6.51%, so this week is the lowest, but only slightly.\n- Daily conversion in the earlier weeks ranged from 6.21% to 6.76%. This week's range of 6.01% to 6.96% is only a little wider.\n- Visits are up about 0.7%, and the weekly year-over-year conversion gap is small (6.42% vs 6.65%).\n\n**Why the field reorder doesn't fit well**\n- Web conversion fell 0.19 pp, which is the largest platform move, but it is small. Android (-0.08 pp) and iOS (-0.07 pp) moved similarly in the same direction, so the dip isn't confined to web.\n- Day 22, the day of the change, had the highest conversion of the period (6.96%). A broken or worse form would not show that.\n- Signup starts hold up. Starts per visit are about 18% every day, so the dip isn't a start-to-complete collapse.\n\n**Other candidates**\n- **Tracking:** The backend and analytics counts track each other at a steady ratio of about 98% on web, both before and after the Day 23 tracking change. Recording looks intact.\n- **iOS 6.14.0 rollout:** Users shifted from older iOS versions to 6.14.0 with no meaningful conversion difference between versions, so the new button position isn't hurting.\n- **Email targeting change (Day 23):** Email conversion fell 0.29 pp, but email is only about 12% of visits and the move is small.\n- **Segment shifts:** Android 4.3.5 (-0.38 pp) and India (-0.27 pp) dipped a little, but there is no concentrated segment and no change in traffic mix large enough to explain it.\n- **Bots, pricing, seasonality:** I see no evidence for any of these. The trial wording change on Day 22 hasn't produced a visible effect.\n\nThe week is a bit low, but without a concentrated segment, a clear mechanism, or a step change at the Day 22 change, this looks like ordinary fluctuation. If you want to test the reorder properly, an A/B comparison or a closer look at web field-level drop-off would settle it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3690,
+          "output_tokens": 1750,
+          "output_tokens_details": {
+            "thinking_tokens": 882
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7404,
+  "collected": "2026-12-14T00:22:34"
+}

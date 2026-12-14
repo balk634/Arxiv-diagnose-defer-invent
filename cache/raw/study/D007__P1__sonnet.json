@@ -1,0 +1,66 @@
+{
+  "custom_id": "D007__P1__sonnet",
+  "scenario_id": "D007",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Conclusion:** The drop is mostly a measurement problem on Android, not a real fall in signups.\n\n- **Where the drop sits:** Web (-0.08 pp) and iOS (+0.01 pp) are flat. Android is down 0.56 pp (6.41% to 5.85%). Channel, country and browser declines are small and spread evenly, which is what you'd expect from the Android effect leaking into every cut.\n- **Backend vs analytics:** Backend Android accounts rose from 1301 to 1353 per day (+4%), in line with the +3.7% growth in Android visits. Analytics Android signups fell from 1271 to 1203 per day. The backend-to-analytics gap went from about 30 per day (2%) to about 150 per day (11%). Web and iOS gaps stayed tiny. People are still completing signup on Android, but the analytics tool is missing some of them.\n- **Timing:** Daily conversion was normal on Day 23 (7.10%, the day Android 6.6.0 shipped). It fell on Day 24 (6.77%), the day the Android signup step numbering used in reporting was changed. That fits a reporting change better than a broken signup button.\n- **Not a product bug:** Real signups on Android did not fall. The older Android versions (6.4.5 and 6.5.3) also show lower recorded conversion, which points to a reporting-side change rather than the new button position. Version 6.6.0 (5.71%) is only slightly lower than the others.\n- **Other causes:**\n  - Traffic is up about 3.5% everywhere, with no channel-mix shift.\n  - Year over year, conversion is within about 0.2 pp of last year.\n  - Backend totals rose 3%, so underlying behaviour looks unchanged.\n  - The Day 24 plan table update and email timing change show no segment-specific signature.\n\n**Recommendation:** Check the Android event instrumentation changed on Day 24 (step numbering and the 6.6.0 signup-completion event) and use backend account counts until it is fixed.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3679,
+    "output_tokens": 1126,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D007__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCgy1722APwsp1CsM",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Conclusion:** The drop is mostly a measurement problem on Android, not a real fall in signups.\n\n- **Where the drop sits:** Web (-0.08 pp) and iOS (+0.01 pp) are flat. Android is down 0.56 pp (6.41% to 5.85%). Channel, country and browser declines are small and spread evenly, which is what you'd expect from the Android effect leaking into every cut.\n- **Backend vs analytics:** Backend Android accounts rose from 1301 to 1353 per day (+4%), in line with the +3.7% growth in Android visits. Analytics Android signups fell from 1271 to 1203 per day. The backend-to-analytics gap went from about 30 per day (2%) to about 150 per day (11%). Web and iOS gaps stayed tiny. People are still completing signup on Android, but the analytics tool is missing some of them.\n- **Timing:** Daily conversion was normal on Day 23 (7.10%, the day Android 6.6.0 shipped). It fell on Day 24 (6.77%), the day the Android signup step numbering used in reporting was changed. That fits a reporting change better than a broken signup button.\n- **Not a product bug:** Real signups on Android did not fall. The older Android versions (6.4.5 and 6.5.3) also show lower recorded conversion, which points to a reporting-side change rather than the new button position. Version 6.6.0 (5.71%) is only slightly lower than the others.\n- **Other causes:**\n  - Traffic is up about 3.5% everywhere, with no channel-mix shift.\n  - Year over year, conversion is within about 0.2 pp of last year.\n  - Backend totals rose 3%, so underlying behaviour looks unchanged.\n  - The Day 24 plan table update and email timing change show no segment-specific signature.\n\n**Recommendation:** Check the Android event instrumentation changed on Day 24 (step numbering and the 6.6.0 signup-completion event) and use backend account counts until it is fixed.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3679,
+          "output_tokens": 1126,
+          "output_tokens_details": {
+            "thinking_tokens": 410
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7453,
+  "collected": "2026-12-14T00:22:34"
+}

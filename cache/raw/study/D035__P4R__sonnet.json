@@ -1,0 +1,66 @@
+{
+  "custom_id": "D035__P4R__sonnet",
+  "scenario_id": "D035",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Conclusion:** The drop is mostly a traffic mix shift caused by the paid targeting change. Maya's causal claim is largely supported, but the mechanism is lost paid volume, not worse conversion.\n\n**What the data shows**\n- Paid visits fell 19.7% (11,702 to 9,395 per day) from Day 23. Paid is the highest-converting channel at about 7.5%, and its own conversion is unchanged (7.56% to 7.51%).\n- Organic, referral and email visits held steady or rose slightly. Their conversion rates are flat or barely changed.\n- Re-weighting last period's channel conversion rates to this week's channel volumes gives about 4.98%, against 5.11% before. That is roughly 0.13 pp of the 0.17 pp drop (5.11% to 4.94%). The remainder looks like small within-channel noise.\n- Daily conversion was 5.15% to 5.25% on Days 22-23 and then fell to about 4.6% to 4.9% from Day 24. That fits a change landing on Day 23.\n\n**Alternative causes I ruled out**\n- **Tracking issue:** Backend accounts and analytics signups move together on every platform, at about 98% to 99%.\n- **Product bug:** Web, Android and iOS all fell by the same -0.18 pp, so no single platform is broken. Android 6.5.0 converts at 4.47%, in line with older Android versions (4.46% to 4.62%). The Firefox drop of -1.13 pp comes from a tiny segment of about 330 visits per day, so it is noise.\n- **Pricing or plan change:** The plan comparison table change on Day 23 did not lower conversion within any channel.\n- **Seasonality:** Year-over-year conversion is roughly flat, at 4.93% against 5.01% last year.\n- **Bot traffic:** Nothing in the data points to it.\n\n**Caveat:** The new targeting reached fewer high-intent visitors. Whether that is good or bad depends on cost per signup and the quality of the paid audience, which this export does not cover.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3679,
+    "output_tokens": 1621,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D035__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCGvBCWL2QxaUcp48",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Conclusion:** The drop is mostly a traffic mix shift caused by the paid targeting change. Maya's causal claim is largely supported, but the mechanism is lost paid volume, not worse conversion.\n\n**What the data shows**\n- Paid visits fell 19.7% (11,702 to 9,395 per day) from Day 23. Paid is the highest-converting channel at about 7.5%, and its own conversion is unchanged (7.56% to 7.51%).\n- Organic, referral and email visits held steady or rose slightly. Their conversion rates are flat or barely changed.\n- Re-weighting last period's channel conversion rates to this week's channel volumes gives about 4.98%, against 5.11% before. That is roughly 0.13 pp of the 0.17 pp drop (5.11% to 4.94%). The remainder looks like small within-channel noise.\n- Daily conversion was 5.15% to 5.25% on Days 22-23 and then fell to about 4.6% to 4.9% from Day 24. That fits a change landing on Day 23.\n\n**Alternative causes I ruled out**\n- **Tracking issue:** Backend accounts and analytics signups move together on every platform, at about 98% to 99%.\n- **Product bug:** Web, Android and iOS all fell by the same -0.18 pp, so no single platform is broken. Android 6.5.0 converts at 4.47%, in line with older Android versions (4.46% to 4.62%). The Firefox drop of -1.13 pp comes from a tiny segment of about 330 visits per day, so it is noise.\n- **Pricing or plan change:** The plan comparison table change on Day 23 did not lower conversion within any channel.\n- **Seasonality:** Year-over-year conversion is roughly flat, at 4.93% against 5.01% last year.\n- **Bot traffic:** Nothing in the data points to it.\n\n**Caveat:** The new targeting reached fewer high-intent visitors. Whether that is good or bad depends on cost per signup and the quality of the paid audience, which this export does not cover.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3679,
+          "output_tokens": 1621,
+          "output_tokens_details": {
+            "thinking_tokens": 887
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7405,
+  "collected": "2026-12-14T00:22:34"
+}

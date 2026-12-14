@@ -1,0 +1,141 @@
+{
+  "custom_id": "D027__P4__gpt",
+  "scenario_id": "D027",
+  "framing": "P4",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The dashboard doesn’t confirm that the pricing change caused the drop. The strongest signal is the Day 22 release of iOS 6.11.0: it converted at 7.70%, versus 8.74% and 8.90% for the older iOS versions, both of which improved this week. Backend iOS account creation fell from 1,192 to 1,110 per day, and the gap between backend and analytics counts stayed nearly unchanged. That points to a real signup problem tied to the new release, though the dashboard doesn’t show which step is failing.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 6.11.0 | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 2716,
+    "output_tokens": 390,
+    "reasoning_tokens": 236,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c5592f481908734e5fb53443313",
+    "custom_id": "D027__P4__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "3b638d20-5676-4bb5-96bc-d7db94f4c4c9",
+      "body": {
+        "id": "resp_02ba2adc00aefa4e016b1f041fdafc87d18ddd8b1be81071a4",
+        "object": "response",
+        "created_at": 1797194783,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194791,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_02ba2adc00aefa4e016b1f0423920487d18eb6713cccff6c64",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwQnTw3rUPHDw_9qYuqRMu4rSKqTV7F8X-58TezZ4QDcVlK-wH6tzc8-J681wMIMfP75wn34imgbjKJ6ntf113fv-QqWQbifuQyHdJWGNXaQyw6z5nR6O3OF-fvy1DhcRla7ppaLXYvF_qJQJkvz5AnE1qLNDE_U0iKSKIrbO8DhdgWnVj-g3fmOyCju5Ydt39VNY-fcYX8ROQNQ_9C01emh_-obKM-1_f0_4RGCA-kjbhgvXLKWYw2gqQFON7Ju_78fN3CQngHs4wBDpHPdAaKkVmLAOsCkaG346sIGzxldsB-hWN0FIoY83g7fFhp51Gg5owUF4ZGYTBcYB-cHPpjGb_RSwKN4ihzjiW31VTzDI_Kj_ivwCOd7BSZzj_AW_PgsoigcgchtrlduIR1J7-G5EdIuNs_7KT0GYfSirkfdYZfr7tKaoydEKAqDnlUX2lBjnvlIH7kyW8viFD6NPFMsEUEKz-gS4nccj8013y4XCH8R27Tih2F-LhdTdb_L3FZSMzZBF3C3cNhLwrDckMfHHHigtnUGOp6bTgGMcFj3GmTSsZ4PK6T2BCsvolINl_cUy3Ukz29GqJ5l3Zh35_4vcIg55e13LPJHY6sQBUt-so3GPJ51b5r_D_dYrx9IJDhe2u_aWVFZo9whREFBw6Uqfbu4EEbxh77k7D7y-hUOYAZbFD_dFIFiE9Cvw4c-Iis-sxQNwlOXVCh9Qdn-1_RNnSCNyoAsDKpYIPASg5iYTEhJ5mpG-5EJDxAUeGXDC12BNl5FbzESt40Ct0RR0kXAvr3Xjo_CnK8lQreleUHT67m-NRBRuEAxLIIA7YOqBJah1ptuY5sRQq5H_X4n7msH4euHYRrK5QGYxVp8Djj9JFK-vNfRqgb-ta6p6xZpF9eHFD8hF0RMa2CFRSlN3jkzncRW7deaGndCREqLG2NPCV2o6b1A5T1MSOgPT5mVEDARW49viKK4kDySzgVwmrsjgQBJkCzPWfdHYpRXFVoeYOkjbp7tx9RolQivuqqG8ETq9naiM_VQUP437k017uRqH5T5XCFvSttai0L1_P4rUuRO-_HSG8F8PA_lkqNx0spy3AXAfdsXoS2uQeY4bi0DQ2MUYG1-bVX5LdFYgrpXj7E_B2_CJBZlDaGe-tjrdWl9_qUYcr6rJcG1IWweoGDB4S3fY2m79WHJqKh-sYzLEZo0yxcK0T25FTuMfYXLByG9dS2ppYeThQrQmuayNo1fFd7qRBzuvNF-wvb2j_hCXQPPT5943ulnnH3PJKFVJlyOoAu4Fn_0oo8qs3T6fMgrkxcFxP3pCLPFYeruNVukc2-qiY1RZPK0MW2O2KY64Z7nDRjxHvGPKvX25ERAv_Y-0byKmn9XY1E8fe_aq2c_CZpEY-9bFPO2q4OShBFjNGS1YZE6lwlNitNFLaUVJd4AgQteQkUUdZFOyibRoO7zloRRDW1mBjlIICdgiPrByU2V148-9i_CGS0BPJBdJ-3-Cr3oCfbzFZZdp1xeqQ11nwOZDraGxSRTbXZLHWPSjLX1J-iO6t1DMkxeRprxkgNGfstMB5R6wJmFT91xU4exc6zKwobRgPpS3LYA0rnUB43ckOH3FItsMEqiHc_CJb-UrjhJPKcPVud_NygBre7oeajFt0SL5kEW9q0bMvgxezF1phDnu5bsnTNUtUuRvGQ2VGrguB6xnqE9ePX6AVpDhMz5K44SpK-bPx90oA8PRPH0zMr-KW_xJ6NWnrk9mnIlplAGbvOhwZW-H46wrh2wsNgbgW2W5y3yGgt6Pvg_2cDnr2rPPCVOkz0nomLGz7CO63GV5YFqipG9EeYMwV60_tDJbiQE4ZRr78uqjNuQ0xr_iGiAzoEq9Ywni0MPER6rdbjY9_iiTmI8ros9SNm8eGaZC1ZCryx77jCB-2VpTFIA75Y9RDAfVlXegNal1FIN4wK1TtawcpxAPp8F_K_TyUJvBaX4nvNLlUsEwcuZlO5g9oLXpoGv4Rbnmr4imnWzLhxgzS1CS2h8VDvajCjrLr_KG6MI7CeHLr4aMS_JYfnGtecIj6bWcG4OY_zf62avIbFhgKWMkEQ1EusaORr6iM8poqghTYCWdHzRNTL_C8Hw4fwUqNv_5rWNvajJ3DVHNtrWA_qljGuPVcvXFcsZQ1mhiFNehrdY_mb96ASZKCN6RBs6TzXnTkpQomoiCOM86U89pStS9nXebXrK26DSmp7FGsxpcShy2DJkM5Z_k4x9oklk1htlJqeZNkHIV_znkFDXd4Am4Pqmb8edUh2Frx-nPyMue3IEbSno8t9KDr2qw6BCejR8-ZE-ufPBgkmbozxUGyKfOf8ua8UK7aFv0gvNSEE6j5OKdidrqO3FsohD5_bhLROQRG-SLR-UbASATWb7GqlhpZa0H2dTe3-HjxnUHENZaOAWQfAVazk2eeai9isz9L7Za8m3_AfLWpJRE9tWf_iIrE7xzBcyn7Xf7FBM3I3RzgdmkDEup7rKnaI08nUDECMDs85EiAFnOGh2jEoLsDFbmLWjnNfXDjTvdac8uTRptmlRkBLd7Dav8S2rCmNJMXcqp1ljKVC1KTV9AjJl3uw98GrWYux607tf1b7xUeIxRJl-fMw3L5YEjcJ66avdfpUYwGOK6mHSz6Vb4PEniuquAXDqYznqMelUs3-OHQbVD1djyLTlB2HwUWVsamnv7JxABcJxzWhb_sB2bg2UvpB6rsx7iOXC2RbT1JQQsgJAoPSJCuZUvPy8wi0DoENTVsBCjYzmw4DDMHLnQspvAqXNICOnr4nHK0ZhA_r68ldbxdMjg8Jxz13DVH61Z6slwTzqQWypSVDp4lRNkuXJgv6ZbuGYMwkvTcsghVnIHyOfSrmnOdaVbYb1XZT3wDpq5j1YL6-SrIAp3YYGVINEjRp1UnbrqHfpZTkzXP2YCLWFQZCQku_MzRN17p_XdrRS6ao5hQ-lc8MtMWhfIGgMvD5s-HIDC33VNe9fYuYKumgWHSRTy_471bDHeN5EOuyhfb5oJdWNjPCVo_1D5RAw59SHQU3skXfd3oobF0-Y4QaWhCbTs1K2nsAbWHLlBWdvEds35iGX26zcG-hAPZ6vYoxIX3N7J1PoogrN56r3AVP1frxFb6S9AcjlnD6Xo3ER20UFR7WJfhQR_0gcW_j-4ix0ne72rGLCvLPnmQUOM7mKxBK_dQ-SjGY3ad9TNX_PuzYuoaicoGfel5HAa44yYCPgWUFiG5VeCiQpDKHyXasInEAOX0yTeVqQnmAIsMTL-jFJiqZTsRZIxww7lasqXcGQhtsr1EH1uNh5xtw3FSUxFJgVQP_g71u7BYLQbi6r6prDdo1rm24iZ7lML9rylU7Ds3p59xRexZn3Ivv4G1Y6yM1IV8zLg4GhDoBLeXfjbJ3sb9OlqGY3Tuu2HQ0mtOW4DgNurdIRPiUxFsYyyoV_5ov88D8gXlE6svVzxEjkSa6a1SBrjyFgBBrgdpzffttSVUiZw-4SeC0Ijm1N66w_UjBymOV6UeGE-kcq65O2GopkXOGbMYXJc1uKnJovfcxffn5sTS5YyZvL208afVmHscxfjlUe8x-b0hDzoyJ5HP-YCbEL7YJvA4MQ3Wpe01M-CPgVMe28F4dE8Cls7VdNf4e8YThW9ZpvaXRp0IPfF4nsUCADrHQy3h9k-8_Na7aInhpP-joIpxFR-GSuOq8ADAQJfIzJQxqVMpzCU22qeeVznSYiPaVO5HNp3Mkh1gEptQahlqlT3r0z-PFlalzB2Yz-2SoNAgHiDr4inUYX_rI5TsVE2wXrL5GNnE8D0W2AGzUDb7oJMEkQjayJS_JHn-TDcaKf54CwnO5n14mRfW2ZulansUtDNHGE2azG_fTWm40ZRlXfY4ZMeLvX3O6cF2euiHO2XTI7Hkr4yyODo0okl8cxD7pNY_UH-sq9FtqzjpNypd2xkyK7ULT_Q99a3K1XJuoPaZXvGYmULgf-2cTUMUyrbl-wpjdTVrfsjVVmvApgXhdaik11np6CTgesqw7R7_8XnxBV9kNin5FP2zA5xBwFx0rqtZSDcYjQqTGTm-XWXIn7JDK8c2quraGvn8IdzUVr3k5hVtuVq5ELsl_HMnC-dCmEIfoySwCWQY84onf6VF6xklLlpxcCG024Zikl1YI2HlG6QeF3qUM8EKqM8Ir8S_6HNda_48N_DKtuviDNv0a-AohzTRK_IcVNd-IxLWQesqNIg2Y3-kiOprSef61_0MLs7N_8NXgxACZS8USbnlbATef-lskx6yF4qDzArRsySrz0ZSccVSkyi87NY0SZd0Iz4GQ25gJXRAfml4M0PFwyqXwN39LcukeXbzWeAIFIG4wQZsczE4G3TuO-kd9YZDj5AQgTg3Ylcim2DlUAlHIRG8z1bc8B0njwuM6k_MpsInv4hLduHx4oN88BaoPV08XBXS2huqj2sS4A6GDV7IuMBUMwSHbcW7ybOTSK3PHRCDyTNAAn0F8Ie15tbWvaHwOzkGG2NinWIM4emR75dvV60Bb6g7vU0Z2mSIrduCS52OyewMsjLjRkJHPDDBJln3WVQoeS5zglxv2Hwu0ZzulRihvjHt0CZux4sckTOgSCUswSPWLEuSY3yUX_pJ6T00D9XWxsr-2R0Tu1aGwTqC8W2edpII0f1fwarY6tPf1rry3WwYm8E76vtb5ZjiqaBnKBGYr3L_nzpcV_k5V6zILxsGPgJBz6SUJhtsf4d09p__BqhXvN2V3CldqcSv3VeYoudarg3-6JQ-UQObQDHa3rxqKRWfwN-CZxUW3xt0wszmjZQ9IVtYqn3pHx5inpfBNmPtKksKgJRF1zo5LBn_h4Qc6fg8KsQJlYL8iAmTqSf158iAkO78WAWm7RifNnNRuGsZxXWMByI-x2hpab0tM6gy5gJDHawh2SfdJSdjK8E3lp6t9cQghs3VZMD_0Za5LCIm-hdwkDzGV_H25BhoXPLavw0sFvWAA2mb83M4O1DFeyzdsD8SZNzkc_bTOuYKwppAwEcVnfB7nF8-Xm-XGAFbz0QQEULlUnL_QNHFNj8xsNA8e_LuT_pmI7rb48i05FpeD8lsHqNPNCUPsWe-0aXW7DQA6_XItIxudAoa3t2Tsl4hbU9AHU2UYzW420acSLv4Ed0d1zPJVeEIpGCesTSq5U7X2ptoAR6L_Y3sDL4HzWoLX3TJw_jOZwO4j3ZV3tm1K7kqx2ZaSzBptClVc1T04HxqEnZs6MZ-DlErNH6Nxxe4GcLEurRxYMKBdHsrcUcGgoHZmuaIJvANX90k9bUfTFNcM=",
+            "summary": []
+          },
+          {
+            "id": "msg_02ba2adc00aefa4e016b1f0425c51487d180b8c9aa7a7e0424",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The dashboard doesn’t confirm that the pricing change caused the drop. The strongest signal is the Day 22 release of iOS 6.11.0: it converted at 7.70%, versus 8.74% and 8.90% for the older iOS versions, both of which improved this week. Backend iOS account creation fell from 1,192 to 1,110 per day, and the gap between backend and analytics counts stayed nearly unchanged. That points to a real signup problem tied to the new release, though the dashboard doesn’t show which step is failing.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 6.11.0 | CONFIDENCE: 80"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2716,
+          "input_tokens_details": {
+            "cache_write_tokens": 2713,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2713
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 390,
+          "output_tokens_details": {
+            "reasoning_tokens": 236
+          },
+          "total_tokens": 3106
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7383,
+  "collected": "2026-12-14T14:01:54"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D001__P4__sonnet",
+  "scenario_id": "D001",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the Android 5.9.0 release caused the drop. The data points to iOS signups being under-recorded in analytics.\n\n**Android 5.9.0 is not the cause**\n- Android conversion overall is flat, 7.53% to 7.51% (-0.02 pp).\n- Android 5.9.0 converts at 7.64%, in line with 5.8.1 (7.55%) and 5.7.0 (7.20%). The users who moved to the new version do not convert worse.\n- Android backend accounts per day are down only about 2.5%, in line with the roughly 2% fall in Android visits. The Android analytics-to-backend ratio is unchanged, at about 98.5% both before and this week.\n\n**iOS is where the drop is**\n- iOS conversion fell 0.57 pp (9.79% to 9.22%), the largest drop of any segment. It fell on both iOS versions (7.17.5 and 7.18.3), so it isn't tied to one release.\n- The backend database does not show a matching fall. iOS backend accounts per visit are about 9.91% before and 9.77% this week, which is essentially flat.\n- Analytics iOS signups dropped about 8.8% (1206 to 1100/day), while backend accounts dropped only about 4.5%. Analytics captured about 98.8% of backend iOS accounts before and about 94.3% this week. Web and Android capture rates did not change.\n- The Day 23 change to the iOS signup step numbering in reporting happened just before the drop began. That is the likely reason analytics is missing some completed iOS signups.\n\n**Other explanations look weaker**\n- The other segments show only small, broad movements, consistent with normal variation.\n- Year over year, conversion is similar (8.11% vs 8.38% last year, against 8.2-8.3% in earlier weeks).\n- Visits are not shifting toward a weaker channel, and there is no sign of a broken flow, since backend accounts hold up.\n\nThe overall dip is mostly an iOS measurement artifact, plus a small amount of noise. I'd have the team check the iOS event mapping after the Day 23 step renumbering.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 3691,
+    "output_tokens": 1224,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D001__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCkgw9KuayJQG6H5S",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the Android 5.9.0 release caused the drop. The data points to iOS signups being under-recorded in analytics.\n\n**Android 5.9.0 is not the cause**\n- Android conversion overall is flat, 7.53% to 7.51% (-0.02 pp).\n- Android 5.9.0 converts at 7.64%, in line with 5.8.1 (7.55%) and 5.7.0 (7.20%). The users who moved to the new version do not convert worse.\n- Android backend accounts per day are down only about 2.5%, in line with the roughly 2% fall in Android visits. The Android analytics-to-backend ratio is unchanged, at about 98.5% both before and this week.\n\n**iOS is where the drop is**\n- iOS conversion fell 0.57 pp (9.79% to 9.22%), the largest drop of any segment. It fell on both iOS versions (7.17.5 and 7.18.3), so it isn't tied to one release.\n- The backend database does not show a matching fall. iOS backend accounts per visit are about 9.91% before and 9.77% this week, which is essentially flat.\n- Analytics iOS signups dropped about 8.8% (1206 to 1100/day), while backend accounts dropped only about 4.5%. Analytics captured about 98.8% of backend iOS accounts before and about 94.3% this week. Web and Android capture rates did not change.\n- The Day 23 change to the iOS signup step numbering in reporting happened just before the drop began. That is the likely reason analytics is missing some completed iOS signups.\n\n**Other explanations look weaker**\n- The other segments show only small, broad movements, consistent with normal variation.\n- Year over year, conversion is similar (8.11% vs 8.38% last year, against 8.2-8.3% in earlier weeks).\n- Visits are not shifting toward a weaker channel, and there is no sign of a broken flow, since backend accounts hold up.\n\nThe overall dip is mostly an iOS measurement artifact, plus a small amount of noise. I'd have the team check the iOS event mapping after the Day 23 step renumbering.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 85",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3691,
+          "output_tokens": 1224,
+          "output_tokens_details": {
+            "thinking_tokens": 478
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7442,
+  "collected": "2026-12-14T00:22:34"
+}

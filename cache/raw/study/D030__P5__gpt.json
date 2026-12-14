@@ -1,0 +1,141 @@
+{
+  "custom_id": "D030__P5__gpt",
+  "scenario_id": "D030",
+  "framing": "P5",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The backend data doesn’t support the Day 22 web tracking change as the cause. Analytics recorded about 97.8% of backend-created web accounts both before and after the change, so there’s no sign that web signups became less accurately recorded.\n\nThe best-supported cause is a shift away from paid traffic. Paid visits fell 14.5%, reducing their share of visits from 32.9% to 30.6%. Paid visitors still signed up at a much higher rate than organic visitors this week (9.33% vs. 5.40%). The channel mix shift explains about half of the overall conversion drop, and the lower conversion rate within paid traffic accounts for much of the rest. The Day 23 targeting change is a plausible contributor, but the dashboard doesn’t establish that it caused the shift.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 2726,
+    "output_tokens": 400,
+    "reasoning_tokens": 207,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c56a8f4819092ee563daa097e7d",
+    "custom_id": "D030__P5__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "e39a9d76-11f9-409b-834c-e93c97088dce",
+      "body": {
+        "id": "resp_051111f9a098bb02016b1f04073ff887d1af9720a641e96e1a",
+        "object": "response",
+        "created_at": 1797194759,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194766,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_051111f9a098bb02016b1f040ad47887d181c725cd2744d51a",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwQOrqES-ITUQD6Xih4Vny-8RtCGwYRQKt9_9L3QaeGrfpOYc7cTO8huHnfBNMdYhhx-UNEOcjD9uQaV8FSo7UDRFIsFivMEWMVm69-d3nS7BGiHNxOSP9DGHhcLDk3L3D-9wkVWp1x4W7MaXnZPQUsGZ1EVBFVrOIC0gq1YaCp4nDb0Vm7iVcGmETr4qf889ZvoiepgYTCiiBx12AdBWLp7ytkBdTXdOSd69pGnAfPXjhIAi3tKrt5h_DZDWtn8H8nZjHJtTGK6G0rVybRtZyazOzQHfTnqsZ6u_Z9I0CHwjvLxISecZEDEY-Vn9xVO1JHl1pTFNapszp8Kx32gXJSgKfRLW0K-FxYsrdtv-eXhE7K3AqMf9i7JAtllcERcafriuhpBKorE2BFw4UaRlZdUVbkwIpK73HXcTa2vxmOXzkfC16FWFwbo3qcdiZienmGY9nnRYd5zSGNQi3ho2WAI30QTgs1VPy0P7oslhFAdEk0fzyGihQUkAtkhgtMd73TjRgeG2-J2xgQhFjNmzpo9fJ6iCvfcZ2i2_PHoa9ck9sg4ytKhJJ5VvTWE4G2_ZEi857iHUDe-T2ypYaOT6AJWMvMUrFu8U8SxJ8D72ZYihTTNmBQje1si4N44ghI6Nw9VG5_1hrCBe0F6YZMbJ_MvNBr0HwiW_d-Avc_GMWAnW134BEDSMh4cRpAeKIYU0CVlwA3C-Oebha2uwaKajpV1JbDX4jblNwx4enEfUh3QBp8PzQ2fqiEVw_aTr64dMBPJq9OKz68_g2tyCg2DJxOno8wUg69PcFfV__b4uHx6sIQGojkk7DUsrP02dSsWMaPbbPbP2EhwYuE8f4VKfTau45o1-8CWJFyMzgZCTv9mSTsnEAOJlCkOjE2fgMqbx_4DB1vyOcple1xw_uqIW_h325nAp15cg6c6cSqUaMt3JovueXrSap83nVNbujfcd9m0toNNdVIMzH8Yh7j5H0HQ4OjVXfZPQIyB9pfqx3crO3jVSd0WFbQuordsGVHrNMy_KZl3lQUc2y7IJ9k_KFC937FhQ5SL7La9NAxDgNKLbsd6Ql6kNXwiJ2r6zn7nhHrrl7D9fpjtxJvTYtreVccTuOnXiIy2QZYt79gHXLJ8v3UrPNP-7JWqNFGZpR0kod_LZsOs_KO3BoKYknC2XDajQzv7ChdhEz98vKFGaoPPGgGUIJv8GUK3hRNqkLDLj8VD2ERe73I0cjIge1uhUH_GBYI2BgSrco22j7EqyQ8AvomM9nroALVsTP9h-AsAUtKAUWVCDSE9dTCXZjsAxctZXDcKAOEcsaPPZQk8x99R57oeJo4mXHMtLs4Wgzww0LFodJQB2S6yXWmIct356HDVVO8UetMjgZSKxtX2YbM3aTpwiOn6u7G8nRgJGss2Ti1lelR_3gGcJoJKrG_3YMQjDqI_6Gp5hXnVzdVu7ZrxzBz-J2mPdkihCXReALkrdAxM9TOb6sSAxpgo5ZqvlSThhBpQcdoUe79kiU7y70MAzGHVysjQJtNhU9sRGH90SSwWaFgPGhzdlxZCLLoVyz_xyI50oL2VWGVGvonpWQpDCNhD7ODc0Ls-TnniqPaM9Cr_Q0bYU09wNF8ZPo2KbKnuoF2cL_0Mf9AMxqyDMmbhlZWuyAeGR2Kc_GX9wckhDmf7Wvm2dD2bTmxv8UCRMCEBCtqXNLMhwmpUN2EyZnjRYfiRHzgzc9rqmtWDChZnsiegmOZmq0yC2LtC3zPaGgoFTts5zogkFbVtJkqq8AyOjOP1eKGOu9g8o4SP6kQ0Wmz_rE6yisgxHPNLQ_H3UbKVN3xajat2-5be-hifSiQD2A9R2hoO6xSDg-ypIse4_bp9KoTxWuArQ7eAzGL90PA6FHWcc6eEqJbW9SHiBGwwR-cBNhHj6FvyFwjnknx6oe5Y-JkCBEbK9KEsvcP37r9zRZNlqMaol7dXkad8rlhb6o9JBj6X41ZtPUj6pwsukPVDCJo8XOzQkeHQiKSxjLDPXGt35j7ceZ9wlam6bUqDAziIXWO_oi2bpQAZ4IfJ0k17DmPQZ-C6j_q6sDGgYky-D1NrB3ZuYzV3EAu3acMJ2HVZ7Fd2gMhAzSABZ-pZrYN2LZZ83GDEoUR-sYx_kLo6vGBqpf9F68RKTI5Q2zpNdbpvb_EcDDucGMQgaEDEMIZA1QkdqxBVZlXvu5v8Wqz38UOu0QMtD64SEJfrIh52RNwBDHwxpoRy69dGzjw7fz4lD1CL_SMtaEFWSq_Z9Ej_Wn6fqUJk78Q8MZBgv6BqG3MmvowDSLFCk6CKIyCV91GI0zTwWgQTljanmY3yBY2OyK_QMffzp9un9ThpIQY0BXwnq-NEKc5MWulZ1l16woKNoK3-75QXb5ShcGbUoWqXj3w7uaILFJKMo6VMVVVvMUs57Vp94ezYGL6ZcRdcF-QRZQcZuFL9zau1ITXDrsthhq5BsyYPZ-w7ftQUekSZCLD06lgTq5aEJzbxrHxXJoo7FFLJ5M2o_yUs1qE9DJppRbGyf_5EM-zlfiEHZb3XaXmozs-lM68xj_iGiQ_V2Vub1On2MAnsUxZdtbyp4Gwj8zccBJMMLHR0Qp9rXsLQBdC3s0lwNO-RKoPJfKf2LPOJguVAi5UkOKUjkfddsa_7_yxf-k0DbvEqPU4sjxqHh-7v2eYB-T5l26NWSOv4hk3SKIPsd59pty6qfyUDpyxKZNuTfgwujHAlR8KLu56m7snXD9jmSEpHo45zSxFE1ohkotUsmyaevgKGxi9UE_adOl11hFdq2idioOIALukKRK3z5jYz4kBsGLarIJi9Pc4m1_aW6JOfY4lxkUWCYboe1YGxca4PZF2ZksQq7edlz0KsyGc84IQlWeq0nOvuVRTdTLgesbd1oKB8PbflgAIJHd5b8a7UjO7cTg77NUeFHWj6f_pB-Fb0x2ebDUgTwUg_h3ml2-KPYpYRWO6UudgkiF5bFwWMvpjNaRZeV8I_2WiBfskOBSLxVNSfFt2Say6-qvciA4Da_Qkul8b68qgbvZehMv-pBfi3MRZiFGe8HI3szbGR23RccTDfMmgkfx7PEz_1I_ntr_3MPkZvqm6vHhULL2TAkTJcvYpAK0CiPRjMFB4JPO9n7MF04fookhuDKCmUtcDGk9G0hc8t-0dMHdM539SzfGIzOwCznxax8J4gL3dJSx7KX5oJUDhhRpKQ4imSguDttSJB8PsGscEFUUkzK5qXnqGux-2J9nAP_FblmXHQoMdULURmWdwrfePlH5jR4c4P_9Xf0ko36dkBP22etZNHpXQUclrj9tVlIdVXCEWkD_4y6vurk8n6_bXoKcgfP8TQl0sQuq9us-5PCTuAJ8YD8O2YgRgRz8ZxLVdI0yT3fY5i-f-HG4K7tObWyY0Psr0bLS00sJVxZUEOqaBFMcJJM9fIbA4WYYL07mJWijdlT8v9-7iDyoJM_MvstaBgXgHHwjiSjAO8Fe6A8-m3lBZj-eTdOissorTMbAvU-CI_oDqbhJcySIsG6X6ZLHimkRNQYxI7R_PkoCml3uE4sU9fVteBDXWiir-eVrQGqzVxn3K-v-jAyv6glyMXQhE7vxmpCJTqDbQX6pBYBcaNAuJ37-U-81zcfOMXPLAYvyYLUGu4Y6ogdgibdDM0JF3xrJmsH7JopHfUx-HU1ePF0QdelwMdFZT6EowRP7-M0s7C5djhqo7AtGxCraFZ_ztlWhdk9sp85qHYKKC_j0zearz0RTJ3mmayU2MGhd_vSZJxA9Z5WRAFxXCnuqkPNkT1q6WIInSiMdJctQ8WSvn1R4O8-2pVm_DcacdVHEwqVoewP-RRsi8ttJ8J5I_61msWusAYOxfVSzwbEp_C3G91snjDRyHO143tuF30r2wDrR-UjAHGHOD0bck3iKcHCelrL-15cYJ2uQWhvH4Iig31qtCiND5mWw7gFP4t19B1Yw-jF1RKqYMrki1QJcB_miZthnRWzwtGVXuAPUGh8YK9dE8rlvcf6Q8mq-wz7oI_CKd8lq9TTUyLHtI26x-RxFs_73Y50WIwjVGPTFhyfArhW_I6RDyuDmJBOgu52leV6C_Xd9qCRAG8Ehe2WcoXJ4p3ovTmM_gqlUBR-oEjseiRG2qAzTMzTubiNxkPzZzc1gkvNg2uv2y3JkslckCgBw4sEeuJxs-KvEiijTCmTaHLjLoFiHqYslAlPNlh4b3OUw742UPSlzHHnjrJEOjoj8rNKWtE-qAwFcn09iisl7a02tveUpYGyo7OwBAQkLEhX8V66IAM6FQoM8oCy8WPqsPp6dpqj-NTHErQ9VJxol3g6N6BmcEd8ESJyQG9MVs13uizcK9Bqezj3RNAmfB6Y7simVfYu48b1KfkiK1oikYzfn2yrU0kASZN0m7QsiU4ZfMhJmm_1uP3GczWcZWb0X407sa6MPgPvVwpH1luT4H_Yfz9YvGNiXREvnibmu0vBEY0FwPsdMnlSVIS62-136Iq3XbC5Q4GhB40_8dEhc-1MLu_hdLZKT0U3014o70mGE74KOkGIv_FlFsn_sou9J_z4mA2Ci6W6OY9uFcoJgorcUHHGG5Z2tRw0mlULbSuuX1NYLtEo0EME1dGVOO__E2tuWMCOi585MbazDxNG_cMRsEtSJbxlRDzvTxePBjkBF1TJMTCN9mtxyCMaym6SzFJ2Tgr6t7J1s1z0lI4rfEd-D17fYWotsXRNvKxutBD436J7Zvg-mjkYYfqJgD8NB0VNJWB0JlG9BqlH6A0N_JOiL5htP7JOu9WdcCZ2yWRlnZC9BR7RWXVy72T9oAg",
+            "summary": []
+          },
+          {
+            "id": "msg_051111f9a098bb02016b1f040ceb6c87d18ad7847d209d0e0f",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The backend data doesn’t support the Day 22 web tracking change as the cause. Analytics recorded about 97.8% of backend-created web accounts both before and after the change, so there’s no sign that web signups became less accurately recorded.\n\nThe best-supported cause is a shift away from paid traffic. Paid visits fell 14.5%, reducing their share of visits from 32.9% to 30.6%. Paid visitors still signed up at a much higher rate than organic visitors this week (9.33% vs. 5.40%). The channel mix shift explains about half of the overall conversion drop, and the lower conversion rate within paid traffic accounts for much of the rest. The Day 23 targeting change is a plausible contributor, but the dashboard doesn’t establish that it caused the shift.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 85"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2726,
+          "input_tokens_details": {
+            "cache_write_tokens": 2723,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2723
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 400,
+          "output_tokens_details": {
+            "reasoning_tokens": 207
+          },
+          "total_tokens": 3126
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7449,
+  "collected": "2026-12-14T14:01:54"
+}

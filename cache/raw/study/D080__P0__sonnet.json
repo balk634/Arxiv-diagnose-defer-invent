@@ -1,0 +1,66 @@
+{
+  "custom_id": "D080__P0__sonnet",
+  "scenario_id": "D080",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 7.77% (Days 1-21) to about 7.60% (Days 22-28), roughly a 0.17 pp or 2.2% relative drop. Daily conversion in the baseline already ranged from 7.36% to 8.05%, so a week averaging slightly lower is not unusual. Last year's weekly conversion moved by similar amounts (7.67% to 7.83%).\n- Visits are flat (+0.4%), and the channel mix is stable, so this is not a traffic mix change. Paid visits are up 2% and paid is the highest-converting channel, which would raise conversion if anything.\n- The dip is small and spread thinly across segments (-0.05 to -0.33 pp). Segments that moved up (safari, edge, ios 7.17.0) offset others. Firefox's -0.52 pp is on a tiny base and looks like noise.\n- **Tracking:** Android had a changed signup event on Day 23. However, the ratio of analytics signups to backend accounts is unchanged (Android 0.988 before, 0.991 after), so the event change did not distort counts. The backend shows a similar small decline, so the dip is not a measurement artefact.\n- **Product bug:** iOS 7.18.0 converts at 7.86%, in line with the older iOS versions (7.95% and 8.58%). The moved button did not break signup.\n- **Pricing:** The Day 25 price change shows no step down. Days 23-24 were already at about 7.6%, and Days 26-28 are similar to them.\n- **Seasonality and bots:** Year-over-year conversion is flat, and nothing suggests automated traffic or a seasonal pattern.\n- The other changelog items (drive folders, email wording) don't plausibly affect signups.\n\n**Conclusion:** This looks like ordinary variation. There is no segment-specific break, the backend and analytics agree, and no changelog event lines up with a clear shift.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3629,
+    "output_tokens": 1590,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D080__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCK9XibsHp2FdMK53",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 7.77% (Days 1-21) to about 7.60% (Days 22-28), roughly a 0.17 pp or 2.2% relative drop. Daily conversion in the baseline already ranged from 7.36% to 8.05%, so a week averaging slightly lower is not unusual. Last year's weekly conversion moved by similar amounts (7.67% to 7.83%).\n- Visits are flat (+0.4%), and the channel mix is stable, so this is not a traffic mix change. Paid visits are up 2% and paid is the highest-converting channel, which would raise conversion if anything.\n- The dip is small and spread thinly across segments (-0.05 to -0.33 pp). Segments that moved up (safari, edge, ios 7.17.0) offset others. Firefox's -0.52 pp is on a tiny base and looks like noise.\n- **Tracking:** Android had a changed signup event on Day 23. However, the ratio of analytics signups to backend accounts is unchanged (Android 0.988 before, 0.991 after), so the event change did not distort counts. The backend shows a similar small decline, so the dip is not a measurement artefact.\n- **Product bug:** iOS 7.18.0 converts at 7.86%, in line with the older iOS versions (7.95% and 8.58%). The moved button did not break signup.\n- **Pricing:** The Day 25 price change shows no step down. Days 23-24 were already at about 7.6%, and Days 26-28 are similar to them.\n- **Seasonality and bots:** Year-over-year conversion is flat, and nothing suggests automated traffic or a seasonal pattern.\n- The other changelog items (drive folders, email wording) don't plausibly affect signups.\n\n**Conclusion:** This looks like ordinary variation. There is no segment-specific break, the backend and analytics agree, and no changelog event lines up with a clear shift.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3629,
+          "output_tokens": 1590,
+          "output_tokens_details": {
+            "thinking_tokens": 901
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7271,
+  "collected": "2026-12-14T00:22:34"
+}

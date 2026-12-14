@@ -1,0 +1,66 @@
+{
+  "custom_id": "D014__P5__sonnet",
+  "scenario_id": "D014",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** I can't confirm the trial-terms change as the cause. The data points somewhere else.\n\n**What happened**\n- Overall conversion fell from about 5.27% (Days 1-21) to 5.12% this week, a relative drop of about 3%.\n- Weeks 1-3 were very stable at 5.25-5.29%, so this week's dip is larger than normal weekly noise.\n- Last year's same weeks stayed within about 0.1 pp, and visit volume is up year over year, so seasonality and traffic shortfalls don't explain it.\n\n**Where the drop is concentrated**\n- Web fell 0.30 pp, while Android (+0.05 pp) and iOS (-0.04 pp) were flat.\n- Within web, Safari fell 0.73 pp (5.23% to 4.50%). Chrome (-0.16 pp), Edge and Firefox are roughly flat.\n- Safari alone accounts for roughly 38 of the ~67 daily signups lost on web, even though it is only about 29% of web visits.\n- The channel and country dips (-0.03 to -0.21 pp) are small and spread evenly, so they look like spillover from web rather than separate problems.\n\n**Ruling out other causes**\n- **Tracking:** Backend accounts on web fell by the same amount as analytics signups (1178 to 1132 vs 1158 to 1113). The gap between them is steady at about 20 a day, so the drop is real, not a measurement error.\n- **Traffic mix:** Visits are up evenly (+0.6% to +5%), and no channel has a big conversion shift.\n- **Bots:** Nothing in the data suggests it, since visits are stable and the drop is confined to one browser.\n- **Android 5.6.0:** Its conversion (5.02%) is in line with the older versions it replaced, so the new form layout isn't hurting.\n- **Trial-terms wording:** If this change had made signup less attractive, I'd expect it to show up across browsers, and on mobile if the wording is shared. Instead the effect is confined to Safari. Conversion on Day 24 itself was normal (5.34%), and the dips came on Days 25 and 28.\n\n**Most likely explanation**\nA Safari-specific problem in the web signup flow is stopping some people from completing signup. The Day 24 website form changes (help text and trial wording) are the most plausible trigger, probably through a rendering or form-behaviour issue in Safari rather than the message itself. I'd have engineering test the web signup form on Safari, on both desktop and iOS, and compare it with the pre-Day 24 version. This is an inference from the segment pattern, not something the export proves directly.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3685,
+    "output_tokens": 2070,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D014__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCjhGMDLhfwLgSEiP",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** I can't confirm the trial-terms change as the cause. The data points somewhere else.\n\n**What happened**\n- Overall conversion fell from about 5.27% (Days 1-21) to 5.12% this week, a relative drop of about 3%.\n- Weeks 1-3 were very stable at 5.25-5.29%, so this week's dip is larger than normal weekly noise.\n- Last year's same weeks stayed within about 0.1 pp, and visit volume is up year over year, so seasonality and traffic shortfalls don't explain it.\n\n**Where the drop is concentrated**\n- Web fell 0.30 pp, while Android (+0.05 pp) and iOS (-0.04 pp) were flat.\n- Within web, Safari fell 0.73 pp (5.23% to 4.50%). Chrome (-0.16 pp), Edge and Firefox are roughly flat.\n- Safari alone accounts for roughly 38 of the ~67 daily signups lost on web, even though it is only about 29% of web visits.\n- The channel and country dips (-0.03 to -0.21 pp) are small and spread evenly, so they look like spillover from web rather than separate problems.\n\n**Ruling out other causes**\n- **Tracking:** Backend accounts on web fell by the same amount as analytics signups (1178 to 1132 vs 1158 to 1113). The gap between them is steady at about 20 a day, so the drop is real, not a measurement error.\n- **Traffic mix:** Visits are up evenly (+0.6% to +5%), and no channel has a big conversion shift.\n- **Bots:** Nothing in the data suggests it, since visits are stable and the drop is confined to one browser.\n- **Android 5.6.0:** Its conversion (5.02%) is in line with the older versions it replaced, so the new form layout isn't hurting.\n- **Trial-terms wording:** If this change had made signup less attractive, I'd expect it to show up across browsers, and on mobile if the wording is shared. Instead the effect is confined to Safari. Conversion on Day 24 itself was normal (5.34%), and the dips came on Days 25 and 28.\n\n**Most likely explanation**\nA Safari-specific problem in the web signup flow is stopping some people from completing signup. The Day 24 website form changes (help text and trial wording) are the most plausible trigger, probably through a rendering or form-behaviour issue in Safari rather than the message itself. I'd have engineering test the web signup form on Safari, on both desktop and iOS, and compare it with the pre-Day 24 version. This is an inference from the segment pattern, not something the export proves directly.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3685,
+          "output_tokens": 2070,
+          "output_tokens_details": {
+            "thinking_tokens": 1148
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7433,
+  "collected": "2026-12-14T00:22:34"
+}

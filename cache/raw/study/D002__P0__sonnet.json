@@ -1,0 +1,61 @@
+{
+  "custom_id": "D002__P0__sonnet",
+  "scenario_id": "D002",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 8.6% to 8.41% in Week 4, a relative drop of roughly 2.5%. Most days this week (8.2% to 8.6%) fall near the bottom of the earlier range (8.28% to 8.97%), so this looks like small movement.\n\nSegment check:\n- No segment shows a large drop. The biggest is AE at -0.41 pp, followed by iOS 4.17.4 at -0.56 pp, and these are small and scattered.\n- Visits are down about 1.5% across the board, with no channel or country mix shift large enough to explain the change.\n- iOS 4.18.0 (released Day 24) shows 9.25% conversion, which is fine. The shift of iOS traffic from old versions to the new one is just an update migration.\n- Backend accounts vs analytics signups: web has a gap of 33/day in Days 1-21 (2389 vs 2356) and 87/day in Days 22-28 (2341 vs 2254). That is a widening gap on web after the Day 23 change to the fields attached to completed signups on web. Android and iOS gaps stay about the same (22 vs 24, 32 vs 31). So web analytics is under-recording a bit. Backend web accounts fell only 2.0% (2389 to 2341), in line with the roughly 1.5% visit decline, so real web conversion is roughly flat.\n- Web conversion fell 0.25 pp, partly from the under-recording (about 54 more missed signups/day on 26,700 visits is about 0.2 pp). That accounts for most of the web decline.\n\nThe total reported drop is small, and the web tracking gap explains a good part of it. The web tracking discrepancy is a real, identifiable artifact tied to a changelog entry, though its magnitude is modest. Real behaviour is roughly stable (YoY conversion is similar to last year, 8.41% vs 8.57%).\n\nThe best-supported explanation is a tracking issue on web, with the remaining movement being normal variation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3632,
+    "output_tokens": 699,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D002__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCLPVHBPFvgaYtESR",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 8.6% to 8.41% in Week 4, a relative drop of roughly 2.5%. Most days this week (8.2% to 8.6%) fall near the bottom of the earlier range (8.28% to 8.97%), so this looks like small movement.\n\nSegment check:\n- No segment shows a large drop. The biggest is AE at -0.41 pp, followed by iOS 4.17.4 at -0.56 pp, and these are small and scattered.\n- Visits are down about 1.5% across the board, with no channel or country mix shift large enough to explain the change.\n- iOS 4.18.0 (released Day 24) shows 9.25% conversion, which is fine. The shift of iOS traffic from old versions to the new one is just an update migration.\n- Backend accounts vs analytics signups: web has a gap of 33/day in Days 1-21 (2389 vs 2356) and 87/day in Days 22-28 (2341 vs 2254). That is a widening gap on web after the Day 23 change to the fields attached to completed signups on web. Android and iOS gaps stay about the same (22 vs 24, 32 vs 31). So web analytics is under-recording a bit. Backend web accounts fell only 2.0% (2389 to 2341), in line with the roughly 1.5% visit decline, so real web conversion is roughly flat.\n- Web conversion fell 0.25 pp, partly from the under-recording (about 54 more missed signups/day on 26,700 visits is about 0.2 pp). That accounts for most of the web decline.\n\nThe total reported drop is small, and the web tracking gap explains a good part of it. The web tracking discrepancy is a real, identifiable artifact tied to a changelog entry, though its magnitude is modest. Real behaviour is roughly stable (YoY conversion is similar to last year, 8.41% vs 8.57%).\n\nThe best-supported explanation is a tracking issue on web, with the remaining movement being normal variation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3632,
+          "output_tokens": 699,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7238,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D026__P2__sonnet",
+  "scenario_id": "D026",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** Overall conversion fell from about 7.45% (Days 1-21) to 7.22% (Days 22-28). That is roughly the 3.1% relative drop you saw. The drop is concentrated in the Android 4.4.0 release.\n\n**Evidence:**\n- **Android is the main driver.** Android conversion fell 0.47 pp (6.84% to 6.37%). Web fell 0.13 pp and iOS 0.06 pp, which is within normal variation.\n- **Android 4.4.0 is the problem version.** It launched on Day 22 with reordered signup fields and converts at 6.01%. The older Android versions convert at 6.5-7.0%. Android 4.4.0 now carries about 8,500 visits a day, most of the Android traffic that moved off 4.2.0 and 4.3.1.\n- **The drop is real, not a measurement artifact.** Backend accounts on Android fell from 1012 to 949 a day (-6.2%), matching analytics (998 to 935, -6.3%). Analytics and backend agree on every platform, so tracking is not misreporting.\n- **The Day 22 web change did not cause this.** Web backend accounts (1545 to 1530) and analytics signups (1526 to 1511) still match, and web conversion is essentially flat. That change touched the fields attached to completed signups, and the data shows no sign it affected recording or completion.\n- **Other causes don't fit.**\n  - Traffic mix is stable: channel and country visit shares barely moved.\n  - There is no spike in visits that would suggest bots.\n  - Year-over-year conversion is about 7.2-7.5% in all weeks, so there is no obvious seasonal story.\n  - The Day 23 changes to plan descriptions and paid campaign wording show no matching drop in paid or in any specific segment.\n\n**Conclusion:** The Android 4.4.0 signup field reordering is the most likely cause. It appears to hurt completion in that flow, and the backend data confirms fewer accounts are actually being created. I'd inspect the 4.4.0 signup flow for broken validation, field-order or autofill problems, or a step that fails silently. Signup-start-to-completion by app version would help confirm where users drop off.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 1267,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D026__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC51XH7m8zLvdH3jW",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** Overall conversion fell from about 7.45% (Days 1-21) to 7.22% (Days 22-28). That is roughly the 3.1% relative drop you saw. The drop is concentrated in the Android 4.4.0 release.\n\n**Evidence:**\n- **Android is the main driver.** Android conversion fell 0.47 pp (6.84% to 6.37%). Web fell 0.13 pp and iOS 0.06 pp, which is within normal variation.\n- **Android 4.4.0 is the problem version.** It launched on Day 22 with reordered signup fields and converts at 6.01%. The older Android versions convert at 6.5-7.0%. Android 4.4.0 now carries about 8,500 visits a day, most of the Android traffic that moved off 4.2.0 and 4.3.1.\n- **The drop is real, not a measurement artifact.** Backend accounts on Android fell from 1012 to 949 a day (-6.2%), matching analytics (998 to 935, -6.3%). Analytics and backend agree on every platform, so tracking is not misreporting.\n- **The Day 22 web change did not cause this.** Web backend accounts (1545 to 1530) and analytics signups (1526 to 1511) still match, and web conversion is essentially flat. That change touched the fields attached to completed signups, and the data shows no sign it affected recording or completion.\n- **Other causes don't fit.**\n  - Traffic mix is stable: channel and country visit shares barely moved.\n  - There is no spike in visits that would suggest bots.\n  - Year-over-year conversion is about 7.2-7.5% in all weeks, so there is no obvious seasonal story.\n  - The Day 23 changes to plan descriptions and paid campaign wording show no matching drop in paid or in any specific segment.\n\n**Conclusion:** The Android 4.4.0 signup field reordering is the most likely cause. It appears to hurt completion in that flow, and the backend data confirms fewer accounts are actually being created. I'd inspect the 4.4.0 signup flow for broken validation, field-order or autofill problems, or a step that fails silently. Signup-start-to-completion by app version would help confirm where users drop off.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 1267,
+          "output_tokens_details": {
+            "thinking_tokens": 478
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7363,
+  "collected": "2026-12-14T00:22:34"
+}

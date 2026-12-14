@@ -1,0 +1,66 @@
+{
+  "custom_id": "D086__P0__sonnet",
+  "scenario_id": "D086",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is small and looks like normal variation, not a specific fault.\n\n- **Size of the change:** Conversion went from about 6.54% (Days 1-21) to about 6.42% (Days 22-28), a drop of about 0.12 pp. Daily conversion in the earlier weeks already ranged from 6.31% to 6.77%, and this week's range (6.24% to 6.66%) is only slightly lower. Weekly conversion has eased from 6.62% to 6.55%, 6.47% and 6.42%, a gentle drift rather than a step change.\n- **Spread across segments:** Every segment is down by 0 to 0.3 pp, with no outlier.\n  - Android is the weakest platform (-0.23 pp) and AE the weakest country (-0.32 pp), but both are modest and plausibly noise.\n  - iOS is flat, even though visits moved between app versions after the 7.11.0 release on Day 22. The new signup form layout has not hurt conversion (7.02% to 7.36% across versions).\n- **Tracking:** The Day 23 change to Android step recording is a possible concern. However, the backend accounts versus analytics signups ratio is stable on every platform (Android 1.016 before, 1.019 after). Analytics is not under- or over-counting relative to the database.\n- **Product bug:** No step-level collapse or segment cliff is visible, and signups still complete everywhere.\n- **Traffic mix:** Visits fell about 2% evenly across all channels, so the mix has not shifted.\n- **Bots:** There is no visit spike with a conversion collapse.\n- **Pricing:** The only plan change (Day 5) predates the period and nothing moved afterwards.\n- **Seasonality:** Last year's same weeks show no consistent pattern. Conversion is similar year over year (6.42% vs 6.60% in the latest week, within last year's 6.27% to 6.60% range).\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3627,
+    "output_tokens": 1258,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D086__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCFvHEMd9VMsXeHdY",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is small and looks like normal variation, not a specific fault.\n\n- **Size of the change:** Conversion went from about 6.54% (Days 1-21) to about 6.42% (Days 22-28), a drop of about 0.12 pp. Daily conversion in the earlier weeks already ranged from 6.31% to 6.77%, and this week's range (6.24% to 6.66%) is only slightly lower. Weekly conversion has eased from 6.62% to 6.55%, 6.47% and 6.42%, a gentle drift rather than a step change.\n- **Spread across segments:** Every segment is down by 0 to 0.3 pp, with no outlier.\n  - Android is the weakest platform (-0.23 pp) and AE the weakest country (-0.32 pp), but both are modest and plausibly noise.\n  - iOS is flat, even though visits moved between app versions after the 7.11.0 release on Day 22. The new signup form layout has not hurt conversion (7.02% to 7.36% across versions).\n- **Tracking:** The Day 23 change to Android step recording is a possible concern. However, the backend accounts versus analytics signups ratio is stable on every platform (Android 1.016 before, 1.019 after). Analytics is not under- or over-counting relative to the database.\n- **Product bug:** No step-level collapse or segment cliff is visible, and signups still complete everywhere.\n- **Traffic mix:** Visits fell about 2% evenly across all channels, so the mix has not shifted.\n- **Bots:** There is no visit spike with a conversion collapse.\n- **Pricing:** The only plan change (Day 5) predates the period and nothing moved afterwards.\n- **Seasonality:** Last year's same weeks show no consistent pattern. Conversion is similar year over year (6.42% vs 6.60% in the latest week, within last year's 6.27% to 6.60% range).\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3627,
+          "output_tokens": 1258,
+          "output_tokens_details": {
+            "thinking_tokens": 578
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7271,
+  "collected": "2026-12-14T00:22:34"
+}

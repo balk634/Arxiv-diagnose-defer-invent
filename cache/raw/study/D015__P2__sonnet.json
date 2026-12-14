@@ -1,0 +1,66 @@
+{
+  "custom_id": "D015__P2__sonnet",
+  "scenario_id": "D015",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion fell from about 6.67% in Days 1-21 to 6.51% this week, roughly a 2.5% relative drop. The drop is small but real. Across about 430k weekly visits it is well beyond normal noise, though single days are noisy.\n\n**Ruling out the usual suspects**\n- **Seasonality:** Last year the same week's conversion was flat to slightly higher (6.84% vs about 6.7%), so there is no recurring dip.\n- **Traffic mix or bots:** Visits are stable (-1% to -3% in every segment), and conversion is roughly flat in most segments. A channel or country mix shift would show up as a shift in visits, and it doesn't.\n- **Email timing change (Maya's question):** Email visits fell 2.8% and its conversion fell 0.27 pp. That is similar to the other channels and far too small to explain the overall drop. Paid, organic and referral dipped slightly as well, so the change is not specific to email.\n- **Tracking issue:** The backend database shows the same decline on web as analytics does (2167 to 2026 accounts/day in the backend vs 2142 to 2005 in analytics). Accounts really are being created less often, so this is not a measurement error.\n- **iOS and Android:** Their conversion is flat or up. The iOS version shifts are just users moving to 5.15.0.\n\n**Where the drop is concentrated**\n- Web conversion fell 0.38 pp, while Android and iOS were flat.\n- The web browsers sum to the web total, so within web the drop is Chrome-specific. Chrome fell 0.59 pp (7.27% to 6.68%). Safari fell only 0.16 pp, and Edge and Firefox rose slightly.\n- A pricing or plan-table change would affect every browser, not just Chrome.\n- Day 23 changed the web signup page: the continue button was moved, the plan table was updated, and step recording changed. A browser-specific drop that starts after the button move, with real accounts lost, points to a layout or interaction problem in the signup flow that mostly hits Chrome.\n\n**Conclusion:** The most likely cause is a product bug from the Day 23 web signup page change, probably the moved continue button, and it mainly affects Chrome. It is worth testing the signup flow in Chrome. The Day 24 email timing change is not the explanation.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 70",
+  "error": null,
+  "usage": {
+    "input_tokens": 3664,
+    "output_tokens": 1597,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D015__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCV4gsbLqrj1ncm8q",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion fell from about 6.67% in Days 1-21 to 6.51% this week, roughly a 2.5% relative drop. The drop is small but real. Across about 430k weekly visits it is well beyond normal noise, though single days are noisy.\n\n**Ruling out the usual suspects**\n- **Seasonality:** Last year the same week's conversion was flat to slightly higher (6.84% vs about 6.7%), so there is no recurring dip.\n- **Traffic mix or bots:** Visits are stable (-1% to -3% in every segment), and conversion is roughly flat in most segments. A channel or country mix shift would show up as a shift in visits, and it doesn't.\n- **Email timing change (Maya's question):** Email visits fell 2.8% and its conversion fell 0.27 pp. That is similar to the other channels and far too small to explain the overall drop. Paid, organic and referral dipped slightly as well, so the change is not specific to email.\n- **Tracking issue:** The backend database shows the same decline on web as analytics does (2167 to 2026 accounts/day in the backend vs 2142 to 2005 in analytics). Accounts really are being created less often, so this is not a measurement error.\n- **iOS and Android:** Their conversion is flat or up. The iOS version shifts are just users moving to 5.15.0.\n\n**Where the drop is concentrated**\n- Web conversion fell 0.38 pp, while Android and iOS were flat.\n- The web browsers sum to the web total, so within web the drop is Chrome-specific. Chrome fell 0.59 pp (7.27% to 6.68%). Safari fell only 0.16 pp, and Edge and Firefox rose slightly.\n- A pricing or plan-table change would affect every browser, not just Chrome.\n- Day 23 changed the web signup page: the continue button was moved, the plan table was updated, and step recording changed. A browser-specific drop that starts after the button move, with real accounts lost, points to a layout or interaction problem in the signup flow that mostly hits Chrome.\n\n**Conclusion:** The most likely cause is a product bug from the Day 23 web signup page change, probably the moved continue button, and it mainly affects Chrome. It is worth testing the signup flow in Chrome. The Day 24 email timing change is not the explanation.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 70",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3664,
+          "output_tokens": 1597,
+          "output_tokens_details": {
+            "thinking_tokens": 777
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7333,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,61 @@
+{
+  "custom_id": "D103__P4__sonnet",
+  "scenario_id": "D103",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Maya, I can't confirm that referral targeting caused the drop. The data points to normal variation.\n\n**Size of the change.** Conversion was about 9.27% averaged over Days 1-21 and about 9.13% in Days 22-28. That's a decline of roughly 0.14 pp, or about 1.5-1.7% relative. Daily conversion over the prior three weeks ranged from 8.80% to 9.78%, so this week's daily values (8.91% to 9.45%) sit inside that range.\n\n**Referral specifically.** Referral is the smallest channel, about 7,400 visits a day out of roughly 66,000. Its conversion fell 0.21 pp, no more than paid (-0.23 pp) and IN (-0.27 pp). Its visits rose 3.1% and its conversion barely moved. If the targeting change had pulled in low-intent visitors, referral conversion would have dropped sharply. Even a large referral decline would only shift total conversion by about 0.02 pp.\n\n**Other candidates.**\n- Android 4.7.0 (reordered fields) shows conversion of 8.09%, in line with 4.5.1 (7.99%) and 4.6.1 (7.92%). There's no sign of a break in that flow.\n- iOS tracking was updated on Day 21. Backend accounts and analytics signups for iOS track each other closely before and after (1203 vs 1187, then 1184 vs 1169), so there is no tracking discrepancy.\n- Backend accounts were flat (6203 to 6215 a day) while visits rose about 1.8%. That's a very small dilution of conversion, not a failure of the flow.\n- Year over year, conversion is within about 0.2 pp of last year in every week. Week 4 is 9.13% against 9.34% last year, but weeks 2 and 3 were above last year, so that gap is also noise-sized.\n- Bot traffic, pricing, and the plan description change don't show up in any segment. The drops are small and spread across the board.\n\n**Conclusion.** The drop is small, spread across nearly every segment, and within the range of daily fluctuation. It's most consistent with no real change. I'd keep monitoring, but no single change from the changelog explains it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 769,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D103__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCRLsyVHX3wgnrRLQ",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Maya, I can't confirm that referral targeting caused the drop. The data points to normal variation.\n\n**Size of the change.** Conversion was about 9.27% averaged over Days 1-21 and about 9.13% in Days 22-28. That's a decline of roughly 0.14 pp, or about 1.5-1.7% relative. Daily conversion over the prior three weeks ranged from 8.80% to 9.78%, so this week's daily values (8.91% to 9.45%) sit inside that range.\n\n**Referral specifically.** Referral is the smallest channel, about 7,400 visits a day out of roughly 66,000. Its conversion fell 0.21 pp, no more than paid (-0.23 pp) and IN (-0.27 pp). Its visits rose 3.1% and its conversion barely moved. If the targeting change had pulled in low-intent visitors, referral conversion would have dropped sharply. Even a large referral decline would only shift total conversion by about 0.02 pp.\n\n**Other candidates.**\n- Android 4.7.0 (reordered fields) shows conversion of 8.09%, in line with 4.5.1 (7.99%) and 4.6.1 (7.92%). There's no sign of a break in that flow.\n- iOS tracking was updated on Day 21. Backend accounts and analytics signups for iOS track each other closely before and after (1203 vs 1187, then 1184 vs 1169), so there is no tracking discrepancy.\n- Backend accounts were flat (6203 to 6215 a day) while visits rose about 1.8%. That's a very small dilution of conversion, not a failure of the flow.\n- Year over year, conversion is within about 0.2 pp of last year in every week. Week 4 is 9.13% against 9.34% last year, but weeks 2 and 3 were above last year, so that gap is also noise-sized.\n- Bot traffic, pricing, and the plan description change don't show up in any segment. The drops are small and spread across the board.\n\n**Conclusion.** The drop is small, spread across nearly every segment, and within the range of daily fluctuation. It's most consistent with no real change. I'd keep monitoring, but no single change from the changelog explains it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 769,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7419,
+  "collected": "2026-12-14T00:22:34"
+}

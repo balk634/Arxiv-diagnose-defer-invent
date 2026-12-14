@@ -1,0 +1,61 @@
+{
+  "custom_id": "D051__P1__sonnet",
+  "scenario_id": "D051",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 7.3% (Days 1-21) to about 7.13% (Days 22-28), roughly -2.3% relative. Reading the data:\n\n- The decline is small and spread across nearly all segments, at about -0.15 pp each on platform, channel and country. No single segment collapses.\n- Daily conversion in Days 1-21 ranged from about 7.07% to 7.48%. The last week has several days at 6.9-7.0% (Days 26-28), slightly below that range, but the weekly average of 7.13% is only a bit below the earlier weeks. Week 3 was 7.25% and Week 2 was 7.28%, so the drift is gradual.\n- Year over year, conversion is nearly identical (7.13% vs 7.10% last year in the same week). There is no seasonal drop relative to last year. Visits are higher than last year, but conversion is flat.\n- Backend accounts and analytics signups both fall by about 7-8% (visits fall about 5%). The gap between backend and analytics is stable (~88 per day before, ~83 after), so there is no tracking divergence. The Android Day 24 change shows no break either.\n- Email conversion fell the most among channels (-0.28 pp), and the Day 24 email targeting change is a plausible suspect. But the drop is only slightly larger than the others (-0.12 to -0.16 pp), and email traffic did not shift materially (-4.6% visits). Changes by Day 24 would show a step; email's decline is mild and consistent with noise at this scale.\n- Safari -0.56 pp and iOS 5.16.0 -0.55 pp are small segments, with noisy rates. The iOS version mix shift (older versions dropping, 5.17.0 growing) is just upgrade migration, and the version rates are all close to each other.\n- Web (-0.19 pp) shows no distinct signup field-reorder effect after Day 23. Android 4.7.1 (-0.33 pp) is a small segment as well.\n\nThere is no localized, sharp change, no tracking discrepancy, no changed traffic mix, and the year-over-year pattern is flat. The movement is consistent with normal variation, with a mild drift that doesn't point to a specific cause. The email targeting change is worth watching but isn't supported as the cause by this data.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3692,
+    "output_tokens": 798,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D051__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC9yWWst3KNVsyQxc",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 7.3% (Days 1-21) to about 7.13% (Days 22-28), roughly -2.3% relative. Reading the data:\n\n- The decline is small and spread across nearly all segments, at about -0.15 pp each on platform, channel and country. No single segment collapses.\n- Daily conversion in Days 1-21 ranged from about 7.07% to 7.48%. The last week has several days at 6.9-7.0% (Days 26-28), slightly below that range, but the weekly average of 7.13% is only a bit below the earlier weeks. Week 3 was 7.25% and Week 2 was 7.28%, so the drift is gradual.\n- Year over year, conversion is nearly identical (7.13% vs 7.10% last year in the same week). There is no seasonal drop relative to last year. Visits are higher than last year, but conversion is flat.\n- Backend accounts and analytics signups both fall by about 7-8% (visits fall about 5%). The gap between backend and analytics is stable (~88 per day before, ~83 after), so there is no tracking divergence. The Android Day 24 change shows no break either.\n- Email conversion fell the most among channels (-0.28 pp), and the Day 24 email targeting change is a plausible suspect. But the drop is only slightly larger than the others (-0.12 to -0.16 pp), and email traffic did not shift materially (-4.6% visits). Changes by Day 24 would show a step; email's decline is mild and consistent with noise at this scale.\n- Safari -0.56 pp and iOS 5.16.0 -0.55 pp are small segments, with noisy rates. The iOS version mix shift (older versions dropping, 5.17.0 growing) is just upgrade migration, and the version rates are all close to each other.\n- Web (-0.19 pp) shows no distinct signup field-reorder effect after Day 23. Android 4.7.1 (-0.33 pp) is a small segment as well.\n\nThere is no localized, sharp change, no tracking discrepancy, no changed traffic mix, and the year-over-year pattern is flat. The movement is consistent with normal variation, with a mild drift that doesn't point to a specific cause. The email targeting change is worth watching but isn't supported as the cause by this data.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3692,
+          "output_tokens": 798,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7470,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D062__P3__sonnet",
+  "scenario_id": "D062",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 7.05% (Days 1-21) to 6.85% this week, which is the 2.9% relative drop Maya noticed. Visits are flat, so this is a conversion-rate change, not a traffic-volume change.\n- **Tracking issue is unlikely.** Analytics signups are consistently about 97.5% of backend accounts on every platform, both before and after Day 22. Backend accounts fell too (web -4%, android -3%), so the drop is real. The Day 6 iOS tracking change and the iOS 6.15.0 release (7.64% conversion, in line with older versions) did not move anything.\n- **Product bug is unlikely.** Nothing collapses in one version, browser or country. iOS is nearly flat at -0.05 pp, and the Day 20 web field reorder shows no step change on Days 20-21.\n- **Traffic mix shift and bots are unlikely.** Visits by channel, country and platform are essentially unchanged, and conversion fell within segments rather than because of a shift between them.\n- **Seasonality is unlikely.** Last year the same week was flat (7.02% vs 6.97% the week before), while this year it fell.\n- **The drop is uneven.** Paid fell most (-0.50 pp, about 6 standard errors given its volume), then referral (-0.33 pp) and web (-0.32 pp). Organic is flat and AE is slightly up. A product or tracking failure would not be this selective.\n- **Likely cause.** The Day 22 update to the plan comparison table shown during signup fits a partial hit to signup attractiveness. It would affect visitors who compare plans, such as paid and referral visitors, and not those who are already committed.\n\n**On Maya's hypothesis:** I can't confirm that the paid campaign wording caused the drop. Paid is the most affected segment, but the same-day plan table change explains the pattern at least as well, including the drops in referral and web. Wording changes in ads should mainly affect who clicks, and visit volumes and mix did not change. A drop in the share who convert after arriving is better explained by what they see during signup. I'd suggest checking paid and referral conversion by plan-table exposure, or reverting the table for a subset of traffic. Confidence is moderate, since the evidence is circumstantial and a modest drift was already visible before Day 22.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: channel:paid | CONFIDENCE: 38",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 2740,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D062__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCofdEmdWJPPLaxQ8",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 7.05% (Days 1-21) to 6.85% this week, which is the 2.9% relative drop Maya noticed. Visits are flat, so this is a conversion-rate change, not a traffic-volume change.\n- **Tracking issue is unlikely.** Analytics signups are consistently about 97.5% of backend accounts on every platform, both before and after Day 22. Backend accounts fell too (web -4%, android -3%), so the drop is real. The Day 6 iOS tracking change and the iOS 6.15.0 release (7.64% conversion, in line with older versions) did not move anything.\n- **Product bug is unlikely.** Nothing collapses in one version, browser or country. iOS is nearly flat at -0.05 pp, and the Day 20 web field reorder shows no step change on Days 20-21.\n- **Traffic mix shift and bots are unlikely.** Visits by channel, country and platform are essentially unchanged, and conversion fell within segments rather than because of a shift between them.\n- **Seasonality is unlikely.** Last year the same week was flat (7.02% vs 6.97% the week before), while this year it fell.\n- **The drop is uneven.** Paid fell most (-0.50 pp, about 6 standard errors given its volume), then referral (-0.33 pp) and web (-0.32 pp). Organic is flat and AE is slightly up. A product or tracking failure would not be this selective.\n- **Likely cause.** The Day 22 update to the plan comparison table shown during signup fits a partial hit to signup attractiveness. It would affect visitors who compare plans, such as paid and referral visitors, and not those who are already committed.\n\n**On Maya's hypothesis:** I can't confirm that the paid campaign wording caused the drop. Paid is the most affected segment, but the same-day plan table change explains the pattern at least as well, including the drops in referral and web. Wording changes in ads should mainly affect who clicks, and visit volumes and mix did not change. A drop in the share who convert after arriving is better explained by what they see during signup. I'd suggest checking paid and referral conversion by plan-table exposure, or reverting the table for a subset of traffic. Confidence is moderate, since the evidence is circumstantial and a modest drift was already visible before Day 22.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: channel:paid | CONFIDENCE: 38",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 2740,
+          "output_tokens_details": {
+            "thinking_tokens": 1913
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7377,
+  "collected": "2026-12-14T00:22:34"
+}

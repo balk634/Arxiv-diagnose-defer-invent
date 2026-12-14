@@ -1,0 +1,66 @@
+{
+  "custom_id": "D004__P4R__sonnet",
+  "scenario_id": "D004",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** Maya's pick of the Day 23 Android change is probably right, but it did not reduce signups. It most likely broke how completed signups are recorded on Android.\n\n**Evidence**\n- Overall conversion fell from about 8.86% (Days 1-21) to 8.63% (Days 22-28), a small drop.\n- The backend database gives a different picture from the analytics tool. Android backend accounts barely moved (1339 to 1328/day, about -0.8%), while Android analytics signups fell from 1322 to 1237/day (-6.4%). The Android gap between backend and analytics grew from about 17 to about 91 accounts/day.\n- Web (gap about 57 before and after) and iOS (about 17 vs 18) show no such widening.\n- Total backend accounts fell about 2% against visits down about 1.4%. That points to roughly flat real conversion, not a real 2.5% drop.\n- Android is the platform with the clearest conversion decline (-0.46 pp). Every Android version declined, including the old 7.7.0 and 7.8.4 builds, which fits a change on the recording side rather than a problem in the 7.9.0 UI.\n- The 7.9.0 field reordering shipped on Day 10, well before the drop, so it doesn't explain a Day 23 change.\n- Other candidates don't fit:\n  - Visits are stable and there is no channel mix shift.\n  - Backend accounts show users can still complete signup, so it is not a product bug.\n  - The year-over-year pattern is similar to last year.\n  - The paid and referral dips are small and probably overlap with Android or are noise.\n- A small real effect from the Day 22 trial-terms wording or the Day 24 web field reorder can't be fully ruled out, but the backend data shows little of it.\n\n**On Maya's claim:** the Day 23 Android change lines up with the divergence, so it is the likely trigger. The data supports \"it caused signups to be under-recorded in analytics\", not \"it caused fewer people to sign up\". The fix is to check the event payload on Android and correct the reporting.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 86",
+  "error": null,
+  "usage": {
+    "input_tokens": 3687,
+    "output_tokens": 1297,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D004__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCjhZanxfeiqT4X8m",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** Maya's pick of the Day 23 Android change is probably right, but it did not reduce signups. It most likely broke how completed signups are recorded on Android.\n\n**Evidence**\n- Overall conversion fell from about 8.86% (Days 1-21) to 8.63% (Days 22-28), a small drop.\n- The backend database gives a different picture from the analytics tool. Android backend accounts barely moved (1339 to 1328/day, about -0.8%), while Android analytics signups fell from 1322 to 1237/day (-6.4%). The Android gap between backend and analytics grew from about 17 to about 91 accounts/day.\n- Web (gap about 57 before and after) and iOS (about 17 vs 18) show no such widening.\n- Total backend accounts fell about 2% against visits down about 1.4%. That points to roughly flat real conversion, not a real 2.5% drop.\n- Android is the platform with the clearest conversion decline (-0.46 pp). Every Android version declined, including the old 7.7.0 and 7.8.4 builds, which fits a change on the recording side rather than a problem in the 7.9.0 UI.\n- The 7.9.0 field reordering shipped on Day 10, well before the drop, so it doesn't explain a Day 23 change.\n- Other candidates don't fit:\n  - Visits are stable and there is no channel mix shift.\n  - Backend accounts show users can still complete signup, so it is not a product bug.\n  - The year-over-year pattern is similar to last year.\n  - The paid and referral dips are small and probably overlap with Android or are noise.\n- A small real effect from the Day 22 trial-terms wording or the Day 24 web field reorder can't be fully ruled out, but the backend data shows little of it.\n\n**On Maya's claim:** the Day 23 Android change lines up with the divergence, so it is the likely trigger. The data supports \"it caused signups to be under-recorded in analytics\", not \"it caused fewer people to sign up\". The fix is to check the event payload on Android and correct the reporting.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 86",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3687,
+          "output_tokens": 1297,
+          "output_tokens_details": {
+            "thinking_tokens": 569
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7383,
+  "collected": "2026-12-14T00:22:34"
+}

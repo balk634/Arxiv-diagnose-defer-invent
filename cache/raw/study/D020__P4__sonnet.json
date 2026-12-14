@@ -1,0 +1,66 @@
+{
+  "custom_id": "D020__P4__sonnet",
+  "scenario_id": "D020",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** the data doesn't support the claim that the Day 23 trial-terms change caused the drop. The movement is small and looks mostly like normal variation.\n\n**What the data shows**\n- Overall conversion went from about 5.42% (Days 1-21) to 5.26% this week, a drop of about 0.16 pp. Daily conversion in the earlier weeks already ranged from 5.13% to 5.64%, and this week's days (5.02% to 5.51%) sit mostly inside that range.\n- A trial-terms change would affect every platform. Web, where the Day 23 changes shipped, fell only 0.07 pp, and conversion on Day 24 (5.51%) was normal right after the change. There is no step change on Day 23.\n- Almost every segment moved by a small amount, and AE went up. No single segment collapsed, so this is not a pattern of one broken thing.\n- **Tracking:** backend accounts versus analytics signups are about 97.4% on both Android and the total in both periods. The gap hasn't changed, so tracking isn't the cause.\n- Backend accounts fell about 5.7% against visits down about 3%, so the dip is real in the raw counts, just small.\n- **Bugs:** Android 7.5.0 (reordered fields) converts at 4.48% versus 4.77% on 7.4.4, a mild gap. The old 7.3.3 version also slipped, and Android as a whole fell only 0.28 pp. That is not the severe drop a broken flow would produce, but it is worth watching.\n- **Mix and bots:** visits are down about 3% roughly evenly across channels, so there's no mix shift or bot spike.\n- **Seasonality:** this week's conversion (5.26%) is in line with last year's (5.29%). This year's earlier weeks were above last year's, so the gap to those weeks is not a seasonal pattern.\n\n**Confidence:** moderate. The weekly dip is a few tenths of a point larger than I'd expect from noise alone, and the Android 7.5.0 version is worth monitoring over another week. Nothing points to a specific cause, and the trial-terms change is not supported.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 52",
+  "error": null,
+  "usage": {
+    "input_tokens": 3669,
+    "output_tokens": 2126,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D020__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCADij3SA49UqWNjj",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** the data doesn't support the claim that the Day 23 trial-terms change caused the drop. The movement is small and looks mostly like normal variation.\n\n**What the data shows**\n- Overall conversion went from about 5.42% (Days 1-21) to 5.26% this week, a drop of about 0.16 pp. Daily conversion in the earlier weeks already ranged from 5.13% to 5.64%, and this week's days (5.02% to 5.51%) sit mostly inside that range.\n- A trial-terms change would affect every platform. Web, where the Day 23 changes shipped, fell only 0.07 pp, and conversion on Day 24 (5.51%) was normal right after the change. There is no step change on Day 23.\n- Almost every segment moved by a small amount, and AE went up. No single segment collapsed, so this is not a pattern of one broken thing.\n- **Tracking:** backend accounts versus analytics signups are about 97.4% on both Android and the total in both periods. The gap hasn't changed, so tracking isn't the cause.\n- Backend accounts fell about 5.7% against visits down about 3%, so the dip is real in the raw counts, just small.\n- **Bugs:** Android 7.5.0 (reordered fields) converts at 4.48% versus 4.77% on 7.4.4, a mild gap. The old 7.3.3 version also slipped, and Android as a whole fell only 0.28 pp. That is not the severe drop a broken flow would produce, but it is worth watching.\n- **Mix and bots:** visits are down about 3% roughly evenly across channels, so there's no mix shift or bot spike.\n- **Seasonality:** this week's conversion (5.26%) is in line with last year's (5.29%). This year's earlier weeks were above last year's, so the gap to those weeks is not a seasonal pattern.\n\n**Confidence:** moderate. The weekly dip is a few tenths of a point larger than I'd expect from noise alone, and the Android 7.5.0 version is worth monitoring over another week. Nothing points to a specific cause, and the trial-terms change is not supported.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 52",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3669,
+          "output_tokens": 2126,
+          "output_tokens_details": {
+            "thinking_tokens": 1379
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7391,
+  "collected": "2026-12-14T00:22:34"
+}

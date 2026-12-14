@@ -1,0 +1,66 @@
+{
+  "custom_id": "D025__P3__sonnet",
+  "scenario_id": "D025",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion moved from about 5.88% (Days 1-21) to about 5.80% (Days 22-28). That is a small decline, and it is concentrated in one place.\n- By platform, web (+0.03 pp) and iOS (-0.02 pp) are flat. Android fell 0.37 pp, from 5.45% to 5.08%.\n- By app version, the older Android builds (4.5.2 and 4.6.3) still convert at their usual 5.4-5.6%. The new 4.7.0 build, released Day 23, now carries about 7,000 visits/day and converts at only 4.54%. The Android decline is a mix shift onto this weaker build.\n- The drop is not a tracking problem. Backend accounts on Android fell from 852 to 803 per day, which is -5.7%. Analytics signups fell from 831 to 782, which is -5.9%. The ratio between the two is stable at about 0.975, so the lost signups are real.\n- The Day 28 Android change to the fields attached to completed signups can't explain this, because the decline began on Day 23.\n\n**On Maya's Day 24 paid targeting theory**\n\nThe data doesn't support it. Paid conversion is essentially unchanged (7.88% to 7.83%), and paid visits are flat. Referral and email dip slightly, but these are small and not tied to that change. Country and browser breakdowns are also stable.\n\n**Other explanations**\n\n- Seasonality and year-over-year comparisons look normal, since conversion is about 5.9% in both years.\n- Web's Day 23 form layout change had no visible effect.\n- The Day 16 plan description change left no trace in the daily conversion figures.\n\n**Conclusion**\n\nThe most likely cause is Android 4.7.0, whose reordered signup fields are hurting completion. Because the build is converting at 4.54% rather than failing outright, this looks like a flow regression rather than a total break. I'd recommend reviewing the 4.7.0 signup field order and checking step-level drop-off in that build.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3669,
+    "output_tokens": 1160,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D025__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCc1QUBLzaKBS6Wkb",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion moved from about 5.88% (Days 1-21) to about 5.80% (Days 22-28). That is a small decline, and it is concentrated in one place.\n- By platform, web (+0.03 pp) and iOS (-0.02 pp) are flat. Android fell 0.37 pp, from 5.45% to 5.08%.\n- By app version, the older Android builds (4.5.2 and 4.6.3) still convert at their usual 5.4-5.6%. The new 4.7.0 build, released Day 23, now carries about 7,000 visits/day and converts at only 4.54%. The Android decline is a mix shift onto this weaker build.\n- The drop is not a tracking problem. Backend accounts on Android fell from 852 to 803 per day, which is -5.7%. Analytics signups fell from 831 to 782, which is -5.9%. The ratio between the two is stable at about 0.975, so the lost signups are real.\n- The Day 28 Android change to the fields attached to completed signups can't explain this, because the decline began on Day 23.\n\n**On Maya's Day 24 paid targeting theory**\n\nThe data doesn't support it. Paid conversion is essentially unchanged (7.88% to 7.83%), and paid visits are flat. Referral and email dip slightly, but these are small and not tied to that change. Country and browser breakdowns are also stable.\n\n**Other explanations**\n\n- Seasonality and year-over-year comparisons look normal, since conversion is about 5.9% in both years.\n- Web's Day 23 form layout change had no visible effect.\n- The Day 16 plan description change left no trace in the daily conversion figures.\n\n**Conclusion**\n\nThe most likely cause is Android 4.7.0, whose reordered signup fields are hurting completion. Because the build is converting at 4.54% rather than failing outright, this looks like a flow regression rather than a total break. I'd recommend reviewing the 4.7.0 signup field order and checking step-level drop-off in that build.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3669,
+          "output_tokens": 1160,
+          "output_tokens_details": {
+            "thinking_tokens": 442
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7341,
+  "collected": "2026-12-14T00:22:34"
+}

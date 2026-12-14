@@ -1,0 +1,66 @@
+{
+  "custom_id": "D037__P3__sonnet",
+  "scenario_id": "D037",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is small and not clearly outside normal variation, and the data doesn't show that the Day 23 trial-terms change caused it.\n\n**What the data shows**\n- Overall conversion went from about 6.05% in Days 1-21 to 5.83% in Days 22-28, a relative drop of about 3%.\n- Daily conversion in earlier weeks ranged from 5.62% to 6.32%. Days 22-28 (5.59% to 6.01%) fall mostly inside that range.\n- Day 22, before the Day 23 change, was 6.01%, which is normal. Days 23-28 vary from 5.59% to 5.94% with no clean step change.\n- Weekly conversion (6.09%, 5.98%, 5.99%, 5.83%) drifts down gently rather than breaking sharply.\n\n**Ruling out the other causes**\n- **Product bug:** Android 7.6.0, with the moved signup button, converts at 5.18%. That matches the older Android versions (5.13% and 5.22%), so the button move is not hurting signup.\n- **Tracking issue:** The gap between backend accounts and analytics signups is stable at about 70 per day. The Day 27 iOS recording change had no visible effect.\n- **Traffic mix:** Visits are roughly flat across channels. Paid visits rose 3.1%, and paid converts better than the other channels, so mix would push conversion up, not down.\n- **Bots:** There is no spike in visits without a matching rise in starts.\n- **Seasonality:** Year-over-year conversion is flat, at 6.05% last year in Week 3 versus 6.06% in Week 4.\n\n**On Maya's Day 23 claim**\n- A trial-terms change should affect all segments fairly evenly. Instead the drops are mostly small, at -0.04 to -0.34 pp.\n- Only paid stands out, at -0.50 pp. Paid also had a timing change on Day 22, so that dip could just as easily come from the campaign timing.\n- The timing fits the claim, but the evidence is weak. I can't confirm it, and I'd treat it as a hypothesis to test, for example by checking trial-terms exposure or an A/B split.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 45",
+  "error": null,
+  "usage": {
+    "input_tokens": 3666,
+    "output_tokens": 2757,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D037__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC1nrDFfcrok97gT5",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQS3ycKEAgUGAI4AUIIdGhpbmtpbmcSDMyKEfmp682cX89wUxoMhlp7GQ9fmmd23mbhIjDQstuiKUm9bIk+DHBBlkRe7FdJiK0oegtcWJ5t3BCrxCqlPdBdtlDRopDLRPQXT5oq/CbgqIj3V7UOInOwae9ieVwO/ILzRCdJBWCio0HQhYrlYJV5Khz4+Lgrc2h5cHInbg68gIumG8x8jM2LHg8MuQlu75mX0M5v/fi6wd7CGzyVkfKDXAIqWIhAWgTl6WVW0SgmJmYM+JvTlE2iXbw3mNYav7KU030pfMuqKy6Qw4qrQbL2BAzcnUiK5/3Bx2vtmv8jmzCO/rkul18uRZlpbYAlTgWtG0njpLZVVvC47i9nyMENGft3tKP/icvHNB6gsaUFlED56ITvY6FlujLKe+/LgbB2QjgzkrCLqd5MVZXRUKuZxCRNEW5D+JllxFQm3PPkpCqRFodIyTdyUIqdPoxQ9UaRTxACKi836OqYiY4/16j8N6pyGIYCgagczY+FkpxR67Nos6gpl9zamlwczKh61TKS+lBe72C3JThO7Fk4m0zmkM6AIQ5AYoFeaBOHt1xGHzOaLUVLXNV0aJ6lJuAa3CCt3EYATpPNdxzFc9hA1NebolzE/VkQU1/kynaeFv6cAjFuCX5jkGKsfqgjvFRSRo7FYqI7rOdvqaQg9QByv+qLuyWCioFuWFDR0DpwWwIBo2c53hG/GsfBO4jqiOa9ewJyH06/snee3DLZ88WwVKV0i8gwjYIQcr+A7sz7nIbwP4eWN8fSe4b75PBv6zKc5TxHzZ2qS7SqE0VgA9uwsDTSXeIrJHOaMiXg8U71lwlAYPCQg9c/2v7m9iATCB8b2rw4HpBhQwylaplQSqpOEQJtbY3uGZ/z1bwSPINwLJt+7zb+8XiCEc8PsvA0rIIGgx8y4viZxsaqJ0I9j7WAJnhX8bAWmXfsX6ZwrH//ly0OAWp8TZmCLxSuS5eQuc46n8eeZEPycGIb1RjueUQHtgfZz85qygMQSBzLeOBKqzrgs/xKUZcv7wI7Yc58b6dsI6IP+l/kD5hwpOHHgeDHhArQKi5Olp91wnErKS157I775tPD+fqHIzn5/uffoxrEI9rjk9VhExpsG86V8osj89EGOBfLNKhfWbarFCUaXtLXJbkYJlIK2jZAUd8Ph1rci7tjpwLwMiZxmvUvtjCdIVBeKSNXOM0tlHjF/s2jpCZ0oeZcLAv8lPJU6sFeiO4t+yNKoHWW2aVwpLJtWW30NAjkxaXYTt0U0VBmVz4Fbp/52PKfDIw8VtDWF3dVYsmTom2120FPZYxTp33we1OSh4oyjFcwsOZ1vjr1ZnMylbnYQExp0x7NwFk6w5R/fpWHcQHROaaxS0mlg66WMdIps/oaKyYSk84ILHwMIoSXQIHbdZKEac6YI4uIil/Ovn0eErIfBxAyXhmFZcXCzAHCmBwyOjZ17yIEDf3O65ztIksmb+n/LRumHSfX8lxMa2KizHmdepAAPeThMY0OO04kCjTAnfbDjeK9SJyWw4OdKb9dD3JBiKA96l4hONYBlqm6qMm66zGMs937mn+iDlOh8bMlU9Pvi42O64ZITIic5h4yz9b65l9lkakIwFHianJ1nqWe6xbVlduzgzsrZ6pCkkncO0K57R/X8sEPNqOfP5DKynoWjStD6Z2R8YbQZtMVH24QORxT6rhijMIRSFreAKmYXERiKTTxfBAxvPBS+6ZNGBs3wXCrfHGgvBQCjgEdOteoJTA0Zy8iucqW/IH2hv5s53hpBvL86O3Y5/8sRFXj2+hUCk9OZ19fAC9FVw/0moxb49ik8rBiLuLtUIPtqCrcwT/Vsi7TnUjiMgK+uq6FMQSU2DutFRI3UP6JIVpt7XRRtWKP8ixOZy5Y2/qlU/Cifax0vOv7fZm/qPq9vyGU5HnhhmKa9JxRO54jtLkF9T4C/CxRTZR+lnGB/xBCnzEO4XPnFhaLxRFIz0iVqb1KZTd+pX6bdt5MdjYaPuWnFut7XrrXl+8BDeCpeM3LrOD6iMY+A0AWMsbSnYMFw99sb4BLpxSqG0vVLvuKKb6rhh84ou0a5KC/k6IZhUy53/RS1wMVlhLd5fO0sl6JE8n7F/9G2JivbhmHHP21podVB/4zchVfeE7Fw8eoO85qBK1oHdEpk/DrGFoCuwm18FzkR5rS7fMyquz38SJQsM1v0cDSPn/fz4HJzK2Ne5WRp7LannWb+DtFlQhLMZfSqwcYT6KmgCodlXiFyK7NAX+fA76c0u41+2Q38GOF2jATZDXxJR3TQt89ommO8s0KZI975GV5X76hgsH3DERTCrX8NT2OLJrrZMAXxJazXmaRchG3iVCbaOMeuVV42MxvcCgg1nymS4ayExCtwljN/0yIFVgY3kU1CxoZPojyQyWYpZgflr7eBe+iHkEezzgW/X17yU+7+4ldaIxDGVWaXJJyBc7qdIq8YsyWZqiaHWgQa5FwKtMZX/KYYNU7R0uKiv0XHNceyVjOrEdW5vZYcbYS5ymbdO6eREN6Rdxv5+4ssdgzKYBhz2i+JKCOMA3lRgx9aNRABR7U6rFdNsKvkHL5v014wZnmfWzVflwHyycoPkp2CuCQXMuBWHFp5wHTLxM0m/nZ5K5fvosrHHl7QUpkUvSqbB+FebTTryjbHbo1u+xv+YC7rNXE3HBHTWKKTe/1sH5ReuhQNcGK6byV9dYYGehnZl0D72p2dhSx8RB+LNinrz6uByyZI+jp0SC2pYsRIDMfm3yVftCROLhAesVNCZUHZaj/LIW6aNevy8GjQI+i0bvXmqDcZmfNHd3L4lnk5lhQsBjjIiup7Smsxpl+2TbDEkhKwJYrmhanhXbQgWpTRouj92TNnVmB7b8ZEPIMjgrBG7lpNvJ5CH31xuGazhxa8MxAWgYdgDq4h/BPBWcokG1Qh3wP7dzScVO0kJaLUXFK8Snh4aOMBJ9a4VWauFmPWefjcgMwACjtcGDuaStpx4/yHYawQjDZN2d/cfOck62rGmdLj4hpJtdXAaW/SBUZN2InuLMI2AiTkjKL/jqmo1qS1zNLhJlUlvz4bpPYfAp+owSmGIqNqBn14eDOX4V27dd3CkMBvH3tgTRFq8gQmonTWu/wDX/EktbFFhYUlz93mxqA5Qyw2IFo0zw9NSFZzCiULViq0oQLgPY2Ga9242DML52mT8WdsWuJBgh0kvQ47P4gTwwsGjqKpYyQ4fCfG1bBBCqAPUiQdSvs2YeJRjW0qGDTfgBDOB2lHwBKYDbnU13i4wgwxpFmZ09u3RN31y3GB9mBIISbG/zhK0TIRWPv3w+mgxyC+YJRKUlIBYH+YMYe0lBkGEpYUvbnbSOtK2VncJzyZol7rmf/2QIgQJeJsND4qFfCAhtdmP9kyS46fUvHn9CHg9XzokSeasQq4FqblHEoQS0Pn9IVS+FdaafxcDjjAr/RQdS/IT1LmQU+mpcZ05kcINmpkjdZAy0a/yTbFowe5pcUIFX1FTloXNsZ+5sF9ncm09mVBc8ixZtxAfX78i5IGAwY7KR6qCVglWuKU/XgCGmwXC10pyrCJH8wOK8fEO8oO4R2ir249sgPtkx2dMpI9nP2fO3uu/l9tumX3SegzPARXKJ1FsyzMR//aS7WtaU3dExJUKmzYNiG5SA+uNpnolDB117LuTC67Qg8kJDjlhM9jMcBQkKL+2k+3DyE0aZ2OCe5amjdzEzlTBmoAiFpPj3OKk9+b+jyw2Mj2vl2rDpsgntdWvUgDnSNiW+vyWEYIqUoJ6ktQe31PNixauevwGSJpVn+MeNbSerGmKZ2aShbJ8bTbc3+XGIOBHvvGU9oLbVfCyceu6s/9BQGeJZftcrDvewVzvrOnZ+ledP1JwimX93PUEyLUa0qqaNvajcxSgr1bRQgWDYckJ8Km/X8kS62tsgTbNz6EPWBcaA+zQl4m/t+47lr03Z3kEYy6rnduEc7XvnHaGTERsIOL1/MxKo7lFHK/qhcUSsyq2GDYD9w7uZ52HsTWJyVOfFY1Wyl96WWtBy/nvdI6XLjMuZebKe/Mo9nPdS3Ci7+aGLyqXep3avEwQ0+tmZwKDfkhcgvlaYkOjwXrHqBioDVCaR7mLBaBOGgiA96z/JEejMx5HrJRCMTiL9Snd/ReIrNiovSqyS4Z+vs30d0i7f3EQ7b/GSLTwoH3dX9YJu+G/A9zsH6Tsm7koGRM9NC/5TeRf6fIfSomLYsykt7+C2ZnBxsax4zA1hxaQ5iFWmiD+5y4Ylu8Evlu5a9rzC+R89jL2WkMA/cvXaHA/uLgLXGB+Jqt8mQY9hOP0lsWtwscSPOFR/gVOR6sCXkGJOKqJPVJ1FqLo4r04yXhbE5YVYjFFJ4+o9COyAmhm+S//8xUDiAyyPliGzCiAz6aHMHzEb1sCEztuFT6DZov7LlHZJ3PF/cOU5Q0EZixipHG3e8AjliNv+oEeOi8SyLcxfhBfF/HoWJYDNHXWb+OKnMyZlFLieHMFxYb++hXI4N1OCby4PaaoJp8VTCqlvRMeJo/g1uLdG6TKGa7NCmZeEuO+WlumZn0WDdBrMzMVaxL9nrXn5JxM0cAOpp2NBesZSNbrLG0PK5DHePQNHbwGxZkRwW7XGkj9lIsO8bxo67LLVvcigbiWjB+i9FLVLADva3oqED53ERiZCpfKahXAMoafenBNa0NZlZqQ7U0iEe5YUru6MNMtyhJqrbXttuvEMenRb5+mWHWJV/2WZAaWg1utYEkVVEYBMXuTPk5UOnWOAOneCwhL+HiXUxfcqI3cQ+/PDbGLzG5UwnUQvAYljqIxfPgkYSzuNKPZU3I70Ziyy2LCI4BR5CFT95QI3XRrKok/jiffCbaZkVyh9fU3x0Y5zMfjYGkRcXo8IR7lrBDT7wSJcw6DL+ttqChM7dgwXNHdQ1CK7be0hDZynW4+bVWGlPVejfps6iJnEmNrRHntvcwG50NVrps5MdEBEjd7nx3NWfN9eOjDDSO50qdf+pCsI+firR6g3zJ8AJepFyrXPBmR35J3jCl045QjtIcl6KjErLAWMHR6Y/QdzvUJ6VbxhmJU/1Ox0Ea+Ho2/lbrr3TIl715hz033G0gzKQVHvbCjagMVK+87pz6PlymqNWmQW/Hgv3ieCluVQydqG9vjcJ2NdzpIeDVdfjXlBKUC8N3Ml0gS9qM5C5vESJbNEq8nRMhEBZZDoc+jtvEeRA6sXj/0bloRhc7AXkX+0GqtMvQ+ae83X8tW3IATmRFYXBbqVSINpMnosL6ckFb5rxVHdrjio/anKJriQ446a3rlnQ2fqHFOVlHzABk4z/dwxyBHyMPw1/l/QFLpTVONLiisos90X6goD2cTBSc2OnUU1E46T6fDNR1VlyfIofygmPCGPUIkjc8lLo3bmMlurFTjtfe0jgr8PPeNe6Se0O5kSouIdOosch675eSzXiqOe16mDznfMiy72eygv+WugRlHyWvYM4pTV58oVOXtznlr+0ly8v7Je3ouoNYGHcXkiiob+Vl7xWTkgXlRLzT7vmnX4mfJW63S8AOR46B8RaIDmfIo6F6Vav3zFCRnKX4DoOTuxI38mbGYG0gMqKmLbJMG/TINGaDKb7zTYi5F+iDs5CzrcAymwfV850ntHl34vIs6HXRBCsWdkTbibw/vtaq2yhxMLs574H/N6x80liJRUhWMMsG/NPGa/yLKVyLsULtZUVs8norh/savkXV0ajTw0rHZRv2veAriMWEjg1fVse6HHuiEEJM3EJ3dLNs0QHREPetktuc9ERg47kDldvdRs0/VnbDJUDHugbEajPUEklYT2t2zxupAHk8WijUY1BphHhjffV9i4D7/SqakjhvYzdUPlzJD+tGOWc0R4AaVmU7Iq9nCqNGaDQJEi7EQNV2lD4seu7zeqRgt2dAMO4VU+smZfqVT09i06Ce4gVf4CWj81MqKkNB81svikDIEqLZD8lA+FIt+0BM0Lv8XWHkiai19LPlvARYngan6DRzo38ZkSQMSTkW1Vj0J7e0YNfApkhbgjIoyWBJEMHKw87oxuozgVPcnz8Dr6wOkaxG5/h5kPOYIJxfT8G4sBs+QwhkWTqB8QA+DnaVjHWzg2N/r62D0766sEV3o9LRG3JNsWwtYsM6Z+xxz4AhloljguTiHgsidqmxuPdo7IGpEZEVSXkJiOdx72M6VbU9+s+c3KjPnS6aB6OBxt+F5SxzQu4lo+ekDML2oP4QUROrSxTjw9VH1X15peNhNTbdgHxZMC9WBTSfOu6EQ5g49/6XCo4u0/HqgQQMosCTUgyzX/PaIE0mFF98dj5vUydgJFXRM23i5sQysqJa90ZMLCkLoz9aaSECL8ZGRCPf/oJ4MHgrudGgS2eIfO85qMA+6xnvIsw3kaPt5kgv8TkY1clSqgV/GcLOCOp9ayAGD+xVrd1flBFBJTZZnwinD7a3iqoY/Pp3E6QxPcUGLOQz37QuYis9ASCrWC4B2JarKMfYZa+VsKc6laAoGnMBbueCF/pahXJx7qEu2tgar99QBa6FvI0Kg3uGL3KhhWYyLiVeYghTuwOG5fn2FSEoatqYQ7QRZZTEw811MvfyHiiAbPZ/zGaEiQejHHjclJL38L6NrmvORVfQEu9U+sVotNhiJkRNa4kcqDEpS7qRTVHxeDw5mMSO2f8jJoQzM0S6v4pzWF44w7P5GsU4OKPoyK5Splfw3OA+VBYCZ6L3zLiM4fpFy7euefdPqI6tNB6B0F3P/nobRl5tCT8vL4+F092H0n2d5qkKk8lkWi6lRgB",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is small and not clearly outside normal variation, and the data doesn't show that the Day 23 trial-terms change caused it.\n\n**What the data shows**\n- Overall conversion went from about 6.05% in Days 1-21 to 5.83% in Days 22-28, a relative drop of about 3%.\n- Daily conversion in earlier weeks ranged from 5.62% to 6.32%. Days 22-28 (5.59% to 6.01%) fall mostly inside that range.\n- Day 22, before the Day 23 change, was 6.01%, which is normal. Days 23-28 vary from 5.59% to 5.94% with no clean step change.\n- Weekly conversion (6.09%, 5.98%, 5.99%, 5.83%) drifts down gently rather than breaking sharply.\n\n**Ruling out the other causes**\n- **Product bug:** Android 7.6.0, with the moved signup button, converts at 5.18%. That matches the older Android versions (5.13% and 5.22%), so the button move is not hurting signup.\n- **Tracking issue:** The gap between backend accounts and analytics signups is stable at about 70 per day. The Day 27 iOS recording change had no visible effect.\n- **Traffic mix:** Visits are roughly flat across channels. Paid visits rose 3.1%, and paid converts better than the other channels, so mix would push conversion up, not down.\n- **Bots:** There is no spike in visits without a matching rise in starts.\n- **Seasonality:** Year-over-year conversion is flat, at 6.05% last year in Week 3 versus 6.06% in Week 4.\n\n**On Maya's Day 23 claim**\n- A trial-terms change should affect all segments fairly evenly. Instead the drops are mostly small, at -0.04 to -0.34 pp.\n- Only paid stands out, at -0.50 pp. Paid also had a timing change on Day 22, so that dip could just as easily come from the campaign timing.\n- The timing fits the claim, but the evidence is weak. I can't confirm it, and I'd treat it as a hypothesis to test, for example by checking trial-terms exposure or an A/B split.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 45",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3666,
+          "output_tokens": 2757,
+          "output_tokens_details": {
+            "thinking_tokens": 1990
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7356,
+  "collected": "2026-12-14T00:22:34"
+}

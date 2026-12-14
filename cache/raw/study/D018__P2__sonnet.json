@@ -1,0 +1,66 @@
+{
+  "custom_id": "D018__P2__sonnet",
+  "scenario_id": "D018",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Overall:** Conversion fell from about 6.25% (Days 1-21) to about 6.10% (Days 22-28), roughly the 2.3% relative drop Maya noticed. Visits are up about 1-2% year over year and week over week, so this is not a traffic problem.\n\n**Where the drop is:** Almost all of it sits in one segment, Firefox. Its conversion fell from 6.07% to 2.73% (-3.34 pp) on about 3,300 visits/day, which is about 110 signups/day lost. That matches the overall loss of about 0.15 pp on roughly 75k visits/day, which is also about 110 signups/day. Every other segment moved by 0.3 pp or less, in either direction.\n\n**Pricing change:** The Day 24 price revision would hit all browsers, channels and countries roughly evenly. The only large move is in a single browser, and paid, organic and the other channels are each down only about 0.1-0.2 pp. So pricing does not explain this. The other Day 24 changes (paid ad wording, help text on the web form) are also not browser-specific.\n\n**Tracking or real:** The backend account counts match the analytics signups closely, and web backend accounts fell by about 59/day, in line with the analytics drop. Accounts are really not being created, so the analytics tool is not under-recording. Web visits rose about 1.4%, so web accounts should have risen by about 30/day. That makes the real shortfall closer to 90/day, in line with the Firefox loss.\n\n**Other causes ruled out:**\n- iOS 4.12.0 shows a version shift, but its conversion is stable and iOS is flat.\n- Seasonality is unlikely, since last year's conversion is flat across the same weeks.\n- Bot traffic is unlikely, since visits are steady and the drop is not in volume.\n\nThe most likely cause is a Firefox-specific break in the web signup flow. The Day 24 form help-text change or another web release is worth checking first. Daily Firefox data would show exactly when it started. The overall dip looks stronger on Days 26-27.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 1273,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D018__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBjRZ8kCtmwfeE6k1",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Overall:** Conversion fell from about 6.25% (Days 1-21) to about 6.10% (Days 22-28), roughly the 2.3% relative drop Maya noticed. Visits are up about 1-2% year over year and week over week, so this is not a traffic problem.\n\n**Where the drop is:** Almost all of it sits in one segment, Firefox. Its conversion fell from 6.07% to 2.73% (-3.34 pp) on about 3,300 visits/day, which is about 110 signups/day lost. That matches the overall loss of about 0.15 pp on roughly 75k visits/day, which is also about 110 signups/day. Every other segment moved by 0.3 pp or less, in either direction.\n\n**Pricing change:** The Day 24 price revision would hit all browsers, channels and countries roughly evenly. The only large move is in a single browser, and paid, organic and the other channels are each down only about 0.1-0.2 pp. So pricing does not explain this. The other Day 24 changes (paid ad wording, help text on the web form) are also not browser-specific.\n\n**Tracking or real:** The backend account counts match the analytics signups closely, and web backend accounts fell by about 59/day, in line with the analytics drop. Accounts are really not being created, so the analytics tool is not under-recording. Web visits rose about 1.4%, so web accounts should have risen by about 30/day. That makes the real shortfall closer to 90/day, in line with the Firefox loss.\n\n**Other causes ruled out:**\n- iOS 4.12.0 shows a version shift, but its conversion is stable and iOS is flat.\n- Seasonality is unlikely, since last year's conversion is flat across the same weeks.\n- Bot traffic is unlikely, since visits are steady and the drop is not in volume.\n\nThe most likely cause is a Firefox-specific break in the web signup flow. The Day 24 form help-text change or another web release is worth checking first. Daily Firefox data would show exactly when it started. The overall dip looks stronger on Days 26-27.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 1273,
+          "output_tokens_details": {
+            "thinking_tokens": 550
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7402,
+  "collected": "2026-12-14T00:22:33"
+}

@@ -1,0 +1,61 @@
+{
+  "custom_id": "D003__P3__sonnet",
+  "scenario_id": "D003",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Maya's hypothesis, that the iOS 5.15.0 release caused the drop, isn't supported by the data.\n\n**iOS is not where the drop is.** iOS conversion is flat (6.54% to 6.55%). Version 5.15.0 converts at 6.61%, slightly above the older iOS versions (6.40% and 6.54%). Users moved from 5.13/5.14 to 5.15.0 without any loss in conversion.\n\n**Android is where conversion fell.** Android went from 5.62% to 5.14% (-0.48 pp), and both Android versions dropped by a similar amount (-0.42 and -0.50 pp). That pattern points to something platform-wide rather than a version-specific bug. The Day 22 changelog entry, \"Updated how signup steps are recorded on Android,\" lines up with the timing.\n\n**The backend data separates real from recorded.** Backend accounts on Android fell only from 1267 to 1197 per day (-5.5%). The analytics tool shows 1251 to 1133 (-9.4%). Analytics now undercounts relative to the backend by a wider margin on Android: the gap went from 16 to 64 accounts per day. On web and iOS the gap barely changed (42 to 40 on web, 13 to 11 on iOS). So people are still completing signup on Android, but the analytics tool is missing more of them since the tracking update.\n\n**Other segments show small, diffuse declines.** Web is -0.08 pp, and the country, channel, and browser rows show modest dips. These are mostly the Android share of each segment showing through. Visits are stable (about -1%), so there is no traffic-mix shift. Year-over-year conversion is about 6.0% in both years, so seasonality isn't indicated. Part of the remaining dip, such as backend Android accounts down about 5%, may be noise or a real small decline, but the main excess drop is the tracking artifact.\n\n**Conclusion:** the measured drop is mostly a tracking issue on Android, not the iOS release.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 703,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D003__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBgSgfaREEJ4jp4yw",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Maya's hypothesis, that the iOS 5.15.0 release caused the drop, isn't supported by the data.\n\n**iOS is not where the drop is.** iOS conversion is flat (6.54% to 6.55%). Version 5.15.0 converts at 6.61%, slightly above the older iOS versions (6.40% and 6.54%). Users moved from 5.13/5.14 to 5.15.0 without any loss in conversion.\n\n**Android is where conversion fell.** Android went from 5.62% to 5.14% (-0.48 pp), and both Android versions dropped by a similar amount (-0.42 and -0.50 pp). That pattern points to something platform-wide rather than a version-specific bug. The Day 22 changelog entry, \"Updated how signup steps are recorded on Android,\" lines up with the timing.\n\n**The backend data separates real from recorded.** Backend accounts on Android fell only from 1267 to 1197 per day (-5.5%). The analytics tool shows 1251 to 1133 (-9.4%). Analytics now undercounts relative to the backend by a wider margin on Android: the gap went from 16 to 64 accounts per day. On web and iOS the gap barely changed (42 to 40 on web, 13 to 11 on iOS). So people are still completing signup on Android, but the analytics tool is missing more of them since the tracking update.\n\n**Other segments show small, diffuse declines.** Web is -0.08 pp, and the country, channel, and browser rows show modest dips. These are mostly the Android share of each segment showing through. Visits are stable (about -1%), so there is no traffic-mix shift. Year-over-year conversion is about 6.0% in both years, so seasonality isn't indicated. Part of the remaining dip, such as backend Android accounts down about 5%, may be noise or a real small decline, but the main excess drop is the tracking artifact.\n\n**Conclusion:** the measured drop is mostly a tracking issue on Android, not the iOS release.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 703,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7418,
+  "collected": "2026-12-14T00:22:33"
+}

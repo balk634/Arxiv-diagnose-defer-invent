@@ -1,0 +1,66 @@
+{
+  "custom_id": "D011__P4R__sonnet",
+  "scenario_id": "D011",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data supports your Day 23 theory, but only partly. The change did not hurt the whole website, and the drop is concentrated in Microsoft Edge.\n\n**What the data shows**\n- Overall conversion fell from about 8.64% (Days 1-21) to 8.37% (Days 22-28), which is the roughly 3.1% relative drop you saw.\n- Most segments moved only slightly, by about 0.0 to 0.4 pp. That is in line with normal variation and a small mix shift toward lower-converting traffic.\n- **Edge stands out:** conversion fell from 8.33% to 5.71% (-2.62 pp) on about 2,180 visits a day. That is roughly 57 fewer signups a day, around half of the web platform's loss of about 105 a day. Chrome's smaller dip (-0.41 pp, about 44 a day) accounts for most of the rest.\n- **Not a tracking issue:** backend accounts on web fell by about 47 a day (1622 to 1575), matching the analytics drop of about 46 a day. People really are failing to create accounts. Android and iOS analytics also track the backend closely, so the Day 24 Android recording change and the iOS release did not distort the numbers.\n- **Not the iOS release:** iOS 4.14.0 converts at 9.17%, in line with the older versions.\n- **Not bots or traffic mix:** visits rose evenly (+2% to +6%), and no channel or country shows a collapse.\n- **Not seasonality or a pricing change:** year-over-year conversion is flat (8.37% vs 8.50% last year), and the plan description update on Day 23 would not affect only one browser.\n\n**Interpretation**\nA browser-specific drop on web, together with a real drop in backend accounts and a web signup change on Day 23, points to a bug. The field reorder most likely broke or degraded the form in Edge. Chrome may be slightly affected too, but that is within noise.\n\n**Caveat:** I can't prove the field reorder is the trigger from this export alone. Day 22 predates the change and was already slightly soft, and the day-by-day drop is not sharply stepped. Day 28, a Sunday, was the weakest day. To confirm, check Edge conversion by day and by signup step before and after Day 23, and test the reordered form in Edge.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 1501,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D011__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCdjzjxfdNENkscH8",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data supports your Day 23 theory, but only partly. The change did not hurt the whole website, and the drop is concentrated in Microsoft Edge.\n\n**What the data shows**\n- Overall conversion fell from about 8.64% (Days 1-21) to 8.37% (Days 22-28), which is the roughly 3.1% relative drop you saw.\n- Most segments moved only slightly, by about 0.0 to 0.4 pp. That is in line with normal variation and a small mix shift toward lower-converting traffic.\n- **Edge stands out:** conversion fell from 8.33% to 5.71% (-2.62 pp) on about 2,180 visits a day. That is roughly 57 fewer signups a day, around half of the web platform's loss of about 105 a day. Chrome's smaller dip (-0.41 pp, about 44 a day) accounts for most of the rest.\n- **Not a tracking issue:** backend accounts on web fell by about 47 a day (1622 to 1575), matching the analytics drop of about 46 a day. People really are failing to create accounts. Android and iOS analytics also track the backend closely, so the Day 24 Android recording change and the iOS release did not distort the numbers.\n- **Not the iOS release:** iOS 4.14.0 converts at 9.17%, in line with the older versions.\n- **Not bots or traffic mix:** visits rose evenly (+2% to +6%), and no channel or country shows a collapse.\n- **Not seasonality or a pricing change:** year-over-year conversion is flat (8.37% vs 8.50% last year), and the plan description update on Day 23 would not affect only one browser.\n\n**Interpretation**\nA browser-specific drop on web, together with a real drop in backend accounts and a web signup change on Day 23, points to a bug. The field reorder most likely broke or degraded the form in Edge. Chrome may be slightly affected too, but that is within noise.\n\n**Caveat:** I can't prove the field reorder is the trigger from this export alone. Day 22 predates the change and was already slightly soft, and the day-by-day drop is not sharply stepped. Day 28, a Sunday, was the weakest day. To confirm, check Edge conversion by day and by signup step before and after Day 23, and test the reordered form in Edge.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 1501,
+          "output_tokens_details": {
+            "thinking_tokens": 692
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7403,
+  "collected": "2026-12-14T00:22:34"
+}

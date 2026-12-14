@@ -1,0 +1,61 @@
+{
+  "custom_id": "D085__P5__sonnet",
+  "scenario_id": "D085",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion fell from about 7.42% (Days 1-21) to about 7.26% (Days 22-28), a relative drop of roughly 2%. That is small, and it is within the range of daily noise. Daily conversion over the prior three weeks ran from 7.07% to 7.87%. Day 25 (6.93%) and Day 27 (7.07%) were low, but Days 4 and 12 were similar before any changes.\n\nEvidence on Maya's hypothesis (web help text, Day 23):\n- Web conversion moved from 7.72% to 7.58% (-0.14 pp), which is tiny and not specific to the change. Android moved similarly (-0.17 pp), and the Android change cannot be tied to the web help text.\n- Web visits rose, and there was no step change on Day 23 or after. Day 23 and Day 24 conversion were 7.41% and 7.45%, normal levels.\n- So the data does not support the claim that the help text caused the drop. I can't confirm it.\n\nOther candidates:\n- Tracking: the backend vs analytics gap is stable (about 1.8% in both periods on every platform). The iOS field change on Day 27 shows no divergence in the data. No tracking issue.\n- Product bug: Android 5.7.0 has 6.91% conversion, which is in line with or better than the older versions (6.59% and 6.66%). No bug is visible.\n- Traffic mix and bots: visits are up evenly across channels, with no mix shift big enough to matter. No anomalous spikes in visits-to-start rates (signup starts/visits is stable).\n- Pricing: the Day 24 trial-terms wording change has no visible effect. The paid and email channels dipped slightly (-0.17 and -0.35 pp), but this is modest and the email dip is not clearly tied to any change.\n- Seasonality: year over year, conversion is comparable (7.26% vs 7.35% in Week 4), and visits and signups are up about 16-17%. Nothing unusual.\n\nConclusion: the movement looks like normal variation. No segment stands out.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3690,
+    "output_tokens": 724,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D085__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCHuZuQh3ZaaYw9wr",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion fell from about 7.42% (Days 1-21) to about 7.26% (Days 22-28), a relative drop of roughly 2%. That is small, and it is within the range of daily noise. Daily conversion over the prior three weeks ran from 7.07% to 7.87%. Day 25 (6.93%) and Day 27 (7.07%) were low, but Days 4 and 12 were similar before any changes.\n\nEvidence on Maya's hypothesis (web help text, Day 23):\n- Web conversion moved from 7.72% to 7.58% (-0.14 pp), which is tiny and not specific to the change. Android moved similarly (-0.17 pp), and the Android change cannot be tied to the web help text.\n- Web visits rose, and there was no step change on Day 23 or after. Day 23 and Day 24 conversion were 7.41% and 7.45%, normal levels.\n- So the data does not support the claim that the help text caused the drop. I can't confirm it.\n\nOther candidates:\n- Tracking: the backend vs analytics gap is stable (about 1.8% in both periods on every platform). The iOS field change on Day 27 shows no divergence in the data. No tracking issue.\n- Product bug: Android 5.7.0 has 6.91% conversion, which is in line with or better than the older versions (6.59% and 6.66%). No bug is visible.\n- Traffic mix and bots: visits are up evenly across channels, with no mix shift big enough to matter. No anomalous spikes in visits-to-start rates (signup starts/visits is stable).\n- Pricing: the Day 24 trial-terms wording change has no visible effect. The paid and email channels dipped slightly (-0.17 and -0.35 pp), but this is modest and the email dip is not clearly tied to any change.\n- Seasonality: year over year, conversion is comparable (7.26% vs 7.35% in Week 4), and visits and signups are up about 16-17%. Nothing unusual.\n\nConclusion: the movement looks like normal variation. No segment stands out.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3690,
+          "output_tokens": 724,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7485,
+  "collected": "2026-12-14T00:22:34"
+}

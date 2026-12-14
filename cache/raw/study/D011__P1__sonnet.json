@@ -1,0 +1,66 @@
+{
+  "custom_id": "D011__P1__sonnet",
+  "scenario_id": "D011",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion fell from about 8.65% in Days 1-21 to 8.37% this week, a drop of roughly 3.1%. Most of the drop sits in one place: Edge users on web.\n\n**Where the drop is**\n- Edge conversion fell from 8.33% to 5.71% (-2.62 pp). Every other browser moved by less than 0.5 pp.\n- Edge averages about 2,180 visits/day, so that is roughly 57 fewer signups per day.\n- Web as a platform fell 0.58 pp, which is about 105 fewer signups per day on 18,159 visits. Edge accounts for over half of that. Chrome's smaller dip (-0.41 pp, about 44/day) explains most of the rest.\n- Android and iOS are essentially flat. The new iOS 4.14.0 version converts at 9.17%, in line with the older iOS versions. The iOS visits shift between app versions is just users upgrading.\n- All the browser segments together add up to web visits, so the Edge drop sits entirely within web.\n\n**What it is not**\n- **Tracking issue:** Section 3 shows backend accounts and analytics signups moving together on every platform. Web backend accounts fell from 1,622/day to 1,575/day while visits rose, so the web decline is real. The Android recording change on Day 24 shows no gap between the backend and analytics, and Android conversion is flat.\n- **Traffic mix:** Every channel and country dipped only slightly, with no large mix shift. India visits rose 6.6%, but India conversion barely moved.\n- **Seasonality and year over year:** Last year's conversion was flat across these weeks (about 8.5-8.6%), so there is no seasonal dip.\n- **Bots:** Nothing points to automated traffic, since signup-start and signup rates are normal outside Edge.\n- **Pricing:** The plan description update on Day 23 would affect all platforms, not one browser.\n\n**Likely cause:** The Day 23 reordering of signup fields on the website is the most plausible trigger. It looks like a web signup flow problem that hits Edge hardest, and possibly Chrome a little. That points to a product bug, such as a form rendering or validation problem in Edge. The Edge signup flow should be tested directly to confirm. The mild dip elsewhere is within normal variation.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 1356,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D011__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCVZjhw1b4kVqrSCZ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion fell from about 8.65% in Days 1-21 to 8.37% this week, a drop of roughly 3.1%. Most of the drop sits in one place: Edge users on web.\n\n**Where the drop is**\n- Edge conversion fell from 8.33% to 5.71% (-2.62 pp). Every other browser moved by less than 0.5 pp.\n- Edge averages about 2,180 visits/day, so that is roughly 57 fewer signups per day.\n- Web as a platform fell 0.58 pp, which is about 105 fewer signups per day on 18,159 visits. Edge accounts for over half of that. Chrome's smaller dip (-0.41 pp, about 44/day) explains most of the rest.\n- Android and iOS are essentially flat. The new iOS 4.14.0 version converts at 9.17%, in line with the older iOS versions. The iOS visits shift between app versions is just users upgrading.\n- All the browser segments together add up to web visits, so the Edge drop sits entirely within web.\n\n**What it is not**\n- **Tracking issue:** Section 3 shows backend accounts and analytics signups moving together on every platform. Web backend accounts fell from 1,622/day to 1,575/day while visits rose, so the web decline is real. The Android recording change on Day 24 shows no gap between the backend and analytics, and Android conversion is flat.\n- **Traffic mix:** Every channel and country dipped only slightly, with no large mix shift. India visits rose 6.6%, but India conversion barely moved.\n- **Seasonality and year over year:** Last year's conversion was flat across these weeks (about 8.5-8.6%), so there is no seasonal dip.\n- **Bots:** Nothing points to automated traffic, since signup-start and signup rates are normal outside Edge.\n- **Pricing:** The plan description update on Day 23 would affect all platforms, not one browser.\n\n**Likely cause:** The Day 23 reordering of signup fields on the website is the most plausible trigger. It looks like a web signup flow problem that hits Edge hardest, and possibly Chrome a little. That points to a product bug, such as a form rendering or validation problem in Edge. The Edge signup flow should be tested directly to confirm. The mild dip elsewhere is within normal variation.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 1356,
+          "output_tokens_details": {
+            "thinking_tokens": 543
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7385,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D005__P0__sonnet",
+  "scenario_id": "D005",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- **Overall:** Conversion moved from about 5.90% (Days 1-21) to 5.77% (Days 22-28). Daily values in the earlier weeks ranged from 5.69% to 6.14%, and last year's weekly conversion was 5.79% for the same week. On its own, the dip is small.\n- **Segments:** Nearly every segment is down slightly by 0.1-0.2 pp, with no channel, country or browser standing out. Visits are essentially flat. The Android 6.6.0 rollout shifted visits between app versions, but conversion on each version barely changed, so the new signup button position is not hurting signups.\n- **Backend vs analytics:** This is the one place where something changed.\n  - Android: analytics matches backend accounts at about 98.7-98.9% in both periods.\n  - iOS: the match stays at about 97.1% in both periods.\n  - Web: the match fell from about 97.8% (1960 vs 2005) to about 95.0% (1885 vs 1985).\n  - Backend web accounts per visit are flat (about 6.03% to 6.02%). People are still signing up on web at the same rate, but analytics is recording fewer of those signups.\n- **Timing:** The changelog shows the web signup step numbering used in reporting changed on Day 22, which is when the web gap opens. That is a plausible cause of the undercount.\n- **Other changes:** The pricing, help text and email targeting changes on Day 23 do not show up in any segment, and the backend account rate is steady.\n\n**Conclusion:** Most of the apparent drop is a measurement artifact on web. Real signup behaviour is essentially unchanged, with a small residual dip within normal variation. The reporting change on web is the most likely reason the analytics tool is undercounting completed signups there.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3641,
+    "output_tokens": 1321,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D005__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCM8Z4ymKoJpF9NuT",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- **Overall:** Conversion moved from about 5.90% (Days 1-21) to 5.77% (Days 22-28). Daily values in the earlier weeks ranged from 5.69% to 6.14%, and last year's weekly conversion was 5.79% for the same week. On its own, the dip is small.\n- **Segments:** Nearly every segment is down slightly by 0.1-0.2 pp, with no channel, country or browser standing out. Visits are essentially flat. The Android 6.6.0 rollout shifted visits between app versions, but conversion on each version barely changed, so the new signup button position is not hurting signups.\n- **Backend vs analytics:** This is the one place where something changed.\n  - Android: analytics matches backend accounts at about 98.7-98.9% in both periods.\n  - iOS: the match stays at about 97.1% in both periods.\n  - Web: the match fell from about 97.8% (1960 vs 2005) to about 95.0% (1885 vs 1985).\n  - Backend web accounts per visit are flat (about 6.03% to 6.02%). People are still signing up on web at the same rate, but analytics is recording fewer of those signups.\n- **Timing:** The changelog shows the web signup step numbering used in reporting changed on Day 22, which is when the web gap opens. That is a plausible cause of the undercount.\n- **Other changes:** The pricing, help text and email targeting changes on Day 23 do not show up in any segment, and the backend account rate is steady.\n\n**Conclusion:** Most of the apparent drop is a measurement artifact on web. Real signup behaviour is essentially unchanged, with a small residual dip within normal variation. The reporting change on web is the most likely reason the analytics tool is undercounting completed signups there.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3641,
+          "output_tokens": 1321,
+          "output_tokens_details": {
+            "thinking_tokens": 683
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7309,
+  "collected": "2026-12-14T00:22:34"
+}

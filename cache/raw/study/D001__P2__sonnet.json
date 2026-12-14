@@ -1,0 +1,61 @@
+{
+  "custom_id": "D001__P2__sonnet",
+  "scenario_id": "D001",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The overall drop is small: conversion went from about 8.29% to 8.11% (about -2.2% relative). It is within the range of normal daily variation, which runs roughly 7.9% to 8.6%. Year-over-year conversion is also similar (8.11% vs 8.38% last year in week 4, against 8.2-8.3% in earlier weeks).\n\nAndroid 5.9.0, the change Maya asked about, does not look like the cause. Android conversion is flat (7.53% to 7.51%), and 5.9.0 converts at 7.64%, in line with 5.7.0 and 5.8.1. Users simply moved between versions.\n\nThe one segment that stands out is iOS, where conversion fell 0.57 pp (9.79% to 9.22%). This shows up in both iOS versions, and the changelog has an iOS reporting change on Day 23, when the signup step numbering was altered. The backend-versus-analytics table shows the gap:\n\n- iOS backend accounts/day fell only from 1221 to 1166 (-4.5%, in line with a ~3% visit decline).\n- iOS analytics signups fell from 1206 to 1100 (-8.8%).\n- Web and Android analytics track the backend closely in both periods.\n\nSo real iOS account creation is roughly stable, while the analytics tool is under-recording iOS signups after the Day 23 reporting change. That makes this a tracking issue on iOS. Users can still sign up, and the backend confirms it. The overall dip is mostly this measurement artifact plus a slight dip in visits.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3681,
+    "output_tokens": 552,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D001__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCgDna3oBijHWH6VK",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "The overall drop is small: conversion went from about 8.29% to 8.11% (about -2.2% relative). It is within the range of normal daily variation, which runs roughly 7.9% to 8.6%. Year-over-year conversion is also similar (8.11% vs 8.38% last year in week 4, against 8.2-8.3% in earlier weeks).\n\nAndroid 5.9.0, the change Maya asked about, does not look like the cause. Android conversion is flat (7.53% to 7.51%), and 5.9.0 converts at 7.64%, in line with 5.7.0 and 5.8.1. Users simply moved between versions.\n\nThe one segment that stands out is iOS, where conversion fell 0.57 pp (9.79% to 9.22%). This shows up in both iOS versions, and the changelog has an iOS reporting change on Day 23, when the signup step numbering was altered. The backend-versus-analytics table shows the gap:\n\n- iOS backend accounts/day fell only from 1221 to 1166 (-4.5%, in line with a ~3% visit decline).\n- iOS analytics signups fell from 1206 to 1100 (-8.8%).\n- Web and Android analytics track the backend closely in both periods.\n\nSo real iOS account creation is roughly stable, while the analytics tool is under-recording iOS signups after the Day 23 reporting change. That makes this a tracking issue on iOS. Users can still sign up, and the backend confirms it. The overall dip is mostly this measurement artifact plus a slight dip in visits.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3681,
+          "output_tokens": 552,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7419,
+  "collected": "2026-12-14T00:22:34"
+}

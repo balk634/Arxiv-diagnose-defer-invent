@@ -1,0 +1,66 @@
+{
+  "custom_id": "D002__P3__sonnet",
+  "scenario_id": "D002",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The iOS 4.18.0 release does not explain the drop. The clearest signal is a measurement problem on web.\n\n**Why iOS 4.18.0 isn't the cause**\n- iOS 4.18.0 converts at 9.25% in Days 22-28. That is higher than 4.17.4 (9.01%) and 4.16.0 (9.02%) over the same week, so the reordered fields are not hurting signup.\n- iOS traffic moved from the older versions to 4.18.0 as expected, and the backend-versus-analytics gap on iOS is unchanged (about 2.4% before and after). iOS tracking looks fine.\n- iOS conversion did slip slightly (9.44% to 9.09%), but it is spread across the older versions too, so it isn't tied to the new release.\n\n**What does stand out: web tracking**\n- The backend and analytics counts of accounts created normally track each other closely. On web, analytics undercounted the backend by about 1.4% in Days 1-21 and by about 3.7% in Days 22-28.\n- Web backend accounts fell only about 2.0% (2389 to 2341), which is roughly in line with the 1.5% fall in web visits. Analytics web signups fell about 4.3%.\n- So most of the web conversion decline (8.69% to 8.44%) appears in analytics but not in the backend.\n- The timing fits the Day 23 change, \"Adjusted the fields attached to completed signups on web\". People are still completing signup on web, but some completions are not being recorded.\n- Android shows no such widening of the gap.\n\n**Other explanations**\n- Overall conversion moved from about 8.62-8.64% to 8.41%, a small decline of about 0.23 pp. Part of it is likely tracking and part may be normal variation, including weaker weekend days.\n- Channel, country and browser changes are small and spread fairly evenly.\n- Year-over-year conversion is similar to last year, so there is no sign of seasonality.\n- There is no sign of a bot spike or a traffic-mix shift.\n- The Day 23 plan description update is a possible minor contributor, but the data doesn't isolate it.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 1654,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D002__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC9E3LtiyTfrBjYPC",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The iOS 4.18.0 release does not explain the drop. The clearest signal is a measurement problem on web.\n\n**Why iOS 4.18.0 isn't the cause**\n- iOS 4.18.0 converts at 9.25% in Days 22-28. That is higher than 4.17.4 (9.01%) and 4.16.0 (9.02%) over the same week, so the reordered fields are not hurting signup.\n- iOS traffic moved from the older versions to 4.18.0 as expected, and the backend-versus-analytics gap on iOS is unchanged (about 2.4% before and after). iOS tracking looks fine.\n- iOS conversion did slip slightly (9.44% to 9.09%), but it is spread across the older versions too, so it isn't tied to the new release.\n\n**What does stand out: web tracking**\n- The backend and analytics counts of accounts created normally track each other closely. On web, analytics undercounted the backend by about 1.4% in Days 1-21 and by about 3.7% in Days 22-28.\n- Web backend accounts fell only about 2.0% (2389 to 2341), which is roughly in line with the 1.5% fall in web visits. Analytics web signups fell about 4.3%.\n- So most of the web conversion decline (8.69% to 8.44%) appears in analytics but not in the backend.\n- The timing fits the Day 23 change, \"Adjusted the fields attached to completed signups on web\". People are still completing signup on web, but some completions are not being recorded.\n- Android shows no such widening of the gap.\n\n**Other explanations**\n- Overall conversion moved from about 8.62-8.64% to 8.41%, a small decline of about 0.23 pp. Part of it is likely tracking and part may be normal variation, including weaker weekend days.\n- Channel, country and browser changes are small and spread fairly evenly.\n- Year-over-year conversion is similar to last year, so there is no sign of seasonality.\n- There is no sign of a bot spike or a traffic-mix shift.\n- The Day 23 plan description update is a possible minor contributor, but the data doesn't isolate it.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 1654,
+          "output_tokens_details": {
+            "thinking_tokens": 903
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7352,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D030__P3__sonnet",
+  "scenario_id": "D030",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is small and looks like normal variation. The Day 22 web change did not cause it.\n\n**Size of the drop**\n- Conversion was about 7.14% over Days 1-21 and 6.97% over Days 22-28. That is -0.17 pp, or about -2.4% relative.\n- Daily conversion in the earlier weeks already ranged from 6.79% to 7.44%. This week's days (6.81% to 7.14%) sit inside that range.\n\n**Maya's hypothesis (web field change causing a tracking problem)**\n- If the Day 22 change had broken web tracking, analytics signups would fall relative to backend accounts on web.\n- The ratio did not move. Analytics/backend on web was 1252/1280 (97.8%) before and 1127/1152 (97.8%) after. Android and iOS ratios are also stable.\n- Web conversion moved only -0.18 pp, which is no larger than the shifts on Android (-0.30 pp) or in several countries. Nothing is specific to web.\n\n**Other candidates**\n- **Product bug:** No segment shows a collapse. The Android 5.8.0 release on Day 24 converts at 6.21%, in line with the older Android versions (5.97% and 6.33%). The Android version split is also not clean. Versions 5.6.5 and 5.7.0 each lost about 39% of visits, which is consistent with users moving to 5.8.0.\n- **Traffic mix:** Paid visits fell 14.5% after the targeting change. Paid converts best (9.6%), so a smaller paid share lowers the blended rate. I estimate this at only about 0.07 pp, and paid's own conversion barely moved (-0.26 pp).\n- **Bots, pricing and seasonality:** There is no sign of spikes or odd traffic, and no step change after the Day 23 plan wording update. Year over year, conversion is 6.97% against 7.18%, while Week 3 was actually above last year (7.23% against 7.12%), so there is no consistent seasonal pattern.\n\nVisits are lower, which is a volume change rather than a conversion problem. The conversion dip is small and not clearly tied to any one change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3668,
+    "output_tokens": 1540,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D030__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBgSqSGPygLED6gu9",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is small and looks like normal variation. The Day 22 web change did not cause it.\n\n**Size of the drop**\n- Conversion was about 7.14% over Days 1-21 and 6.97% over Days 22-28. That is -0.17 pp, or about -2.4% relative.\n- Daily conversion in the earlier weeks already ranged from 6.79% to 7.44%. This week's days (6.81% to 7.14%) sit inside that range.\n\n**Maya's hypothesis (web field change causing a tracking problem)**\n- If the Day 22 change had broken web tracking, analytics signups would fall relative to backend accounts on web.\n- The ratio did not move. Analytics/backend on web was 1252/1280 (97.8%) before and 1127/1152 (97.8%) after. Android and iOS ratios are also stable.\n- Web conversion moved only -0.18 pp, which is no larger than the shifts on Android (-0.30 pp) or in several countries. Nothing is specific to web.\n\n**Other candidates**\n- **Product bug:** No segment shows a collapse. The Android 5.8.0 release on Day 24 converts at 6.21%, in line with the older Android versions (5.97% and 6.33%). The Android version split is also not clean. Versions 5.6.5 and 5.7.0 each lost about 39% of visits, which is consistent with users moving to 5.8.0.\n- **Traffic mix:** Paid visits fell 14.5% after the targeting change. Paid converts best (9.6%), so a smaller paid share lowers the blended rate. I estimate this at only about 0.07 pp, and paid's own conversion barely moved (-0.26 pp).\n- **Bots, pricing and seasonality:** There is no sign of spikes or odd traffic, and no step change after the Day 23 plan wording update. Year over year, conversion is 6.97% against 7.18%, while Week 3 was actually above last year (7.23% against 7.12%), so there is no consistent seasonal pattern.\n\nVisits are lower, which is a volume change rather than a conversion problem. The conversion dip is small and not clearly tied to any one change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3668,
+          "output_tokens": 1540,
+          "output_tokens_details": {
+            "thinking_tokens": 781
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7379,
+  "collected": "2026-12-14T00:22:33"
+}

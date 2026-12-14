@@ -1,0 +1,66 @@
+{
+  "custom_id": "D044__P3__sonnet",
+  "scenario_id": "D044",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Maya, the data doesn't support the iOS 5.12.0 release as the cause.\n\n**iOS 5.12.0 is not the driver.**\n- iOS 5.12.0 converts at 6.01%, in line with the 6.06% and 6.24% on the older iOS versions.\n- Overall iOS conversion moved only -0.09 pp.\n- The 5.12.0 rollout shifted iOS visits between versions, but conversion on iOS stayed flat.\n\n**Where the drop actually is.**\n- The decline is concentrated in segments whose visits jumped: web (+5.6%), chrome (+7.7%), organic (+6.4%) and India (+5.4%).\n- Chrome has the largest conversion drop at -0.46 pp.\n- Visits in the other segments are roughly flat.\n\n**The extra visits are not converting at all.**\n- Backend accounts are flat at about 4,246/day versus 4,210/day, while visits rose about 3.6%.\n- If the extra visits converted at nothing, organic would fall from 4.30% to about 4.04%, against an observed 4.02%.\n- The same test gives 5.59% for web (observed 5.55%) and 5.53% for chrome (observed 5.49%).\n- That fits zero-intent, bot-like traffic concentrated in chrome/web/organic/India. A genuine mix shift toward a lower-converting channel would still show some signups from the new visitors.\n\n**Other explanations I checked.**\n- **Tracking:** The Day 22 web event change doesn't show up in the data. Backend and analytics accounts agree within about 1–2% in both periods, and both are down only slightly.\n- **Pricing:** The Day 26 change doesn't line up with the timing. Conversion was already sliding on Days 23–25, and Days 26–28 aren't worse.\n- **Seasonality:** Last year's weeks look similar in visit growth but only dipped about 0.1 pp. This year's drop is larger.\n- **Product bug:** There's no step-specific failure, and signups are essentially stable in absolute terms.\n\nThe best explanation is an influx of automated traffic landing on web/chrome from organic sources, mostly in India. I'd check the user agents, IPs and session behaviour for those visits.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 2131,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D044__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBuqhZEMhNYXbiWMa",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "Maya, the data doesn't support the iOS 5.12.0 release as the cause.\n\n**iOS 5.12.0 is not the driver.**\n- iOS 5.12.0 converts at 6.01%, in line with the 6.06% and 6.24% on the older iOS versions.\n- Overall iOS conversion moved only -0.09 pp.\n- The 5.12.0 rollout shifted iOS visits between versions, but conversion on iOS stayed flat.\n\n**Where the drop actually is.**\n- The decline is concentrated in segments whose visits jumped: web (+5.6%), chrome (+7.7%), organic (+6.4%) and India (+5.4%).\n- Chrome has the largest conversion drop at -0.46 pp.\n- Visits in the other segments are roughly flat.\n\n**The extra visits are not converting at all.**\n- Backend accounts are flat at about 4,246/day versus 4,210/day, while visits rose about 3.6%.\n- If the extra visits converted at nothing, organic would fall from 4.30% to about 4.04%, against an observed 4.02%.\n- The same test gives 5.59% for web (observed 5.55%) and 5.53% for chrome (observed 5.49%).\n- That fits zero-intent, bot-like traffic concentrated in chrome/web/organic/India. A genuine mix shift toward a lower-converting channel would still show some signups from the new visitors.\n\n**Other explanations I checked.**\n- **Tracking:** The Day 22 web event change doesn't show up in the data. Backend and analytics accounts agree within about 1–2% in both periods, and both are down only slightly.\n- **Pricing:** The Day 26 change doesn't line up with the timing. Conversion was already sliding on Days 23–25, and Days 26–28 aren't worse.\n- **Seasonality:** Last year's weeks look similar in visit growth but only dipped about 0.1 pp. This year's drop is larger.\n- **Product bug:** There's no step-specific failure, and signups are essentially stable in absolute terms.\n\nThe best explanation is an influx of automated traffic landing on web/chrome from organic sources, mostly in India. I'd check the user agents, IPs and session behaviour for those visits.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 2131,
+          "output_tokens_details": {
+            "thinking_tokens": 1338
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7369,
+  "collected": "2026-12-14T00:22:34"
+}

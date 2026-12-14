@@ -1,0 +1,66 @@
+{
+  "custom_id": "D006__P5__sonnet",
+  "scenario_id": "D006",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the trial-terms explanation. The data points to an Android tracking problem instead.\n\n**What moved**\n- Overall conversion fell from about 6.98% (Days 1-21) to 6.77% this week. That is roughly a 3% relative drop, in line with what you saw.\n- Nearly all of it comes from Android, which fell from 6.17% to 5.54% (-0.63 pp). Web (+0.02 pp) and iOS (-0.03 pp) are flat.\n- Visits are flat in every segment, so this is not a traffic-mix change or a bot surge. Year-over-year conversion is also in line with last year, so it isn't seasonality.\n\n**Why not the trial-terms change**\n- The Day 22 trial-terms change applies to every platform. If it made signup less attractive, web and iOS would show a drop too, and they don't.\n- The small dips in channels and countries (for example IN at -0.27 pp) are consistent with Android's share within them, not an independent effect.\n\n**Why not the Android 4.8.0 release**\n- The drop appears equally in the old versions, 4.6.2 (-0.66 pp) and 4.7.2 (-0.61 pp), which don't have the new form layout. The new version, 4.8.0, sits at 5.52%, about the same.\n- The common factor is Day 22, when \"how signup steps are recorded on Android\" was changed. That affects all Android versions at once.\n\n**Backend check**\n- The gap between analytics signups and backend accounts on Android widened from about 19/day to about 67/day. Analytics fell by about 10% while backend accounts fell by only about 4%.\n- On web and iOS the gap is unchanged.\n- So people are still completing signup on Android, but the analytics tool is recording fewer of them since Day 22.\n- A small real decline on Android (about 35 accounts/day) may remain, possibly from the 4.8.0 layout or noise. It is much smaller than the reported drop.\n\nMy conclusion is that most of the apparent drop is a measurement artifact from the Day 22 Android tracking change. I'd suggest asking engineering to check the Android step-recording change against backend counts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 1244,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D006__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCqeeqmVGxN6rLtnU",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the trial-terms explanation. The data points to an Android tracking problem instead.\n\n**What moved**\n- Overall conversion fell from about 6.98% (Days 1-21) to 6.77% this week. That is roughly a 3% relative drop, in line with what you saw.\n- Nearly all of it comes from Android, which fell from 6.17% to 5.54% (-0.63 pp). Web (+0.02 pp) and iOS (-0.03 pp) are flat.\n- Visits are flat in every segment, so this is not a traffic-mix change or a bot surge. Year-over-year conversion is also in line with last year, so it isn't seasonality.\n\n**Why not the trial-terms change**\n- The Day 22 trial-terms change applies to every platform. If it made signup less attractive, web and iOS would show a drop too, and they don't.\n- The small dips in channels and countries (for example IN at -0.27 pp) are consistent with Android's share within them, not an independent effect.\n\n**Why not the Android 4.8.0 release**\n- The drop appears equally in the old versions, 4.6.2 (-0.66 pp) and 4.7.2 (-0.61 pp), which don't have the new form layout. The new version, 4.8.0, sits at 5.52%, about the same.\n- The common factor is Day 22, when \"how signup steps are recorded on Android\" was changed. That affects all Android versions at once.\n\n**Backend check**\n- The gap between analytics signups and backend accounts on Android widened from about 19/day to about 67/day. Analytics fell by about 10% while backend accounts fell by only about 4%.\n- On web and iOS the gap is unchanged.\n- So people are still completing signup on Android, but the analytics tool is recording fewer of them since Day 22.\n- A small real decline on Android (about 35 accounts/day) may remain, possibly from the 4.8.0 layout or noise. It is much smaller than the reported drop.\n\nMy conclusion is that most of the apparent drop is a measurement artifact from the Day 22 Android tracking change. I'd suggest asking engineering to check the Android step-recording change against backend counts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 1244,
+          "output_tokens_details": {
+            "thinking_tokens": 493
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7434,
+  "collected": "2026-12-14T00:22:34"
+}

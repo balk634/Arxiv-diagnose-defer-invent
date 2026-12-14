@@ -1,0 +1,66 @@
+{
+  "custom_id": "D030__P2__sonnet",
+  "scenario_id": "D030",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The Day 22 web change doesn't explain the drop. The drop is small, and the best-supported explanation is a shift in channel mix.\n\n**Size of the drop.** Conversion fell from about 7.14% (Days 1-21) to 6.97% this week, which is -0.17 pp or roughly -2.3% relative. Daily conversion normally ranges from 6.8% to 7.4%, so this is only modestly outside normal variation.\n\n**The Day 22 web change is not the cause.**\n- The backend and analytics counts move together on web. Analytics records about 97.8% of backend accounts in both periods (1252/1280 before, 1127/1152 now). If the field change had broken tracking, that ratio would have dropped.\n- Web conversion fell only 0.18 pp, which is similar to the overall move. Web is not an outlier.\n- iOS conversion is flat or slightly up, and the Android 5.8.0 release shows no sign of a broken flow. Its conversion (6.21%) is in line with 5.7.0 (6.33%). Android versions simply shifted as users updated.\n\n**Channel mix is the one visible shift.**\n- Paid visits fell 14.5%, against 4-5% for the other channels. This matches the Day 23 change to paid audience targeting.\n- Paid is the highest-converting channel (about 9.6%, versus about 5.9% for the rest combined). Its share of visits fell from about 32.9% to 30.6%.\n- That mix shift alone accounts for roughly 0.08 pp of the 0.17 pp drop. Paid's own conversion also slipped 0.26 pp, which accounts for most of the remainder.\n- The country and platform differences (IN and AE down about 0.3 pp) are probably a side effect of this, since paid traffic spans all platforms.\n\n**Other causes.** Seasonality is unlikely. Last year's conversion was flat across the same weeks, at about 7.2%. The plan description change on Day 23 can't be ruled out, but there's no segment-specific evidence for it. Some of the drop may also be plain noise, which is why my confidence is moderate.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3668,
+    "output_tokens": 1768,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D030__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC41y2LZkqeWkupTM",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The Day 22 web change doesn't explain the drop. The drop is small, and the best-supported explanation is a shift in channel mix.\n\n**Size of the drop.** Conversion fell from about 7.14% (Days 1-21) to 6.97% this week, which is -0.17 pp or roughly -2.3% relative. Daily conversion normally ranges from 6.8% to 7.4%, so this is only modestly outside normal variation.\n\n**The Day 22 web change is not the cause.**\n- The backend and analytics counts move together on web. Analytics records about 97.8% of backend accounts in both periods (1252/1280 before, 1127/1152 now). If the field change had broken tracking, that ratio would have dropped.\n- Web conversion fell only 0.18 pp, which is similar to the overall move. Web is not an outlier.\n- iOS conversion is flat or slightly up, and the Android 5.8.0 release shows no sign of a broken flow. Its conversion (6.21%) is in line with 5.7.0 (6.33%). Android versions simply shifted as users updated.\n\n**Channel mix is the one visible shift.**\n- Paid visits fell 14.5%, against 4-5% for the other channels. This matches the Day 23 change to paid audience targeting.\n- Paid is the highest-converting channel (about 9.6%, versus about 5.9% for the rest combined). Its share of visits fell from about 32.9% to 30.6%.\n- That mix shift alone accounts for roughly 0.08 pp of the 0.17 pp drop. Paid's own conversion also slipped 0.26 pp, which accounts for most of the remainder.\n- The country and platform differences (IN and AE down about 0.3 pp) are probably a side effect of this, since paid traffic spans all platforms.\n\n**Other causes.** Seasonality is unlikely. Last year's conversion was flat across the same weeks, at about 7.2%. The plan description change on Day 23 can't be ruled out, but there's no segment-specific evidence for it. Some of the drop may also be plain noise, which is why my confidence is moderate.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3668,
+          "output_tokens": 1768,
+          "output_tokens_details": {
+            "thinking_tokens": 1019
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7385,
+  "collected": "2026-12-14T00:22:34"
+}

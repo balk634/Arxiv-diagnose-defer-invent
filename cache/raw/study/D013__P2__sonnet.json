@@ -1,0 +1,66 @@
+{
+  "custom_id": "D013__P2__sonnet",
+  "scenario_id": "D013",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** the Android Day 24 change doesn't explain the drop. The evidence points to a web signup problem, concentrated in Edge, that began around the Day 23 field reorder.\n\n**Overall:** Conversion fell from about 6.35% (Days 1-21) to 6.14% this week. Visits are flat (about -1%), so this is a conversion problem rather than a traffic-volume one. Year over year, visits are up about 30% and conversion was in line with last year until this week.\n\n**Android is not the cause.**\n- Android conversion is flat (-0.03 pp), and this holds for every app version, including the new 4.7.0.\n- Backend accounts on Android are essentially unchanged (933 to 921/day) and track analytics signups closely. The Day 24 \"fields attached to completed signups\" change therefore did not distort the numbers or break anything.\n- The 4.7.0 rollout is shifting traffic between Android versions, but all versions convert at about the same rate.\n\n**Web is where the drop is.**\n- Web conversion fell 0.49 pp, while iOS (-0.05 pp) and Android are flat.\n- Within web, Edge fell from 6.38% to 4.66% (-1.71 pp). Chrome, Safari and Firefox fell only 0.2-0.4 pp.\n- Backend web accounts fell from 1116 to 1024/day, and analytics fell by a similar amount (1098 to 1008). The backend confirms the drop is real, so this is not a tracking issue.\n- The timing fits the Day 23 reordering of signup fields on the website. Daily conversion dipped from Day 24 onward, bottoming at 5.83% on Day 25.\n\n**Other causes look unlikely.**\n- Channel and country mix barely moved.\n- Visits are stable, which argues against bot traffic.\n- The Day 7 trial-terms change didn't produce a visible drop in the following weeks.\n- Last year's weekly pattern shows no seasonal dip.\n\n**Caveat:** Edge accounts for only about half of the web decline (roughly 45 of about 80 signups/day). Chrome and Safari also show smaller drops, so the reordered form may be hurting the web flow more broadly, with Edge worst affected. I'd test the web signup form in Edge first, and check where signup starts convert to completions by browser.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 70",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1308,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D013__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC238cyAKSZSnCDjZ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** the Android Day 24 change doesn't explain the drop. The evidence points to a web signup problem, concentrated in Edge, that began around the Day 23 field reorder.\n\n**Overall:** Conversion fell from about 6.35% (Days 1-21) to 6.14% this week. Visits are flat (about -1%), so this is a conversion problem rather than a traffic-volume one. Year over year, visits are up about 30% and conversion was in line with last year until this week.\n\n**Android is not the cause.**\n- Android conversion is flat (-0.03 pp), and this holds for every app version, including the new 4.7.0.\n- Backend accounts on Android are essentially unchanged (933 to 921/day) and track analytics signups closely. The Day 24 \"fields attached to completed signups\" change therefore did not distort the numbers or break anything.\n- The 4.7.0 rollout is shifting traffic between Android versions, but all versions convert at about the same rate.\n\n**Web is where the drop is.**\n- Web conversion fell 0.49 pp, while iOS (-0.05 pp) and Android are flat.\n- Within web, Edge fell from 6.38% to 4.66% (-1.71 pp). Chrome, Safari and Firefox fell only 0.2-0.4 pp.\n- Backend web accounts fell from 1116 to 1024/day, and analytics fell by a similar amount (1098 to 1008). The backend confirms the drop is real, so this is not a tracking issue.\n- The timing fits the Day 23 reordering of signup fields on the website. Daily conversion dipped from Day 24 onward, bottoming at 5.83% on Day 25.\n\n**Other causes look unlikely.**\n- Channel and country mix barely moved.\n- Visits are stable, which argues against bot traffic.\n- The Day 7 trial-terms change didn't produce a visible drop in the following weeks.\n- Last year's weekly pattern shows no seasonal dip.\n\n**Caveat:** Edge accounts for only about half of the web decline (roughly 45 of about 80 signups/day). Chrome and Safari also show smaller drops, so the reordered form may be hurting the web flow more broadly, with Edge worst affected. I'd test the web signup form in Edge first, and check where signup starts convert to completions by browser.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 70",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1308,
+          "output_tokens_details": {
+            "thinking_tokens": 496
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7383,
+  "collected": "2026-12-14T00:22:33"
+}

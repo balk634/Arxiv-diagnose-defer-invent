@@ -1,0 +1,61 @@
+{
+  "custom_id": "D067__P0__sonnet",
+  "scenario_id": "D067",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 6.64% (Days 1-21 average) to 6.47% this week, a drop of roughly 0.17 pp, or about 2.5% relative. The change is small, and the daily series shows similar dips earlier. Day 9 was 6.21%, Day 2 was 6.42%, and Day 6 was 6.34%. This week's lowest, Day 23 at 6.05%, is only slightly below those.\n\nChecking the segments:\n- Every segment is down only slightly, by 0.1-0.25 pp, and visits are stable everywhere. That points to no channel or country mix shift.\n- Android 7.5.0, released Day 24, converts at 6.34%, between the 7.3.1 and 7.4.0 rates. That is not a product bug.\n- The web tracking change on Day 24 did not produce a divergence. Backend and analytics accounts differ by a roughly constant gap of about 1-2% on every platform, both before and after. Web's gap (1278 vs 1257 before, 1253 vs 1231 after) is unchanged, so tracking is not misrecording.\n- Backend accounts are also down slightly (3366 to 3323, -1.3%), consistent with a small real dip within the noise.\n- Year over year, conversion is flat (6.47% vs 6.48% in the same week last year), and visits are up about 20%. That argues against seasonality as a cause, and there is no bot signature.\n- Firefox (-0.78 pp) and Edge (-0.52 pp) are the largest drops, but they are tiny segments, so they are noisy and have little effect on the total.\n- Plan description changes on Day 19 and the button move did not produce a step change after Day 19. Days 19-22 look normal.\n\nOverall this looks like normal variation. Nothing in the data points to a specific cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3627,
+    "output_tokens": 640,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D067__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCSq7WXyuw6sZdMiw",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 6.64% (Days 1-21 average) to 6.47% this week, a drop of roughly 0.17 pp, or about 2.5% relative. The change is small, and the daily series shows similar dips earlier. Day 9 was 6.21%, Day 2 was 6.42%, and Day 6 was 6.34%. This week's lowest, Day 23 at 6.05%, is only slightly below those.\n\nChecking the segments:\n- Every segment is down only slightly, by 0.1-0.25 pp, and visits are stable everywhere. That points to no channel or country mix shift.\n- Android 7.5.0, released Day 24, converts at 6.34%, between the 7.3.1 and 7.4.0 rates. That is not a product bug.\n- The web tracking change on Day 24 did not produce a divergence. Backend and analytics accounts differ by a roughly constant gap of about 1-2% on every platform, both before and after. Web's gap (1278 vs 1257 before, 1253 vs 1231 after) is unchanged, so tracking is not misrecording.\n- Backend accounts are also down slightly (3366 to 3323, -1.3%), consistent with a small real dip within the noise.\n- Year over year, conversion is flat (6.47% vs 6.48% in the same week last year), and visits are up about 20%. That argues against seasonality as a cause, and there is no bot signature.\n- Firefox (-0.78 pp) and Edge (-0.52 pp) are the largest drops, but they are tiny segments, so they are noisy and have little effect on the total.\n- Plan description changes on Day 19 and the button move did not produce a step change after Day 19. Days 19-22 look normal.\n\nOverall this looks like normal variation. Nothing in the data points to a specific cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3627,
+          "output_tokens": 640,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7242,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D035__P0__sonnet",
+  "scenario_id": "D035",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The drop is explained by a shift in channel mix after the paid targeting change on Day 23, not by a fault in the signup flow.\n\n- **Overall:** conversion fell from about 5.11% (Days 1-21) to 4.93% (Days 22-28), roughly a 3.4% relative drop.\n- **Channel:** paid visits fell 19.7% (11,702 to 9,395 per day). Paid is our highest-converting channel at about 7.5%, and its own conversion is unchanged. Organic, referral and email visits held steady or rose slightly, and their conversion is flat.\n- **Mix check:** weighting each channel's visits by its own conversion rate gives about 5.11% before and 4.94% after. That matches the observed drop almost exactly. Losing high-converting paid visitors pulls the blended rate down without any channel getting worse.\n- **Platform:** all three platforms dipped by about 0.18 pp, which is what you'd expect when the mix shifts across the whole site. Android 6.5.0 (released Day 23) converts at 4.47%, in line with the older Android versions at 4.11% and 4.52%. There is no sign of a platform-specific bug.\n- **Tracking:** the backend account counts and analytics signups differ by about 1.5% in both periods, on every platform. Analytics is not under-recording on any one platform.\n- **Seasonality and year over year:** this year's conversion is only slightly below last year's for the same week (4.93% vs 5.01%). There is no seasonal pattern that would explain the drop.\n- **Other changes:** the plan comparison table update and the Day 18 iOS step-numbering change do not show up as a segment-specific decline. The firefox drop of 1.13 pp is on only about 330 visits a day, so it is noise.\n\nThe changelog entry that fits the data is the Day 23 change to paid campaign audience targeting. It cut paid volume and left the remaining traffic skewed toward lower-converting channels.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 90",
+  "error": null,
+  "usage": {
+    "input_tokens": 3632,
+    "output_tokens": 1175,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D035__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCbWsgqnEv2huiY7Y",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "The drop is explained by a shift in channel mix after the paid targeting change on Day 23, not by a fault in the signup flow.\n\n- **Overall:** conversion fell from about 5.11% (Days 1-21) to 4.93% (Days 22-28), roughly a 3.4% relative drop.\n- **Channel:** paid visits fell 19.7% (11,702 to 9,395 per day). Paid is our highest-converting channel at about 7.5%, and its own conversion is unchanged. Organic, referral and email visits held steady or rose slightly, and their conversion is flat.\n- **Mix check:** weighting each channel's visits by its own conversion rate gives about 5.11% before and 4.94% after. That matches the observed drop almost exactly. Losing high-converting paid visitors pulls the blended rate down without any channel getting worse.\n- **Platform:** all three platforms dipped by about 0.18 pp, which is what you'd expect when the mix shifts across the whole site. Android 6.5.0 (released Day 23) converts at 4.47%, in line with the older Android versions at 4.11% and 4.52%. There is no sign of a platform-specific bug.\n- **Tracking:** the backend account counts and analytics signups differ by about 1.5% in both periods, on every platform. Analytics is not under-recording on any one platform.\n- **Seasonality and year over year:** this year's conversion is only slightly below last year's for the same week (4.93% vs 5.01%). There is no seasonal pattern that would explain the drop.\n- **Other changes:** the plan comparison table update and the Day 18 iOS step-numbering change do not show up as a segment-specific decline. The firefox drop of 1.13 pp is on only about 330 visits a day, so it is noise.\n\nThe changelog entry that fits the data is the Day 23 change to paid campaign audience targeting. It cut paid volume and left the remaining traffic skewed toward lower-converting channels.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 90",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3632,
+          "output_tokens": 1175,
+          "output_tokens_details": {
+            "thinking_tokens": 481
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7273,
+  "collected": "2026-12-14T00:22:34"
+}

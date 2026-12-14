@@ -1,0 +1,61 @@
+{
+  "custom_id": "D041__P2__sonnet",
+  "scenario_id": "D041",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion fell from about 5.77% to 5.58% (roughly -3%), so the drop is small. Here is where it sits.\n\n**Android 5.5.0 is not the cause.** Android conversion is flat (5.25% to 5.21%). The new version converts at 5.25%, in line with 5.3.3 (5.22%) and 5.4.1 (5.18%). Users are migrating between versions with no conversion penalty, so the signup button position change did no harm.\n\n**Where the drop is.**\n- Platform: web fell 0.45 pp while android and iOS are flat.\n- Channel: referral fell 0.81 pp, and its visits rose 18.8%. The other channels are roughly flat.\n- Browser: chrome, edge and firefox show declines, which is consistent with web being the affected platform.\n- Country: the US fell 0.42 pp, the others are about flat.\n\n**Tracking is not the cause.** The backend and analytics accounts are close on every platform, and the gap is stable at roughly 1.5-2%. iOS shows no divergence after the Day 23 field change.\n\n**Referral change.** On Day 23 the referral campaign targeting changed. Referral visits jumped by about 1,235 per day, and those visitors convert at a lower rate. Referral is a smaller channel with higher volume and lower conversion, and the web visit increase (+1,191/day) is about the same size as the referral increase. That suggests the new referral traffic lands mostly on web, and probably in the US, which would explain web, chrome and the US all dropping together.\n\nRough check: referral conversion dropped 0.81 pp across about 7,800 visits/day, which is about 63 signups/day. That is a ~0.1 pp drag on overall conversion, about half of the 0.19 pp decline. The rest comes from web's decline, which looks like the new referral visitors converting poorly there, plus ordinary noise. The mix shift story fits the pattern, though the new visitors seem to convert worse than the channel's old average.\n\n**Year over year.** Visits are up ~45% versus last year in every week, including the weeks before this one. So this is a stable level shift, not a seasonal event. Last year showed no similar Week 4 dip.\n\n**Other possibilities.** Pricing: the plan description change on Day 14 had no visible effect in Week 3. Bots: there is no sign of bot traffic, since there is no concentrated spike or anomalous behaviour. The Wi-Fi change is irrelevant.\n\nThe most likely explanation is the Day 23 referral targeting change, which brought in extra lower-converting visitors, mostly on web.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:referral | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3678,
+    "output_tokens": 906,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D041__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC9ECg6o38QChjLKL",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion fell from about 5.77% to 5.58% (roughly -3%), so the drop is small. Here is where it sits.\n\n**Android 5.5.0 is not the cause.** Android conversion is flat (5.25% to 5.21%). The new version converts at 5.25%, in line with 5.3.3 (5.22%) and 5.4.1 (5.18%). Users are migrating between versions with no conversion penalty, so the signup button position change did no harm.\n\n**Where the drop is.**\n- Platform: web fell 0.45 pp while android and iOS are flat.\n- Channel: referral fell 0.81 pp, and its visits rose 18.8%. The other channels are roughly flat.\n- Browser: chrome, edge and firefox show declines, which is consistent with web being the affected platform.\n- Country: the US fell 0.42 pp, the others are about flat.\n\n**Tracking is not the cause.** The backend and analytics accounts are close on every platform, and the gap is stable at roughly 1.5-2%. iOS shows no divergence after the Day 23 field change.\n\n**Referral change.** On Day 23 the referral campaign targeting changed. Referral visits jumped by about 1,235 per day, and those visitors convert at a lower rate. Referral is a smaller channel with higher volume and lower conversion, and the web visit increase (+1,191/day) is about the same size as the referral increase. That suggests the new referral traffic lands mostly on web, and probably in the US, which would explain web, chrome and the US all dropping together.\n\nRough check: referral conversion dropped 0.81 pp across about 7,800 visits/day, which is about 63 signups/day. That is a ~0.1 pp drag on overall conversion, about half of the 0.19 pp decline. The rest comes from web's decline, which looks like the new referral visitors converting poorly there, plus ordinary noise. The mix shift story fits the pattern, though the new visitors seem to convert worse than the channel's old average.\n\n**Year over year.** Visits are up ~45% versus last year in every week, including the weeks before this one. So this is a stable level shift, not a seasonal event. Last year showed no similar Week 4 dip.\n\n**Other possibilities.** Pricing: the plan description change on Day 14 had no visible effect in Week 3. Bots: there is no sign of bot traffic, since there is no concentrated spike or anomalous behaviour. The Wi-Fi change is irrelevant.\n\nThe most likely explanation is the Day 23 referral targeting change, which brought in extra lower-converting visitors, mostly on web.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:referral | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3678,
+          "output_tokens": 906,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7422,
+  "collected": "2026-12-14T00:22:34"
+}

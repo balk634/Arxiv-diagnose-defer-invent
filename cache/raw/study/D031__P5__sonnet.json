@@ -1,0 +1,66 @@
+{
+  "custom_id": "D031__P5__sonnet",
+  "scenario_id": "D031",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the iOS event change as the cause. The data points to a shift in channel mix instead.\n\n**Size of the drop:** Conversion went from about 6.10% (Days 1-21) to 5.95% (Days 22-28), roughly 0.15 pp, or about 2.5% relative. That matches what Maya saw.\n\n**Why it isn't the iOS event change:**\n- Conversion fell by about the same amount on every platform: web -0.14 pp, Android -0.15 pp, iOS -0.16 pp. A broken iOS event would hit iOS alone.\n- iOS analytics signups divided by backend accounts was about 98.8% before and 98.6% after. Tracking on iOS did not become less accurate.\n- Backend accounts fell about 9% (4886 to 4448 per day), in line with the fall in visits. Signups themselves did not go missing.\n\n**What does explain it:**\n- Paid visits fell 20.3% (22,201 to 17,685 per day). Every other channel was down only 0.4-2.5%.\n- Paid is the highest-converting channel at about 8.0%, and its conversion rate did not change.\n- Within each channel, conversion is essentially flat (-0.03 to -0.04 pp), so the drop is not coming from behaviour inside any one channel.\n- Paid's share of visits fell from about 28.3% to 24.2%. Reweighting the unchanged channel conversion rates by the new mix gives about 6.10% before and 5.95% after, which matches the observed drop.\n- The platform, country and browser declines are the same mix effect spread across other dimensions, because paid traffic is spread across all of them.\n\n**Things that look like causes but aren't:**\n- The Edge dip (-0.59 pp) is a small segment and doesn't account for the overall movement.\n- The Android 7.8.0 rollout shifted traffic between app versions without changing the Android total.\n- Year-over-year conversion is similar (about 6.05-6.15% last year), so seasonality is not the story.\n- The Day 23 paid campaign wording change is a plausible reason paid volume dropped. That is worth checking, but it does not change the diagnosis.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 86",
+  "error": null,
+  "usage": {
+    "input_tokens": 3700,
+    "output_tokens": 1556,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D031__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCRqrqMXq8UcAoUHq",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the iOS event change as the cause. The data points to a shift in channel mix instead.\n\n**Size of the drop:** Conversion went from about 6.10% (Days 1-21) to 5.95% (Days 22-28), roughly 0.15 pp, or about 2.5% relative. That matches what Maya saw.\n\n**Why it isn't the iOS event change:**\n- Conversion fell by about the same amount on every platform: web -0.14 pp, Android -0.15 pp, iOS -0.16 pp. A broken iOS event would hit iOS alone.\n- iOS analytics signups divided by backend accounts was about 98.8% before and 98.6% after. Tracking on iOS did not become less accurate.\n- Backend accounts fell about 9% (4886 to 4448 per day), in line with the fall in visits. Signups themselves did not go missing.\n\n**What does explain it:**\n- Paid visits fell 20.3% (22,201 to 17,685 per day). Every other channel was down only 0.4-2.5%.\n- Paid is the highest-converting channel at about 8.0%, and its conversion rate did not change.\n- Within each channel, conversion is essentially flat (-0.03 to -0.04 pp), so the drop is not coming from behaviour inside any one channel.\n- Paid's share of visits fell from about 28.3% to 24.2%. Reweighting the unchanged channel conversion rates by the new mix gives about 6.10% before and 5.95% after, which matches the observed drop.\n- The platform, country and browser declines are the same mix effect spread across other dimensions, because paid traffic is spread across all of them.\n\n**Things that look like causes but aren't:**\n- The Edge dip (-0.59 pp) is a small segment and doesn't account for the overall movement.\n- The Android 7.8.0 rollout shifted traffic between app versions without changing the Android total.\n- Year-over-year conversion is similar (about 6.05-6.15% last year), so seasonality is not the story.\n- The Day 23 paid campaign wording change is a plausible reason paid volume dropped. That is worth checking, but it does not change the diagnosis.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 86",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3700,
+          "output_tokens": 1556,
+          "output_tokens_details": {
+            "thinking_tokens": 796
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7457,
+  "collected": "2026-12-14T00:22:34"
+}

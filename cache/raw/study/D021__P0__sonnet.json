@@ -1,0 +1,66 @@
+{
+  "custom_id": "D021__P0__sonnet",
+  "scenario_id": "D021",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- The overall drop is small, from about 7.62% in Days 1-21 to 7.44% this week, which is the 2.3% relative decline Maya noticed. Days 22-23 were normal (7.68%, 7.87%). The decline starts on Day 24, when all four changes shipped, and Days 24-28 run at 7.17-7.45%.\n- Visits are up about 3% in every segment, so this is not a traffic or volume problem. Traffic mix barely moved, and the channel and country conversion dips are small and spread evenly (about -0.2 pp).\n- Web (-0.12 pp) and iOS (-0.03 pp) are essentially flat. iOS 4.14.0 even improved. The web form layout, plan description and tracking changes from Day 24 show no clear harm.\n- The one clear outlier is Android. Platform conversion fell 0.33 pp, and the new app version 4.9.0 converts at 5.90%. Older Android versions convert at about 6.55-6.62%, and 4.9.0 now carries about a third of Android traffic. This explains most of the overall dip.\n- Tracking looks sound. Backend accounts and analytics signups move together on every platform, with a stable gap of about 2-3%. On Android both fell about 2.2% while visits rose 3%, so fewer accounts are really being created. Web's tracking change on Day 24 did not distort counts.\n- Bots and seasonality are unlikely. Year-over-year conversion is similar (7.45% vs 7.52%), and nothing points to junk traffic.\n- A plan or pricing change would show up on all platforms, but it appears only on Android 4.9.0.\n\n**Conclusion**\n\nThe release of Android 4.9.0 with new signup-screen wording is the likely cause. Users on that build complete signup less often, which points to something not working as intended in the flow. It is not a tracking artifact. The shortfall is concentrated in the start-to-complete step, since signup-start rates look normal. The evidence is not conclusive between a functional bug and a wording or UX effect, so I would have the team test the 4.9.0 signup screens directly and compare step-level drop-off by app version.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3627,
+    "output_tokens": 1762,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D021__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBxKHp5G3pDgNhG31",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSkBYKEAgUGAI4AUIIdGhpbmtpbmcSDFjkDQ8eSyYd+MXiphoMZ3RWV92Q+x1aFiPIIjCSgRuAsap+ocFtTilAoaDD6YZNrWoc76z2D6+lg+NPWUW7sXs7hcU2iYHMJz7dI+wqrRV4C3J2GnLuNoz/bxUorCSyvm+Fgxn/QbQn/6ZKdYZKT4RFXx/GgZIBzcgSz7VvgqDM1fIi+3vCCxfxJ1TlMWbAhZobfTssVmwpKoZE3e0B4b4NKhgyN5w2PzAu+rKDFiAoX6gOBLAYFdjHJ/oh//cLkrIbLUlEqI2cds8t4LD6cEL5Ag9RUiAam/P0dcz4uCCg0/4lYYo71C6bf1Bp3Xe19I66NtMkElwN/+vL86IprrE6sPiBWJamv+oiW0KrTGfLs4THvfQMuhuvGGq0gSRw+Q3xkfNzKsC3GCcCxXAP0fzctMIW7CB6ZhhJgImgYQV4yF5MDJnP5IJRg34z639E8/7IoTUwkbbZzt9yVZyI6AWsHKwtgikXgVL9U/4zIqRgwzyo1M5eC/WzZm8T4r8ztnayKv4PN4/GfimBaw6wFRVCUuxgXEO9OTbuBt4yecUySeR+AFjo7KL6EDN3Pc3g6EynR4OdyOqKZS0Kk4kBDTT2TJ41PwmG/wJsFheDJgXXldsBacHsKOp/gaONsCjUsH1cKhxEfyZPeWt47Ch4MLQgCT6XPYP0b0frlr048yoivEUd/wwNjk1DGgAYjTqvByK6LIupKjiXTywnWJ03r6CbmUHGrxjdL/pP8vNot4OLXjsSmZsuVOaPN5dt21yRIXkKRw99N4slgqIrpniaU9BZRWva/3i8hSacy/C+346H2AgnRv2xCzQURVSZs8zGtLL5BTIVYCnE/POs7gc1G8rY9yTjAcg7Ve9YmBnFrQy9voTXlgGJl/syDSgmIGC7nUOIBCXUqNEawWuYmI6snKcV5cr+zZVxHNmIu7uJ4yyw/tk6TS76lE4ABevGnoNRjn9H0J3iqAwJRrLcItaFWFJ8cCbaIgaJ8FRSXAln7H5l+HoT4YNyoOYSjFfqWp1hp8lNRDUl+4pgThgkWAOu70SMHRN2HyEZnBiZ6ivvA3nzjzuivpXdngigpQM/F7rR8XYAT3orwSdoWb/2VGKr1Sje/tAIspyQc3+9BapClTRXVMfT1N7IkAWaxWRxmDCTDV4L+2dv36NnKwl1vcLv8iGxxuHssub6JuU6Nwqxvq4BG936J4xLyneybg3nXhzqG+7Q+zJc+7XEf7hQvk2vwQAp9A1J7cBP34obG8vGWdvF4+hni5oNNnPJEbLK4KRu7eW17l/rpNBGt8p2Sg0gk/G+QGKZhPVBI+9mmpLn/kJNRALi5KPdoz3s+XM1Vxwdl9jU//KoCjhjkq37rXEBEYHKoFq1ELc04MqGuQRE3hV10ZlINhd8trQ9/RTb4vwZsjmnxirnFgfb57CyMKwHfHlZl0xRBGugqkgl8FBbFel4QQROlHKkL0W6kM7BIy2C7C0ARBpZtSx1+UE2ua+XncF/v9O5wjZwSslCteSB0diWA+Ha1X88G+lsUEvic6Uj57ujD0IXhN4BdAJGsv1fDpCgXatiwECHGX3OhtXsbYHNKSx7Uh8mNuIcWLOjL0exrzB6cAApceX1C/ixeVXK3Le55D5jIHjoHm2JhJGWFEmorB5jIC0ehLIJE85+NzP3Z5s8FQB+tr8/HcVd9i5a6mlGXosV28jQ5cs6s+SaNz7kqLvE7H3qg6SuAk5INQm+WaYPMRLM/PL7SD2tRmtEVSMLNXsR5F5+O8v3nHLF8X1lraFKF/NF0se0H8j4Sykj0R9C5KQiPtvIB9GeCbiuCXcHokdQ+8T/R/vvROFMVuxVv1B6oC4Zu7/EddBYHVazEVkiktXeichS03lJcNLdBTA3M45don+M70p3AUdBvVcpRqTJROLoffXpCqiG8o9I2hl7co4HEED8/vq9n0hZi4yvJH59Bn+yzVNgGEpkr/7tg8wRmyA4PXGfTMrZ8taFPVMAMkUlckVLjwC/bw+LQOkoLzbQ+5IAOiZUJLGBNfDHLEsC4cwzQ9RcjKSo+nCxIj5We1etVVZnNfQoNKxE3yKjkmevICw/JhI/c4+P5dVcHKYdeuLpsIe9cVRx1g/DSb9QTjNl1Mt2zffbSM3ZiKfxIMlv5381IJjy2KkYTpnuVF7OZwnfCJxPzUkzLqaPz7e4hCz75Nj273+RR+xTFWHPifk4Muzp0Uj+trRyQ+t1W7dGWJy22/6iMvdIE9DJNBuRq6IrhIhyYETMq/Ypc4Toc01BheN5s+v58IX4fuMDmPIkR3SMr47ZQq6ydK0kN/Ns7zLrmQC4PnemztTv/mHLzEGqxLLtexK9FvMFHcDBc4mNhl9Vr3rsi4D0KtlTIVmzYgAUbP6OuntxnPqTV6WRdEYHNvc89NxNJ8G9o0R3D0a/wwZCrohcfZMUqzxJ7ECQ54n4bBi3zVD1wtppV0xuDg367YSYW0dpkszwxbmn0m/d9El0iPCAicMGqYmSG7AGckMtajr5H3mExxBMKxPyehGYxMRdX7t0UDn1+HSWYBLAdByJwn2abfvprznHl26LlcsWXaKKT/qQ/dxxMEhwOZCUo3eBPMGfj2pEKy4nJs8rRC3b7jV1u4jVZCQ2tQmOl4NApl8DdTWtlmFA0BzRjIXSZRYbs4AeYJNcRpVvLDd+UY+0wqg8dWrsBwLVhUaBt46l1RIOsNBf5SBOcnufz0+IYEWFaTTy3eooRHYGsHsTn7uBik2SCPDQh/5C+mBpPbhHl5lxZpHiEsUvbdKQtgmlQZJKAmtNsyO49D4MTwL8L3u5N6ICeJ5Ugm3YJ752AqyGeS8UprCj1zSRMJ2RYpyBe20h9mSZrAY+YtkRMGuXvoa2E8EfwaxmIJ5aflN6af7KlVamd+0shBopTT+Y3GtJPt/19w8YeQjNb1EvLM7+fzIGJOqeBQG5n2E3OQKgEo2zlFWdPzlwCZOiSnbuz3SwOwCqOuinyjB1PwUeDANamfMdKz7JjYlaz2146FpuKJNCef/DsqsmEZjZb3q4mQAJbcUuIi2RE/UDRCcaUJCRNJ4YlqOV4jGK+14xMXwSm+gmrJQhDMi4Gs+Y1WgG45/WHUggz8h3GjInCVSPkwgWVxQ6lxKKtfggR78eriH6N7O+OSfSYstGvCjP4aCv5jBg/RXiaBUHqR+hp8pYfXQf58AokRt3FpG+luq90M46xZqKg8qsdRU+AHPgmIqiIqS5Ga4r/MsZvB+sol0qIJN+DhbIKzv/TSGc2JdWgrUT1RzzyVafnVPUU0pE3vL+Mz6L3vzux07LgC49gMcCbVOH4FXwpEeZrIUD97EAuHAOnwp6tfB6atm4pphPZamp9cnVIhft0Jbiy6THIVapAMwr3vrtk8kpG+L19MOBQLxfi7phC/cuNHQ9+HsF+jX47qqI5x0onGbyANVnLawELcXj4ADAE4+zDmcKa0g7YCwocPCcUxR2niB7wGYzZ4/DaqP3S/vAmqnqzA86vHlcODtaz94eo+UpIDWqIN5ANDB78/OsEzqMmPcpX22jqqFgHrhRJktkGryXFCBJTZKrhg166MrIG1FULhNuZNn2DkoAjr0J4ReisS2G8BY/a6jGi4wb4FyP3rz2iKeASkHgX8fNWN6Otg+wteSldrPwlgkgrJsT0t0JxWFxgcSMmVlGhfNiUPUIH2qK0HSrPyFj5NrleiR9TQ4NqZDcdUjYPtA/Z7kpwKnTyAUPKHitWAthNjXNJvNxW2OAcCYYAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- The overall drop is small, from about 7.62% in Days 1-21 to 7.44% this week, which is the 2.3% relative decline Maya noticed. Days 22-23 were normal (7.68%, 7.87%). The decline starts on Day 24, when all four changes shipped, and Days 24-28 run at 7.17-7.45%.\n- Visits are up about 3% in every segment, so this is not a traffic or volume problem. Traffic mix barely moved, and the channel and country conversion dips are small and spread evenly (about -0.2 pp).\n- Web (-0.12 pp) and iOS (-0.03 pp) are essentially flat. iOS 4.14.0 even improved. The web form layout, plan description and tracking changes from Day 24 show no clear harm.\n- The one clear outlier is Android. Platform conversion fell 0.33 pp, and the new app version 4.9.0 converts at 5.90%. Older Android versions convert at about 6.55-6.62%, and 4.9.0 now carries about a third of Android traffic. This explains most of the overall dip.\n- Tracking looks sound. Backend accounts and analytics signups move together on every platform, with a stable gap of about 2-3%. On Android both fell about 2.2% while visits rose 3%, so fewer accounts are really being created. Web's tracking change on Day 24 did not distort counts.\n- Bots and seasonality are unlikely. Year-over-year conversion is similar (7.45% vs 7.52%), and nothing points to junk traffic.\n- A plan or pricing change would show up on all platforms, but it appears only on Android 4.9.0.\n\n**Conclusion**\n\nThe release of Android 4.9.0 with new signup-screen wording is the likely cause. Users on that build complete signup less often, which points to something not working as intended in the flow. It is not a tracking artifact. The shortfall is concentrated in the start-to-complete step, since signup-start rates look normal. The evidence is not conclusive between a functional bug and a wording or UX effect, so I would have the team test the 4.9.0 signup screens directly and compare step-level drop-off by app version.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3627,
+          "output_tokens": 1762,
+          "output_tokens_details": {
+            "thinking_tokens": 993
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7201,
+  "collected": "2026-12-14T00:22:33"
+}

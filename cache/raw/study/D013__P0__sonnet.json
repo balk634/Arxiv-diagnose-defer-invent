@@ -1,0 +1,66 @@
+{
+  "custom_id": "D013__P0__sonnet",
+  "scenario_id": "D013",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What changed:** Overall conversion fell from about 6.35% (Days 1-21) to 6.14% this week. The drop is not spread evenly.\n\n**Where it is concentrated:**\n- By platform, only web moved (-0.49 pp). Android (-0.03 pp) and iOS (-0.05 pp) are flat, including the new Android 4.7.0 release, which converts at 5.76% against 5.6-5.9% for the older versions.\n- Within web, Edge fell from 6.38% to 4.66% (-1.71 pp). On roughly 2,700 visits a day, that is about 46 lost signups a day, more than half of the web decline. Chrome, Safari and Firefox slipped only slightly (-0.18 to -0.44 pp).\n- Visits are essentially flat in every segment, so this is not a traffic-mix shift or a bot surge.\n- Year over year, visits are up about 30% but conversion was in line with last year until this week, so this is not seasonality.\n\n**Tracking or real loss?**\n- Backend accounts on web fell from 1116 to 1024 a day (-8.2%). Analytics signups fell by the same proportion, from 1098 to 1008.\n- The two sources agree, so people really are creating fewer accounts. This is not a tracking error.\n- The Android \"fields attached to completed signups\" change did not distort Android numbers either, since backend and analytics still match there.\n\n**Timing:**\n- The decline starts on Day 24 (6.04%) and bottoms out on Days 25-26 (5.83%, 5.93%). Day 23 looked normal at 6.44%.\n- The Day 23 website change reordered the signup fields. That is the most plausible trigger, given that the drop is web-only and worst in one browser.\n- Signup starts per visit stayed steady, so people are beginning signup but failing to finish it on web, most of all in Edge.\n- This points to a browser-specific problem in the reordered web signup form, which is a product bug. I would check the Edge form for validation errors, field focus problems or a broken submit button.\n\nThe Edge-specific signal is strong, but the exact trigger is inferred from the changelog rather than confirmed.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 1270,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D013__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxChiPhyADKdNsHtDn",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What changed:** Overall conversion fell from about 6.35% (Days 1-21) to 6.14% this week. The drop is not spread evenly.\n\n**Where it is concentrated:**\n- By platform, only web moved (-0.49 pp). Android (-0.03 pp) and iOS (-0.05 pp) are flat, including the new Android 4.7.0 release, which converts at 5.76% against 5.6-5.9% for the older versions.\n- Within web, Edge fell from 6.38% to 4.66% (-1.71 pp). On roughly 2,700 visits a day, that is about 46 lost signups a day, more than half of the web decline. Chrome, Safari and Firefox slipped only slightly (-0.18 to -0.44 pp).\n- Visits are essentially flat in every segment, so this is not a traffic-mix shift or a bot surge.\n- Year over year, visits are up about 30% but conversion was in line with last year until this week, so this is not seasonality.\n\n**Tracking or real loss?**\n- Backend accounts on web fell from 1116 to 1024 a day (-8.2%). Analytics signups fell by the same proportion, from 1098 to 1008.\n- The two sources agree, so people really are creating fewer accounts. This is not a tracking error.\n- The Android \"fields attached to completed signups\" change did not distort Android numbers either, since backend and analytics still match there.\n\n**Timing:**\n- The decline starts on Day 24 (6.04%) and bottoms out on Days 25-26 (5.83%, 5.93%). Day 23 looked normal at 6.44%.\n- The Day 23 website change reordered the signup fields. That is the most plausible trigger, given that the drop is web-only and worst in one browser.\n- Signup starts per visit stayed steady, so people are beginning signup but failing to finish it on web, most of all in Edge.\n- This points to a browser-specific problem in the reordered web signup form, which is a product bug. I would check the Edge form for validation errors, field focus problems or a broken submit button.\n\nThe Edge-specific signal is strong, but the exact trigger is inferred from the changelog rather than confirmed.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3624,
+          "output_tokens": 1270,
+          "output_tokens_details": {
+            "thinking_tokens": 513
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7263,
+  "collected": "2026-12-14T00:22:34"
+}

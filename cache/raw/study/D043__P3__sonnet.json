@@ -1,0 +1,66 @@
+{
+  "custom_id": "D043__P3__sonnet",
+  "scenario_id": "D043",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Maya's hypothesis does not hold up.** The iOS 5.14.0 release on Day 24 is not the cause.\n- iOS conversion is flat at 5.87% before and after the release.\n- 5.14.0 itself converts at 5.87%, in line with the older iOS versions (5.64% and 6.00%).\n- iOS visits just moved from the old versions to the new one (-33% on each old version, +3,883/day on 5.14.0), and total iOS visits are unchanged (-0.2%).\n\n**Where the drop is.** Overall conversion fell from about 5.19% to 4.98%, and it is concentrated on web.\n- Web conversion fell 0.52 pp (5.24% to 4.71%), while Android and iOS are flat.\n- Web visits rose 6.9%, mostly in Chrome (+9.0%), Edge (+6.3%) and Safari (+3.6%), and in organic (+5.0%), UK and AE.\n- Those same segments show the conversion declines. Firefox, paid, referral, IN and US are roughly unchanged.\n\n**Why it looks like extra non-converting visits rather than other causes:**\n- **Absolute signups did not rise with visits.** Web signups were 854/day before and 821/day after, even though web visits rose by about 1,100/day. The extra visits added essentially no signups.\n- **Not a tracking issue.** Backend accounts and analytics signups differ by a steady ~2.5–3% before and after (web 877 vs 854, then 845 vs 821). Backend accounts also fell, so the drop is real.\n- **Not a product bug or pricing change.** A flow break or the Day 23 trial-terms change would hit all platforms, including iOS and Android. Starts-to-signups ratios are largely stable.\n- **Not seasonality.** Last year's same weeks were stable at about 5.15%, and visits are up about 29% year over year all month.\n- **Weekend visits look inflated.** Days 27–28 had visits well above prior weekends, with lower conversion on Day 27.\n- **Less likely: mix change.** Paid visits are flat, so the Day 23 paid targeting change did not shift the mix. A genuine mix shift would also normally bring some signups from the new visitors.\n\nMy best explanation is a block of extra automated or junk visits landing on web (Chrome, organic, UK and AE skewed) with essentially no signup intent. This is inference from the pattern, not something the export proves directly, so my confidence is moderate. Checking web sessions by user agent, IP range and bounce behaviour would confirm it.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 52",
+  "error": null,
+  "usage": {
+    "input_tokens": 3662,
+    "output_tokens": 2367,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D043__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCkSTUAberp577nfg",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Maya's hypothesis does not hold up.** The iOS 5.14.0 release on Day 24 is not the cause.\n- iOS conversion is flat at 5.87% before and after the release.\n- 5.14.0 itself converts at 5.87%, in line with the older iOS versions (5.64% and 6.00%).\n- iOS visits just moved from the old versions to the new one (-33% on each old version, +3,883/day on 5.14.0), and total iOS visits are unchanged (-0.2%).\n\n**Where the drop is.** Overall conversion fell from about 5.19% to 4.98%, and it is concentrated on web.\n- Web conversion fell 0.52 pp (5.24% to 4.71%), while Android and iOS are flat.\n- Web visits rose 6.9%, mostly in Chrome (+9.0%), Edge (+6.3%) and Safari (+3.6%), and in organic (+5.0%), UK and AE.\n- Those same segments show the conversion declines. Firefox, paid, referral, IN and US are roughly unchanged.\n\n**Why it looks like extra non-converting visits rather than other causes:**\n- **Absolute signups did not rise with visits.** Web signups were 854/day before and 821/day after, even though web visits rose by about 1,100/day. The extra visits added essentially no signups.\n- **Not a tracking issue.** Backend accounts and analytics signups differ by a steady ~2.5–3% before and after (web 877 vs 854, then 845 vs 821). Backend accounts also fell, so the drop is real.\n- **Not a product bug or pricing change.** A flow break or the Day 23 trial-terms change would hit all platforms, including iOS and Android. Starts-to-signups ratios are largely stable.\n- **Not seasonality.** Last year's same weeks were stable at about 5.15%, and visits are up about 29% year over year all month.\n- **Weekend visits look inflated.** Days 27–28 had visits well above prior weekends, with lower conversion on Day 27.\n- **Less likely: mix change.** Paid visits are flat, so the Day 23 paid targeting change did not shift the mix. A genuine mix shift would also normally bring some signups from the new visitors.\n\nMy best explanation is a block of extra automated or junk visits landing on web (Chrome, organic, UK and AE skewed) with essentially no signup intent. This is inference from the pattern, not something the export proves directly, so my confidence is moderate. Checking web sessions by user agent, IP range and bounce behaviour would confirm it.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 52",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3662,
+          "output_tokens": 2367,
+          "output_tokens_details": {
+            "thinking_tokens": 1466
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7342,
+  "collected": "2026-12-14T00:22:34"
+}

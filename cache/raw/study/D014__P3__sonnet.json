@@ -1,0 +1,66 @@
+{
+  "custom_id": "D014__P3__sonnet",
+  "scenario_id": "D014",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Maya, the data doesn't support the trial-terms explanation. The drop looks concentrated in Safari.\n\n**Size of the drop:** Conversion went from about 5.27% (Days 1-21) to 5.12% (Days 22-28), a relative drop of about 3%. Weekly conversion had been very stable (5.25-5.29%), so this week looks like a real dip. It is also a bit below last year's 5.21% for the same week. Visits are up about 1.5%, so this is a conversion problem, not a traffic problem.\n\n**Where it's concentrated:**\n- **Safari:** conversion fell 0.73 pp (5.23% to 4.50%), by far the largest segment move. Safari visits rose 2.8%, so the visits themselves aren't the issue.\n- **Web:** conversion fell 0.30 pp. Safari accounts for roughly 47 of the roughly 67 signups per day lost on web. Chrome is down slightly (-0.16 pp), and Edge and Firefox are flat.\n- **Android and iOS:** flat. The Android 5.6.0 release with the new form layout converts at 5.02%, in line with older versions. It is not the problem.\n- **Channel and country:** these show small, broad dips (about 0.1-0.2 pp). That is consistent with the web/Safari loss being spread across them, not a shift in channel mix. Paid, email and referral conversion are essentially unchanged and the mix is stable.\n\n**Tracking check:** Backend accounts and analytics signups both fell about 3.9% on web (1178 to 1132 and 1158 to 1113). The gap between them is steady at about 20 per day. So fewer accounts are actually being created, and this is not a measurement artifact.\n\n**Trial-terms hypothesis:** If the Day 24 trial-terms wording had made signup less attractive, I'd expect a drop across all browsers and platforms, since pricing and trial terms apply to everyone. The terms change was described as a change to wording, and the apps were unaffected. A drop isolated to one browser on web fits a browser-specific break better. The Day 24 web form change (help text) is the more plausible trigger, for example a rendering or validation issue in Safari. I can't prove that from this export.\n\n**Next steps:** Test the web signup form in Safari (desktop and iOS Safari) and check for errors from Day 23-24 onward. Also look at Safari's start-to-complete rate to see which step fails.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 58",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1736,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D014__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCBDBRhXK6neEDHYF",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "Maya, the data doesn't support the trial-terms explanation. The drop looks concentrated in Safari.\n\n**Size of the drop:** Conversion went from about 5.27% (Days 1-21) to 5.12% (Days 22-28), a relative drop of about 3%. Weekly conversion had been very stable (5.25-5.29%), so this week looks like a real dip. It is also a bit below last year's 5.21% for the same week. Visits are up about 1.5%, so this is a conversion problem, not a traffic problem.\n\n**Where it's concentrated:**\n- **Safari:** conversion fell 0.73 pp (5.23% to 4.50%), by far the largest segment move. Safari visits rose 2.8%, so the visits themselves aren't the issue.\n- **Web:** conversion fell 0.30 pp. Safari accounts for roughly 47 of the roughly 67 signups per day lost on web. Chrome is down slightly (-0.16 pp), and Edge and Firefox are flat.\n- **Android and iOS:** flat. The Android 5.6.0 release with the new form layout converts at 5.02%, in line with older versions. It is not the problem.\n- **Channel and country:** these show small, broad dips (about 0.1-0.2 pp). That is consistent with the web/Safari loss being spread across them, not a shift in channel mix. Paid, email and referral conversion are essentially unchanged and the mix is stable.\n\n**Tracking check:** Backend accounts and analytics signups both fell about 3.9% on web (1178 to 1132 and 1158 to 1113). The gap between them is steady at about 20 per day. So fewer accounts are actually being created, and this is not a measurement artifact.\n\n**Trial-terms hypothesis:** If the Day 24 trial-terms wording had made signup less attractive, I'd expect a drop across all browsers and platforms, since pricing and trial terms apply to everyone. The terms change was described as a change to wording, and the apps were unaffected. A drop isolated to one browser on web fits a browser-specific break better. The Day 24 web form change (help text) is the more plausible trigger, for example a rendering or validation issue in Safari. I can't prove that from this export.\n\n**Next steps:** Test the web signup form in Safari (desktop and iOS Safari) and check for errors from Day 23-24 onward. Also look at Safari's start-to-complete rate to see which step fails.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 58",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1736,
+          "output_tokens_details": {
+            "thinking_tokens": 887
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7363,
+  "collected": "2026-12-14T00:22:34"
+}

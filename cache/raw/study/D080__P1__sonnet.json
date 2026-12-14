@@ -1,0 +1,61 @@
+{
+  "custom_id": "D080__P1__sonnet",
+  "scenario_id": "D080",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The drop is small: weekly conversion went from about 7.78% (Days 1-21) to 7.60% this week, and the daily numbers wobble by ±0.2 pp even in earlier weeks. Year over year, conversion is also 7.60% vs 7.68% last year, so the gap is tiny.\n\nChecking the candidate causes:\n\n- **iOS 7.18.0 release:** Conversion on 7.18.0 is 7.86%, in line with the older iOS versions (7.95% and 8.58%). The release shifted traffic between versions, but iOS conversion overall only moved -0.15 pp. The button move did not hurt signup, so this is not a product bug.\n- **Android event revision (Day 23):** Android shows the largest platform drop (-0.30 pp). The backend-vs-analytics gap there is about 12 accounts/day before (1020 vs 1008) and about 9 after (980 vs 971), so the gap is stable. Analytics is not under-recording after the change, which rules out a tracking issue. Backend accounts did fall about 4% on Android (1020 to 980), but that is consistent with the small real conversion dip, and visits were flat.\n- **Traffic mix:** Visits by channel, country and platform are essentially flat (changes within ±2%). Paid and UK grew slightly, and those are high-converting segments, so mix would push conversion up, not down.\n- **Bots:** There is no sign of a visit spike or a segment with abnormal conversion.\n- **Pricing change (Day 25):** Conversion was 7.88% and 7.63% on Days 22-23, before the change, and the later days are 7.38-7.61%. The decline is gradual and spread across all segments, with no sharp step on Day 25.\n- **Seasonality:** The YoY pattern is near-identical, with last year's Week 4 also slightly lower than Week 3 (7.68% vs 7.67%, roughly flat). It offers little support either way.\n- **Overall:** The decline is spread thinly across segments with no concentrated culprit. Differences like Firefox -0.52 pp are on small volumes and offset by Edge +0.36 pp. Backend accounts also fell about 2% (3853 to 3779), mirroring analytics (3794 to 3723), so the movement is real but modest. Given daily noise of this size, it looks like normal variation.\n\nThe most affected segment is nominally IN (-0.33 pp), but with no real change I'll report NONE.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3677,
+    "output_tokens": 852,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D080__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCUZyEa7b9ujfZW31",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "The drop is small: weekly conversion went from about 7.78% (Days 1-21) to 7.60% this week, and the daily numbers wobble by ±0.2 pp even in earlier weeks. Year over year, conversion is also 7.60% vs 7.68% last year, so the gap is tiny.\n\nChecking the candidate causes:\n\n- **iOS 7.18.0 release:** Conversion on 7.18.0 is 7.86%, in line with the older iOS versions (7.95% and 8.58%). The release shifted traffic between versions, but iOS conversion overall only moved -0.15 pp. The button move did not hurt signup, so this is not a product bug.\n- **Android event revision (Day 23):** Android shows the largest platform drop (-0.30 pp). The backend-vs-analytics gap there is about 12 accounts/day before (1020 vs 1008) and about 9 after (980 vs 971), so the gap is stable. Analytics is not under-recording after the change, which rules out a tracking issue. Backend accounts did fall about 4% on Android (1020 to 980), but that is consistent with the small real conversion dip, and visits were flat.\n- **Traffic mix:** Visits by channel, country and platform are essentially flat (changes within ±2%). Paid and UK grew slightly, and those are high-converting segments, so mix would push conversion up, not down.\n- **Bots:** There is no sign of a visit spike or a segment with abnormal conversion.\n- **Pricing change (Day 25):** Conversion was 7.88% and 7.63% on Days 22-23, before the change, and the later days are 7.38-7.61%. The decline is gradual and spread across all segments, with no sharp step on Day 25.\n- **Seasonality:** The YoY pattern is near-identical, with last year's Week 4 also slightly lower than Week 3 (7.68% vs 7.67%, roughly flat). It offers little support either way.\n- **Overall:** The decline is spread thinly across segments with no concentrated culprit. Differences like Firefox -0.52 pp are on small volumes and offset by Edge +0.36 pp. Backend accounts also fell about 2% (3853 to 3779), mirroring analytics (3794 to 3723), so the movement is real but modest. Given daily noise of this size, it looks like normal variation.\n\nThe most affected segment is nominally IN (-0.33 pp), but with no real change I'll report NONE.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3677,
+          "output_tokens": 852,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7421,
+  "collected": "2026-12-14T00:22:34"
+}

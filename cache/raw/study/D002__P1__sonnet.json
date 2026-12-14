@@ -1,0 +1,66 @@
+{
+  "custom_id": "D002__P1__sonnet",
+  "scenario_id": "D002",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Overall conversion fell from about 8.62% (Days 1-21) to 8.41% (Days 22-28), a relative drop of about 2.5%. The decline is small, but the backend comparison shows a measurement problem on web.\n\n**iOS 4.18.0 is not the cause.** The new version converts at 9.25%, in line with or above 4.16.0 (9.02%) and 4.17.4 (9.01%). The iOS visit shift is just users moving to the new version. The reordered fields did not hurt conversion.\n\n**Web signups are under-counted in analytics since Day 23.**\n- Backend accounts versus analytics signups, web:\n  - Days 1-21: 2389 backend vs 2356 analytics, a gap of 33 (analytics captures 98.6%).\n  - Days 22-28: 2341 backend vs 2254 analytics, a gap of 87 (analytics captures 96.3%).\n- Android and iOS capture ratios are unchanged, at about 97.6-97.8%.\n- Day 23 has a changelog entry: \"Adjusted the fields attached to completed signups on web\". That matches the timing of the widening gap.\n- Using backend accounts, web conversion is roughly flat: 2389/27112 = 8.81% before and 2341/26692 = 8.77% after. The apparent web drop is mostly a recording artifact.\n- Real accounts created per day only fell about 2.8% in total (4749 to 4614), in line with visits falling about 1.6%.\n\n**Other explanations fit less well.**\n- Year-over-year conversion is stable and no channel or country shows a collapse, so this is not a traffic mix change, bot traffic or seasonality.\n- Signup starts fall in line with visits, and Android is flat, so there is no sign of a product bug.\n- The residual small dips in iOS and other segments look like normal noise.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 77",
+  "error": null,
+  "usage": {
+    "input_tokens": 3679,
+    "output_tokens": 1241,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D002__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCV4rdujCDR5FXZ5x",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Overall conversion fell from about 8.62% (Days 1-21) to 8.41% (Days 22-28), a relative drop of about 2.5%. The decline is small, but the backend comparison shows a measurement problem on web.\n\n**iOS 4.18.0 is not the cause.** The new version converts at 9.25%, in line with or above 4.16.0 (9.02%) and 4.17.4 (9.01%). The iOS visit shift is just users moving to the new version. The reordered fields did not hurt conversion.\n\n**Web signups are under-counted in analytics since Day 23.**\n- Backend accounts versus analytics signups, web:\n  - Days 1-21: 2389 backend vs 2356 analytics, a gap of 33 (analytics captures 98.6%).\n  - Days 22-28: 2341 backend vs 2254 analytics, a gap of 87 (analytics captures 96.3%).\n- Android and iOS capture ratios are unchanged, at about 97.6-97.8%.\n- Day 23 has a changelog entry: \"Adjusted the fields attached to completed signups on web\". That matches the timing of the widening gap.\n- Using backend accounts, web conversion is roughly flat: 2389/27112 = 8.81% before and 2341/26692 = 8.77% after. The apparent web drop is mostly a recording artifact.\n- Real accounts created per day only fell about 2.8% in total (4749 to 4614), in line with visits falling about 1.6%.\n\n**Other explanations fit less well.**\n- Year-over-year conversion is stable and no channel or country shows a collapse, so this is not a traffic mix change, bot traffic or seasonality.\n- Signup starts fall in line with visits, and Android is flat, so there is no sign of a product bug.\n- The residual small dips in iOS and other segments look like normal noise.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 77",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3679,
+          "output_tokens": 1241,
+          "output_tokens_details": {
+            "thinking_tokens": 580
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7370,
+  "collected": "2026-12-14T00:22:34"
+}

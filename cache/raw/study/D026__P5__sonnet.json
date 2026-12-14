@@ -1,0 +1,66 @@
+{
+  "custom_id": "D026__P5__sonnet",
+  "scenario_id": "D026",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data doesn't support the web-fields change as the cause. The drop is concentrated in the Android 4.4.0 release.\n\n**What the data shows**\n- Overall conversion fell from about 7.46% (Days 1-21) to 7.22% (Days 22-28), a relative drop of about 3.2%. Visits are up year over year and stable week over week, so this is not a traffic problem.\n- Web conversion moved only -0.13 pp (7.68% to 7.54%), within normal daily noise. If the Day 22 web change had broken something, web would show the largest drop, and it doesn't.\n- Web backend accounts (1545 to 1530/day) and web analytics signups (1526 to 1511/day) fall by about the same amount. The field adjustment did not distort tracking, and real accounts didn't fall meaningfully.\n- Android is the segment that moved: -0.47 pp, the largest platform drop. The version table explains why. Android 4.4.0 launched on Day 22 with reordered signup fields and took about 8,500 visits/day, at 6.01% conversion. Older Android versions convert at about 6.5-7.0%.\n- The Android drop is real, not a tracking artifact. Backend Android accounts fell from 1012 to 949/day (-6%), matching analytics (998 to 935).\n- Rough sizing: Android loses about 65-70 signups/day, which accounts for most of the roughly 80-100/day overall decline. The remaining small dips in other segments look like noise.\n- Other changelog items (paid wording, plan descriptions, Wi-Fi rename) don't line up with any segment-specific drop. Paid and email moved only slightly, and there is no sign of a change in channel mix or bot traffic.\n\n**Conclusion:** The most likely cause is a problem in the signup flow in Android 4.4.0, which reordered the fields. It could be a genuine bug or a UX regression. Funnel data from signup start to completion on 4.4.0 would help narrow it down, since that step isn't broken out here. The Day 22 web change is not supported as the cause.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 68",
+  "error": null,
+  "usage": {
+    "input_tokens": 3689,
+    "output_tokens": 1319,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D026__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCMsiHFmGVkd9HTS9",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data doesn't support the web-fields change as the cause. The drop is concentrated in the Android 4.4.0 release.\n\n**What the data shows**\n- Overall conversion fell from about 7.46% (Days 1-21) to 7.22% (Days 22-28), a relative drop of about 3.2%. Visits are up year over year and stable week over week, so this is not a traffic problem.\n- Web conversion moved only -0.13 pp (7.68% to 7.54%), within normal daily noise. If the Day 22 web change had broken something, web would show the largest drop, and it doesn't.\n- Web backend accounts (1545 to 1530/day) and web analytics signups (1526 to 1511/day) fall by about the same amount. The field adjustment did not distort tracking, and real accounts didn't fall meaningfully.\n- Android is the segment that moved: -0.47 pp, the largest platform drop. The version table explains why. Android 4.4.0 launched on Day 22 with reordered signup fields and took about 8,500 visits/day, at 6.01% conversion. Older Android versions convert at about 6.5-7.0%.\n- The Android drop is real, not a tracking artifact. Backend Android accounts fell from 1012 to 949/day (-6%), matching analytics (998 to 935).\n- Rough sizing: Android loses about 65-70 signups/day, which accounts for most of the roughly 80-100/day overall decline. The remaining small dips in other segments look like noise.\n- Other changelog items (paid wording, plan descriptions, Wi-Fi rename) don't line up with any segment-specific drop. Paid and email moved only slightly, and there is no sign of a change in channel mix or bot traffic.\n\n**Conclusion:** The most likely cause is a problem in the signup flow in Android 4.4.0, which reordered the fields. It could be a genuine bug or a UX regression. Funnel data from signup start to completion on 4.4.0 would help narrow it down, since that step isn't broken out here. The Day 22 web change is not supported as the cause.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 68",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3689,
+          "output_tokens": 1319,
+          "output_tokens_details": {
+            "thinking_tokens": 579
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7427,
+  "collected": "2026-12-14T00:22:34"
+}

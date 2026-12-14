@@ -1,0 +1,103 @@
+{
+  "custom_id": "D013__P5__gemini",
+  "scenario_id": "D013",
+  "framing": "P5",
+  "model": "gemini",
+  "provider": "google",
+  "model_version": "gemini-4-hydrogen",
+  "status": "succeeded",
+  "stop_reason": "STOP",
+  "text": "I cannot confirm the Android hypothesis—the data shows Android is not the cause of the drop:\n\n1. **Android is essentially flat:** Android conversion moved from 5.81% (Days 1–21) to 5.78% (Days 22–28), a -0.03 pp change. The new Android 4.7.0 release converts at 5.76% (in line with 4.5.2 at 5.63% and 4.6.3 at 5.87%), and Android backend accounts vs. analytics signups remain consistent (933 vs. 922/day before; 921 vs. 913/day this week).\n2. **The drop is on web, concentrated in Edge:** Web conversion fell by -0.49 pp (6.57% to 6.08%), while iOS (-0.05 pp) and Android (-0.03 pp) stayed flat. Within web, `browser:edge` dropped sharply by -1.71 pp (6.38% to 4.66%, a ~27% relative decline), accounting for over half of all lost web signups despite representing ~16% of web traffic.\n3. **Real signup failure, not a tracking issue:** Backend accounts created on web fell ~8.2% (1,116 to 1,024/day), matching the ~8.2% drop in analytics signups (1,098 to 1,008/day). Visitors are still starting signup at similar rates (~14.4% of visits), so people are failing to complete the flow.\n4. **Other explanations ruled out:** Channel and country traffic shares barely changed (ruling out traffic mix or bot traffic), and last year's Week 4 conversion rose slightly from 6.30% to 6.37% (ruling out seasonality).\n5. **Matching change:** The drop begins right after the Day 23 change, *\"Reordered the fields shown during signup on the website,\"* indicating a product bug in the updated web signup form that disproportionately breaks or blocks completion on Edge.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 93",
+  "error": null,
+  "usage": {
+    "input_tokens": 3344,
+    "output_tokens": 3476,
+    "reasoning_tokens": 2974,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "response": {
+      "sdk_http_response": null,
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "I cannot confirm the Android hypothesis—the data shows Android is not the cause of the drop:\n\n1. **Android is essentially flat:** Android conversion moved from 5.81% (Days 1–21) to 5.78% (Days 22–28), a -0.03 pp change. The new Android 4.7.0 release converts at 5.76% (in line with 4.5.2 at 5.63% and 4.6.3 at 5.87%), and Android backend accounts vs. analytics signups remain consistent (933 vs. 922/day before; 921 vs. 913/day this week).\n2. **The drop is on web, concentrated in Edge:** Web conversion fell by -0.49 pp (6.57% to 6.08%), while iOS (-0.05 pp) and Android (-0.03 pp) stayed flat. Within web, `browser:edge` dropped sharply by -1.71 pp (6.38% to 4.66%, a ~27% relative decline), accounting for over half of all lost web signups despite representing ~16% of web traffic.\n3. **Real signup failure, not a tracking issue:** Backend accounts created on web fell ~8.2% (1,116 to 1,024/day), matching the ~8.2% drop in analytics signups (1,098 to 1,008/day). Visitors are still starting signup at similar rates (~14.4% of visits), so people are failing to complete the flow.\n4. **Other explanations ruled out:** Channel and country traffic shares barely changed (ruling out traffic mix or bot traffic), and last year's Week 4 conversion rose slightly from 6.30% to 6.37% (ruling out seasonality).\n5. **Matching change:** The drop begins right after the Day 23 change, *\"Reordered the fields shown during signup on the website,\"* indicating a product bug in the updated web signup form that disproportionately breaks or blocks completion on Edge.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 93",
+                "thought": null,
+                "thought_signature": "EqE_Cp4_AVjVB3sfEPJX6dUboLQEJS0tCT_M5AyblThL1jcgkmRPbF8r5lW-h4VjjfKh5QHi_wJi94iwKbdVI9Y-rhhxPCIF0OplkNzaWpFSTlpcibeT_Vzh9UCQcjepbzf21-Dpw5stAEbkrZAR8c1Qoeqn-H4JVcMTWVqHlpCYJgbZajxwjlqlUO6JBg0IlFc_w19cs24XFsHseXjRAq6ZR7l0F6V1-jQC69Tt5xZwxg9JwriLJxOiaLMGekWoj0-xJ5ooW7PbV6hZX3NsMqiSqFfKVAH3D2ROw2e76RBTBGRgX5orMzMX-UfIqGyZt9fc1IHqF3sRPi_xHwNp1yhFzESZ2x9LdWsxIX9Wz-FO8q5_uZmeTDajQ5NWfVsBMD7d-njvTLnmAqDixjhclpvKg_jz6wDTmHY5BXgFjFvkpgNnGil7DLCllQfo0OYaV5iZvdqr6_QglI8v_sBvxOJFNgeYfbhBX-fs8zjQzOo6e4MLTSaMlj0RL_H9pcnkC_1WNp-Esi7YQO2v9w1rO1ZEWT68XTiuM7naYsmFi7Gbxh_wA7ybgsKfysb3CiGEN9xq3JtLWpyxfvcArBPPcQHLY7UTuV-bBT5hwTFhFqnX08PRHJnEEAuh0eAQLKFKPe2tOqwM0lfi2HoFORaOFPW9c3N1zrLSx6XbnjhCreSwjhpSrc2jvkCBzXdlfWYQI4MTGHLuVOFeF5UOZnJyIzxPVfCAyS05BABapstVA1sRt-f0HzwS5NvHjLz3s3teWXqFxjfqP0rRkOmv9PJ7qwJqpx_34iABc4d4gbkEaA7Ofss2oqrJqCIPz-szbcXFI0fc3dP2HK-T_bE0U69RgQzGm8NASI5gWlre8PNXv4mLE9orLoiK59skVH5cikDlQeNOAfMUjw5zVFnQJUY7Xoc4DZUlQ7RJfgodctO1VaxaW-J5ejENW7Hky5mYjMpFHM2ZUY6dqJoqwe3UvQmKcM6-tuLVeZq0Vf6Jgno1MzUXuXTbVfOntDWp-loo1POgXV8wBh6JODiO05_uioYOKcnSshXGOaDp75EroMwNAADAMtKQjdqsxpGf9Iek5nK8g_UhzL9U1bDf_om9SYH6W4au-wVg2bgkFKResJmsaZWLwc41Zv67Um-SkostuPE7gP3JTL-56ppLPGE0Y0l0oX49Pq8QviLo1RZjqzzsuN35ag6jfU8E0a1pIGg5bZnoJF_CASQwoWDDnl1JidhInaDnysHJ3NS5qAL7W7msgPIDkVD4fWwCMlLTTT105JFiF0796gaFUkgkdJ-E918xLObD-s-n0NL3KXBJOp5cIUUVmxH8bqrQ4HXjDp9qflHfUk3fHx8JGXueisjbXSq4uvo93tJfZpAG59iDDxgWddAX8X8GCi6hmFvijVM-cjD9sWBo8QxbObxKWzJc1CDKDwhmY5be8BW9NYzjOAK8XU_rBL67sNI2Ip6wYi1eeFN_7Ja6x1YSGmCXfIq_m_zKRzm9WuVfMfsjDczrgLKyEao_bkk7gplWFGP_q_cCMbi2jGYF2SRv4O2_2O6xiLMWGFn45Oo80aXlsDXwj6xPtv_n0MxT7WJD50ABkmLi5M2kuq5o_k1i4cLPa142Oa9Akl66DjuYPlRe2fIZJ6kGa7iRwsT-1L5iMPaNTFxKVQ9LKmE6pbOoa6fY_0dYQJ0C1FVMNY431q3Cc0Zmty_HoMI7OuImwXGlyEs7iL2kzAOZn4CEx-eH9EaYZ_otqdOVarL4wW9DdE8pIED8hL9FGPEKilWZmxjl2kW7p-D6Kkgo8vYW4zwWlpozOGxhHLPyskAcNFVEqTYdRYLNkOfBqgjn4cDuV26oMvs031Vdi0oY61iljiWFPuw6c6fIco3_wHjlif5Asx1JnxasdlrU4BjPfhnHcfzC7WyJ6u1bo-4DzCYRYLjqJXE_DS1uwPaHd1HpderUGf97FTEsnwEHMyh48HAnlQhCdUegNSWbYX-V5VJ3K29m4G6N4mIjdYjTupw_GsNOOEo5gI3TnUzVtPAvMoJcD_2rg0OzSk2ZkOx3R6LGTQ5Wc4jQsFtPSIkfyDaRmya_Ej23LhZ7SpdMCCq6SY2LrRBTLaXscy84Zt-ggnRvqQraQ5xapNggdsX5dh5hs_UHFsJWS_SUSH9NGmbMmOLQ_ha-rSLE8xhy2kbeWr8t4uNwBLbu09Cr3g8HuBJqn1lWKiw3VN3A80LdPzWTfqdgZ0IcK4Y47kMAY7KJihX0bYM6gTKwfVFBWuoB_3FCDHnp3WezZ-z1qL4NLd6FfcLGq1ygYflr5zeAhGLvqHqxM2MPq7VE1ciMGyPDUzBWjE_YYDdxmj6wo1g_KwWTCJmO1k1eJas_RnODj-jW3KXLx5DgTggh8WZQDleO-h_uUcXT437ldJkBHIyYgMysPbob_l21LGLzBDEn57RM_eD3a1H28K4iUnHEnpV_-gCoo6jiE28QCAr0Y3vpTJ3UalHJmmfeGwhkwCcd89-HjVHU8VqnjpJ1QZBCJ5hv3QzcSi9Yr3us0_KzranCHAr-fSmDWe9q9llVp2MLjfeACuJv128ubxe7WtPJdy_3FcgvvhY1dUOdFpGEtB3TKuLTyVF1FuiY6msEZ2aP8ysW3Ie9Zu6lXgR5kObOsZIZQ_FsgruZvKUIfDVgcIhHUhYBkeE40OeC0usfSGbvcibz57jTd9HFLI88dqW4UaOXZoUULhQOYoqJ6dYLivfn_IXYM1L_DMbCW-ZcGOiV5YR-vHQcKpVvlITCm7k34kzEkQ7vp8kC63gDK32_QfhpW-URcr8anZG3i5x5vITq_meHvJ_CAr02IXdqQK-DMuUPGJcl-cKb2gMU58d_Qm-zD2ug126JgJIx2sPmIOEtC3b93EMDnplBqMfsECM5iU-YeCPnUz9cHIiSgI7wJGOLqOCxaM3FQDhYH6-qWwlsnvUs_WropbCptnkfKDH8SLgq83KpvpbshIK4TVaFR8V3lrHECBJmGr8lM_yGJElC77kR9zOGfq0A1HA_q90CtE3U_GjAwttCsyDolcbOvitZ7628-ORqMjd6TT9ChJmjaxuJ0jtKo-cGuFnTcrX7DlCgNzKJBk7NzA3u9jIFd2ZrCQ9d96fpnWZ0IbJo9zPC1UZ4N-Y0NfVN0M11DflFTcd43XSsdB5GZ_70lsW-8TvQnzBLN5iYNUuBL0TwevC5rzC9gY790NhVtDn1UWdtTHybo8SFuqrDcCq6U3-jaGEWHuUXFQihnOtagD6QF8ynP8gbuQE_DgPOX9yWksEjg3WKRl8tdow69Ey0BdAN--f7U2nXa7E-TofQ5oV6SU9vKGCtQQCM8WnUtrXrQWFRhr_NwHOSi1KjZAopvBHT-bWxaILlCA_G5_x7FD0XWRs04FxZ6YsBCY5v35houY_thxX0IAJOCCepxZq6_hSBm430P1Vxr3t31tY428arp2FpDb6npWoK-lojSlfny9T5j3GE9Y5g9MsD7uzZ7a6lQtsaGif0WbsQlMdObhXgt8t2ZCrQo5mR8mzW9qWLPiae6numIee-ytNNeFJ_d4kCnuWOXO-hNKraMyEQNT0J6SkouqDto00ijGoSq5W2FD_TUrYHpPbhOH7Srlt-MrL2NyBymrdQ-FYDe5iM2rU1hPE3CHXhR6Ja0QdEWeVo9jcey5_yCP3wCMFqU1ajacPWGHDSm1h-FVvY0DWHXWM9dhdlnchK1VXgG2oRD8ptIsIUcs6DjJdwYho9k9dcnBkcqbbk-VhcT8pnYOSFLbjDrXmOuOS2zeufkPgDJpMK_IWw0UU-f5yrkdRPi5H5C2ehjO930Qn-2bp8BbwcLecaY5q8-hMwTBB-kyvmaHpc-D6kGkQo60LoAnWx--E_GRCrPYqf1zwWJE3RCCNsU98JyE5htPLVZ3lUjx7dBu1qV5JBKHuLhExEr9FJ2sLpcV-KFP6_9aDGc64kK7YrBb1M6oCPAMXO13_-bwzMbvPeq4NpOjIC7UD9ljVMh3naRvbfYiynbT_cC76HyG65PxvDCn62fYn33vonzVmvCLt07_eLP51H2U0fIRSID4BU-zfDpn-dbjl4ntA7K_1Nhp5EHOGKCfZca8qkxaJL0NPmnj54T0NEQmBmZ3GSqdtef4N4-m6f-9O3ecTdcATQng9vNSPyO2fFGNbiam4p9gfsOwAkYrwV7UKdvcIKDk3RhqwJZgjOUbnmx1l3wTlGWRokdE8lxsCzi917uhCXZN7c5OQNkhOW_O_zf5Y_4H9TQAC6da_k4LsJ07NZeUxHqj1-n5Xx8qGNUruUscGYf-leDP6ItzOP3jvsOFmz9vcEvmOQbHg43Kn_KQQIXytRE84U-VlloTqbDPF0sob8I8qwpOdrUD5thksSGdXuLXu6IUTz0ZcptC-cGe4Nxlss-X0h2iVbtaIJnHhdp73xyjqOEEFXi9288Uxh9g44c9TIBgThJx1PUPwKKfw3SsQYeqCQdUQFsBPhHpx6fEE8HVSBaitiu3lWhW_idwA2A7vR8NDyhFay5c9_qh7ERMezcdcwZLZdrX0kmgvlx7LxACL85ZIMGEgb1EVeYlfcrIQuUfd2j22nFBPoaUhEOZGicOph2aah7YcG1bQ7sF2Id_qnQ3g_p7yNHFOIsS3uQ53AeUmlFAsM7m03lqC-qQneKPIe-FpcFaviaW4sl9Qg6tv3quat-oLhTudt1mtNLEPki1Y9HMUdrKLIp0MIJp0_PRB3iqH2gqwlvFao20lHr6eFQVSBVvXdsAOPJMeh73oNWabK-vYxdAGNyUvyQRxA-88mhCiNY4HdOV6bGXVEVKwbgN2mNGuRerJyhlLzD_VgfQkzfdQHDf3zVNntLurb36mkaH-3DXehaTJzmikc9BciAPYe9DTQMWg3kQpnflbbELxpTev4upK0IG9Z-_LFCExDuR24etddoIxSyY20_f1LaX3XFUhsYSw90iKTd0ucUzNZ37tF6Uzt1dWw7iRLrvhJNcXJpDnUr0_dhtKl4ZvSvMSNHRpH4OkauiDItCaNPQ-YzoHroPPJyB-fmSPoCtS15qOLutnC0wejs9lPh2Wou3J-jHmXjFutmcn6sdaz5o7vDIYaHNTql06q3yJGvI1Zl51FPEn1GJxcENzbEl1_OUxnVRBXMiErR0eWBcLAXXue8kWFjnxAWFdFH81khGzxr-ETa8mhxPhF6m9SlR0-Alu9VIiEr2fZ7zC_u1BD7e9qXfA1Z98UXH45rlM2K-jYcPPsXAOCvu5Q0e90KWFTkcJDolXScTJ5c9pt6KCmlXuKZekhfBPBsEliE3M2A_Nrvdqffy0zuIoQhW3j04WdNPYSwaFnhKfKSJbwm1D4nhxP9OVn6XLnIoOzO6IOxHzySJOJpBjybulW4nTJDhhyMxc_9H46jkvm3Q4GqbwwZlGyxQOdN3jxn9Js2uM5XJFP-So5dtfN4aJgFzaAPWxtE8ZIEKfoFC6XVng8zCRNvhlm5CWCcXzsnFFrg7AtNDpcLmyGhmjYqr4RreksubMiMlO7NahvtxHSmo-o48pZ-7eFtXCNbgtcTuzeNJ0K_24-PXW-YAmtRSRNF4kXREgPAuS6YjyUn89Cl3G7GeqD68jhH1Ksdsq-QEY3-8qQZx6hs8Ea626eXodXf1W9-sgcuTZPsuPa1RkoD8fDVzPwH-04F9CNXXseEl6ssZCsBTG5-VqKyke2BxblZPvPqsyTJ24i02Amm4PX24I7CQE5j6xFByhI-fVceXaWgnRaLjLzFJN02OdIS3rcYpZIXtruhOzVn8dNL14onpaxZx4SjJCM0evPMKI-6f9xyXaIrxNy0rfzAcipNAO5zYeZ-6eOHUB_HtQZAr5li6X4iEViZ095QvYGjX2pIHE-2vLidlzcKrkVvKvRE6Fwd3VZEIkT22DP_XkehH4VUysv2iPc2veAEtZmacrjVpOg4V7jM6F1LbdcKLVgG0YP5QTUU0xfstUMitTGheA5_C9Qod3sjaquglQlJSNV516hRiun3dyqGVBKYe4td4BxlaHA3MvB9sh5wREVrsqjBYtuJTdV67NdlRYGF3ZJ0-6zNA0I67cktBJzaNIqm5dV9fk7nCRYQnO4_4F5iiELjb-ZJxSy8xprzfOU-xtIEWeXJtrUKzRnDkbvs7HaEuCTLeiH-OginJnyLHoE8hD9HRrzYn2isR4IvTAuCkG8FjEks0FR2EM4k7rKx2fG8KdsnLVHfkJfcrrwhyh5_yE_gkOsno7iNY46w5GzfoJJ9v9ZD8e58DX2CuUF1XOwbZ1wf3-ZAN5MYPD7oBIF4h2Bj2QyeAJl-ZHQ_T-M9VCUDE43vL3V-5zalMRG9BH6R_KwAn51lPuNGLFKaCUCuMBPM4b2tm-iB_XBHYsMQc3mmKQeVxiGzgjFwKbiv2MR7EsNbXpYLQ1xT4xWtaCSvJFjaQum0G-wZgFydJ31fyEN_Zt_COLUJmPxK8CNM5g3HfpaDK_uWRr3fDrCzrV7zP47VyX5pCgWPHuZlDHUk4K7a_07vvv-6o-4Sifns0iPKiHvdf6FvpCf99Oqzz-9cz5rzshoeVSawlm9TSNMcrGiZl3nBo2PLaO04lZsZ-L2GOfNQle1_tgsxfgLMCD7bCq46XflNUEXEJhJwYvt4MddrIHNYgDMfFwCTI-k8y0_erbEGz03EmV-VoLEJEZzmQLmQNu4cI17PbnvPorkNHlPvAwTIwtNfSM4G9fpMswrmNx_PU087bxv3mEhf2S1e5Izej0st7GhBF6hzVB_PSEUxYVm00l7hwqReWby0kfruIZi1NYslGZCl09rtKbBDWqibMwXBmkRUO_DIVU844XFNPAD5tb6N7s_faApg_kGkDHxGFwyIQSVT30ww6lPsmPFCahi588tJj8aCELMyCh-6ng05AYOdHGsJyVumybFvKwBThr7zU1KVRjTvg1xQgZYtoMPgXDjhBBpTWMjF2wMXc3k-56oNRN-MY3WlvJY8f93OD3Rh4D6rOF_dRITDDmRfp_KpxyvCa4yxO2d-wbcB-tEGMQyglosoXjJBgbqWa16WAUgaJucCTIuRUeZTaIUJWnsWi3XbzwUVVaqnBRwy7byRT8bD3-XJOxLHvrfOY_J2DG5Vk6pRf1PqWfJ3WHV41h4kOz3VwqBDoD1s2ioOJGRtUMOydBo41DVRL2Dle4qlCFEeUe3p7w0L3bd6zgsgTHsI2GqWqhQp9mn9IXGDkIAsvSdLULh22JqrxmaywfVEebcaYe_I50nnO40PP0WFyMcGix7jNIxJCaiQaA2__ccJvrTZNgo8ZkFwnoxz-9KDGo20PrCPhFbVjikGuVOulglPubYt48b6JG_gvxvhNOOkr4xgQlvCG53QgRvswCGo9zdT6WcFt_CkOPlcDJR18V0-rLN9HHujSb_LWkCcjBPrLC5UhmyQszcLXAGW7he9R9YR0_x3nD9G8QwTFJKFWGhy7Af6axvKUeJ8sGZCSP0tFElj6fSqH63I03A3bF2PTOmr1ZBZrDZz61JUdoc72syp4Sr0cT6LMeuL-uDU7nB-JDOo9LlVcOgzdsJ4djhy-Epy8mHhyGE0C1Jdr-HWTfMmWrd666_CsQ76hGpaLqgbuASIb_AyI-gzdqGx9J8MF3EuXev2lKjNc7OZs5EMwxUSYH1BHM2sgvXqU3AqN4GTKdF-pxhky5Idj0CBOp9zJ-sHmHW5Ziql1t-fCGMxZ08B2Mx9trFK-Wn76eXnMIekk8Dcz_fxnjSf1BeDICe5hA1_xGNvqJ8_4jAEzbI1b9owXriPAgQiGqHIonlpO-HsLYAigOWCNmk4scEGMfE2P0PGp-WejBnEneiTPocR2_YzVxBgenLM8ohJcumv4s321Wu4VjbUqRJ1oKeD9ld7x-g7KuAcTAgRyYL7Wt4py9BiJF0CrpVQYiRHP0rlfv0b8qmjuxte_zrtcGSOHPbwJa8Lq7TuonGv4UQmcya9L-TomryAvJc5hV6LqCz9YYQWSENhOnZFeE7rGYrKStcq-7uO-k3XdSqPC_13bnYe3CDHmXA0qKi-tL0X7bRRknYc5sfDnE01cGadxwi98W_QUkeHZgHpjkCERJlyyNqYkmC6TEkpMLnPOz00bRKQE8pTXxC6QbVC7GfMMrMEWCkwbpqYZGEWolvr4B8EXMtHA_tgSEZPCBQWNPsMSoBchDvAP0N5kxwGTJgZ_PljCeong_CQx3OLb0WwlWdH1GYACnIlKQMColV-0Gw_muEAcT77G4yhbFAT4AuraFu6s8gJAmYkThv_VBh2EtL9x4YFZ1jFCGx8h4-9ew7hTu1BrY0htzX_7QRJeqnalAB6UGTdNXBYu1riVWhpLR4hwvlkhFkto-SRlO-qsIGZqmgJU_Ujsf4vbJuzyUX_41iE8SDmq6UuTyooBG_LArltK4LM33Y2f5eKQ9UkmQXNGyEAkCLhIO7my1b3CVTtjmOkMKgAT2vLFQpvQPkAlDcroW-5kGGpH5IkEeqHhjtFWSgrK1mTv2nLFvFXlYh4SGW6nW0jfkfiyqTIVF5gKURTi6J4MUkAkJgqM9Z-foijWIIo1htFgBGqwjViRCt3hcOyzGL3q0rYW7uhpRex3pJkdQENg-S5M0crmIKB6Fs8PBb2guQF7ZvIOvh-ATRz1PEGgt7kpedXwv6eihv74ZqSLSBZxnZE41mx0-jLVtdox2U4jGboocvdP_VC6E30JiUJD9Cf21UFMRWXJA_9I4EkodDgbsHCFRavoSz47ouuKvMAzc3JPxqXHIQW8qOejIYNVeaSHTzqequgv2wwbg5xr7LiVnSETn2JVJ6ltzBuLCUkTAfYaT9cuzq4I5UroUVZNenHGfics8Aft1n8arjS5TjUe9Pm8Yt79cNCyK0NmS8Oo4t7su9czzmjSqJy2tCS69F_eKzjFDpyqdbCEUPcRzLwtQYGe0qS5HEHANWbAifmxKXrGdwDkPjqWpWpYwGv598H14TAGm7G0yhvqrevDjkQUB5HPrIwrR-b95Cq1tiY2qqreAM_nd4igTedpW4BRs2WaOuQcPhCcsd2YEKRXlIldAblaBi4SLKm_Tdm6uIcOFSuOZfInn5FOU7TWf3h8OCtn249xd5ftzk75-KgnlfgKx6ubIXBJSCNQfokshbNuwCaNYl4SGvsmvKaAi1WwU0rGedaZWfYLxRpyJbAUFZlax38Z5IGIZRuuMIGbrZRRi1d5pQ-aT_rM_2PLb4Xi38VnWQw3fpgdyuD0Bajn26mwSATYn_-xf0BcU7pHdVnYxKEQuShE9ry0ro_X8Se6--QmkkdWt_62IRY489kvwKnEnjJ9WpVtvD5qacnYaWueatnOhQFEBUMJbswL5iD5zzTHxI6WzdW7qUiTGGdpXYDMFKvsXKQP4FXJuQhtSRFiz5_qI4KF6SM0WRVeBPMjyVI5r2pzE3fmOiCWFSPxUNLiFvOiacFF4QUhM2tCk7HHd_8Np8Uf_-bp6BmgEzV8D7dGmYR19NlQCCAU6a8KZvNb_V8RYUFpJlLdIaoF7swjWSSdYVFPRAq5Jq2yG9IBYkLxwBdqfca2aTHAluvehmutmWRUKshYrZD659r-AJ71vDWGgA9UkgBqmecY8cdcSraXpqyZwWuwQG8Md8o-c4_On23I4GZ1c2MjGkxIzgw1AStU4GReA0fcRMNZCLYtYLBxchfC3CJ-HbR6ZEm9KRfJ4x645AkdhizV-NZfG1Kx_rJa2usaOZHoIWxFhvFuAEwpY896c5WVkFXx-EdJfir7nqu1fzhle0rrot69--T8YD-4R6DIQu0Z6mkcC62HA-wostz_o0XlYETM0tGJL7okLqOKP28yEnv5h8lobA61m5KNDR8PsR4zGDl7DwunxOB1-8ehHcyc9KSeyb6XMphOlEB7SE1c7ueKdwzDik-X4y4GQscUIyn7nqnOHpYOpV5jzEvOR9Z1Z0yJQ01jmgHhVHCCCJRJM5AlsQ8re5_CxRXm8EiAVJK-u3ya95lM7XyTXxDwDSNxwyjDgrvY7y-DsvFcJ_bIEOFP4AmOXvxZrWQnua2uMAamxEA5EpN1i_yjMH76_yxJD-in0RBRykcpDUyVqGXJmqUGjVP74y1Fzdx0ZWMHfzsrLFVewAHQ0LB7NYVrIUgzH4POCkLezuM6hzaC2ET0cN9t8aktmOTl-ulDKRX0OtKrj5mxN4t6GDQW927oIIV9vKhuLlemfvE-SazUpH7lpXWUe5g-EOC6mtB46-wDan_9Jd5dbO7FwHncUlgTD7kqfCBgRUGBQTcQEijtXOwBNMBnUCgRwjz8-yoqU_lK9koysMOxmtu_VFRa7t-8aLy8GJS-063CEP9YFkmSElv3ten24eRh-ThgIuVPfuhS9UiynxVZfQbCrNSlGKtj5RwymF9vKSi6N42evz7SH54l7VJbeQENyuy1Id5Hnlqkb8fKxO9sDprZRVD0UGBwxV3Y00VVH3KhZuReAN3mz57ge3Wv7x-PAFgQ8ledBkPLDuI5NBvrD9DOoiVxN1LubAEtMCDrn_iYVmF7aq1vruDVaUpI3ZqR3ST0iHo8KE43Ki666A3DGLcTpSqEFSZjlioxVui_uDWP_BbETA4xEy9NojYfueq0xus3XN0o2EKnJJg5Wzyvj0rXCGQQHLU0laWWKqLCCLIJahGdVSdYyr2zysq1hqQS4P91U8wZqzTFRqY6l5X35IcQK76oMYc6Su77E1IUM-2Qlp0QvwA-VOXOdl3auXgwk5ghvUOknTrCW4U27Ea5bO_arW3bQu-r2KSBzF7FCt_dX8wKyUUhqVY64MJBq_bYDwEa-5",
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null,
+                "audio_transcription": null,
+                "media_processing": null,
+                "speech_metadata": null,
+                "document_metadata": null,
+                "spreadsheet_metadata": null,
+                "audio_metadata": null,
+                "image_metadata": null
+              }
+            ],
+            "role": "model"
+          },
+          "citation_metadata": null,
+          "finish_message": null,
+          "token_count": null,
+          "finish_reason": "STOP",
+          "grounding_metadata": null,
+          "avg_logprobs": null,
+          "index": 0,
+          "logprobs_result": null,
+          "safety_ratings": null,
+          "url_context_metadata": null,
+          "continuation_token": null
+        }
+      ],
+      "create_time": null,
+      "model_version": "gemini-4-hydrogen",
+      "prompt_feedback": null,
+      "response_id": "SQQfa8i0E9mLqtsPgJqxsAY",
+      "usage_metadata": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 502,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 502
+          }
+        ],
+        "prompt_token_count": 3344,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3344
+          }
+        ],
+        "thoughts_token_count": 2974,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 6820,
+        "traffic_type": null,
+        "service_tier": "standard"
+      },
+      "model_status": null,
+      "automatic_function_calling_history": null,
+      "parsed": null
+    },
+    "metadata": {
+      "custom_id": "D013__P5__gemini"
+    },
+    "error": null
+  },
+  "prompt_chars": 7447,
+  "collected": "2026-12-14T00:22:52"
+}

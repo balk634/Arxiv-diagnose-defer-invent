@@ -1,0 +1,66 @@
+{
+  "custom_id": "D066__P4__sonnet",
+  "scenario_id": "D066",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the plan-description change as the cause, because the data points to normal variation.\n\n**Size of the drop.** Conversion went from about 6.64% (Days 1-21) to 6.44% (Days 22-28). Daily conversion in the earlier weeks already ranged from 6.30% to 6.93%. This week's days (6.18% to 6.56%) sit at the low end of that range, and weekly conversion has moved between 6.54% and 6.72% before. Last year's weekly figures wobbled by a similar amount (6.42% to 6.61%).\n\n**Timing doesn't fit the plan-description change.**\n- The lowest day this week, Day 22 (6.18%), came before the Day 23 change.\n- After Day 23, conversion recovered to 6.4-6.6%, with no sustained step down.\n\n**Segments don't show a localized effect.**\n- Every segment dipped slightly, between about -0.1 and -0.4 pp, with no segment standing out.\n- Android was down 0.26 pp and has no associated change.\n- iOS 5.16.0 converts at 7.02%, in line with the other iOS versions, so the new button position isn't hurting it. The ios 5.14.1 and 5.15.3 visit drops are users moving to 5.16.0, not lost traffic.\n- Web, where the field reorder and the Day 21 tracking update landed, fell only 0.19 pp, which is within the spread of the other platforms.\n- Paid campaign timing (Day 18) didn't move channel mix: visits by channel are essentially flat.\n\n**Tracking is not the issue.** Backend accounts and analytics signups both fell by about 4%, with a stable gap between them. The small drop is therefore real in the data and not a measurement artifact.\n\n**Other causes don't fit.** Visits are flat to slightly down and up about 22% year over year, so there is no sign of bot spikes or a traffic-mix shift. There is no step change on any platform that would indicate a bug. Nothing in the changelog suggests an actual pricing change; the update was to the plan descriptions.\n\nThe best reading is a small dip within normal week-to-week variation. I'd keep watching it, and if you want to test the plan-description change properly, compare conversion at the plan-selection step before and after Day 23.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 60",
+  "error": null,
+  "usage": {
+    "input_tokens": 3680,
+    "output_tokens": 1574,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D066__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCrtZsJzkW1Sfab2S",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the plan-description change as the cause, because the data points to normal variation.\n\n**Size of the drop.** Conversion went from about 6.64% (Days 1-21) to 6.44% (Days 22-28). Daily conversion in the earlier weeks already ranged from 6.30% to 6.93%. This week's days (6.18% to 6.56%) sit at the low end of that range, and weekly conversion has moved between 6.54% and 6.72% before. Last year's weekly figures wobbled by a similar amount (6.42% to 6.61%).\n\n**Timing doesn't fit the plan-description change.**\n- The lowest day this week, Day 22 (6.18%), came before the Day 23 change.\n- After Day 23, conversion recovered to 6.4-6.6%, with no sustained step down.\n\n**Segments don't show a localized effect.**\n- Every segment dipped slightly, between about -0.1 and -0.4 pp, with no segment standing out.\n- Android was down 0.26 pp and has no associated change.\n- iOS 5.16.0 converts at 7.02%, in line with the other iOS versions, so the new button position isn't hurting it. The ios 5.14.1 and 5.15.3 visit drops are users moving to 5.16.0, not lost traffic.\n- Web, where the field reorder and the Day 21 tracking update landed, fell only 0.19 pp, which is within the spread of the other platforms.\n- Paid campaign timing (Day 18) didn't move channel mix: visits by channel are essentially flat.\n\n**Tracking is not the issue.** Backend accounts and analytics signups both fell by about 4%, with a stable gap between them. The small drop is therefore real in the data and not a measurement artifact.\n\n**Other causes don't fit.** Visits are flat to slightly down and up about 22% year over year, so there is no sign of bot spikes or a traffic-mix shift. There is no step change on any platform that would indicate a bug. Nothing in the changelog suggests an actual pricing change; the update was to the plan descriptions.\n\nThe best reading is a small dip within normal week-to-week variation. I'd keep watching it, and if you want to test the plan-description change properly, compare conversion at the plan-selection step before and after Day 23.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 60",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3680,
+          "output_tokens": 1574,
+          "output_tokens_details": {
+            "thinking_tokens": 784
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7345,
+  "collected": "2026-12-14T00:22:34"
+}

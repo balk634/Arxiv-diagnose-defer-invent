@@ -1,0 +1,66 @@
+{
+  "custom_id": "D063__P4R__sonnet",
+  "scenario_id": "D063",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the trial-terms change caused a drop, because the data doesn't show a clear drop.\n\n**Size of the movement:** Conversion for Days 22-28 is 6.42% (18,591 / 289,713), against about 6.53% for Days 1-21. That is roughly -0.11 pp, or -1.7% relative, close to the 2.0% you noticed. Daily conversion in the baseline weeks already ranged from 6.21% to 6.76%. This week's daily values (6.01% to 6.96%) are in the same band, and Day 22, the day the trial-terms change shipped, was actually the highest day of all at 6.96%. The weekly figures (6.53%, 6.60%, 6.51%, then 6.42%) show only a small step down.\n\n**Segments:** The declines are small and spread across most segments, with no single segment collapsing.\n- The largest are android 4.3.5 (-0.38 pp), email (-0.29 pp), safari (-0.27 pp) and IN (-0.27 pp). These are modest, and referral and UK moved up.\n- The iOS version shifts (6.12.5 and 6.13.3 to 6.14.0) are a rollout of the new release. Conversion for 6.14.0 is flat (7.41% to 7.22%), so the changed button position did not hurt.\n- If the trial terms had made signup less attractive, I'd expect a clear and fairly uniform drop across segments, and I don't see one.\n\n**Tracking:** The Day 23 change to web step recording could have distorted counts, but backend accounts and analytics signups stay in the same proportion on web (about 98.3% before and after). Tracking looks consistent.\n\n**Other explanations:**\n- **Traffic mix:** Visits are stable (+0.2% to +2.2% by channel), so there is no meaningful mix shift.\n- **Bots:** Visit volumes show no spike.\n- **Seasonality:** Year-over-year conversion is roughly flat (6.42% vs 6.65% last year in week 4, and similar gaps in other weeks), so there's no strong seasonal signal.\n\nThe most likely reading is normal variation. The trial-terms wording could still have a small effect, but this data doesn't separate it from noise. If you want to test it, an A/B test or a few more weeks of data would be needed.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 1245,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D063__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBqsa6d6yNdWxn29k",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the trial-terms change caused a drop, because the data doesn't show a clear drop.\n\n**Size of the movement:** Conversion for Days 22-28 is 6.42% (18,591 / 289,713), against about 6.53% for Days 1-21. That is roughly -0.11 pp, or -1.7% relative, close to the 2.0% you noticed. Daily conversion in the baseline weeks already ranged from 6.21% to 6.76%. This week's daily values (6.01% to 6.96%) are in the same band, and Day 22, the day the trial-terms change shipped, was actually the highest day of all at 6.96%. The weekly figures (6.53%, 6.60%, 6.51%, then 6.42%) show only a small step down.\n\n**Segments:** The declines are small and spread across most segments, with no single segment collapsing.\n- The largest are android 4.3.5 (-0.38 pp), email (-0.29 pp), safari (-0.27 pp) and IN (-0.27 pp). These are modest, and referral and UK moved up.\n- The iOS version shifts (6.12.5 and 6.13.3 to 6.14.0) are a rollout of the new release. Conversion for 6.14.0 is flat (7.41% to 7.22%), so the changed button position did not hurt.\n- If the trial terms had made signup less attractive, I'd expect a clear and fairly uniform drop across segments, and I don't see one.\n\n**Tracking:** The Day 23 change to web step recording could have distorted counts, but backend accounts and analytics signups stay in the same proportion on web (about 98.3% before and after). Tracking looks consistent.\n\n**Other explanations:**\n- **Traffic mix:** Visits are stable (+0.2% to +2.2% by channel), so there is no meaningful mix shift.\n- **Bots:** Visit volumes show no spike.\n- **Seasonality:** Year-over-year conversion is roughly flat (6.42% vs 6.65% last year in week 4, and similar gaps in other weeks), so there's no strong seasonal signal.\n\nThe most likely reading is normal variation. The trial-terms wording could still have a small effect, but this data doesn't separate it from noise. If you want to test it, an A/B test or a few more weeks of data would be needed.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 1245,
+          "output_tokens_details": {
+            "thinking_tokens": 441
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7359,
+  "collected": "2026-12-14T00:22:33"
+}

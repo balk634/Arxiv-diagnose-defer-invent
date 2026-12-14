@@ -1,0 +1,66 @@
+{
+  "custom_id": "D007__P3__sonnet",
+  "scenario_id": "D007",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Finding:** The drop is a measurement problem on Android, not a real loss of signups. Maya's attribution to the Android 6.6.0 release isn't supported by the data.\n\n- **The drop is isolated to Android.** Android conversion fell from 6.41% to 5.85% (-0.56 pp). Web (-0.08 pp) and iOS (+0.01 pp) are essentially flat. Channel, country and browser dips are small and spread out, which is what you'd expect when Android is a share of every one of those segments.\n- **Backend accounts contradict the analytics drop.** Android backend accounts rose from 1301/day to 1353/day (+4%), in line with the +3.7% visit growth. Analytics-recorded Android signups fell from 1271/day to 1203/day. The ratio of analytics signups to backend accounts went from about 97.7% to about 88.9%. Web and iOS stay at about 97–99%. So people are still completing signup on Android, but the analytics tool is missing around 10% of them.\n- **The timing fits the Day 24 reporting change, not the Day 23 release.** Day 23 conversion was still 7.10%, and the drop begins on Day 24. That is when the changelog shows the Android signup step numbering used in reporting was changed.\n- **The drop appears in old app versions too.** Android 6.4.5 and 6.5.3 both fell (-0.38 and -0.46 pp), even though they don't have the new button position. A UI change in 6.6.0 would not explain that. A reporting or step-numbering change would.\n- **Other explanations don't fit.**\n  - Traffic mix is stable, with visits up about 3% everywhere.\n  - Year-over-year visits are well above last year, so there is no sign of seasonality.\n  - There is no spike pointing to bot traffic.\n  - The plan table change on Day 24 would hit all platforms, not just Android.\n\nThe 6.6.0 release could still be contributing a little, since it sits at 5.71% in analytics. But the backend data shows no real Android shortfall, so tracking is the main cause. I'd recommend checking the Android event mapping after the Day 24 step-numbering change and then re-pulling the numbers.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 90",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 1097,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D007__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCamjiCqRUym5JMRS",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSsQoKEAgUGAI4AUIIdGhpbmtpbmcSDKFiYYEktQy2iguTdBoMkxKxjlUHn0+xFrweIjBvMkoJfraTIrEF/W15B4Z8y/rPGgZRS9myLnN/PHye9W3DmZiFyFbzGjc8ZUeK2OgqzgloYc1wpqbVcbZflbJ0FoGBXwR2RvZ3c9NGLLcBMOaMEWPGT2QAqHm7JSuXKiwgvJ5xgGrdR/rPPZeoT8UMTypqkqY5E+FS2GTijKJPs1WUeCptdcUARUEyLz9ESxiXaPylxxOssQcRhcpwCBEhEU7SQyDxkBXDhotTOrl60ropAz0xH+WFzQR7XD9iH5sXGENrSZO50LG+iO7BrViIZlIVnYRRO+su/4wJo1lAVtHbYC63LWiriNUkeO0vZ+Cg4oDKZdklIiVOFNIcau3RQw2zpMUI6hbrkja0mk9BSvKgaEe7pn83Yc1HucTtuld/4f4lm8PweJf/eB9cZTfSb0mHHIweB0cUnbQjsvE56TEHPDqy7v8wb/v+e2kQ9q8LEl2sSQ5hsPUMgQRvg6IyAIazLAMzhcXuPexhJ2YCUnz96mvbKH7a0u4Aso7WWwZamOuwpEYH5jeyvsp4l8L80tBpCztMlGvXy9hFYp5oYhqRs4LZx2b5OzEekPCBtudjQ9Kc6jYi17fKynJuyjpILfZwnk0eCqPjfTgrBUwPkbK7rRK3ouu/JLv23BBp6Azyr6tmX11sDWUpp56wBM+K0FL1pk3bXzmweT/DqjOJz7Abxu+Aio460JbslGMdtOubkSso7cDD6/2yiN9QBpPpS+8WWS+D53YbzJ+qG0hI+lSIqr4eJe+itAYcsjtN1ZP+205bnbe1dtaT6hbA14Iu3idf7EwWa28GGzurtxOOtAIE6WlLBFO/Y+4eKIm2Y0qW6xPo0r1CGxlPtw/MAX/NrRdwRMJtFQx6ud+BEvdnAZWJagx7N3nY08jsW31wjpRHVwbZqEgntCbYapM0RwiQjA1bnOzrZGbD3XZw61vfpdjUcRqXixEC4sRkFrnB6C9o4iyfWr51C6Gft+hZS6aV64UyumA9Xwvzl/t4+SrgOd0TYzwpTyCa1/fjTPlDy37LWt6gfa7efqRsRw55pBo9qw4ADGZruRgJQg4W2fb5+wDo7nzZeglu/njwtgg7KEu7JEaf8NC+Xl2pjueTeb8MTU625v8e6qYMfoTWYLwIDWAbeaPxJDgCNIUpbwxStt4Vc7tf95dkNIh4cv+uFejoZLQjNfR4BbvrGsS/NnncWOE11BoyaLRTJ4m/9aziQVBMsTsSp/vFofqisuGObKBIALSK/2vlOTMCeSJdN5FL8ecFqsu286RqUgVPVa4KQeTB0BHBB0SAAVGrs91GZ1T0phcSJKczDFlEqy2L3qmjk7AKLh7uKAlQes8xc35VJa9zU0loTRKvBvRV6jD2B5H5wdiofPkNEhus7OCSXX0sLlZ6leEZI6kc1C+Po/nQOsL60AzZ4w4u+I19zNK/Lti1gWU+P+7t6WxdaxCbMJYKc/6yQDE277UpI0nN4n5OHOW56T5fBt6B+VtRJVTFlBPf1iTMI3a48bk2AKL/ityD69gqGP4pdEaNTDGjGPOUB8LVHfnwrFsUmYNCOm1qtb9l7ep9i4dowWfO1BnBhwEx+LVpVswOdlg0OKZz6sOXx9Hi0seulzcWnzqYpvJ3XLSmCH9RcbeYWY99Vy4m01waMEGtn5+qafkBRDM+6LbSMHurxQ838AgS+c1MIHPokkiG/mX7xL2w0hjWtkDVVka0g3gYAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Finding:** The drop is a measurement problem on Android, not a real loss of signups. Maya's attribution to the Android 6.6.0 release isn't supported by the data.\n\n- **The drop is isolated to Android.** Android conversion fell from 6.41% to 5.85% (-0.56 pp). Web (-0.08 pp) and iOS (+0.01 pp) are essentially flat. Channel, country and browser dips are small and spread out, which is what you'd expect when Android is a share of every one of those segments.\n- **Backend accounts contradict the analytics drop.** Android backend accounts rose from 1301/day to 1353/day (+4%), in line with the +3.7% visit growth. Analytics-recorded Android signups fell from 1271/day to 1203/day. The ratio of analytics signups to backend accounts went from about 97.7% to about 88.9%. Web and iOS stay at about 97–99%. So people are still completing signup on Android, but the analytics tool is missing around 10% of them.\n- **The timing fits the Day 24 reporting change, not the Day 23 release.** Day 23 conversion was still 7.10%, and the drop begins on Day 24. That is when the changelog shows the Android signup step numbering used in reporting was changed.\n- **The drop appears in old app versions too.** Android 6.4.5 and 6.5.3 both fell (-0.38 and -0.46 pp), even though they don't have the new button position. A UI change in 6.6.0 would not explain that. A reporting or step-numbering change would.\n- **Other explanations don't fit.**\n  - Traffic mix is stable, with visits up about 3% everywhere.\n  - Year-over-year visits are well above last year, so there is no sign of seasonality.\n  - There is no spike pointing to bot traffic.\n  - The plan table change on Day 24 would hit all platforms, not just Android.\n\nThe 6.6.0 release could still be contributing a little, since it sits at 5.71% in analytics. But the backend data shows no real Android shortfall, so tracking is the main cause. I'd recommend checking the Android event mapping after the Day 24 step-numbering change and then re-pulling the numbers.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 90",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 1097,
+          "output_tokens_details": {
+            "thinking_tokens": 328
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7435,
+  "collected": "2026-12-14T00:22:34"
+}

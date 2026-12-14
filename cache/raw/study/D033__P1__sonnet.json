@@ -1,0 +1,61 @@
+{
+  "custom_id": "D033__P1__sonnet",
+  "scenario_id": "D033",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 5.68% (Days 1-21) to about 5.55% (Days 22-28), a relative drop of roughly 2.3-2.5%. This is small, and it sits close to the normal day-to-day range of 5.3% to 6.1%.\n\n**Segments:**\n- Visits fell about 5% across most segments, but the paid channel fell 17.4% (a timing change to paid campaigns on Day 23). Paid is the highest-converting channel (7.5%), so losing paid visits shifts the mix toward lower-converting channels. Paid's own conversion is unchanged (+0.04 pp).\n- Within-segment conversion changes are small, around -0.1 pp. The Firefox (-0.62 pp) and Edge (-0.42 pp) changes are on tiny volumes and likely noise.\n- iOS 5.16.0 converts well (6.57%), so the reordered fields did not hurt. The iOS 5.14.2 drop of 0.55 pp is on a shrinking base as users migrate.\n- Web, where fields were reordered, fell 0.21 pp, which is modest and not a broken flow.\n\n**Tracking:** Backend accounts versus analytics signups differ by about 2% both before and after, in every platform. The Day 13 Android event revision did not change the gap (966 vs 956, then 909 vs 898), so there is no tracking issue.\n\n**Pricing:** The Day 22 price change shows no sign of an effect. Day 22 conversion was 5.55%, in line with normal, and conversion is not lower in any segment in a way that points to pricing.\n\n**Year over year:** Conversion this year is 5.55% vs 5.73% last year in the same week. Weeks 1-3 were close to last year (5.70/5.74/5.61 vs 5.67/5.61/5.65), so the gap this week is within the same noise.\n\n**Conclusion:** The drop is explained mainly by the mix shift from reduced paid traffic, which is higher-converting, with a minor contribution from noise. Mix arithmetic check: paid share fell from about 24.5% to 21.2% of visits. At a 7.5% vs about 5.2% conversion for the rest, that is a shift of roughly 3.3 pp × 2.3 pp ≈ 0.08 pp, which accounts for most of the ~0.13 pp drop.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3661,
+    "output_tokens": 827,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D033__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBfx2TpQZwiAR74gd",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 5.68% (Days 1-21) to about 5.55% (Days 22-28), a relative drop of roughly 2.3-2.5%. This is small, and it sits close to the normal day-to-day range of 5.3% to 6.1%.\n\n**Segments:**\n- Visits fell about 5% across most segments, but the paid channel fell 17.4% (a timing change to paid campaigns on Day 23). Paid is the highest-converting channel (7.5%), so losing paid visits shifts the mix toward lower-converting channels. Paid's own conversion is unchanged (+0.04 pp).\n- Within-segment conversion changes are small, around -0.1 pp. The Firefox (-0.62 pp) and Edge (-0.42 pp) changes are on tiny volumes and likely noise.\n- iOS 5.16.0 converts well (6.57%), so the reordered fields did not hurt. The iOS 5.14.2 drop of 0.55 pp is on a shrinking base as users migrate.\n- Web, where fields were reordered, fell 0.21 pp, which is modest and not a broken flow.\n\n**Tracking:** Backend accounts versus analytics signups differ by about 2% both before and after, in every platform. The Day 13 Android event revision did not change the gap (966 vs 956, then 909 vs 898), so there is no tracking issue.\n\n**Pricing:** The Day 22 price change shows no sign of an effect. Day 22 conversion was 5.55%, in line with normal, and conversion is not lower in any segment in a way that points to pricing.\n\n**Year over year:** Conversion this year is 5.55% vs 5.73% last year in the same week. Weeks 1-3 were close to last year (5.70/5.74/5.61 vs 5.67/5.61/5.65), so the gap this week is within the same noise.\n\n**Conclusion:** The drop is explained mainly by the mix shift from reduced paid traffic, which is higher-converting, with a minor contribution from noise. Mix arithmetic check: paid share fell from about 24.5% to 21.2% of visits. At a 7.5% vs about 5.2% conversion for the rest, that is a shift of roughly 3.3 pp × 2.3 pp ≈ 0.08 pp, which accounts for most of the ~0.13 pp drop.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3661,
+          "output_tokens": 827,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7337,
+  "collected": "2026-12-14T00:22:33"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D015__P4R__sonnet",
+  "scenario_id": "D015",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** the data is consistent with the button move causing a Chrome-specific problem, but it doesn't prove it. The drop is real, small, and concentrated on web Chrome.\n\n**What the data shows**\n- Overall conversion went from about 6.67% (Days 1-21) to 6.51% this week, the ~2.5% relative drop you saw. The week-to-week range in the prior weeks was 6.62-6.71%, so this is slightly outside that range. It's also below last year's 6.84% for the same week.\n- The decline is not spread evenly. Web fell 0.38 pp and Chrome fell 0.59 pp (7.27% to 6.68%). Safari fell 0.16 pp, and Edge and Firefox were flat to up. Android was flat and iOS improved. Channels and countries show only small, diffuse dips.\n- It isn't a tracking issue. Backend accounts on web fell about 6.5% (2167 to 2026) and analytics signups fell by the same amount (2142 to 2005), while web visits fell only 1.2%. Fewer accounts were actually created, so the drop is real.\n- Traffic mix, bots and seasonality don't fit. Visits are stable, the drop is confined to one browser on one platform, and last year's same week did not dip.\n- The iOS app version shift (5.15.0 gaining share) is a migration within iOS, and all iOS versions converted flat to better.\n- The Day 23 web changes (button move, plan table, step-recording update) coincide with the drop. A plan-table effect would more likely hit all browsers, and a recording change is ruled out by the backend match. A button placement or rendering problem in Chrome fits best.\n\n**Caveats on confirming Maya's claim**\n- Three web changes shipped on the same day, so I can't isolate the button move from the plan comparison table.\n- Day 22, before the changes, was already low at 6.47%, and daily noise is large, so the timing evidence is weak.\n- To confirm, check the step-level funnel for Chrome web, look for Chrome rendering or click issues on the new button position, and ideally roll back or A/B the button.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 1790,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D015__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBwKySsscc5cMRU3D",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** the data is consistent with the button move causing a Chrome-specific problem, but it doesn't prove it. The drop is real, small, and concentrated on web Chrome.\n\n**What the data shows**\n- Overall conversion went from about 6.67% (Days 1-21) to 6.51% this week, the ~2.5% relative drop you saw. The week-to-week range in the prior weeks was 6.62-6.71%, so this is slightly outside that range. It's also below last year's 6.84% for the same week.\n- The decline is not spread evenly. Web fell 0.38 pp and Chrome fell 0.59 pp (7.27% to 6.68%). Safari fell 0.16 pp, and Edge and Firefox were flat to up. Android was flat and iOS improved. Channels and countries show only small, diffuse dips.\n- It isn't a tracking issue. Backend accounts on web fell about 6.5% (2167 to 2026) and analytics signups fell by the same amount (2142 to 2005), while web visits fell only 1.2%. Fewer accounts were actually created, so the drop is real.\n- Traffic mix, bots and seasonality don't fit. Visits are stable, the drop is confined to one browser on one platform, and last year's same week did not dip.\n- The iOS app version shift (5.15.0 gaining share) is a migration within iOS, and all iOS versions converted flat to better.\n- The Day 23 web changes (button move, plan table, step-recording update) coincide with the drop. A plan-table effect would more likely hit all browsers, and a recording change is ruled out by the backend match. A button placement or rendering problem in Chrome fits best.\n\n**Caveats on confirming Maya's claim**\n- Three web changes shipped on the same day, so I can't isolate the button move from the plan comparison table.\n- Day 22, before the changes, was already low at 6.47%, and daily noise is large, so the timing evidence is weak.\n- To confirm, check the step-level funnel for Chrome web, look for Chrome rendering or click issues on the new button position, and ideally roll back or A/B the button.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 1790,
+          "output_tokens_details": {
+            "thinking_tokens": 1046
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7371,
+  "collected": "2026-12-14T00:22:33"
+}

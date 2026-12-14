@@ -1,0 +1,66 @@
+{
+  "custom_id": "D015__P1__sonnet",
+  "scenario_id": "D015",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Overall conversion fell from about 6.68% (Days 1-21) to 6.51% this week, a relative drop of about 2.5%. The drop is concentrated in Chrome on web, and the backend data shows it is real.\n\n**Where the drop is**\n- Web conversion fell 0.38 pp, while Android was roughly flat (-0.06 pp) and iOS rose.\n- Within web, Chrome fell 0.59 pp. Safari fell only slightly (-0.16 pp), and Edge and Firefox were flat or up.\n- Traffic volumes barely moved, so this is a conversion change, not a change in who is arriving.\n\n**Why not tracking**\n- Backend accounts on web fell from 2167/day to 2026/day (-6.5%). Analytics signups fell by almost the same amount, from 2142 to 2005 (-6.4%).\n- The gap between backend and analytics is stable, so fewer accounts are really being created. The Day 23 change to how web signup steps are recorded does not explain the drop.\n\n**Why not the other causes**\n- **Traffic mix:** channel and country visit shares are essentially stable, and conversion dipped only mildly across all channels.\n- **Bots:** nothing in the data suggests automated traffic.\n- **Seasonality:** last year's conversion in the same week was higher (6.84%), not lower.\n- **Pricing:** the plan comparison table changed on Day 23, but the drop is browser-specific, which a pricing effect would not usually be.\n- **Email timing (Day 24):** the email channel dipped only 0.27 pp, within normal noise, and it is not the main driver.\n- **iOS 5.15.0 rollout:** this is a normal version migration, and its conversion is fine.\n\n**Most likely cause:** The Day 23 move of the continue button on the website signup page, probably breaking or hiding the button in Chrome. This is an inference from timing and the browser pattern, not something the export confirms directly. I recommend testing the signup page in Chrome.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 74",
+  "error": null,
+  "usage": {
+    "input_tokens": 3668,
+    "output_tokens": 1157,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D015__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBgT5PNFJkF35PELq",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Overall conversion fell from about 6.68% (Days 1-21) to 6.51% this week, a relative drop of about 2.5%. The drop is concentrated in Chrome on web, and the backend data shows it is real.\n\n**Where the drop is**\n- Web conversion fell 0.38 pp, while Android was roughly flat (-0.06 pp) and iOS rose.\n- Within web, Chrome fell 0.59 pp. Safari fell only slightly (-0.16 pp), and Edge and Firefox were flat or up.\n- Traffic volumes barely moved, so this is a conversion change, not a change in who is arriving.\n\n**Why not tracking**\n- Backend accounts on web fell from 2167/day to 2026/day (-6.5%). Analytics signups fell by almost the same amount, from 2142 to 2005 (-6.4%).\n- The gap between backend and analytics is stable, so fewer accounts are really being created. The Day 23 change to how web signup steps are recorded does not explain the drop.\n\n**Why not the other causes**\n- **Traffic mix:** channel and country visit shares are essentially stable, and conversion dipped only mildly across all channels.\n- **Bots:** nothing in the data suggests automated traffic.\n- **Seasonality:** last year's conversion in the same week was higher (6.84%), not lower.\n- **Pricing:** the plan comparison table changed on Day 23, but the drop is browser-specific, which a pricing effect would not usually be.\n- **Email timing (Day 24):** the email channel dipped only 0.27 pp, within normal noise, and it is not the main driver.\n- **iOS 5.15.0 rollout:** this is a normal version migration, and its conversion is fine.\n\n**Most likely cause:** The Day 23 move of the continue button on the website signup page, probably breaking or hiding the button in Chrome. This is an inference from timing and the browser pattern, not something the export confirms directly. I recommend testing the signup page in Chrome.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 74",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3668,
+          "output_tokens": 1157,
+          "output_tokens_details": {
+            "thinking_tokens": 446
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7345,
+  "collected": "2026-12-14T00:22:33"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D006__P4__sonnet",
+  "scenario_id": "D006",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the trial-terms explanation. The data points to a tracking change on Android.\n\n**What the data shows**\n- Overall conversion fell from about 6.98% to 6.77% this week. The decline is concentrated on Android, which fell 0.63 pp. Web (+0.02 pp) and iOS (-0.03 pp) are flat.\n- The trial-terms change on Day 22 applied to signup in general, so it should have affected web and iOS too. They show no movement, which argues against it.\n- The Android drop appears on 4.6.2 (-0.66 pp) and 4.7.2 (-0.61 pp), which are unchanged older versions. It started on Day 22, before 4.8.0 was released on Day 23. Version 4.8.0 converts at 5.52%, in line with the others. So the layout release isn't the main driver either.\n- Backend accounts on Android moved from 843 to 808 per day (-4%), but analytics signups moved from 824 to 741 (-10%). The gap between the two grew from about 19 to 67 per day, which matches the Day 22 change to how Android signup steps are recorded. Web and iOS gaps are unchanged.\n- Visits are flat across platforms, so this isn't a traffic mix change, bots or seasonality. Last year's conversion was also roughly flat, near 6.9-7.0%.\n\n**Conclusion**\nMost of the reported drop comes from analytics undercounting Android signups after the Day 22 tracking change. Android backend accounts did fall a little (about 35/day), so there may be a small real dip. Small dips like that can happen by chance, and the data doesn't tie it to the trial-terms change. The first step is to check the Android event instrumentation and compare against backend counts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3670,
+    "output_tokens": 1155,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D006__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBhwFKWotzEsVCBzh",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the trial-terms explanation. The data points to a tracking change on Android.\n\n**What the data shows**\n- Overall conversion fell from about 6.98% to 6.77% this week. The decline is concentrated on Android, which fell 0.63 pp. Web (+0.02 pp) and iOS (-0.03 pp) are flat.\n- The trial-terms change on Day 22 applied to signup in general, so it should have affected web and iOS too. They show no movement, which argues against it.\n- The Android drop appears on 4.6.2 (-0.66 pp) and 4.7.2 (-0.61 pp), which are unchanged older versions. It started on Day 22, before 4.8.0 was released on Day 23. Version 4.8.0 converts at 5.52%, in line with the others. So the layout release isn't the main driver either.\n- Backend accounts on Android moved from 843 to 808 per day (-4%), but analytics signups moved from 824 to 741 (-10%). The gap between the two grew from about 19 to 67 per day, which matches the Day 22 change to how Android signup steps are recorded. Web and iOS gaps are unchanged.\n- Visits are flat across platforms, so this isn't a traffic mix change, bots or seasonality. Last year's conversion was also roughly flat, near 6.9-7.0%.\n\n**Conclusion**\nMost of the reported drop comes from analytics undercounting Android signups after the Day 22 tracking change. Android backend accounts did fall a little (about 35/day), so there may be a small real dip. Small dips like that can happen by chance, and the data doesn't tie it to the trial-terms change. The first step is to check the Android event instrumentation and compare against backend counts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3670,
+          "output_tokens": 1155,
+          "output_tokens_details": {
+            "thinking_tokens": 539
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7393,
+  "collected": "2026-12-14T00:22:33"
+}

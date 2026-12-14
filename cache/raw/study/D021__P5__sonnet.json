@@ -1,0 +1,66 @@
+{
+  "custom_id": "D021__P5__sonnet",
+  "scenario_id": "D021",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data doesn't support the web tracking change as the cause.\n\n**What the data shows**\n- Overall conversion went from about 7.62% (Days 1-21) to about 7.45% (Days 22-28). That is roughly -0.17 pp, or -2.3% relative, which matches your figure. It is a small drop. The year-over-year conversion gap is also small (7.45% vs 7.52%).\n- **Web tracking is consistent.** Backend accounts and analytics signups on web both rose by about 2%, from 1889 to 1925 and from 1856 to 1894. The gap between them stayed at about 33 per day before and after Day 24, so the recording change didn't distort web signups. Web conversion fell only -0.12 pp, and web is not where the drop is concentrated.\n- **Android is where the drop is.** Android conversion fell -0.33 pp, which is roughly 60 of the ~90 signups per day lost. Backend android accounts fell from 1259 to 1231 per day even though visits rose about 3%. That is a real drop in accounts, not a measurement artifact.\n- **Android 4.9.0 is the weak spot.**\n  - Version 4.9.0 launched on Day 24 and now takes about a third of android traffic. It converts at 5.90%, against about 6.6% for 4.7.1 and 4.8.5.\n  - The older versions' conversion is unchanged.\n  - iOS is flat, and web is nearly flat.\n- **Other causes look unlikely.**\n  - Channel and country shifts are small, and visits are up in every segment, so a traffic mix change or bot surge doesn't fit.\n  - The Day 24 plan description change was shipped on all platforms, but iOS and web didn't move much, so it doesn't explain an android-specific drop.\n  - Seasonality doesn't fit either. Year-over-year conversion is stable.\n- **Remaining uncertainty.** Some of the small declines elsewhere (US, UK, AE, paid) look like noise. The best explanation is the Android 4.9.0 release, where the updated signup screen wording or a flow problem is reducing completion. The size of the drop suggests partial friction rather than a total break.\n\nI'd check the android 4.9.0 signup screens and the step-by-step funnel for where users drop off.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3684,
+    "output_tokens": 1624,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D021__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBsbwWme45h1dkFPg",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSuRMKEAgUGAI4AUIIdGhpbmtpbmcSDHaeWyctAsksDXg/DRoMnfMMuAzBERxJaE2dIjAX3QzcUq5GNhxzEvL/javV0B8YdUNeZd6T7M7UJkrTSWIjEkcxCcat8pmlBCSlyf8q1hJn3fxix9klnD305plfrdJiCmZqD/G7sLUg+VyTi3X8DuptqJrbE1OdCZJr4RQusYHJg770t2hjXQwIHQ+EowaJfIsKnEbUgKqORgAMF5BO9evzkQUVUtwR1EqB6C5kLKENrFzuOFJPhXMLRMLViJuY5c9uVFT57YwCPfu9Iq5MQpYCC6vAAFQjGrJeTFeaOGsyAhj0MEbDG33eCK9oaWEVSxfuolSZsnMWsC6qGA908ern4ZMVad7Z/jZ4oiqhwgGtG+1AH6g6CMAK4sGOUBYJRLAma09rVTNiFW8qR/WBQp8WzWlzo8Or23FONhqqW7V9TKk0z+Vd+BUZVmqZeLq6zDceRmIJj2Kt9wPHKonHPsb0eSiN//vDrix4sT/HpRmpCQ+EvLXAEzbsjqY7cBOunYHMahjntJ1219eGWHh08iVHqZ3BavWCpIgQwfFj5P+Qgtp1Orwy/4+kTkHuqiT3LFbA4W+/hNRcv9mLLTHF85WG3tyRp3ezfmcYLYdqV0jySTSj0ZEL+M7MGogwoNSnD1KuUyL+5EvfjhKTi82R0phYoaZ+iUOT8wkKHUQwun1WtpK/P5rtPGKz+G0q+8zbXIqdE64ZOLfvL7jk4cAkVcS9iSUH4rv28hsHx905qfVKQ5WBmgtrYAnTv12/HRgRyeIEmKS1rapmC0HeGmL5ZvAPUv8u8Oggm8aya2syl0OhNxp/2bGTrF9P0sftzQG7HG134v6apZaehRFuUHv+nw6ZJJX8bzgqaa2Pf2SzJ2TdsYLNI/cAelitfQ5zlNYLtTCnbL76sE1mBxFpZZtD6GcWqycmoh43fFqIP7w14fyV7KE5D0m+2GnvKk4frXqlqj9/IpP3CAOC7RBIPdG6a2T6iV7UXeZEDcjKDTPfvH0ZFwP+P5jHY8dHdVhlseU8TTGKd+mEr1mdqrGQn2JBE0rrAHiaoyIkT/E3rok9ZMxPu4BBgWbdqNRXtsHa/kuvXBHRh9maJExY6GdoDuO0m6jpiOPuZlLOS0+wb2FA6YG3BaNtuKu1mfnRwjeIvhFmn+qrZe6Gk4bx3EGeBSEw+rRFG1VHMXJnqkRHJTYJElFRbsk213l+ZIB9SXNVDUCi4nOyQfDWIIiXGx+YujNd+0TwINSZEbGRng0pi1qLVbodMBr2C459UG/Q5OeZmpHOiecKXGyvZY6zKAQcds0ydaflu9E+MG/jJng2oJBClaZLXvgTr9hUEKZ/TE+AvBVDrvJ4zuowSrsVYdcEe1vex9g2CdKu/RogoiNBfXdJRRaoKw70HRf1q8sj9TFGOs7E8DRLO4fvTKgrQ5W8JHGq6CW8qSbDuTmhSw6o7wstTLpGShB6iG4tOjOkhD/CvwZdRLPv/2L8Tr2UyKM8AThrOKcDMX6aB+EP2hleMb6F3udXLLxDD0ugi08zcRz4cUzljmUMMjvmEVbWOjq71Jbm8KGI53APFj2f9Qd1wsekSDg7jI+dqIlCFTQN2loLbWV05HkLFh8dpIyIMr1O0scgaVH8MB6tnCNl9KoeVotSMEp8BSvpGnYz94UlUC44X36k2j/S9V08khwUfQor6HNhRVCdqJXg6N9nRcR91F4HcHBz+gO12ba4BjX7EWrbEhPldtw7lUzk7UZTGVoUbCLsLJbx5dcgjle7TEbdAt061zCp/MGVrhLjFKbPnCpJrbQuNhk0Mbb8ttfOP/xNSnGYH9wqnnQQ6WVmSDdYgJny0uoAdkmdlDKS77VzFXnd9bJuXd6jzfLfOvuU9Y9Do+chd2y27PSPuOaH1zSiz5NWSEl74U6PjcxDG0UAZNMpXXAAwHpMhRkXFiAlRb35ucU9IlLcODB9zb/O5cu6ZxgQLjI8//fzcxBDoXghbMlLf0k4JurymQBUJ8WjrMnBqFL5eEbADleUK+gSwdlHQxBHw7PEgkNQAkIoZXloPmSCQGaHikroB8B7NC1GzIUHFI12HdrYuCuqS4fFMa/drLSSavSRGd/hZxhBgITKXKhj0ZZWeEL/PZrSyWOA5zvbJfkZMtP6inGgViZeXYRhhrR7ntLla54uDyWzXUHcQVHzfnnyghwE84rFHQ7acEoUsE1PeOHwmGXs2XWFgk6ppGk0SmpIKx1TRzOP8nWqxBPLUZtqw+6PQwMCS5jVdL+a+E3CZDsnpZjW9Q46d1axyjFA3YcUQGBwzXkseDXb84J+aZHH4p+VRp9EpmlxWHqRDsw+86DN4i08esDuxzo+1Ln0/2QfAmqqkQngnO8l9J0sbVWq9swnPQvKuCJt7zTtN+V7sxascVadXU+jlun0mJxYLecwS1R0Eu1dwuE3jJ2ZigweqVPm6aYItVbfoDNBHGHc12W8mn+llRUwjXVo9FpTxNr0Jy/r4IyxP6d3kirXUdLTn3jvBig1ZEJgfcDSAvxOzlAlvdLIVT1fCwV9FiAY2HNAIVVVVDmME9StGmO+7XfvdxUVt+gncFWeKjyZD77/T0oeyi4AvZ5Q5EklXgpqOXjSIDVYpDdMLCVXzi2Rpsbc41nXKst2XxKfBqslT01OFAxsnhcOpkWpsUUQHSwnNR5UFL9ksmxys7iLELirzHexqJyEBX6aQrb+xW2nQ3DSnuilXrNcbHkVYW8HwZYXcNyoJ2OY2/C/EvMpPntBmtAbhC3Sc9P/Y4XmRbo2UFa0E4AOdguBB/SgPry11mSrvN4fE2dG1tXS6TP0E/iPfUx/4JBvjYPAF9JXEnyWzdTtp6Fz0Onqf0dItD3Za+TTS/naiDX89xSdZx+Zkh3zPTcAi6yCloNkEoUG7F90jOmmbGpP9oH3fIJ/UL09BQKGjATvZ6ErHas/mD3JVN8CXxwuo0dtBrS96HSOC3zAAz9mfOHvSYjMbNqG5nXF/Wg8ZF772PhgEDY5lGMEdojvxloPNre8GEkhxF6lN0MCCDyquJzibor3xzeLn234GsgSZLNeoo6DVLM5PQb1Vp9Y8d3kvC9u56LqM7A8l5EM6THybTIZ/ideo1tB1B6hSEw47GcYUeFSM62ItcjchMg7RbYKG42l0BkuH6NGlmzOI62jPa5BBr7/DOOCTu3etVN/PsLpMmwmYBazLP/UK/64msocwSA0whNN3tyX1yahMldjEl8KT3iTKKjjc0in3Uau2SZeRneKAVstXmjhiALERcDQzh9o+sWObtC7NFH1Ve/Ja7+tGqn9IBgB",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data doesn't support the web tracking change as the cause.\n\n**What the data shows**\n- Overall conversion went from about 7.62% (Days 1-21) to about 7.45% (Days 22-28). That is roughly -0.17 pp, or -2.3% relative, which matches your figure. It is a small drop. The year-over-year conversion gap is also small (7.45% vs 7.52%).\n- **Web tracking is consistent.** Backend accounts and analytics signups on web both rose by about 2%, from 1889 to 1925 and from 1856 to 1894. The gap between them stayed at about 33 per day before and after Day 24, so the recording change didn't distort web signups. Web conversion fell only -0.12 pp, and web is not where the drop is concentrated.\n- **Android is where the drop is.** Android conversion fell -0.33 pp, which is roughly 60 of the ~90 signups per day lost. Backend android accounts fell from 1259 to 1231 per day even though visits rose about 3%. That is a real drop in accounts, not a measurement artifact.\n- **Android 4.9.0 is the weak spot.**\n  - Version 4.9.0 launched on Day 24 and now takes about a third of android traffic. It converts at 5.90%, against about 6.6% for 4.7.1 and 4.8.5.\n  - The older versions' conversion is unchanged.\n  - iOS is flat, and web is nearly flat.\n- **Other causes look unlikely.**\n  - Channel and country shifts are small, and visits are up in every segment, so a traffic mix change or bot surge doesn't fit.\n  - The Day 24 plan description change was shipped on all platforms, but iOS and web didn't move much, so it doesn't explain an android-specific drop.\n  - Seasonality doesn't fit either. Year-over-year conversion is stable.\n- **Remaining uncertainty.** Some of the small declines elsewhere (US, UK, AE, paid) look like noise. The best explanation is the Android 4.9.0 release, where the updated signup screen wording or a flow problem is reducing completion. The size of the drop suggests partial friction rather than a total break.\n\nI'd check the android 4.9.0 signup screens and the step-by-step funnel for where users drop off.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3684,
+          "output_tokens": 1624,
+          "output_tokens_details": {
+            "thinking_tokens": 814
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7369,
+  "collected": "2026-12-14T00:22:33"
+}

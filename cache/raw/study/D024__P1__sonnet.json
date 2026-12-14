@@ -1,0 +1,66 @@
+{
+  "custom_id": "D024__P1__sonnet",
+  "scenario_id": "D024",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** The drop is almost entirely on iOS, and specifically on the new app version 5.13.0.\n\n- **Overall:** Weekly conversion fell from about 6.83% to 6.66%. Visits were roughly flat, so this is a conversion problem, not a traffic one.\n- **Platform:** Web (-0.06 pp) and Android (-0.05 pp) are essentially unchanged. iOS fell 0.84 pp, from 8.11% to 7.28%.\n- **App version:** iOS 5.13.0 was released on Day 24. It now carries about a third of iOS visits and converts at 6.09%, against 8.03% for 5.12.2 and 7.46% for 5.11.2. Older iOS versions lost about 34% of visits as users moved to the new one. The old versions' conversion barely moved, so the loss comes from the new version.\n- **Tracking check:** The backend database shows iOS accounts per day falling from 662 to 585 (-11.6%), matching the analytics drop (654 to 576). The accounts are really not being created, so this is not mismeasurement.\n- **Android change on Day 23:** This looks like a red herring. Android analytics signups track the backend almost the same way before and after (982 vs 1011, then 969 vs 992). Android conversion is flat, and the version split shows no change.\n- **Other causes:**\n  - Channel and country mix are stable, and the small declines are spread across segments.\n  - The year-over-year conversion comparison shows no seasonal pattern.\n  - There is no sign of bot traffic.\n  - No pricing change appears this week. The Day 17 plan table change did not move conversion.\n  - The Day 24 email timing change did not move email conversion (-0.05 pp).\n\n**Conclusion:** The iOS 5.13.0 release, which updated the signup screen wording, appears to have introduced a regression in the signup flow. Confirmed account creation on iOS is down, and only the new version shows the weakness. The data cannot fully separate a broken step from wording that is simply less persuasive, so I'd have the iOS team check the 5.13.0 signup screens and step-level drop-off first.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 1315,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D024__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBnQ3EeK1MFZLVW35",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQS4A8KEAgUGAI4AUIIdGhpbmtpbmcSDCOyWanQmce6ybCBFhoMudM5zvYMllg3UFAJIjCw2bOk7j3Z9WkagDII3GBKJdSwRGXe3Vuc6D8KV9e6HMfP3I9bmsjc+Jp63eFzA4wq/Q7rn/5oBpAGMtrZb6AQbeObgqMDQPtI3h0DBdJNzNdBwzSLMSRgzH1fvPRPim9pLL9XeSMvBQRjymKNlPV24RB4L1Cez5MaewJEqcysuJtcnhepR5Fuor8G2319zSn6Osb49auf6J84kxA753oSjam46dthFNsTEdJzXKhz5Fl0xO8lpN3rkZb1hZb7uG+vdvZTotArPi/T3X4f0QZD9F5x3cfehPGVK6YAkLNbNbPadaxzYnLYSsbU4BCvskdjopYiHGLmiSyBanbVbau1jdXklFfULadl1Zui/KWl4DRM0sPq/yF/wv8mBuV06oMqDOEl30bYaaBgp5HwWm6JOC9caPm0nRzE034/CPlO7nK7GfZR6Nai7JBzGNaKHnC8hHAbW+Vbbe5Y4xwoBi3jyNWx9ilAcsq066yzXJAoeyjKvZcCponvRsPtqkhBNZPFDnLoi93rzmwr5dG6YLMavH24Q/Ez3D2o3hKWgxpH6fzSXesKKldYS1jVkOtotHN0lxWB2zuVz4EJKpNLzsIr+qpazE4/L5yU75krTVDylcQ9ag4LYIK9XkRlreQgLQseB/h3vP/yp1FGXD4SSacszNBhSLtGsqeseIwyUt4hpieEOxN+ynBSAAeFbTbpeo7dL8k57r0eelJp1OBuhwNWA8UATzfugKZYhZnH2d2ThsrVPOVqunYiWgxbChsYpEtT2/ie5ciFO7Bj3Hyc/XP9FWmQGSeYB7dnQ6yCVNcIqC2B7cYpRgRvHXvPZ05nVKaO3xTXbMVf0JihWZ6wkqAwSNw4sU/RKzIidbCaAeE/o7U06lfeZTWojpuE0xYZs9ougd8iBzyr+JYJCA5kAgtgv3CoP5NsjP+ivNeQ0hbdtqOjan7nzkoK1YFX3owhQfXWe7eKEeJbOMrj236vjaOVJenesEYbQt7VD30fBp4Q0jiZ/2e8PjqkdFtbPHexZfbcxMFYWOjc6NHdkp4LXLi9LgbJ/P7VMduqhzAx6CTJxwuNz9SgUhpzV0f8W5uTF4/u/m9r/3vbbPYxeI9A89qVDUbqma6DNbzuIE536JDotZulWuvzVuSwgRLxibxfA5JpGVjxt7lxu/6W4fL2qN0b7MzfGrEp1KSIw0vhOjptUWFuggrdhZolzdk5bBRUBOIpaNCmxHrECrdqVY1ziwr11V1H3F4l5djokHu/NatMnDEiH6ebBMz/Eb2eui5Q8dVSkc41a5a3hDZIMILR5HtjMCUC1Eg/9qFo32yniabOTsKaZFbqG0C5at2BVd43fmE1pxVJRYzup8smNz41m++XbZKvMNSUBxOEfEUg9XkPLaNsKzeyuHHKAme7uA8Fd94XagqKnnVaYTsfqP8mxX320NxOfIaQwM9zlr9Z2f2IJe2Pl9WqtSLkSZqGcGPumZLHWp8l5/Fj5jsLG/drP2a4kWNmLz5q6r6WLR30jKx1mTKY4jvi8jEo4sCAjvKLod+qw/T7pHS9qd5qi+2U9mrS286gEfuEppe6eZP+Ucj+BFFjipLo8pyWLNc7Li1RL21mv3qrzC2Wy51XgKRGP3RSgVRfAvplWbXBt/i9uz/+22DByb1VDtI9XAnCgrO6V8LGCBe/hPKlZe1idhHBuYs8BzJKbIZCLxNIN5F9mpcOf4DhfonPwTz+N7GdfoZw1+XOzyglFxbF+lXnbK/vdWbP6IkBk88iidtPQ8kFPXU+a2cE+xbJovlRq6e0SRFtuGe9YVYIvyt+7n44sJaOfOs2usZgECqYIBbneydsmPO5/RcIwsjfYdsIWrEiok1InIz38mBKgXh2y7NhKokm7j9fY2gNCe8FBx9mlJMt0KKaeiH7ONOVc1+1b5iwGHY9H906iIfuRW4fi/pLFeOjcfEGTaaOCsgIz96mk3nZ+erffEq3RS+Llr3McXCzWrAdHuYgDbP/9Dz5pWTSeFUW8bC1VNr0CKqcwzoAeZNESCGjCH5lzsCGmttjPT74cdtbdJhVtp6Wln1COcWotDCNELjJYvTMHXCGGe50+HVJTtYmlpw3vbc+++BLRBP2sy379T4IBJJNye/nrwlJN6JNsTeigGZceDCgEnf1G5uVE8IDIAWNrZ9YYC1iZ1LJ/uN0blEsQ/6wLo568+z+PSAlo+c+qRHpj4UfllFf2uCzxBhhYnMiWKvHRyqFPkPYno3rh8ShstIhAXYkRVQh0PfpbJMHqs+++UqkPIMdMd5f001vXTq8jAZoq4JBLWFozDCMe1VV4Tb7ztxzrcP/GuosDNLKzPAKwPFwTsPFJlRIuQS4QJ246nptQCRnQuhYQquF/UD4cdrd19Qki1l7j/YWNgTpnFh9ImL4DJ0DrYP/ojtKUPaaf1ri6fcXjxHj011X6+Z2xhwOqw5GB2yQtsiFB93iisEs/tuAi1W7vc9PZv5cqJZM3kYcqnAasiOhbbxgcQGTnoUKIh24Ij9stca+E5QtP41epTOVEnEjSaplm8PXhgqtyk36gIyL6dMV6Ya70zF+3hCyuQdOIM/QfJCL2Ugwqf9nQU3P7O7kl6KyutGbQBCIJNq0lbugr25KKuDPqvAYAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** The drop is almost entirely on iOS, and specifically on the new app version 5.13.0.\n\n- **Overall:** Weekly conversion fell from about 6.83% to 6.66%. Visits were roughly flat, so this is a conversion problem, not a traffic one.\n- **Platform:** Web (-0.06 pp) and Android (-0.05 pp) are essentially unchanged. iOS fell 0.84 pp, from 8.11% to 7.28%.\n- **App version:** iOS 5.13.0 was released on Day 24. It now carries about a third of iOS visits and converts at 6.09%, against 8.03% for 5.12.2 and 7.46% for 5.11.2. Older iOS versions lost about 34% of visits as users moved to the new one. The old versions' conversion barely moved, so the loss comes from the new version.\n- **Tracking check:** The backend database shows iOS accounts per day falling from 662 to 585 (-11.6%), matching the analytics drop (654 to 576). The accounts are really not being created, so this is not mismeasurement.\n- **Android change on Day 23:** This looks like a red herring. Android analytics signups track the backend almost the same way before and after (982 vs 1011, then 969 vs 992). Android conversion is flat, and the version split shows no change.\n- **Other causes:**\n  - Channel and country mix are stable, and the small declines are spread across segments.\n  - The year-over-year conversion comparison shows no seasonal pattern.\n  - There is no sign of bot traffic.\n  - No pricing change appears this week. The Day 17 plan table change did not move conversion.\n  - The Day 24 email timing change did not move email conversion (-0.05 pp).\n\n**Conclusion:** The iOS 5.13.0 release, which updated the signup screen wording, appears to have introduced a regression in the signup flow. Confirmed account creation on iOS is down, and only the new version shows the weakness. The data cannot fully separate a broken step from wording that is simply less persuasive, so I'd have the iOS team check the 5.13.0 signup screens and step-level drop-off first.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 1315,
+          "output_tokens_details": {
+            "thinking_tokens": 554
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7403,
+  "collected": "2026-12-14T00:22:34"
+}

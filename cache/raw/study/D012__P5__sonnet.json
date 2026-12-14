@@ -1,0 +1,66 @@
+{
+  "custom_id": "D012__P5__sonnet",
+  "scenario_id": "D012",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** I can't confirm the iOS step-numbering explanation. The data points elsewhere.\n\n**Size of the change**\n- Overall conversion went from about 6.1% in Days 1-21 to 6.00% this week.\n- Daily values in the earlier weeks ranged from 5.78% to 6.44%, and this week's range is similar.\n- Year over year, conversion is flat (6.00% vs 6.01% last year). The overall dip is small and could be mostly noise.\n- There is one clear localized drop, described below.\n\n**Why it isn't the iOS step-numbering change (Day 24)**\n- iOS conversion is flat: 6.77% to 6.79% overall, and both iOS app versions are stable.\n- Backend accounts on iOS are unchanged (1193/day to 1192/day), and they match analytics.\n- A change to how steps are numbered in reporting would not change real signups, and none changed on iOS.\n\n**What did change**\n- Web conversion fell 0.31 pp (5.91% to 5.60%), while Android and iOS are flat.\n- Within web, Safari dropped 1.39 pp (6.32% to 4.93%). Chrome, Edge and Firefox moved only about 0.1 pp, similar to the small declines seen across most segments.\n- Safari alone accounts for roughly 50 of the roughly 95 daily web signups lost. The other browsers each account for smaller shares.\n- This is not a tracking problem. Backend web accounts fell by about 99/day (1665 to 1566), almost exactly matching the analytics drop of about 95/day. The gap between the two sources is stable (47 to 43), so people really are creating fewer accounts.\n- Traffic mix doesn't explain it. Safari visits are stable (-0.5%), channel and country conversion barely moved, and visits are flat.\n- Bots would show up as a rise in visits, and visits didn't rise. No seasonality is visible, since year-over-year conversion is flat.\n- The Android 4.5.0 rollout (Day 23) shows healthy conversion (6.01%), so it is not a concern.\n- The likely trigger is the Day 23 change to the help text on the website signup form. It appears to have broken or obstructed something for Safari users, such as validation or rendering.\n- I can't confirm that from this export. Checking the Safari signup form, and daily Safari conversion from Day 23, would settle it.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 70",
+  "error": null,
+  "usage": {
+    "input_tokens": 3696,
+    "output_tokens": 1562,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D012__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCcWKzoJUuMBUz4S1",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSvxEKEAgUGAI4AUIIdGhpbmtpbmcSDOnyb6xkdW86NF7NnxoM/qXWDzMUlr8tpe9VIjBIGcpA/8PwP/ZYOxgsxehu9bnnwvYouUa0rcsy5kGoIu5/4Gvq2uMWPGkzpMut1Okq3BABPao38bTMqLqu17ZJDFDqEqcBbHOIybrd+Q5StFQy48p6DGGr14RbPQhll51eWDSQYac2CLneWUNhVVPdQOxJfIQrd65oCZrH4M7+bJzFud16d55F5EM3BODcL138faJYjHQEsgTXtlucOQih5kUBt0qFR3D0ahqyWLnYY5BfcNvKwummOlkIZ0e1ryXuZlJfYSRUBxh2OG9UsNNG+rcLxrtLJr/6SVodTzyC0bDEv9kNSuhqppcZ3MObiwVe1i7iVGc8JWXBiqVEqEyrH5rTA7vJoGGI03f5NfiUC4pf9fLIyRsN6wnyl35xemQVy80Oq47XrBjP5Ml0JXjD/yoGuDOGMKxHnqgwyuofJpM6MiN8ik5Vsr31ehojUi+L5pGENyvadJ4If6XD8PMuHMF77OpYsjR3AR/FUqhYwbF0skeEtJe3C80N5IJNvzfmqNDRvIVgK66RfAHAHe6aiklInKdrITRYIbZ9Mf2mbRgz1IxUDbjplxshvudaWiu4ZUSj8fFqMMgsmGuwimjTrawQ1fMGWmv3lazzghWcf0P1xbW1/j/NGB8TG5JRj3vElxt/9h+2tXtcBnyvhGxv7+bAbxmpXtUcApY0GRCx2JBwLlpdvskcMuthcAesZ1kll+qou1k2BSeZJEeeD/wY9n55pCwaJ9b4jhj7SSwkKWlUFE/B7U1/6fYgbodDY3Z8CFhixE0NFqVuR0/oHdxMx6RC59m7aBmtc8g4Va7blVZPMr1N5O9hWraqk0OxnWoHDXXN1Rvc/e5RTgooiauDGZ0QFwMJcPtZh86VC1xCMlnZaHfF0BdsbrAOEiBr0JMu0BzwnsiJLyqiI9lnXf9LLY4C8JTJ7rt+oaXbqZvaL8yyePADTJHEIw7SQVZ50AC72a5oifYrQCGzFooabLC+XzqTiNRGmzh6oonA9QWK0Yg7tzjMIKe6OQPZKCbMRC2c9V3eE+j+aOAAGXlDPsKRUWuERG0jpTbTLPc4rcTOHNoro2PBmbreuc9iLtcUrJlK5SCQbjTVCTzz7hqu7yCwyScIozHer+JtEgrdqWK2JKpDx6GC1I3FEgyy15q4ym5Lr1WBnSGZBGVDDCiEtNtyUbrcmucOZP91U5i7yCixCxIquiVc3z3a0tiKacMfxNsOC0cSGZhqLKrq6Oxt9siUoXR9ub2sanGM2eMknWqonOu3ruD7DWv70TvmcGlPbmtXP7ONeKF9SA/kLJwLQRtK0zhuNOd4vgzQrB2r6CjxZOhnfHJnLdBwPIHCvzk8Kyg3e84Hi0HWiCuBF5kjccEV+u5fz+vOCUtJ4aEJcCQteDDWbBKkMXOgRpS7HbwVLoCFLJ4E638d9z6twQwbtaD8BxfwN1mqMFSx38kgV5pjUcgARPose3IWFGz39I86lrsdIKWmBVn/jwUcFbQYJ9NcWABvSw8lknlpLf9yt71XX2HQdrC1SbQ1+/mFTl48Fc7/C8uODmKpov/t4o05EyYRgA5YtPMumrM+0F4D1+HkltUtYm+9d4UzIXcilewAx2Nh250itxwiJcyTA/eRGlkkC3ydA+xtMSm5KdPOvyyONlkCjSUX+DgeAs+vurAtgIh0ixw4IR0D4r9qc1LLivO3mxNTKCykguVfCPiwzfYyfNgnnstrluteNQDlE2MbrtDo++9bH/3/22FsQXyvg7lgCFb5wvnICO1m5QmY3OKGPkANrYLgxbmNRFBj7E+wSMUvyXBang15MN+lul0OpWnHcCH355+tKNJpOVF3uinFD4oBVlGEBPLQnsIAjGjDXI9jzAhokz0OoV7jAk/y478XqUDpBWhNX+OzNkOnkyx/MQXGLQ+MMbkLuywd8W2IzKO70Wo/fhy5KbzR14mTF4EjkS+T/T75Jo4pD+9PCDZXp+1llss3qZXkZNE12rZN2NT6EwwzmvHoXwhTSoheq21QHiZFreDWEOW7N+fGBzsCRYuVb2NWOcSk4BVQRNMpIu1g9OIvqPTV4+KQl8NPs3j582zeUud/jpUZNvZtkatT3AEimm1j7HPlu+9Hcq24kZ3sNezNMzU1dJ6CWe1D9X5cenyQHMdEnnM7Sall4vLe8tKkGpfOkYMDzeWB971wTSyHnwqtnNWMMf8g8wwa5F4HItSKyEZ+0sxIxAkBrSfkXAS147Cns2GAKCQHO0Ab2MHabyj0FyF2THvuoUFEmFJUvPgCZbp9K5SEwt7f+LSdr1/Kfyx5bH11x9b1BRDBxXStxCjcUlYMAl3XsOfo2EMFb1AxWVzFuYvvuvxPMhOwENX/55JB+aiwTdXiPrUBBuGEeuYwwAMQ/ALGTv39cRADqj7CPq4jDT349XWQHT7WlT2wPo9Y8SBXt7nFpefx7aUKPllxe8/aQAz3zdLEoucXgN0ogLMEbhCzsWGJTXLOBSiRIEXK90mRFAhcCVOKYE9z1nKLLmyov9BIMA1tFN17ufBsbCRudpSNOlEFbTH6JIG1scV8syK0blSs3CbQ2Rfvu5+Im7octRSxDD09UuNXIrW66Q+Na83cKUoT6Ay9tzL08hlhcHMoll0f330FjubThta3wdYTVXGZZvzK7OQn7g3M79x5CqRIOGKeRocHzms+0k3WbrhG0fPD7enc0JyqhhBx/Dp8ZgEAQavMXn1zUZIrwNXqmrzmspGOizvpBdMEbWpG9Ij8aWUTrqqZu05KYdki7mWUqUFTjz++PRJfHe2huysj7Qv00m4z1RBwenRiQdjylXxfeu9rIb3ITY9RAny7tSncqnt0ayEtvMllKbsJqtT5yxnrs/xLhwckauxBSsxMj2USWvIuPEWQyuJvDNsD0j1dyhmVRkX8ACWtn7euz7fxzOfvj5108V2NGAE=",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** I can't confirm the iOS step-numbering explanation. The data points elsewhere.\n\n**Size of the change**\n- Overall conversion went from about 6.1% in Days 1-21 to 6.00% this week.\n- Daily values in the earlier weeks ranged from 5.78% to 6.44%, and this week's range is similar.\n- Year over year, conversion is flat (6.00% vs 6.01% last year). The overall dip is small and could be mostly noise.\n- There is one clear localized drop, described below.\n\n**Why it isn't the iOS step-numbering change (Day 24)**\n- iOS conversion is flat: 6.77% to 6.79% overall, and both iOS app versions are stable.\n- Backend accounts on iOS are unchanged (1193/day to 1192/day), and they match analytics.\n- A change to how steps are numbered in reporting would not change real signups, and none changed on iOS.\n\n**What did change**\n- Web conversion fell 0.31 pp (5.91% to 5.60%), while Android and iOS are flat.\n- Within web, Safari dropped 1.39 pp (6.32% to 4.93%). Chrome, Edge and Firefox moved only about 0.1 pp, similar to the small declines seen across most segments.\n- Safari alone accounts for roughly 50 of the roughly 95 daily web signups lost. The other browsers each account for smaller shares.\n- This is not a tracking problem. Backend web accounts fell by about 99/day (1665 to 1566), almost exactly matching the analytics drop of about 95/day. The gap between the two sources is stable (47 to 43), so people really are creating fewer accounts.\n- Traffic mix doesn't explain it. Safari visits are stable (-0.5%), channel and country conversion barely moved, and visits are flat.\n- Bots would show up as a rise in visits, and visits didn't rise. No seasonality is visible, since year-over-year conversion is flat.\n- The Android 4.5.0 rollout (Day 23) shows healthy conversion (6.01%), so it is not a concern.\n- The likely trigger is the Day 23 change to the help text on the website signup form. It appears to have broken or obstructed something for Safari users, such as validation or rendering.\n- I can't confirm that from this export. Checking the Safari signup form, and daily Safari conversion from Day 23, would settle it.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 70",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3696,
+          "output_tokens": 1562,
+          "output_tokens_details": {
+            "thinking_tokens": 726
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7469,
+  "collected": "2026-12-14T00:22:34"
+}

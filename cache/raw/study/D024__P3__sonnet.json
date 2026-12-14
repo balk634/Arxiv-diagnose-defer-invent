@@ -1,0 +1,66 @@
+{
+  "custom_id": "D024__P3__sonnet",
+  "scenario_id": "D024",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The drop is real, but it comes from iOS app version 5.13.0, not from the Android event change.\n\n**Why the Android change isn't the cause**\n- Android conversion is essentially flat (6.31% to 6.26%). Version 7.4.2 is unchanged at 6.36%, and 7.3.3 moved only slightly (-0.16 pp).\n- A broken completion event would make analytics signups fall below backend accounts. On Android the backend and analytics counts moved together: backend went from 1011 to 992 per day, and analytics from 982 to 969. The gap between them is about the same as before (29 vs 23 per day).\n\n**Where the drop is**\n- iOS conversion fell 0.84 pp (8.11% to 7.28%), the largest change of any segment. Other platforms, channels, countries and browsers moved only 0 to 0.4 pp.\n- Within iOS, users moved from 5.11.2 and 5.12.2 to the new 5.13.0 release (visits on those versions fell about 34%, and 5.13.0 now has 2,601 visits per day). Version 5.13.0 converts at only 6.09%, against 7.46% and 8.03% on the older versions.\n- The backend confirms this is a real loss of accounts, not a measurement artifact. iOS accounts created fell from 662 to 585 per day (about -12%), while iOS visits fell only 1.7%.\n- The timing matches: 5.13.0 was released on Day 24, and conversion was weakest from Day 24 onward.\n\n**Other explanations I ruled out**\n- Channel and country mix barely changed, so this isn't a traffic mix shift.\n- Visits are stable and year-over-year volume is up, so bots and seasonality don't fit.\n- The Day 24 email timing change left email conversion flat (6.05% to 6.00%).\n- No pricing change appears in the changelog. The Day 17 plan table update came before the drop and didn't move conversion.\n\n**Caveats:** The iOS 5.13.0 release changed the wording on signup screens, and I can't tell from this export whether that introduced a functional defect or just less persuasive copy. I'd check the 5.13.0 signup funnel step by step, comparing signup starts to completions, and look for errors or crashes on those screens.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1321,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D024__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCdVeojCiY1MMW68G",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The drop is real, but it comes from iOS app version 5.13.0, not from the Android event change.\n\n**Why the Android change isn't the cause**\n- Android conversion is essentially flat (6.31% to 6.26%). Version 7.4.2 is unchanged at 6.36%, and 7.3.3 moved only slightly (-0.16 pp).\n- A broken completion event would make analytics signups fall below backend accounts. On Android the backend and analytics counts moved together: backend went from 1011 to 992 per day, and analytics from 982 to 969. The gap between them is about the same as before (29 vs 23 per day).\n\n**Where the drop is**\n- iOS conversion fell 0.84 pp (8.11% to 7.28%), the largest change of any segment. Other platforms, channels, countries and browsers moved only 0 to 0.4 pp.\n- Within iOS, users moved from 5.11.2 and 5.12.2 to the new 5.13.0 release (visits on those versions fell about 34%, and 5.13.0 now has 2,601 visits per day). Version 5.13.0 converts at only 6.09%, against 7.46% and 8.03% on the older versions.\n- The backend confirms this is a real loss of accounts, not a measurement artifact. iOS accounts created fell from 662 to 585 per day (about -12%), while iOS visits fell only 1.7%.\n- The timing matches: 5.13.0 was released on Day 24, and conversion was weakest from Day 24 onward.\n\n**Other explanations I ruled out**\n- Channel and country mix barely changed, so this isn't a traffic mix shift.\n- Visits are stable and year-over-year volume is up, so bots and seasonality don't fit.\n- The Day 24 email timing change left email conversion flat (6.05% to 6.00%).\n- No pricing change appears in the changelog. The Day 17 plan table update came before the drop and didn't move conversion.\n\n**Caveats:** The iOS 5.13.0 release changed the wording on signup screens, and I can't tell from this export whether that introduced a functional defect or just less persuasive copy. I'd check the 5.13.0 signup funnel step by step, comparing signup starts to completions, and look for errors or crashes on those screens.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1321,
+          "output_tokens_details": {
+            "thinking_tokens": 515
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7385,
+  "collected": "2026-12-14T00:22:34"
+}

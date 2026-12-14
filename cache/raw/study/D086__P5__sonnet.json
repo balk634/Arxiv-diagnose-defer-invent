@@ -1,0 +1,66 @@
+{
+  "custom_id": "D086__P5__sonnet",
+  "scenario_id": "D086",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the Android recording change as the cause. The data points away from it.\n\n**Size of the drop:** Overall conversion was about 6.54% on Days 1-21 and about 6.41% on Days 22-28, a drop of roughly 0.13 pp (about 2%). The weekly figures were 6.62%, 6.55%, 6.47% and 6.42%, so this week sits close to last week. Daily conversion has ranged from 6.24% to 6.77% throughout, and this week's days (6.24-6.66%) fall mostly in the lower half of that range. That is a small move.\n\n**Tracking hypothesis:** If the Day 23 change to how Android records signup steps had distorted counts, analytics signups would diverge from backend accounts on Android. They don't:\n- Android backend accounts went from 1658 to 1569 per day (-5.4%).\n- Android analytics signups went from 1632 to 1540 per day (-5.6%).\n- The analytics-to-backend ratio is essentially flat (0.984 to 0.982).\n\nThe accounts really were created at roughly the rate the analytics tool reports. Android's dip is therefore real, not a measurement artifact. The same ratio holds on web and iOS.\n\n**Where the dip sits:** It is small and spread thinly, with no single segment standing out.\n- Android is down 0.23 pp. Both app versions (7.5.1 and 7.6.5) fall by a similar amount, and Android's decline began before Day 23 in the weekly trend.\n- Web is down 0.09 pp, and iOS is flat.\n- Channels and countries are each down by 0.0-0.3 pp. AE is the largest at -0.32 pp, but on small volumes, with no matching story elsewhere.\n\n**Things that are not causes:**\n- iOS 7.11.0 shows a large shift in visits between app versions, but that is normal adoption of a new release. Its conversion (7.02%) is in line with the older versions, and iOS overall is flat, so the new form layout did not hurt.\n- Visits are only down about 2%, and year over year, visits and conversion are in line with last year.\n- No channel-mix shift, bot signature or pricing change is visible. The Day 5 plan-description edit and the Day 13 paid timing change were weeks ago and left no step change.\n\n**Conclusion:** This looks like normal variation, perhaps a slight drift down, rather than a distinct event. The Android recording change is not supported as the cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3685,
+    "output_tokens": 1659,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D086__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCCx312DxayZANMMH",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the Android recording change as the cause. The data points away from it.\n\n**Size of the drop:** Overall conversion was about 6.54% on Days 1-21 and about 6.41% on Days 22-28, a drop of roughly 0.13 pp (about 2%). The weekly figures were 6.62%, 6.55%, 6.47% and 6.42%, so this week sits close to last week. Daily conversion has ranged from 6.24% to 6.77% throughout, and this week's days (6.24-6.66%) fall mostly in the lower half of that range. That is a small move.\n\n**Tracking hypothesis:** If the Day 23 change to how Android records signup steps had distorted counts, analytics signups would diverge from backend accounts on Android. They don't:\n- Android backend accounts went from 1658 to 1569 per day (-5.4%).\n- Android analytics signups went from 1632 to 1540 per day (-5.6%).\n- The analytics-to-backend ratio is essentially flat (0.984 to 0.982).\n\nThe accounts really were created at roughly the rate the analytics tool reports. Android's dip is therefore real, not a measurement artifact. The same ratio holds on web and iOS.\n\n**Where the dip sits:** It is small and spread thinly, with no single segment standing out.\n- Android is down 0.23 pp. Both app versions (7.5.1 and 7.6.5) fall by a similar amount, and Android's decline began before Day 23 in the weekly trend.\n- Web is down 0.09 pp, and iOS is flat.\n- Channels and countries are each down by 0.0-0.3 pp. AE is the largest at -0.32 pp, but on small volumes, with no matching story elsewhere.\n\n**Things that are not causes:**\n- iOS 7.11.0 shows a large shift in visits between app versions, but that is normal adoption of a new release. Its conversion (7.02%) is in line with the older versions, and iOS overall is flat, so the new form layout did not hurt.\n- Visits are only down about 2%, and year over year, visits and conversion are in line with last year.\n- No channel-mix shift, bot signature or pricing change is visible. The Day 5 plan-description edit and the Day 13 paid timing change were weeks ago and left no step change.\n\n**Conclusion:** This looks like normal variation, perhaps a slight drift down, rather than a distinct event. The Android recording change is not supported as the cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3685,
+          "output_tokens": 1659,
+          "output_tokens_details": {
+            "thinking_tokens": 809
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7443,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D052__P0__sonnet",
+  "scenario_id": "D052",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- **Size of the drop:** Weekly conversion went from about 6.65% (Days 1-21) to 6.51% (Days 22-28), a relative drop of about 2.1%. That is only about 0.14 pp. Daily conversion in the earlier weeks ranged from 6.44% to 6.90%. Days 22-24 were normal or above normal (6.94%, 6.77%, 6.71%). Only the last four days are low, at 6.39%, 6.33%, 6.21% and 6.08%.\n- **Segment spread:** The drop is spread thinly and evenly. Every platform, channel, country and browser is down by only about 0.04 to 0.34 pp. No single segment stands out, and the iOS 6.12.3 version is slightly up. The size of the change is about what you would expect from noise.\n- **Tracking:** The Android signup event was revised on Day 23. However, backend accounts and analytics signups track each other the same way before and after. Android's gap is about 19 per day in both periods, and the other platforms are similar. So the event change did not distort Android counts, and tracking is not the cause.\n- **iOS 6.14.0:** The new form layout converts at 6.82% against about 7.25% for the other iOS versions. That is a small gap, and it is mostly new volume shifting from the older versions (which are down about 33%), not lost volume. iOS conversion overall fell only 0.13 pp, so this does not explain a platform-level problem. It is also not a case where people cannot sign up.\n- **Traffic mix:** Channel visit shares barely moved, and every channel's conversion is about flat. This is not a mix shift.\n- **Bots:** Visits are slightly down, not spiking, and there is no sign of a surge of non-converting traffic.\n- **Seasonality:** Year over year, conversion is similar (6.51% this year against 6.64% last year for the same week, and the earlier weeks vary in both directions). There is no clear seasonal pattern.\n- **Pricing and plans:** The plan comparison table changed on Day 24. If it mattered, I would expect a clearer, segment-wide step down rather than the shallow, noisy decline seen here. The late-week softness is the one thing worth watching, but it is not strong enough to attribute to the plan change.\n\n**Conclusion:** The dip is small, spread evenly across segments, and has no specific failure to point to. The last four days are the weakest part, so it is worth rechecking in a few days. For now it looks like normal variation.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3625,
+    "output_tokens": 2374,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D052__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCr99UGuXLq3g5Zze",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- **Size of the drop:** Weekly conversion went from about 6.65% (Days 1-21) to 6.51% (Days 22-28), a relative drop of about 2.1%. That is only about 0.14 pp. Daily conversion in the earlier weeks ranged from 6.44% to 6.90%. Days 22-24 were normal or above normal (6.94%, 6.77%, 6.71%). Only the last four days are low, at 6.39%, 6.33%, 6.21% and 6.08%.\n- **Segment spread:** The drop is spread thinly and evenly. Every platform, channel, country and browser is down by only about 0.04 to 0.34 pp. No single segment stands out, and the iOS 6.12.3 version is slightly up. The size of the change is about what you would expect from noise.\n- **Tracking:** The Android signup event was revised on Day 23. However, backend accounts and analytics signups track each other the same way before and after. Android's gap is about 19 per day in both periods, and the other platforms are similar. So the event change did not distort Android counts, and tracking is not the cause.\n- **iOS 6.14.0:** The new form layout converts at 6.82% against about 7.25% for the other iOS versions. That is a small gap, and it is mostly new volume shifting from the older versions (which are down about 33%), not lost volume. iOS conversion overall fell only 0.13 pp, so this does not explain a platform-level problem. It is also not a case where people cannot sign up.\n- **Traffic mix:** Channel visit shares barely moved, and every channel's conversion is about flat. This is not a mix shift.\n- **Bots:** Visits are slightly down, not spiking, and there is no sign of a surge of non-converting traffic.\n- **Seasonality:** Year over year, conversion is similar (6.51% this year against 6.64% last year for the same week, and the earlier weeks vary in both directions). There is no clear seasonal pattern.\n- **Pricing and plans:** The plan comparison table changed on Day 24. If it mattered, I would expect a clearer, segment-wide step down rather than the shallow, noisy decline seen here. The late-week softness is the one thing worth watching, but it is not strong enough to attribute to the plan change.\n\n**Conclusion:** The dip is small, spread evenly across segments, and has no specific failure to point to. The last four days are the weakest part, so it is worth rechecking in a few days. For now it looks like normal variation.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3625,
+          "output_tokens": 2374,
+          "output_tokens_details": {
+            "thinking_tokens": 1505
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7223,
+  "collected": "2026-12-14T00:22:34"
+}

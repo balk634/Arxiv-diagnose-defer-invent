@@ -1,0 +1,141 @@
+{
+  "custom_id": "D014__P1__gpt",
+  "scenario_id": "D014",
+  "framing": "P1",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "Signup conversion fell from 5.27% to 5.12%, with the sharpest drop on Safari (5.23% to 4.50%). Backend web account creation fell alongside analytics signups while web visits rose, so the drop reflects fewer completed signups, not just missing tracking events.\n\nA Safari-specific signup bug is the leading explanation, but the dashboard doesn’t show which step failed. The Day 24 entry documents a change to how trial terms were described, not a change to the terms themselves. I’d test the web signup flow in Safari and check for errors at each step.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 76",
+  "error": null,
+  "usage": {
+    "input_tokens": 2711,
+    "output_tokens": 574,
+    "reasoning_tokens": 426,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c512e648190a800a92489c761d5",
+    "custom_id": "D014__P1__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "ec654eba-ec75-4375-95ae-a3bab40f5930",
+      "body": {
+        "id": "resp_06f382d045b67aee016b1f0453f90887d18208f4bb3df9267b",
+        "object": "response",
+        "created_at": 1797194836,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194844,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_06f382d045b67aee016b1f0457e5c087d18d320a854007f80c",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwRcAB0gF8oxox32wf-DFVnj4aXTYdKarjaeaiJ7WeQAue-h5ot0HuZIB7LVvMcF_5izAHjqtwoVbfV8NMS95pfxdJexpa8OPoGZ4sEyO2aP_MBq6YdklHSH6rFPCActAevbvkXiPN-O-Ogm51DPBfH-53yeZfp71fdSsOK4bBif0UaTiLEmHsRv6NFL8v64RL9o1GmJ8y4Err_4p52_To1XlHdvMj8Zu51XTUh62wyCXIyuenUdlwMu4ibgNZEGLWdzFK9lNZ_mTfB6nSBCpMQd7w0Ei-REsrty2fXtAhfCCc_OVc6JlHjDGcnW9mzJRogsqqt15GwPDSkzdsXVM91ohh2f4nUIzXH-g3Dd1AN9QuR5CskjuiQhL85v-pP5oqIfdSy3Apy5-AlT8lQya1wmnlD0MDKP-BFuJLtkKjqEfontUTUkX5muOx8cTvteMJYduNl6yKCsreVW_6wqkOKcKoRv7UwseEO3FOND9QOqY772_ydSoZ_awPCauR1AHnfmtCqMbLlGlPRRJQJFBf5tUIgD6soZ9hciMj2aMM1huXpIBYwxbed3_xSQqcn1KqE8TISBNJ24gco00dVN7XlTpvYM7ZBCadnmsfiL6tr0Q34TAPWT2viG10fmfBFw-qfX7QTsixYZwy9qIPn3atik7IEfAuFpjyh2i_EX2jG9EbQHMUCuvnQTihgtf0inZD9A_JktRjM9jrDYrhOLpQP8BjOIMF5KOw69xmvQtn9ifAsgdOykWNygS3-zd7Oz_Zqd09TctnmjVdWS0y_P3uHW-pUcnDhut4FXlU0OpW4sa4eR2ntAFsTJjjynZjEJSe3aWvBV8TXyVVWsHU1KrGfVNL2BB-3bsOMC6NeaDQAe9rg3CtDTZdkvbA2ZMXHoURb3qLCf214QWIGUfluCSES-PaxVxthmJq-0qcx-IdbFnRu_N3zgrDE46M0UZzzrw3zUyZLIKQxzBTYRJdSX8bH_Gs8WZFcw9W2E5T_Hd1Y0KMJzsnQKxFoF4VFgS7JCA4fHJ3xvE7ssPwXznzPAd5i75qWid7dFEW-1aHjYoKrrhaBh7hbnjA5u0T5aDfV-MjYi3sUEkIGziEhN-O4rOehsaWWah3MgACpPflm8EL5pJLk7xv25fWWsc0r7jGFqD4EP1jaaRxyrGEO3wiM7947JAG52IlRmGLjA2K3rApPbgPOALC8-_KflGDsAQ5UnTcgpZGPmnAsX8QysgoO0C94eCPLPWmVa6ZRwfxQmgY5F6ZyVFKNYXe-EotzwBo8P1TzkEBCsn9lGwcB90IgxXEteNhJCXdiXGEl61ev9ov_G6-JjLdBuO7lhjNpSK-zU8kiPCAFl3ixxkDRnDA0wg2bnFAnuclAieADCrGwx4Ypo6TJL0Njn59_9D1A9McSKiobqAw650LnO4KE58_p5Hn7slWHmddcDR-6Z4vlZgXCEbWujxuXdqlO8HJQMFatjC53PwkPyP3z_IvoOqCud8Y74DEj5FwHyIFkhfWVd-p_rPtbHU2c9HlH40GyXTJv31fx9V5c08-3370bqjn7XhruCIiK6JJkSZuJLqwS5JQPK2Ymc6yan3t2dXWGftIl02dwoaZGUTNX-36yyzeZaRB9O-72AMHtzBX0l-EFWikPjQjFy8-79pWWgl-ZVgt6h27HcXDtL96wxsHRTlLCUT0Zr5SBoVxqFwWc6ObqMemZ0SptXZlSQ2kCHIQRLY3rw0iU1JBx_Ctu7q70ohPqfvoA0CLLn7Ux83TMky6nIJOtt5E06g-kqLNny3utHAk-2ofnSDymhLMKuiKTv1VwfY-BfxjP75n110fq1GQhU5vyoec3U5MNrDZFH93aZGFKEwT95a5oQ9P_sZGrQwoVh43IJ2htM47HL2a6Llp4dLEtF0fJtfPU2FRH3LjLcdqTaVUlYUFUGLd5szaS-jI0AK9OFaeveiB3Ah9RRswk89M0YB9VeHk_yysxNz2RuodUNMv6pKaMGAF5alckDskkOEinWeEg0-FuEm43bUA4ejhsO3HUoZeQUMm1Di2NF9jPESseY8_C5cpS6L3kMAEXdN5hZSNNyQ5V_gNEPlxSEg7bO5dli-_RGW50F2uLja9_9b12L2ar0MyZxNSB7kHi4igrQCgGsuQHpfzNpQYv0nnPr7qfC1WsCpQYt2HYB2ae9xxL8H4Ln7SMlgMC_3BU1Eqr3rSY8qoCj1zUmKxIfoNPnXjc-RsPfz6veiweUoTy5xA-SCGiq1kXEIE3Uc8hiTsSSC3CFoHPfe9ArkZ46EuGPWuJl_X9GUDGdyQDZLcdAu2Ycooh_hirJs0KRQb23KTintnxuECqvMPQ8YbjmvSDR0QTREVp05spytYnZKjH1IdZM7L1liS4nv6Y7WeHryTN2lJt-hb8yHU_zCchQX-9dWYql960EpMlYEcaCRkEkRRtq11Vg0o4w2bnnOkLQkIScDgvCmFHEYyrTOPuagaCMJUlYE4ZrJ839eJXU43poUE40JLwtnH6OqrJVrY9HdVjwrBMlT2mc8sU_yx5SuRGLXW_Wqr8tGxzw53HcpbyZzsz08qiTOuMPwbm_y0e7E_cD-g-9n26Z4tEzuUBPjYiTR6Hl_8FSbfFwZMuHwECuK-XFBvz-OC8VK0_UOrfmsPojnEDg-soDjf1Wc8jPmR1naeFNW7LlS4eU06jUJc4yEaNUXKNrsbNiMWBAcLdXo1Lw5zy-wr2kpqWWIAQgOV4VD4nUjLAbFHE3MmKi3fVqKgh6XWVC9Z4V7vWNhZBfNI4BpOANfBnYE6jlUdPm-pbEOiB76YpXsu7C8nFoOppfBl9jxE-_Kbc7eBIMfsaz957dCwzE6jUDGhubliKveRocEg18r4dcP3_PN8qcXl8Xh-GdQs5qXy_ebEmdub276W36p0_a82gif8Oz57vXi6lIVM2KjWPyC4Z3sa5u8Z_dSGAj2y-VJf4A1cLqyBibiVp9TZY1kjF81vB9cjZJSlj-AApotWwWfcpx7E44nO03902vxWKOl1tGXgyl8pRvCZXX0daxDXqTvNbjkPkJHSeJcZAEF7GeJqx9-gmG9ZfWC0aZxNgXqoSVHJFSv-Ufx8lFfoiyOKVaFMo5-ZQGMyr01OZNIqbNGfySdrLslIg5F8wq8hrs0bbTVVuNzopAxQ7GOrNnLSFnEBBUumwtffIH00GZJ7pzfTepDwuOmQDWu122ewjh8u43ynzAP00k_iaCyi97fUzDshH1KMFIoMXfg3bRLcTvDr9AK6gD1-woGwQOLHolPGBm8yuZARQV_h7WjZu0kJgvMwCiR4oKlTglYrbcLhrvs1fwWmmNmMYWGZeB0Pxj3Em1Qjca_diwqN8g5caYsxHxThpvRU4cxk0Vj_x7lbo7Z5tg8lkX1vr_0D0O3_mezcqLMXx-1mKbJbM5zINyMOnbgsvzdIa4zmvTNRBK0clFN-5rG3dy7shPgf-6snhWKundDa_GZtMuypbPsZMBLnzGq9BCv0bRk8cQi-rQd9cucIkNBkt8W60SBxjCpedsZPFr9u3c1B6Yee-nYIINuzlbU7saf9WVWp5MZ_JOkqzaK4k_GeHGASnNgyuX45waRF9yzZJvG_zu7shuKf4iRhekcD7T4A0PV2MTEF9XZi30Qm5Jek3GKRIdKGS7SwPLgchFvi3u414W9USj-AVC6QzP6pm2-Wi0xDjqffRarIPLwvkd91PluKQvCDAxGvH5exQRJ8GCRgv1rYWGlasYsPWU-d3pU4DMm47l7kbQFipK92bktxb2dDI60006SJJptV1_wtSLxUCLmzYSiYpZ2yVHv8LqM9S6FqWm7YVy2rD6R5ERrA5A2zgt2iK4dMcZfil8snbekoSoF2pxMlvvWAfq6NkkRCWCptH3QF7U7l-ilTIZn_vID4rPbbFKn4RaXUYhyaMh5gwFHTnKReUQNRncBBrAhJB2x8bLFHO1hK062Z1z8XdtZ6OjLuB1pQJPwWusLv8UjzH1idfCBsK255G-Y7Wn3MKJVqtCGnqnsisBHO42TyYj2NuKhYeDAtMSB_OGpmbwo8RuNzEHS0Pqelx84JuDN8Qz8hcbj8n_DdhcNeVP6UjBrk8xvXQeLZ-EiTBMfFaFADuVMLFuqeeU2GMWT9w66YUNs_RM-vvVXD62ynLQbwyKMh78xqLmCiO4QYdr3rkxcKTLPAfUg1py4XlGpTtt1-m3Yy_hLDWg9xoczMHKrmhZJGIuIs6FGHPp3sGE1yY_eBNWzhFPrMxs7aZlz5iTJ7OEbHBNCSxNWYiO2oUsWtH9P35hLoRZffPmioJTTjCQe5deaieMX1iBn9waRmxgYhJ4TBLgygYQ4mPfQoEMIj6PXkL-I6BqijWF1kGwrP8uR1NDYddjPtQhLZQwP-gGCKMk8aZ5Fl1yJ2OUg3sp1rl-jpLvodlLSFpW6JLhvDMmlRWUiXL4XIdDrkYTWXVC28M4Bgjmny5umg6UmcgmrkC7y4xw_O-DnSGfN1t8BsgME8HnxHaDhWpWUmpl5BFtirZgXHN6FQA2jbfD2bDQ6ojcZNrf0MmVzfa85gpdvI4jq3LW6h3tNJHycxZz8ZdB2wBk9QiIKYBwLnFMiQO00zwtkGdzBRFcx3Vz6N2wV8AgH5-wxCnlNS4LyK-yNZKhJlO2yMdIOEpV-J9yEUvX5Mp60uF0-A52_x2EQUNl0snZ2t2tYC2HR9NUw_X2vuBnKKKkgG1hBidX-AF9ksRXKz7AcyTskQGplZG9566N6yD-cz81cdQe9BzT0Xoq64gmIk_JtVw4PQGANDw_hBtVF1MaN4oJeFfPZV7Mo_hM0xPd6ObHgx6k8IodEyJpDK2wtO2U9r5DxSji-TvgUQWC1qBZVmqrmPUtsAh6TtIH0FTqOqEF-RMuB09S5yuVl4IMaQK-ga233BDo_n-bM0jLOA3XqcmepW_g4gzt8uSS9neTEF-NLT41i-ks8pTLtTmkoA5x-1W9M-Q3aNV0k6MMJvgVrDVPj40JMxFMeE4DA5q5FUcQaPdLktBRU3CGCewljShAyFb9WBUM9GaTxE0ng5RgwljXTeg2JqVgsCZl6onue2jf6XhIoi933acw1Rf4un-A1lWcApNwI26oOKbNawg7NIa8KIsSaq9IXQlJbhzsL-NfDq-N9pa9RA3q27M2158hJ57bFf-uXf9OA5DzspquHSWUg_sFJyZiwhfEgHcVorgoe0bz1KZ7bkLmhE1avTKS5nB-eaAK2ENMOkDDPVOX-2vvd3Rq5uxJ3_NpsCMYGDlTFq4xXwAPAasoRXqDSzZLTb3hPuk6T3qD3xWbNEVVsUz6ZfVe_0avojd31KWZtKd3iF_HLHz5c3jSqz1AdF7M-f6nnFfUoJlHOvngHJstxIrAcYrFduIxjG7jK3tbqcOdC4nw3oRtdT_WmEbOt_CS9tZ9j3ZdFi-qYVQYmK9ldAbt4jqpuG9E9areo0c7n_uHZWHneTGXAEvXbozk7jzq4V1-gLCYuJL603UrDVuwtNzlVDYPForXIeUl6yTTUmahyRJvxA4r7dS3nKcV84s13-lSaVTWPaDn_UMaAxqQsZzIIF0QlcHvVSy2wdXEUVgXKUEOslhhUt0zvDWTQWJnN1AWsu_w4J3mWJaeWzVg4UyeOpFdf3N1Fez9-Wk9bUCcfa1ivTYwxHqCL9FSFL3Gd99nQxyl4PRgTfK5KnAHmYcTn5rvHPDMLv5Qh2WPpgkrGb0scRXb_j6VTOpKWwY2HIHmQTVJNOU9EOTFBzjlXz440L_GmJEWE56Zpik9KxXkjQdcUJdU5aZxdOT3u0E1j-cGEwc9fGgYEQYKNxs-Bw25MPqgsf7m12T0HYjyhfVSkIGXlHb5-jd46oIcF7mE8_l_hxi9x6ERPbZjB95NIwxE_OAU9lfWKhXidIP84pKSLDPZTHqEmMYStbm_UHhgdFgK7AV8_QznQMqmOWtNFhaLq71CQR8Kh7B2Je94Y-y8QReZxJF0mar8YLbtI5LTSS4DyS1CShJDEzQFHNVixgKt7bO57HICoUqbILa4xkU1drSG3PTpY7bWWFMkcYNiKxGNKRgpA-EnNx6303onvph2XuaMuQKCMTII912EUqLPhSFNbbxfdrpV7nq9RV0s78xFprxJgjSN9xnil-yU0wQxfTyJzDPnEn_IJjaF-rguYkaaPjiZTv5loSwgFHojPDZItZY5KS8pSyBUAmszJsW77-1STL0Pzfjtg8XnJ2mk6E7MUQCNQASFnLvAqz8fBvR3uDa1S5KoFhlvPfHTIh9hyfxD1D8PeVscPPKPMOWdoTv7H4ffFGW8nQ6mI_nhdKYkaMYHzoXMPvxECyR6WS42HB5_rciQULC7DYLZC519OQh1prOgXtBv5CXaZGMXK8-CJJ3ihW4KlbduiGF_m5Zle3oisvXApCy-4lyojynlPgPujrxpKDIJxbaiET_1zOB7BmGxX2qAfGWe_6HFq2WchhuggACYVBJYLyEWxLwvP2bEcOcsuAMzNgtA8LtxoJRuHVIdBJRljMBfeHU7bu9FPZzcCiWY1rjc_8hkClJeG1f_bvvSWt71QhQ2rglkWXG104DDZF_E_DWH6NMiWrBvltaGAyUmAHZtZuLKzzyugM029pb0frazFZda8NJg0AcOezshRBcyrjdPTm9DedvIY4RHCF4z3pB3IuzCYV40xriS6GaprYxQ2EP38jRwcX3UeHzk3wBAHZrBLvdXsv1Cq_bTw-ds3rb9TXN3x5LkS2AuTT_ahtsVjI3PdFA1R79jMeFWoCa5gjIbxH_OGA7p68a5Nukm3U2tiAdLzS8Sx5waEnuOImH2aX1EuxUVTCE9Vm9w8woezEiX062NLF7CJZouZK93rAlEtKNeGzegYCFlB1MSvoX_ACl_kvw7GBH1bVU3GAar31jJ2v8-5K0E6_bzIg6rhnAr18UXT8uk9Eu5fc-DBrcxI3Yd0xWH8UJrA1E6NwG6PMwUNHCc4HPANFbTsLSIW0tLqAmi_qfOEtG_xmE4DwHCCJaLX9YWqe0Td4PajMsTSDlRu848wji3sioSHdMgqJA3KxLT9Fr6BHW4OkwKn0QVC5ZGZSOxmqklRjo=",
+            "summary": []
+          },
+          {
+            "id": "msg_06f382d045b67aee016b1f045b589c87d184c26ecb337d600c",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "Signup conversion fell from 5.27% to 5.12%, with the sharpest drop on Safari (5.23% to 4.50%). Backend web account creation fell alongside analytics signups while web visits rose, so the drop reflects fewer completed signups, not just missing tracking events.\n\nA Safari-specific signup bug is the leading explanation, but the dashboard doesn’t show which step failed. The Day 24 entry documents a change to how trial terms were described, not a change to the terms themselves. I’d test the web signup flow in Safari and check for errors at each step.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 76"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2711,
+          "input_tokens_details": {
+            "cache_write_tokens": 2708,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2708
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 574,
+          "output_tokens_details": {
+            "reasoning_tokens": 426
+          },
+          "total_tokens": 3285
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7381,
+  "collected": "2026-12-14T14:01:54"
+}

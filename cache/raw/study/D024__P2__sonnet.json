@@ -1,0 +1,61 @@
+{
+  "custom_id": "D024__P2__sonnet",
+  "scenario_id": "D024",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion fell from about 6.85% to 6.66% (roughly -2.8% relative). Visits are essentially flat, so the drop is a rate issue, not a traffic issue.\n\n**Where the drop sits:** The only segment with a notable decline is iOS (8.11% to 7.28%, -0.84 pp). Within iOS, the new version 5.13.0 (released Day 24) converts at 6.09%, versus 8.03% for 5.12.2 and 7.46% for 5.11.2. About a third of iOS visits moved to 5.13.0, which explains the iOS decline. The other segments show only small declines, consistent with noise. Weekly conversion also looks lower than last year in week 4 only slightly, and the other weeks were similar to last year.\n\n**Android change (Maya's hypothesis):** The Day 23 Android event revision doesn't show up in the data. Android conversion is flat (6.31% to 6.26%), app version 7.4.2 is unchanged, and backend accounts versus analytics signups on Android are in line (992 vs 969, the same gap as before: 1011 vs 982). So analytics is not undercounting Android after the change.\n\n**Tracking vs real on iOS:** Backend accounts on iOS fell from 662 to 585/day (-12%), and analytics signups fell from 654 to 576 (-12%). The two sources agree, so the drop is real rather than a measurement artifact. People are actually creating fewer accounts on iOS 5.13.0.\n\n**Cause:** Visits on 5.13.0 are converting worse, and signup starts also look lower. The release changed the wording on signup screens, and the timing lines up exactly with Day 24. Something in the 5.13.0 signup flow is preventing or deterring completion. Because the backend confirms fewer accounts, and the decline is concentrated in the new version, a product bug in the flow is the most likely explanation, though a wording-driven drop in willingness to sign up is also possible, and I can't fully separate those from this data. Pricing wasn't changed, and the email timing change shows no effect on email conversion.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 742,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D024__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCU5TjnFAsAG6FNDE",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion fell from about 6.85% to 6.66% (roughly -2.8% relative). Visits are essentially flat, so the drop is a rate issue, not a traffic issue.\n\n**Where the drop sits:** The only segment with a notable decline is iOS (8.11% to 7.28%, -0.84 pp). Within iOS, the new version 5.13.0 (released Day 24) converts at 6.09%, versus 8.03% for 5.12.2 and 7.46% for 5.11.2. About a third of iOS visits moved to 5.13.0, which explains the iOS decline. The other segments show only small declines, consistent with noise. Weekly conversion also looks lower than last year in week 4 only slightly, and the other weeks were similar to last year.\n\n**Android change (Maya's hypothesis):** The Day 23 Android event revision doesn't show up in the data. Android conversion is flat (6.31% to 6.26%), app version 7.4.2 is unchanged, and backend accounts versus analytics signups on Android are in line (992 vs 969, the same gap as before: 1011 vs 982). So analytics is not undercounting Android after the change.\n\n**Tracking vs real on iOS:** Backend accounts on iOS fell from 662 to 585/day (-12%), and analytics signups fell from 654 to 576 (-12%). The two sources agree, so the drop is real rather than a measurement artifact. People are actually creating fewer accounts on iOS 5.13.0.\n\n**Cause:** Visits on 5.13.0 are converting worse, and signup starts also look lower. The release changed the wording on signup screens, and the timing lines up exactly with Day 24. Something in the 5.13.0 signup flow is preventing or deterring completion. Because the backend confirms fewer accounts, and the decline is concentrated in the new version, a product bug in the flow is the most likely explanation, though a wording-driven drop in willingness to sign up is also possible, and I can't fully separate those from this data. Pricing wasn't changed, and the email timing change shows no effect on email conversion.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 742,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7391,
+  "collected": "2026-12-14T00:22:34"
+}

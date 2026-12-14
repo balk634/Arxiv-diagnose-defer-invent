@@ -1,0 +1,61 @@
+{
+  "custom_id": "D003__P2__sonnet",
+  "scenario_id": "D003",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion fell from about 6.04% (Days 1-21) to about 5.84% (Days 22-28), roughly a 3% relative drop.\n\n**The iOS 5.15.0 release is not the cause.** iOS conversion is flat (6.54% to 6.55%), and the new 5.15.0 version converts at 6.61%, in line with the older versions. Visits simply shifted from older iOS versions to the new one.\n\n**Android is where conversion fell.** It dropped 0.48 pp (5.62% to 5.14%), and both Android versions fell by a similar amount (6.7.3 by 0.42 pp, 6.8.5 by 0.50 pp). That points to something platform-wide rather than version-specific. Other segments show small declines (web -0.08 pp, and a few channel and country segments at -0.2 to -0.4 pp). These are mostly mixes of the Android effect, since Android users appear in every channel and country, and they are not independent signals.\n\n**The backend vs analytics comparison points to tracking.** On Android, backend accounts per day fell only from 1267 to 1197 (-5.5%), while analytics signups fell from 1251 to 1133 (-9.4%). On web and iOS the two sources move together. So the analytics tool is undercounting Android completions by roughly 64 per day more than the backend shows. The gap was about 16 per day before and is about 64 now. The changelog shows \"Updated how signup steps are recorded on Android\" on Day 22, which is exactly when this week starts. People can still complete signup on Android, so this is a measurement issue.\n\nThere is a small real decline in backend Android accounts (-5.5%) against flat visits (-1%). That could partly be noise, or the Day 28 dip, which may be related to the website field reorder. Overall the biggest part of the apparent drop is the Android tracking change.\n\nYear over year, visits and conversion are in line with last year, so there is no seasonal explanation. The Day 23 plan description change and the other changes show no clear segment signature.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 706,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D003__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCu7wVi5Ap1rjJgdC",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion fell from about 6.04% (Days 1-21) to about 5.84% (Days 22-28), roughly a 3% relative drop.\n\n**The iOS 5.15.0 release is not the cause.** iOS conversion is flat (6.54% to 6.55%), and the new 5.15.0 version converts at 6.61%, in line with the older versions. Visits simply shifted from older iOS versions to the new one.\n\n**Android is where conversion fell.** It dropped 0.48 pp (5.62% to 5.14%), and both Android versions fell by a similar amount (6.7.3 by 0.42 pp, 6.8.5 by 0.50 pp). That points to something platform-wide rather than version-specific. Other segments show small declines (web -0.08 pp, and a few channel and country segments at -0.2 to -0.4 pp). These are mostly mixes of the Android effect, since Android users appear in every channel and country, and they are not independent signals.\n\n**The backend vs analytics comparison points to tracking.** On Android, backend accounts per day fell only from 1267 to 1197 (-5.5%), while analytics signups fell from 1251 to 1133 (-9.4%). On web and iOS the two sources move together. So the analytics tool is undercounting Android completions by roughly 64 per day more than the backend shows. The gap was about 16 per day before and is about 64 now. The changelog shows \"Updated how signup steps are recorded on Android\" on Day 22, which is exactly when this week starts. People can still complete signup on Android, so this is a measurement issue.\n\nThere is a small real decline in backend Android accounts (-5.5%) against flat visits (-1%). That could partly be noise, or the Day 28 dip, which may be related to the website field reorder. Overall the biggest part of the apparent drop is the Android tracking change.\n\nYear over year, visits and conversion are in line with last year, so there is no seasonal explanation. The Day 23 plan description change and the other changes show no clear segment signature.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 85",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 706,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7424,
+  "collected": "2026-12-14T00:22:34"
+}

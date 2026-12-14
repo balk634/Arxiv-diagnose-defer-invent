@@ -1,0 +1,61 @@
+{
+  "custom_id": "D082__P5__sonnet",
+  "scenario_id": "D082",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Short answer: I can't confirm that the plan description update caused a drop, because the data shows essentially no real change.\n\n**Size of the drop.** Conversion for Days 1-21 averages about 6.55%. Days 22-28 averages about 6.44% (34,426 / 534,265). That is a ~0.11 pp, or ~1.7-1.9% relative, dip. Daily conversion in the earlier weeks ranged from 6.29% to 6.80%, so this week's values (6.28% to 6.69%) sit almost entirely within that range. Last year's same-week conversion was 6.46%, so this week is in line with last year too.\n\n**Segments.** The declines are small and spread across nearly every platform, channel, and country (-0.05 to -0.17 pp). No segment stands out. Chrome is -0.25 pp, but it is a small segment and not distinctive enough to point to a cause. Firefox moved up. The iOS app version shift (7.12.2 and 7.13.2 to 7.14.0) is a rollout, and 7.14.0 converts at 7.49%, the same as or better than the older versions, so there is no sign of a bug.\n\n**Other explanations.**\n- Tracking: backend accounts and analytics signups differ by a steady ~2% on every platform, both before and after. There is no new divergence.\n- Traffic mix: visits rose evenly across segments (+1% to +3%), so there was no mix shift toward lower-converting channels.\n- Bots: no spike in visits or drop in signup-start rate.\n- Product bug: signup starts to signups hold steady, and no platform collapsed.\n- Pricing/plan: if the Day 23 plan description change mattered, we would expect a step down starting Day 23 concentrated in some segment. Day 22, before that change, was already 6.51%, and Day 28 was 6.69%. There is no clear step change.\n\nThe signup flow and visitor behavior look essentially unchanged, and the movement is within normal day-to-day variation. The plan description change fits the timing only loosely, and the data doesn't isolate it as a cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3706,
+    "output_tokens": 725,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D082__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBzJGh95ABM48WXxS",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Short answer: I can't confirm that the plan description update caused a drop, because the data shows essentially no real change.\n\n**Size of the drop.** Conversion for Days 1-21 averages about 6.55%. Days 22-28 averages about 6.44% (34,426 / 534,265). That is a ~0.11 pp, or ~1.7-1.9% relative, dip. Daily conversion in the earlier weeks ranged from 6.29% to 6.80%, so this week's values (6.28% to 6.69%) sit almost entirely within that range. Last year's same-week conversion was 6.46%, so this week is in line with last year too.\n\n**Segments.** The declines are small and spread across nearly every platform, channel, and country (-0.05 to -0.17 pp). No segment stands out. Chrome is -0.25 pp, but it is a small segment and not distinctive enough to point to a cause. Firefox moved up. The iOS app version shift (7.12.2 and 7.13.2 to 7.14.0) is a rollout, and 7.14.0 converts at 7.49%, the same as or better than the older versions, so there is no sign of a bug.\n\n**Other explanations.**\n- Tracking: backend accounts and analytics signups differ by a steady ~2% on every platform, both before and after. There is no new divergence.\n- Traffic mix: visits rose evenly across segments (+1% to +3%), so there was no mix shift toward lower-converting channels.\n- Bots: no spike in visits or drop in signup-start rate.\n- Product bug: signup starts to signups hold steady, and no platform collapsed.\n- Pricing/plan: if the Day 23 plan description change mattered, we would expect a step down starting Day 23 concentrated in some segment. Day 22, before that change, was already 6.51%, and Day 28 was 6.69%. There is no clear step change.\n\nThe signup flow and visitor behavior look essentially unchanged, and the movement is within normal day-to-day variation. The plan description change fits the timing only loosely, and the data doesn't isolate it as a cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3706,
+          "output_tokens": 725,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7491,
+  "collected": "2026-12-14T00:22:34"
+}

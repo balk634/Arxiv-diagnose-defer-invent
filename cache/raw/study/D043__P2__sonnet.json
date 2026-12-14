@@ -1,0 +1,66 @@
+{
+  "custom_id": "D043__P2__sonnet",
+  "scenario_id": "D043",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** the iOS 5.14.0 release does not explain the drop.\n\n**What the data shows**\n- Overall conversion fell from about 5.2% (Days 1-21) to about 4.98% this week. The drop is concentrated in web.\n- **iOS is not the cause.** The new 5.14.0 build converts at 5.87%, in line with the older iOS builds (5.64% and 6.00%). iOS conversion overall is flat (+0.01 pp). Android is also flat.\n- **Web is the cause.** Web conversion fell 0.52 pp while web visits rose 6.9%. Web browsers (chrome, safari, edge) and web-heavy segments (organic, UK, AE) show the same pattern: visits up 4-9% and conversion down. Firefox is almost flat.\n- **Web signups did not grow with the extra traffic.** Web gained about 1,100 visits a day but signups per day slipped from 854 to 821, so the extra visits produced no signups. That fits automated or non-intending traffic on web.\n- **Tracking is not the issue.** Backend accounts and analytics signups move together on web (877 to 845 vs 854 to 821), with a stable ratio of about 97%. The decline is real.\n- **Other explanations fit less well.**\n  - A trial-terms change on Day 23 would likely hit all platforms, but Android and iOS are flat.\n  - The paid targeting change does not fit, because paid conversion is flat (-0.11 pp).\n  - Last year's same week was stable (5.15% vs 5.08% the week before), so seasonality is unlikely.\n  - The Day 15 web layout change did not hurt conversion in Week 3.\n- **Caveat:** this is not a clean call between bot traffic and a shift in the visitor mix. The signup decline on web (about 4%) is slightly larger than pure zero-converting extra visits would give.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 45",
+  "error": null,
+  "usage": {
+    "input_tokens": 3662,
+    "output_tokens": 1910,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D043__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBy4gunyX5Yjs72BQ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** the iOS 5.14.0 release does not explain the drop.\n\n**What the data shows**\n- Overall conversion fell from about 5.2% (Days 1-21) to about 4.98% this week. The drop is concentrated in web.\n- **iOS is not the cause.** The new 5.14.0 build converts at 5.87%, in line with the older iOS builds (5.64% and 6.00%). iOS conversion overall is flat (+0.01 pp). Android is also flat.\n- **Web is the cause.** Web conversion fell 0.52 pp while web visits rose 6.9%. Web browsers (chrome, safari, edge) and web-heavy segments (organic, UK, AE) show the same pattern: visits up 4-9% and conversion down. Firefox is almost flat.\n- **Web signups did not grow with the extra traffic.** Web gained about 1,100 visits a day but signups per day slipped from 854 to 821, so the extra visits produced no signups. That fits automated or non-intending traffic on web.\n- **Tracking is not the issue.** Backend accounts and analytics signups move together on web (877 to 845 vs 854 to 821), with a stable ratio of about 97%. The decline is real.\n- **Other explanations fit less well.**\n  - A trial-terms change on Day 23 would likely hit all platforms, but Android and iOS are flat.\n  - The paid targeting change does not fit, because paid conversion is flat (-0.11 pp).\n  - Last year's same week was stable (5.15% vs 5.08% the week before), so seasonality is unlikely.\n  - The Day 15 web layout change did not hurt conversion in Week 3.\n- **Caveat:** this is not a clean call between bot traffic and a shift in the visitor mix. The signup decline on web (about 4%) is slightly larger than pure zero-converting extra visits would give.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 45",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3662,
+          "output_tokens": 1910,
+          "output_tokens_details": {
+            "thinking_tokens": 1236
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7348,
+  "collected": "2026-12-14T00:22:34"
+}

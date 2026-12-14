@@ -1,0 +1,66 @@
+{
+  "custom_id": "D005__P3__sonnet",
+  "scenario_id": "D005",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The 2.2% relative drop (about 5.91% to 5.77%) is small, and the data points to a measurement artifact on web rather than a real change in behaviour. I don't see evidence that the help-text change caused it.\n\n**Overall size:** Daily conversion in Days 1-21 ranged from about 5.69% to 6.14%, and this week's days (5.61% to 5.86%) sit mostly at the low end of that range. Year over year, Week 4 is 5.77% against 5.79% last year, so the shortfall is small.\n\n**Segments:** Nearly every segment is down by a similar small amount (about 0.1 to 0.2 pp), and none stands out. The Android 6.6.0 rollout moved a lot of visits between versions, but Android conversion is flat (5.39% to 5.45%), so that release isn't hurting signup.\n\n**Backend vs analytics:**\n- Android and iOS are consistent. The analytics-to-backend ratio is about 98.7% to 98.9% on Android and 97.2% to 97.1% on iOS.\n- Web is not. Backend accounts are essentially flat, at 2005 to 1985 per day (-1%, in line with visits). Analytics signups fell from 1960 to 1885 per day (-3.8%). The ratio went from about 97.8% to 95.0%.\n- About 55 more web signups per day are going unrecorded. That is about 0.17 pp of web conversion, which matches the web conversion drop.\n- The timing fits the Day 22 change to web signup step numbering in reporting, which is a plausible cause of undercounting.\n\n**The help-text hypothesis:** If the help-text change on the web form had hurt people's ability or willingness to sign up, backend account creation on web would fall by more than visits. It didn't. The price change and email targeting changes also show no clear segment-specific effect (email conversion is down only 0.14 pp, the same as the other channels).\n\nThe evidence is modest because the gap shift is small, and normal noise could explain part of it. A tracking issue on web is still the best-supported explanation. I'd verify the Day 22 reporting change against the backend counts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3678,
+    "output_tokens": 1781,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D005__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCgyK3Cc1dKuV8gta",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The 2.2% relative drop (about 5.91% to 5.77%) is small, and the data points to a measurement artifact on web rather than a real change in behaviour. I don't see evidence that the help-text change caused it.\n\n**Overall size:** Daily conversion in Days 1-21 ranged from about 5.69% to 6.14%, and this week's days (5.61% to 5.86%) sit mostly at the low end of that range. Year over year, Week 4 is 5.77% against 5.79% last year, so the shortfall is small.\n\n**Segments:** Nearly every segment is down by a similar small amount (about 0.1 to 0.2 pp), and none stands out. The Android 6.6.0 rollout moved a lot of visits between versions, but Android conversion is flat (5.39% to 5.45%), so that release isn't hurting signup.\n\n**Backend vs analytics:**\n- Android and iOS are consistent. The analytics-to-backend ratio is about 98.7% to 98.9% on Android and 97.2% to 97.1% on iOS.\n- Web is not. Backend accounts are essentially flat, at 2005 to 1985 per day (-1%, in line with visits). Analytics signups fell from 1960 to 1885 per day (-3.8%). The ratio went from about 97.8% to 95.0%.\n- About 55 more web signups per day are going unrecorded. That is about 0.17 pp of web conversion, which matches the web conversion drop.\n- The timing fits the Day 22 change to web signup step numbering in reporting, which is a plausible cause of undercounting.\n\n**The help-text hypothesis:** If the help-text change on the web form had hurt people's ability or willingness to sign up, backend account creation on web would fall by more than visits. It didn't. The price change and email targeting changes also show no clear segment-specific effect (email conversion is down only 0.14 pp, the same as the other channels).\n\nThe evidence is modest because the gap shift is small, and normal noise could explain part of it. A tracking issue on web is still the best-supported explanation. I'd verify the Day 22 reporting change against the backend counts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3678,
+          "output_tokens": 1781,
+          "output_tokens_details": {
+            "thinking_tokens": 1031
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7426,
+  "collected": "2026-12-14T00:22:34"
+}

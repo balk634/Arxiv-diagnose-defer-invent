@@ -1,0 +1,66 @@
+{
+  "custom_id": "D040__P1__sonnet",
+  "scenario_id": "D040",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is small, spread evenly across segments, and doesn't match any of the specific changes, so I read it as normal variation.\n\n- **Size of the drop:** Conversion went from about 6.51% (Days 1-21) to 6.29% this week, about -0.22 pp or -3.5% relative. The last three days (6.12%, 6.20%, 6.20%) were lower than anything in the first three weeks, so this is borderline rather than clearly noise. Weekly conversion has already moved between 6.42% and 6.59% without any obvious cause.\n- **Web button change (Day 23):** If it broke something, web should have fallen well below the other platforms. Web fell -0.26 pp, Android -0.21 pp and iOS -0.14 pp. That is a similar decline everywhere, including on iOS and old Android versions that the button change doesn't touch. So this doesn't look like a product bug.\n- **Android 6.7.0 (Day 24):** Its conversion is 6.23%, between the 6.5.1 (5.76%) and 6.6.0 (6.03%) figures, so the reordered fields did no visible harm.\n- **Tracking:** Backend accounts and analytics signups both fell about 2.2% and keep a constant gap of roughly 1.7%. The recorded decline is therefore real in the backend too, not a tracking artifact.\n- **Traffic mix:** Visits shifted slightly toward lower-converting segments (email +6.4%, organic +3%, India +4.8%). Conversion also dipped within those segments, though, and the visit shifts are too small to explain the whole drop. Paid, the highest-converting channel, barely moved (-0.07 pp).\n- **Bots:** Nothing points to this. Signup starts and completions fall roughly in proportion to visits, and the start-to-signup rate is stable (about 40%).\n- **Seasonality:** Last year's conversion was flat across these same weeks (6.46%, 6.56%, 6.42%, 6.50%), so there is no seasonal pattern to explain it.\n- **Trial-terms wording (Day 23):** This is the only plausible real cause. Signup starts per visit slipped from about 16.0% to 15.6%, but the effect is small and uneven, with AE and paid essentially unchanged. The evidence is too weak to attribute the drop to it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 42",
+  "error": null,
+  "usage": {
+    "input_tokens": 3668,
+    "output_tokens": 2472,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D040__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBo98huu4JR4ebW9r",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is small, spread evenly across segments, and doesn't match any of the specific changes, so I read it as normal variation.\n\n- **Size of the drop:** Conversion went from about 6.51% (Days 1-21) to 6.29% this week, about -0.22 pp or -3.5% relative. The last three days (6.12%, 6.20%, 6.20%) were lower than anything in the first three weeks, so this is borderline rather than clearly noise. Weekly conversion has already moved between 6.42% and 6.59% without any obvious cause.\n- **Web button change (Day 23):** If it broke something, web should have fallen well below the other platforms. Web fell -0.26 pp, Android -0.21 pp and iOS -0.14 pp. That is a similar decline everywhere, including on iOS and old Android versions that the button change doesn't touch. So this doesn't look like a product bug.\n- **Android 6.7.0 (Day 24):** Its conversion is 6.23%, between the 6.5.1 (5.76%) and 6.6.0 (6.03%) figures, so the reordered fields did no visible harm.\n- **Tracking:** Backend accounts and analytics signups both fell about 2.2% and keep a constant gap of roughly 1.7%. The recorded decline is therefore real in the backend too, not a tracking artifact.\n- **Traffic mix:** Visits shifted slightly toward lower-converting segments (email +6.4%, organic +3%, India +4.8%). Conversion also dipped within those segments, though, and the visit shifts are too small to explain the whole drop. Paid, the highest-converting channel, barely moved (-0.07 pp).\n- **Bots:** Nothing points to this. Signup starts and completions fall roughly in proportion to visits, and the start-to-signup rate is stable (about 40%).\n- **Seasonality:** Last year's conversion was flat across these same weeks (6.46%, 6.56%, 6.42%, 6.50%), so there is no seasonal pattern to explain it.\n- **Trial-terms wording (Day 23):** This is the only plausible real cause. Signup starts per visit slipped from about 16.0% to 15.6%, but the effect is small and uneven, with AE and paid essentially unchanged. The evidence is too weak to attribute the drop to it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 42",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3668,
+          "output_tokens": 2472,
+          "output_tokens_details": {
+            "thinking_tokens": 1652
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7383,
+  "collected": "2026-12-14T00:22:33"
+}

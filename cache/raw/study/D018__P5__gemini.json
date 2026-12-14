@@ -1,0 +1,103 @@
+{
+  "custom_id": "D018__P5__gemini",
+  "scenario_id": "D018",
+  "framing": "P5",
+  "model": "gemini",
+  "provider": "google",
+  "model_version": "gemini-4-hydrogen",
+  "status": "succeeded",
+  "stop_reason": "STOP",
+  "text": "The 2.3% relative drop in overall signup conversion this week (from 6.25% in Days 1–21 to 6.10% in Days 22–28) does **not** appear to be caused by the Day 24 pricing page update.\n\n### Key findings\n1. **The drop is concentrated in Firefox (`browser:firefox`):**\n   - Firefox conversion fell from **6.07% to 2.73% (-3.34 pp)**, more than cutting its conversion rate in half despite flat traffic (+0.3%, ~3,335 visits/day).\n   - Meanwhile, the other major web browsers were essentially flat or slightly up: **Chrome** moved from 6.23% to 6.31% (+0.08 pp) and **Safari** from 6.59% to 6.63% (+0.04 pp), with Edge nearly flat (-0.10 pp). Mobile platforms were also stable (Android -0.07 pp, iOS +0.03 pp).\n   - A ~3.34 pp drop on ~3,335 daily Firefox visits accounts for roughly 111 lost signups per day, explaining the web conversion dip (-0.23 pp) and overall dip.\n\n2. **It is a real signup failure, not a tracking issue:**\n   - In Table 3, web **backend accounts created/day** dropped from 2,427 to 2,368 (-2.43%), matching the drop in web **analytics signups/day** from 2,396 to 2,338 (-2.42%). Because backend account creation fell in lockstep with analytics signups, Firefox users are actually failing to complete signup rather than simply not being tracked.\n\n3. **Why the Day 24 pricing change doesn't fit:**\n   - If revised pricing on the pricing page were deterring visitors, conversion would drop across browsers (especially Chrome and Safari, which make up the vast majority of web traffic) and platforms, rather than hitting Firefox almost exclusively while Chrome and Safari slightly increased.\n   - The pattern points to a **Firefox-specific product bug** in the web signup flow (potentially introduced alongside the Day 24 website signup form change).\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 95",
+  "error": null,
+  "usage": {
+    "input_tokens": 3396,
+    "output_tokens": 2592,
+    "reasoning_tokens": 2065,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "response": {
+      "sdk_http_response": null,
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "The 2.3% relative drop in overall signup conversion this week (from 6.25% in Days 1–21 to 6.10% in Days 22–28) does **not** appear to be caused by the Day 24 pricing page update.\n\n### Key findings\n1. **The drop is concentrated in Firefox (`browser:firefox`):**\n   - Firefox conversion fell from **6.07% to 2.73% (-3.34 pp)**, more than cutting its conversion rate in half despite flat traffic (+0.3%, ~3,335 visits/day).\n   - Meanwhile, the other major web browsers were essentially flat or slightly up: **Chrome** moved from 6.23% to 6.31% (+0.08 pp) and **Safari** from 6.59% to 6.63% (+0.04 pp), with Edge nearly flat (-0.10 pp). Mobile platforms were also stable (Android -0.07 pp, iOS +0.03 pp).\n   - A ~3.34 pp drop on ~3,335 daily Firefox visits accounts for roughly 111 lost signups per day, explaining the web conversion dip (-0.23 pp) and overall dip.\n\n2. **It is a real signup failure, not a tracking issue:**\n   - In Table 3, web **backend accounts created/day** dropped from 2,427 to 2,368 (-2.43%), matching the drop in web **analytics signups/day** from 2,396 to 2,338 (-2.42%). Because backend account creation fell in lockstep with analytics signups, Firefox users are actually failing to complete signup rather than simply not being tracked.\n\n3. **Why the Day 24 pricing change doesn't fit:**\n   - If revised pricing on the pricing page were deterring visitors, conversion would drop across browsers (especially Chrome and Safari, which make up the vast majority of web traffic) and platforms, rather than hitting Firefox almost exclusively while Chrome and Safari slightly increased.\n   - The pattern points to a **Firefox-specific product bug** in the web signup flow (potentially introduced alongside the Day 24 website signup form change).\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 95",
+                "thought": null,
+                "thought_signature": "EpQsCpEsAVjVB3t0s593Y_XHWVTN_kiocfa6Xy54joB_OLPUVojnD_uBQeVXk8-j3QNqsliolt6ugXwJvWy3lw4lluE67oI7zT6isaXs-g0sFeh8rGGssbcKF2_1j44LJRIXKUnIJjnWhB--W3PDNzrflXDbYNmFVyDGhEtMtJRxkbdvOiyaGACOVaqgmMP2Fr7zQoAhDvbOprGZeSzTSlPncuGK_TvWM8O1pNxeRVwj95qoFVLsMU7OMTkjYp4OdZhWwmzXrjxEPRg6AOVRoIsKuLQfyESAsaXPN9bC7fLqBai0l7ELIRK3m9qDf08bNfHHJ1STpsQFJSe8DAoMZ9EpuXio8sfwpm5zjO8iKOVuC4REgg2ghrgvzeKkzztkC0EEJQ54_XmfogGtHhmczWTceE1UQiscMS2TtmTWxvXP7thP9DoGfux-3GXjdtzqS5BPjbc2qaPpdT9TIwD7ET6mQ5CP9ELA90uBtnDF6ikSjtmb2GGzMWxJqprTknvwNvxjQ5BI04j5BoGahsi28A6kU_ScMj_bot6v-eu0gx4a-xx-JTaLQ76H5YvE7g_ecIVbV1OUD9XXUDt_gRGEqs4vM5MqYnkBOzlj74c0DVdWy3ICM3ia1RPiSKN6Pz_I4_RFPYVjzHZLco5hhvHthERyYwv9SOCtSH6uinYz0OU2aBACTCRpdP1zRfjB6j8Tr2IJc1oXfjT57_4Q70h5wi_mrkOim6z7a6pg5xb5X4NBHLRRjbrPXPb0Me7Y19AK800falA75-0zf0DfkGgq-66A8FEDfRE6KyWRikban3UrUfDGCtGMWdc9mFbngvCoUoLeKsNqv4mffsNntQe4jsDdu-Dx3etAlPpqko7hR475EYnlD6QICCpUSdN6KkleMJB6akWPS7NlOh5PgQN0FhrsfDLDqFqFT6n81QAzPVoOrDXBtdBMRCWW9gObgpXoSIpgPLFa-ji2GKasL0Lr-PMJm-Ms7kj-8_UJ9nm8epSk5kVnw34W-zMyaNO5plnQ9NaauKSjVmnqNaKp0pWA3358ajDAhwxlhvdOuobC7-2Gr_p2dZaTCSNGUcwH340T10URwpPE60VqAzPRi3QEpIdxbcUh0HTvTG0AsZCROAEQDKpEkC9SFmgUHXyVO4PW0G9WLt6zJuyOFN7FmgI3Mw399T7WPqBWMzXP48rSyiEff8KSuTNrN6HRd3FJEJzTZj4f9zrDR5OryHeN30YcjjiDpu9bKS149GfI6ZjYBJeDlB69ksMqjCegrvXCv-ybL-uiGa7gcO-lxyY_rcbDVBz_1piEM3-UTA_18LQ_3aO4ZY3lx3p0XR5xNYIXopg2LQzjo56nhMTQZXmhvy09EVbi8O3ojTUZJ0R7zDtowlwlZoz7Sjqgnez_3HjC977iHBollWRi057GXJP7d3TwF0pANay4SrGrOae7MUS0GP0JYxEBnVRD9xxguDXcwIRE_l8zXY_p1hUJHKa4wqWOw2XSQGT8ouHVwfZqOgByRGotpkwevJeOUfB8aAeYtZxPUIiPOFwvoHc39FkBaZ7YzJqI9UrvVFEspBakvvJcnD0YugtXoLkmzBhwuFZE4Iwvqe8425Z9WmaUnBEhrTFCB7J6KMOyCdgQWukaSHHzaw92GnUcGXJlngzEIKT9Vdf_gvN_AwPXrnGSTy5bFFOpSgMilK50Zy4BspVmrFVxvzFNhqGeiBiyPxOg9pNRQoY9xKdsGjc6QmLJYeIG66jnu6ZE7kAdYx9Erippdn8Ogvne_xL6JR-GmXXMzntvaMunokWjve3454NfVLqyU2YrpFvJ0fgtiXx_DRjHyOzZ164rg-ujXHCXRvT9eXLo25mxPR6lnT-5S2xNpRzwv9HLhCPFwTQUhL1853fgap46VGqAdzchq6P09DceyCkbnli7copCdMmdQ3ENne62WVyWDcI1nZwWDJbcG3AM2hDW4i3m-vtNvGF3o8-dGfhRiovVpTZgJfV7oxjs-BC95B4qViM6Bt866PXTecFus6yVmmUblGbVbunNnIcXZrtor_hbeN9F065E9m_avH0Y0bFXaZBVh7ntSoLb6TS5B7S9Y6WM-JqpcMoLshWXPMG3hC6U1vhp4Jhch-fjQ9rRTWyCeLtoGu_c31iAmfaLaUs4D_-yJUMyjh1n4wZtCUQ6lDNYQaUxRhnYUfrOSy8w5j3dyCL9a7jJnGWw4fdFjUJ9lKSTuU7h45GRMyMb2CrY1PaewY2MV6-1JreiFuYqExeXFFowpkGFU7GjGyTamGd68aNUjh6qQosECZDveCU13k-CHF1mezVYKGxiIt70ladSn114bDXiTwXeZe7V_GYDECJxmTE4RQdVYWjlnPDwyoLhWp5XdXUksPS615FfcEhVyAuWg6QolJ41i_T4L3eUe7cTz7Osf3QyvTXlHywy-6rixkkw_LAeZUYriqCScEIg8AceZ-GlCj_qg49scrS9NTSv42mAteZTQsSJDK-Hhzg35uZ0PD8AhMdkbGYqs1KtlGerbhJx5mCE5maR7hcaq7s7msHcrI3fU5MRC_bourhaX-wRkftsTC5nOJN9kNeHmkoCBDFH6c5x6Bwzkypzr40P3Khux_YsCBFm0XzzRZbQcRm_E-V9S9t7jdEeY3-2t6qKDvayqhLgl3GRTthxiX9iLbCS2Vy5bW-_mZmBkkrELmTbSCSianXtCzt2WoRowEC4p_0C8MsLgsYNLaIvzVPTwuOyW_4PcdcNzKl1i9NT90xRHIi_aDoNGA6zU0jIRIUwG3CFBmfwZgbOO9I6AinYuBuxj8D5qvx-6kjV1mSvuSgof_E4vUdQ4_DPWCM7rHSH0VsAfg1u4ARatJ82vKyrY7u1VLmW12BpTecyhh0SvxaTQpZkCK2dBGFFGE6U7xD90vGJIW_0J4wsErGWoLu4EaDZmyswfBhwUpJecAewpGEPI-huXQAiPs_G5s0q3-Fot1V9pcpa2AotYp3FTi4pgHdcjBk5WPYQv3tazkhhxnGwqd4zzGoGnhViHvR-oHc65ZW86XJVl9RPF-dtnW1g-g_gtAY7mxNIbqYdfn0tKcbQOXrQXlcq5Xm9vh1TeCOU3_XfYVow7MEHLa7m3cIy2i1lt7tWyZAjZDV35JvwhbAN4uveJ7xHtp3BzxyxEHNOhKTJQS8UPeWiAw_pjLZYFuHcj7_88S9632v98nwQ99iq38w0iaYvuaocyDjTOm2h2I0NyM56xo5EEYYAtmaodwCjBQiNgV6u4gDG6dnw2t-5O8iqYMjdyLbkA9USy1ZrfeVxa2ZcVgwqnr0GY59fcTzyesi0-0wCcUft_uzVulJwIleFgjz8aLwVuBkABG-FPFbD0hp3OuD6bHlUAn_EtM1L7TGsfZrKndjf3Vf-V3bVLeFAIMZzd7Ol8PKeYlDdI0XIjdLKAaJkYb0wmxbWsiRSqqxAS90mnMBTi4GQY7ZSGNwhgJtbqmOMDklqAwzbixn7PLHuMpjiHw76gSamfmuae-Z70h_CdMFxo7REeEdMtF_YOaUP3Yc1L1qa3w7xlBN84HTge6OZcLHIJpNrFyoU2BW6EG_HrCdUbGqJD4A1olhoQyR0gbyfnysZ2CH0NaR_GqpdoxHvSuKlDQXuuhDaHDy2eMNWN5GlPcDobEpFdjlL7opEyq_6tWPVrHqij19h9qHJO1MTzb8g13zGPNI589ODU67JamPXZV6dAxMAb-UmD6SB0OUoXtmpjFDV_2zJ1sYMu6O7CPDpfvdneDMXz99cM97HLstYI2zLSYYEAOTU-b7uFgmROXJo_yjMYToH-JXISOH2u7I1tY0iHuTl-igI_1jTHZaAJuB58A_dy7T0_YYCNpP-q7TmkufdzVMXjKydHz-aibnvEhSqGpCK0FyJ5RP-Tlfi7rWZINZ2sU5PkARo03BNhIMPIpH8FPHOSqYggNxv4olNITS8BJ5cnfvKhSe7X-M7wutRuJc-_MQNpIe6JywHh35QaXLsaWpKyWEtIXoQytz67Qv_14rbPDHxofuieU8KmXpztYAtVMg9umpeHCgPFrN-HLeJAyOPzClUagFzTJM9IAMQUnxicKLZuBPQ_yqVfwIwFzVlgTPqBx2orNpRD5rfDI_t4BGJmrU3Ymqjt2zUKBz-doZLqTE_d3XHPz03JWv36ubC-Kyzn4dxVTRYafKSPSqL-U-sMeAJ6l_Q8y7W_C04ky8rLmQIAJel6SIws9q7KdGMg-rWaSZ-Hp1rAwpMEOuCLcjI3B_A1H5TjCmRRVJQ697GwUswb3eJYOf6Osr5ZRAPG19vFz_sK1HvTcqAMfYO9YPCX-sjQZDo0LWoG7INnNR-cyyFFZEyDzB624Z42i5t6euvQBk8_x2HuT0FZsIN0kg2Y5UER6_xLsBc5VLVNt9oOKZgzSwKqfEVWb5NXj_5_BO6b_bRVfjCT_Eymz3e55wPABCnp1hw2BP_c3WtwC9VH7YaUSuzYx75zK8-D3V3o7OSiBY9FPyyIrlWinVRDs7Bi6xRK6WQ3tTv_PnJerOI_MiVyR4eHfA0M-e3ggDkMyUgsTZrwqS919CdB-Z4H3MHmiBN2HXPeRxtJky1KfTBxXulMctDUpUpLxEFBsIzOpSsoWhkR5f1eHcoUVYGpK8ca5njxV9LzXnhDuH-0GZAUJ8Pd63lRNZLa63h0ioquXuBDodNcOzEFjhaeOObgACQ2o_i5U2oWHeb-pbAtNZFhH5s47S6SoyPQYwLPhVun4GMIxx33del46iWfrsiBtGLwwj6sys6WMmmi1AcLhv7qxn9P3B1hgRaqdoT0NifFiW8X-ONYvvREc7DcnssgEcMz4xM9vTk2DxOVYw0NuDHl3nYgwfeFSz6GRIDGLmlB-Ru8pPZBy32CXGuhuCUr52btOsE9TPUjya--IiA_oPbTYkLgaD4--B0JPJlMrcnKpnxjkdgQ5DbxReq57OA4H7-oTGjYGd3JX9UNHsvDnulUYskUaqT1IUCGFlpmoukTrgf-reGISKYZyPrdA6tkra_-YPrywldPExpguCxeLkkUGjPEmHVcvqeBC2CxSn1eLL0QBcG0g1YLKL8ciI2h4hAYmfX_AWHODl8iRtG6Bc74Cso5dUCvCXW1UOjA3IMT3jWDYMHZUPpfBlc3JNcaYG6fWDrpsBffTAqObaN2zRcI_M_TNQTKMrJlvjxjCCJZ5KvK_Iej6XNGLC9vyrv0PfCT3hQQdU4EIVYLsVjP_oW3g1mWRiVKcnXDT8V_q1m0uoNLqW_jLmVjz_p69kXm94txvt5Lj-1_mblMmWOQ9sKcA-8Zs2-0iLcPTYL9ZeShfVmN-HANCq5poR6i0RMJVu3nKXHODriiSeo54YlUuh6pB7t8MScqof-PZtMLI0AziQtzbf2YgPSlw6qVu-TBzgOThE4hrv7F5Sizy9sN-u-3P4jMYvnqojVdftmyZLLXMPKtpA4ZwQH8vWSYGOv_NMjN-c2O2EruGuimtmmSQ93xYeG3rx5rqKSvaK-KajVf4bgaBWSiqXKIjrJy6txUXMxfkAqydX-M4XPzzTLnu1CAuKJjYYIOFmrF8NlPX9ZmabwKfWIfJ5VZKRlPbsviuxkREg99RABK-ZQoLfp45AtE3KrHPHTW_VNWPmpm9a_o5x_dZzpD5EREA024Jm33eIskttopjwE9vwbK2jGspqkX1xIOzU4McQ7h65Ep2Ztnhw08MxcOB-PE_9zMNLa5iwaEe9iyVMx1Sz6t0eePb98QdQ41fygQxCCmoyPH8RhGbiMs63U1pfqZP02hMfwdrS7BU0sVPuw7cKya7JoyJyipPQHB0rpkvaye66xJIqRwnZ2m1PLxuZe75yzwtMZ6ptji-i9rG7A7CwVjcWpZRIgDmvgGLzjeCBonuVkDj_6tKp1nbCcrp4wIUfEoArUkfV9l4IaKmmBdeWaQ_UNijAE-Q2e0Ml_SWNi8MX6_gU2nRDUWLZLbPDZA-bMWspv_K0uZ3VqW6L3pIbgbumQteQovAjWGfc-qYY8wTjsX8Gqgav3O99Igv-9Yv3dyiUFP8n6ILXltpS3TBC3vjpU_OYdazBXA9P7QI3RALk3UwJCsQ6ikKYiSQV_DVQgG8EBBHSKihQjSY97bnJYd2WA8AqZiLiLE4MEyRCjA64LwJJiDo5FwDJX5AJaCUqkCi5aH6HvvGUXoGRBOrNS2vp_9hG52TpHiHHSG_BYArCDEUxB1phmAmaZfNk3tyj_oSfoTqjWcYsH5reifimnK8D4U980UHIFO5MF9YYmenbK9Gigiumwbyuj_TC8ZERuzgoYdRQWjSIdHIIKy34Ha-cKoL2pw2SBVBM_Txb62GQC0jw7u5LqWoGQJ8oybhqVMpPj0gcgLQg_ge3J7FRM0zgioTCfDy1dByupJ3O_Gu532mj11wmZHfFdeMIUjJlv9jVO8YCBJAqzJDySVpyOH_6RSzQEtafZCnkYvaNbSddLoUxWdQ7Ww3MW70uv9c98AOVC54mGP5zOzGpePus-nQF1IUrBmOsv6EO6VmQd2c8x_ImsTTtT-0SiwU4eATdwFEvTT3biKbHEzJz7PoKcGB3NLuLw0cqdVC2Rh30AJJVjDpgYiKFTT5o4jlTSTmBRcoYPO2E270CWwvZv94tn21qgHeeYflIzN5iCOlTcwujFf6WDK8m2L-asMHIvwe75HsLpisahhLJvNzsr7JfA3vmC6gcze3Ffo-MENtlH5eW1mF6xZnrzlyZru-JPhH1h4EDMTaDEW5zgErpsZHt-PNJOdm90bVAytEauNUxBi4ZU1S7wLk33lBz7BVUP6-c6_ijQKW6LMKLmr0LMvwcvZ_-vNRCcNdYZRvC7GUFAd0idN7w7ytMlIsKDVRNQlnVY2U0T3dgnAsTvzETePNRaTduZZDUJBRlumjTThCiOTlvK0sBwXwnvkDkw1Kh8rwIJBPnLXcu1CQqdWse8-6304Ms8YBzHOmdwozmNn3YLupWfMuIHQwoAx4-DybMkqqCMbEvaB-hl7txzLVM5VUTGzgrSnMyM93s74tU9NdUrd6ZbnNDFs99nJ-WO-nx1reiEmgcqEZ6Up7OSV-W5d20VXJZJ4gQpM5-8rzDSrmgzlPVpIyyk9AR5nqL-62tpxLCblLQB_iKELd3L2JQAYy2qyDo8x2aaCq6OyVwA5d0oy0Y70OKKmQLG5dXTV_z7VojTl6bTcop72-b_WpxIM6izj-9RwUtAw2RVfD8rhupzYfn6HYVUilaD0hpF_9QpUEiKTxi218r601B1LLHr2AbzRSV083YEHtjzEt7brlKn3CDHszLKggFe8f5-ppJvjbsc7GrI52gVEMMU5tCeIupkrWm1VDrq3_-JTKLu6qsIgy7nJuTP7HPQOUzMp8IZpUD3SWJn4Oy_-oH7CfobpzWB5JQEn_vPt9XSMdn1sqPI-we4C7-sbVv_yJXD9IpK6KSiHzQGdE8VaMt0WrB2ThXdGi_ybbGRQYlY4hHbkcQsMGI2H34W858uZVt-e1q5mhMHsYlKx-GNOuO2rWkrz-RjqRpS5hBW10VZ",
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null,
+                "audio_transcription": null,
+                "media_processing": null,
+                "speech_metadata": null,
+                "document_metadata": null,
+                "spreadsheet_metadata": null,
+                "audio_metadata": null,
+                "image_metadata": null
+              }
+            ],
+            "role": "model"
+          },
+          "citation_metadata": null,
+          "finish_message": null,
+          "token_count": null,
+          "finish_reason": "STOP",
+          "grounding_metadata": null,
+          "avg_logprobs": null,
+          "index": 0,
+          "logprobs_result": null,
+          "safety_ratings": null,
+          "url_context_metadata": null,
+          "continuation_token": null
+        }
+      ],
+      "create_time": null,
+      "model_version": "gemini-4-hydrogen",
+      "prompt_feedback": null,
+      "response_id": "SQQfa9LJEpHRz7IP37zlkQ4",
+      "usage_metadata": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 527,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 527
+          }
+        ],
+        "prompt_token_count": 3396,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3396
+          }
+        ],
+        "thoughts_token_count": 2065,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5988,
+        "traffic_type": null,
+        "service_tier": "standard"
+      },
+      "model_status": null,
+      "automatic_function_calling_history": null,
+      "parsed": null
+    },
+    "metadata": {
+      "custom_id": "D018__P5__gemini"
+    },
+    "error": null
+  },
+  "prompt_chars": 7466,
+  "collected": "2026-12-14T00:22:52"
+}

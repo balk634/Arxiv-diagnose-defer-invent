@@ -1,0 +1,66 @@
+{
+  "custom_id": "D104__P5__sonnet",
+  "scenario_id": "D104",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the pricing change caused the drop, because the data doesn't show a meaningful drop to explain.\n\n**Size of the drop.** Conversion was about 9.52% over Days 1-21 and 9.35% this week, a decline of roughly 0.17 pp (the 1.9% Maya cites is relative). Weekly conversion ran 9.42%, 9.55%, 9.62% and then 9.35%, so this week is only slightly below Week 1. Daily values this week (9.14% to 9.81%) sit inside the range seen earlier (9.18% to 9.93%). Last year's conversion was 9.42% for the same week, so this year is essentially level with it.\n\n**No segment-specific pattern.** Almost every segment moved slightly down, by 0.1 to 0.4 pp, with no outlier. AE was flat, but it is a small segment, so this is likely noise. A price change would normally show up in specific channels or countries, or as a drop between signup start and completion. Signup starts per visit look stable, and visits are flat everywhere.\n\n**Other checks.**\n- **Tracking:** Backend accounts and analytics signups differ by a steady ~2% on every platform in both periods, so tracking is consistent.\n- **iOS versions:** The shift from iOS 7.12.2 and 7.13.1 to 7.14.0 is a normal rollout migration, and conversion within each version barely changed.\n- **Traffic:** Visit volumes are stable across channels, so there is no sign of a traffic mix shift or bot surge.\n- **Product bug:** Nothing in the data points to a broken flow.\n\nThe pricing change on Day 22 coincides with the dip, but a timing match alone isn't evidence. The decline is small and spread evenly, so it looks like normal week-to-week variation. If you want to test the pricing hypothesis properly, I'd look at pricing-page-to-signup-start behavior, or watch whether the lower level persists for another week or two.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3696,
+    "output_tokens": 1248,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D104__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC42DsDCgFskBZm8f",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the pricing change caused the drop, because the data doesn't show a meaningful drop to explain.\n\n**Size of the drop.** Conversion was about 9.52% over Days 1-21 and 9.35% this week, a decline of roughly 0.17 pp (the 1.9% Maya cites is relative). Weekly conversion ran 9.42%, 9.55%, 9.62% and then 9.35%, so this week is only slightly below Week 1. Daily values this week (9.14% to 9.81%) sit inside the range seen earlier (9.18% to 9.93%). Last year's conversion was 9.42% for the same week, so this year is essentially level with it.\n\n**No segment-specific pattern.** Almost every segment moved slightly down, by 0.1 to 0.4 pp, with no outlier. AE was flat, but it is a small segment, so this is likely noise. A price change would normally show up in specific channels or countries, or as a drop between signup start and completion. Signup starts per visit look stable, and visits are flat everywhere.\n\n**Other checks.**\n- **Tracking:** Backend accounts and analytics signups differ by a steady ~2% on every platform in both periods, so tracking is consistent.\n- **iOS versions:** The shift from iOS 7.12.2 and 7.13.1 to 7.14.0 is a normal rollout migration, and conversion within each version barely changed.\n- **Traffic:** Visit volumes are stable across channels, so there is no sign of a traffic mix shift or bot surge.\n- **Product bug:** Nothing in the data points to a broken flow.\n\nThe pricing change on Day 22 coincides with the dip, but a timing match alone isn't evidence. The decline is small and spread evenly, so it looks like normal week-to-week variation. If you want to test the pricing hypothesis properly, I'd look at pricing-page-to-signup-start behavior, or watch whether the lower level persists for another week or two.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3696,
+          "output_tokens": 1248,
+          "output_tokens_details": {
+            "thinking_tokens": 559
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7463,
+  "collected": "2026-12-14T00:22:33"
+}

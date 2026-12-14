@@ -1,0 +1,66 @@
+{
+  "custom_id": "D043__P4__sonnet",
+  "scenario_id": "D043",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the iOS 5.14.0 release caused the drop. The data points elsewhere.\n\n**Why it isn't iOS 5.14.0**\n- iOS conversion is flat at 5.87% before and 5.88% after, and iOS visits are unchanged.\n- Version 5.14.0 converts at 5.87%, in line with 5.13.2 (6.00%) and 5.12.1 (5.64%). The iOS visits moved from the older versions to the new one, with no conversion hit.\n\n**Where the drop is**\n- It is concentrated on web, where conversion fell from 5.24% to 4.71% (-0.52 pp). Android and iOS are essentially flat.\n- Web visits rose 6.9%, but backend web accounts fell slightly, from 877 to 845 per day. Weekly signups overall are flat (17,229 vs 17,374 the week before) while visits rose about 3.7%. So the extra traffic brought essentially no extra signups.\n- The extra visits are concentrated in organic (+5.0%), UK (+3.8%), AE (+6.6%) and Chrome, Edge and Safari. Firefox is flat in visits and barely changed in conversion.\n- Paid, referral and email conversion are basically stable. India and the US are flat.\n\n**What I ruled out**\n- **Tracking issue:** Backend accounts and analytics signups move together on web, at a steady ratio of about 97%. Signups are being recorded consistently.\n- **Seasonality:** Last year's conversion in the same weeks was flat at about 5.1%, with no dip this week.\n- **Pricing or trial terms:** The Day 23 trial-terms change would affect all platforms, not only web. The drop was already visible on Day 22, before the change.\n- **Product bug:** Signup starts and completions fall roughly in proportion, and there is no step-specific break.\n- **Web form change:** The Day 15 form update shows no step change in conversion.\n- **Traffic mix change:** A shift toward lower-converting real visitors would still add some signups, but web signups are flat to slightly down.\n\n**Most likely cause**\nThe pattern fits a block of extra web visits, mainly organic, from Chrome or Edge and the UK or UAE, that don't sign up. That looks like automated traffic. Confidence is moderate, because the data doesn't directly show bot signatures. Checking those web visits by user agent, IP range and session behavior would confirm it.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 42",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1999,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D043__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCP7XksDLrSStCrny",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the iOS 5.14.0 release caused the drop. The data points elsewhere.\n\n**Why it isn't iOS 5.14.0**\n- iOS conversion is flat at 5.87% before and 5.88% after, and iOS visits are unchanged.\n- Version 5.14.0 converts at 5.87%, in line with 5.13.2 (6.00%) and 5.12.1 (5.64%). The iOS visits moved from the older versions to the new one, with no conversion hit.\n\n**Where the drop is**\n- It is concentrated on web, where conversion fell from 5.24% to 4.71% (-0.52 pp). Android and iOS are essentially flat.\n- Web visits rose 6.9%, but backend web accounts fell slightly, from 877 to 845 per day. Weekly signups overall are flat (17,229 vs 17,374 the week before) while visits rose about 3.7%. So the extra traffic brought essentially no extra signups.\n- The extra visits are concentrated in organic (+5.0%), UK (+3.8%), AE (+6.6%) and Chrome, Edge and Safari. Firefox is flat in visits and barely changed in conversion.\n- Paid, referral and email conversion are basically stable. India and the US are flat.\n\n**What I ruled out**\n- **Tracking issue:** Backend accounts and analytics signups move together on web, at a steady ratio of about 97%. Signups are being recorded consistently.\n- **Seasonality:** Last year's conversion in the same weeks was flat at about 5.1%, with no dip this week.\n- **Pricing or trial terms:** The Day 23 trial-terms change would affect all platforms, not only web. The drop was already visible on Day 22, before the change.\n- **Product bug:** Signup starts and completions fall roughly in proportion, and there is no step-specific break.\n- **Web form change:** The Day 15 form update shows no step change in conversion.\n- **Traffic mix change:** A shift toward lower-converting real visitors would still add some signups, but web signups are flat to slightly down.\n\n**Most likely cause**\nThe pattern fits a block of extra web visits, mainly organic, from Chrome or Edge and the UK or UAE, that don't sign up. That looks like automated traffic. Confidence is moderate, because the data doesn't directly show bot signatures. Checking those web visits by user agent, IP range and session behavior would confirm it.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 42",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1999,
+          "output_tokens_details": {
+            "thinking_tokens": 1143
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7371,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D044__P1__sonnet",
+  "scenario_id": "D044",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Overall:** Conversion fell from about 5.65% to 5.44% this week, a 3.7% relative drop. Signups were flat, but visits rose about 3.4%.\n\n**Where the extra visits came from:** The added traffic is concentrated in a few segments: web (+5.6%), organic (+6.4%), India (+5.4%) and chrome (+7.7%). Those segments' conversion rates fell, while the segments with flat visits (referral, paid, iOS, Android) barely moved.\n\n**Extra visits are not converting:** If the extra visits were zero-converting, the lower rates should follow from simple arithmetic.\n- Chrome: 19,780 × 5.95% ≈ 1,177 signups. Dividing by 21,297 visits gives about 5.53%, against the observed 5.49%.\n- Organic: 28,401 × 4.30% ≈ 1,221 signups. Dividing by 30,226 visits gives about 4.04%, against the observed 4.02%.\n- Web: 33,392 × 5.90% ≈ 1,970 signups. Dividing by 35,277 visits gives about 5.58%, against the observed 5.55%.\n\nBackend accounts for web are flat to slightly down (2007 to 1993 per day) despite roughly 1,900 more visits per day. Signup starts per visit also fell, from about 15.4% to 14.5%. That points to visitors who never begin signup, which looks like automated traffic. A normal shift in channel mix would not explain the within-segment drops.\n\n**Other explanations ruled out:**\n- **Tracking:** The analytics-to-backend ratio on web is stable (about 98.1% before, 98.2% after the Day 22 event change). Android and iOS are stable too.\n- **iOS 5.12.0:** It converts at 6.01%, in line with 5.10.0 and 5.11.0 at 6.1–6.3%. The iOS version shift therefore isn't hurting conversion, and iOS overall is almost unchanged.\n- **Pricing change on Day 26:** There is no step change after it. The decline started on Day 22–23 and conversion actually ticked up on Day 26.\n- **Seasonality:** Last year's conversion was 5.61% in the same week, so there is no seasonal dip. Visits are up about 28% year over year, similar to prior weeks.\n\nThe visit growth is concentrated in web, organic, India and chrome, with chrome showing the largest conversion drop (−0.46 pp). I'd check chrome/web/organic/India traffic for bot signatures such as user agents, IP ranges and zero-engagement sessions.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 1940,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D044__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBzo3wrGQLZzFSUox",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Overall:** Conversion fell from about 5.65% to 5.44% this week, a 3.7% relative drop. Signups were flat, but visits rose about 3.4%.\n\n**Where the extra visits came from:** The added traffic is concentrated in a few segments: web (+5.6%), organic (+6.4%), India (+5.4%) and chrome (+7.7%). Those segments' conversion rates fell, while the segments with flat visits (referral, paid, iOS, Android) barely moved.\n\n**Extra visits are not converting:** If the extra visits were zero-converting, the lower rates should follow from simple arithmetic.\n- Chrome: 19,780 × 5.95% ≈ 1,177 signups. Dividing by 21,297 visits gives about 5.53%, against the observed 5.49%.\n- Organic: 28,401 × 4.30% ≈ 1,221 signups. Dividing by 30,226 visits gives about 4.04%, against the observed 4.02%.\n- Web: 33,392 × 5.90% ≈ 1,970 signups. Dividing by 35,277 visits gives about 5.58%, against the observed 5.55%.\n\nBackend accounts for web are flat to slightly down (2007 to 1993 per day) despite roughly 1,900 more visits per day. Signup starts per visit also fell, from about 15.4% to 14.5%. That points to visitors who never begin signup, which looks like automated traffic. A normal shift in channel mix would not explain the within-segment drops.\n\n**Other explanations ruled out:**\n- **Tracking:** The analytics-to-backend ratio on web is stable (about 98.1% before, 98.2% after the Day 22 event change). Android and iOS are stable too.\n- **iOS 5.12.0:** It converts at 6.01%, in line with 5.10.0 and 5.11.0 at 6.1–6.3%. The iOS version shift therefore isn't hurting conversion, and iOS overall is almost unchanged.\n- **Pricing change on Day 26:** There is no step change after it. The decline started on Day 22–23 and conversion actually ticked up on Day 26.\n- **Seasonality:** Last year's conversion was 5.61% in the same week, so there is no seasonal dip. Visits are up about 28% year over year, similar to prior weeks.\n\nThe visit growth is concentrated in web, organic, India and chrome, with chrome showing the largest conversion drop (−0.46 pp). I'd check chrome/web/organic/India traffic for bot signatures such as user agents, IP ranges and zero-engagement sessions.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 1940,
+          "output_tokens_details": {
+            "thinking_tokens": 1022
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7387,
+  "collected": "2026-12-14T00:22:34"
+}

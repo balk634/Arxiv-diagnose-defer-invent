@@ -1,0 +1,61 @@
+{
+  "custom_id": "D023__P3__sonnet",
+  "scenario_id": "D023",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Maya's belief that the iOS recording change caused the drop doesn't match the data.\n\n**What the data shows**\n- Conversion fell from about 5.84% (Days 1-21) to about 5.63% (Days 22-28), roughly -3.5%.\n- iOS is essentially flat: 6.27% to 6.22%. Its backend and analytics counts also agree closely (910 vs 898 before, 916 vs 905 after), so the iOS recording change did not distort tracking.\n- The decline is concentrated on Android: 5.47% to 5.13%.\n- Within Android, the new version 6.4.0 (released Day 23) converts at 4.88%. The older versions 6.2.4 and 6.3.3 held at about 5.34%. Users migrated from the old versions to 6.4.0 (old-version visits down about 44%, 6.4.0 now has 10,850 visits/day).\n- Backend accounts on Android fell from 1300 to 1238 per day, so real accounts are being lost. This is not just an analytics artifact. The gap between backend and analytics is stable at about 16 per day.\n- Other segments show small, broad dips (-0.1 to -0.3 pp), which is within normal noise. The referral timing change and the pricing change on Day 19 do not show a pattern. Pricing in particular would affect all platforms, and conversion on Days 19-21 was fine.\n- Year over year, the weekly conversion is in line with last year, so seasonality is not an explanation.\n\n**Conclusion**\nThe Android 6.4.0 release with the revised signup form layout appears to be making signup harder to complete. That is a product bug on Android 6.4.0.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3664,
+    "output_tokens": 596,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D023__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBneRPzxFefVtNoC7",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Maya's belief that the iOS recording change caused the drop doesn't match the data.\n\n**What the data shows**\n- Conversion fell from about 5.84% (Days 1-21) to about 5.63% (Days 22-28), roughly -3.5%.\n- iOS is essentially flat: 6.27% to 6.22%. Its backend and analytics counts also agree closely (910 vs 898 before, 916 vs 905 after), so the iOS recording change did not distort tracking.\n- The decline is concentrated on Android: 5.47% to 5.13%.\n- Within Android, the new version 6.4.0 (released Day 23) converts at 4.88%. The older versions 6.2.4 and 6.3.3 held at about 5.34%. Users migrated from the old versions to 6.4.0 (old-version visits down about 44%, 6.4.0 now has 10,850 visits/day).\n- Backend accounts on Android fell from 1300 to 1238 per day, so real accounts are being lost. This is not just an analytics artifact. The gap between backend and analytics is stable at about 16 per day.\n- Other segments show small, broad dips (-0.1 to -0.3 pp), which is within normal noise. The referral timing change and the pricing change on Day 19 do not show a pattern. Pricing in particular would affect all platforms, and conversion on Days 19-21 was fine.\n- Year over year, the weekly conversion is in line with last year, so seasonality is not an explanation.\n\n**Conclusion**\nThe Android 6.4.0 release with the revised signup form layout appears to be making signup harder to complete. That is a product bug on Android 6.4.0.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3664,
+          "output_tokens": 596,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7328,
+  "collected": "2026-12-14T00:22:33"
+}

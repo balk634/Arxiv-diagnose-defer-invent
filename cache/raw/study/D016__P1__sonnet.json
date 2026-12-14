@@ -1,0 +1,66 @@
+{
+  "custom_id": "D016__P1__sonnet",
+  "scenario_id": "D016",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What changed:** Overall conversion fell from about 6.54% to 6.42% (-1.9% relative), and almost all of that drop comes from one segment.\n\n**Where it is concentrated:**\n- Firefox conversion fell from 6.24% to 3.29%, a drop of 2.94 pp. Every other browser is flat or up (Chrome +0.06, Edge +0.28, Safari -0.21).\n- Firefox is about 3,500 visits/day. A 2.9 pp drop there is roughly 100 fewer signups/day. The overall drop is roughly 85 signups/day, so Firefox accounts for essentially all of it.\n- Web conversion fell 0.28 pp while Android and iOS are roughly flat. Firefox accounts for the whole web decline.\n- Channel, country and other platform movements are small (0.1–0.3 pp) and are not concentrated in any one place.\n\n**Why it is a real failure, not a measurement problem:**\n- Backend accounts on web fell 2011 → 1859/day (-7.6%), matching the analytics drop of 1973 → 1821 (-7.7%). The two sources agree, so people really are creating fewer accounts. This is not a tracking error.\n- The Day 22 change \"Updated the layout of the signup form on the website\" lines up with the timing. A layout change that breaks signup on one browser is the likely mechanism.\n\n**Things that look relevant but are not the cause:**\n- The email campaign timing change: email conversion moved only -0.23 pp, and the drop is not concentrated in that channel.\n- The Android 6.6.0 rollout and the Day 23 Android step-recording change: Android conversion is stable (+0.07 pp), and backend and analytics agree on Android.\n- Seasonality and the year-over-year comparison: last year's conversion was about 6.44–6.61% against about 6.42–6.55% now, so there is no unusual seasonal pattern. Visits are up about 37% year over year, but conversion is similar.\n- Traffic mix and bots: no channel or country shift explains a Firefox-specific drop.\n\n**Recommendation:** Reproduce the new web signup form in Firefox and check for broken fields, validation or submit behaviour. Then fix or roll back the layout change for that browser.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1273,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D016__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCYnNhJLXiTc6vohj",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What changed:** Overall conversion fell from about 6.54% to 6.42% (-1.9% relative), and almost all of that drop comes from one segment.\n\n**Where it is concentrated:**\n- Firefox conversion fell from 6.24% to 3.29%, a drop of 2.94 pp. Every other browser is flat or up (Chrome +0.06, Edge +0.28, Safari -0.21).\n- Firefox is about 3,500 visits/day. A 2.9 pp drop there is roughly 100 fewer signups/day. The overall drop is roughly 85 signups/day, so Firefox accounts for essentially all of it.\n- Web conversion fell 0.28 pp while Android and iOS are roughly flat. Firefox accounts for the whole web decline.\n- Channel, country and other platform movements are small (0.1–0.3 pp) and are not concentrated in any one place.\n\n**Why it is a real failure, not a measurement problem:**\n- Backend accounts on web fell 2011 → 1859/day (-7.6%), matching the analytics drop of 1973 → 1821 (-7.7%). The two sources agree, so people really are creating fewer accounts. This is not a tracking error.\n- The Day 22 change \"Updated the layout of the signup form on the website\" lines up with the timing. A layout change that breaks signup on one browser is the likely mechanism.\n\n**Things that look relevant but are not the cause:**\n- The email campaign timing change: email conversion moved only -0.23 pp, and the drop is not concentrated in that channel.\n- The Android 6.6.0 rollout and the Day 23 Android step-recording change: Android conversion is stable (+0.07 pp), and backend and analytics agree on Android.\n- Seasonality and the year-over-year comparison: last year's conversion was about 6.44–6.61% against about 6.42–6.55% now, so there is no unusual seasonal pattern. Visits are up about 37% year over year, but conversion is similar.\n- Traffic mix and bots: no channel or country shift explains a Firefox-specific drop.\n\n**Recommendation:** Reproduce the new web signup form in Firefox and check for broken fields, validation or submit behaviour. Then fix or roll back the layout change for that browser.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1273,
+          "output_tokens_details": {
+            "thinking_tokens": 480
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7396,
+  "collected": "2026-12-14T00:22:34"
+}

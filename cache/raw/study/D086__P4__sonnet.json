@@ -1,0 +1,66 @@
+{
+  "custom_id": "D086__P4__sonnet",
+  "scenario_id": "D086",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the Day 23 Android tracking change caused the drop. The data points away from it, and the drop itself looks small enough to be normal variation.\n\n**Size of the drop.** Conversion averaged about 6.55% over Days 1-21 and 6.43% over Days 22-28, a relative drop of about 2%. Daily conversion in the earlier weeks ran from about 6.31% to 6.77%. Days 23, 26 and 27 (6.24-6.27%) are only slightly below Day 15's 6.31%, and Week 3 was already drifting down at 6.47%.\n\n**Tracking on Android.** If the Day 23 change had broken signup recording, analytics signups would fall relative to backend accounts. They didn't:\n- Android analytics/backend ratio was 1632/1658 = 98.4% before and 1540/1569 = 98.2% after, essentially unchanged.\n- The backend database also shows fewer Android accounts (-5.4%), so the Android dip is not just a measurement artifact.\n- Web, Android and iOS all show the same stable ratio, so there is no tracking gap on any platform.\n\n**Whether Android is really the problem.** Android's conversion fell 0.23 pp, but:\n- The decline is spread across many segments: AE -0.32 pp, US -0.17 pp, organic -0.15 pp, email -0.14 pp, paid -0.13 pp, firefox -0.23 pp.\n- iOS, UK and referral are flat.\n- Both Android versions dropped by similar amounts (7.5.1 -0.28 pp, 7.6.5 -0.21 pp), and the Android visit and conversion movements are modest.\n- This looks like diffuse noise rather than one broken segment. The Day 23 change also came after a weak Day 22 to Day 23 transition that isn't isolated to Android.\n\n**Other candidates.**\n- **iOS 7.11.0 release:** About 60% of iOS traffic moved to the new version. Its conversion (7.02%) is in line with the older versions (7.14% and 7.36%), so it did not hurt signup.\n- **Channel mix:** Visits fell about 2% across all channels, so there is no mix shift.\n- **Seasonality:** Last year's Week 4 conversion was higher than Week 3, so there is no seasonal dip.\n- **Bots:** There are no anomalous visit spikes.\n- **Product bug or pricing:** The Day 5 plan-description change didn't produce a visible step.\n\nMy conclusion is that this is normal variation, with a mild broad softness that does not trace to a single change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3673,
+    "output_tokens": 1568,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D086__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCNNRrWc6JtZxdYBE",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSrhAKEAgUGAI4AUIIdGhpbmtpbmcSDBYjlnaOU3CTVfCaahoMgOvfsiyfEmIe3qZhIjCVR3D2znS4Qf+1kvC5wBSe1RVgGzhl/QVfMUfMx/D0mYwwpTseE2+wwZC94smXoocqyw+Qqo/8okmvhUrQkUVoZxiiERthTD9kOAaOOHePjuhTAMdH953OaM1qRSi8Hw5IyMam34BFDB4C94G73OmNncrZRQdOs3w9zNhro7mQJoxmy+E8OkDV61IoNNQkfS7rQC6fUrKM/rrQQlHxXbZ/z5NHHpO3aHDJzTE6/kX6oESrbPmMz2DxtEHFA9BRAhlEL6tWpDzdKz/9FGi3mMly8R0qsZbkxfy0hOik9vpIkGsjQNI26Xrjp/uIYwtNCJdXwM4ZeHoeHUc8WORaasdxAVOtMPJ85rxIQG0TTdyYOZ3NvdvNobXXXH8GRlTsVHPRPpziQm6Z7Zl0jjvPcl5bSjAIu0wdJg4FciUZg3cYeb2JymkSKHwSIaaxyDIfyoTkaXl4/Q8PEPd1XHWqzPlxoc3DQT80NzT2A07sikG9NArLrItXHrh9ZEZkQmOape4R83R9IsWcywNZJmxjy/43EbMVIayYNTQYVxI5BIuR1wR8PmCgiAdlBaWmiELxqhjsrRVvxkeZX+cIUqE6vJBPiLq400pcGptYjcvX+xeoRhGM0LHrlo6UDj4S9tXCrI9XNb57WlnVZH8Z+PnpVrRBdIGAZnO6VKOfdNk+incnmf/6i6IYEy6NKl5XzFFSvTdjQL9jecUP11YuH7dS9fl0cyY4StaG9h1VYt1cvj1ysyffjJg3X4IxlpRhE022kMkmLA9iTCtW6S79uTNq6ydVpP5slrHj1jESY35o1giADY1iZswzFTYPqyPCkFPNaU1wd3sEXPptDIdjetfmJmVL5k5/jsbYQCIim74zE8o6vzmMtNr/UzV4i69TCY6tR95iarRxFU+1xYKsRan3DqCJDz+FteHVQNX8u2lk33b05EI9vamS4uZ2AnFMukyCHXSNRgWgJAHCUtQuH2qeg9G8zFHASThe/qrAy9c4AM5f+rtE8h2eO/7AG7mqr3hJUma3CoB4xFzGB9hlpsQicxTsZl7vqtqenqZxF1fBRCHyyTukEuimJFMOZBj1o26u+hgxEL8qVkOSkNa7RkajLHvi/jUsFBKYxZIb1kzrsr+OatzG5S/E+cUGOY3Yug/x7ZrfaZ2khqqkGGWD8WBfNPbIsrp4IhC5yRaL57ULrWmgp5iQrS9HXtb4AA9TcySx/G6CuvYEjzJ30kt8gTnw3GvfZsXRFN9mv5K2hkBlkfhWqA8eF4PF0JSVOdby/5uZBaL8F2n3Lr2MDzvd3k49lGv6FFtXizswFLwcgQtlHNB9jkK7Jx3m9pDY8UH8Wof3njoSuPhGCiEGvxhBFlciAFWg6rKVMlfUwcX/tsYYT1N3INRcEFfY2+mqqz4o6Bb1TgBujpsmgyWrzNZO+19Zx7DaCO4dXDmASdiso8EsQyi8wqzmv2Q5bCGe+r3h+eH1gdibPzAGrrSgB4mYYZIEaz0JzUYjD+Q1++CfYTnMBkexdO7DgeaGeqLKYu9KlHKkydw3R0S8zlZLaV7z+jaQXdaEBYW2VECh7HMaj5V0nyWlSDwC+r5BAqf4iOt/EcBWt9FeeYnfCPYq0Sv9C2PcC+0qzM0gkcX7XgAy3y7uaFssUmcjdcdgUm+6sQE8+8UzYpRL+MFFOnvR+PZMsI8opkrtA3/enwM17jDoECyFglXj1TfXbUX5lkFA4EuOu4sVZOm6oWsQH8tfZgj6KPvMJtoz91iprb8uZOb/EI5aQoK9eVkzbf+6Jxvh9QhcqSnJnzIzOfV5rg84U61w6DVau86Pnzk3C1n14Alhg8CD0bXmPuLq1PZ9LxaIzlke4oqAYKVlNk1TZqam+3TYQSAsfLhyseRNzRLuid/UkZ1cHosmwS/JatE9Ig1VQqzRp5AdIiExSrSbu2BTF0kP6zY38hqBpHLkMX2rbzO4ZxKxTfyvUA/Y1k8qt0nJeRdICm0XAQbRVykRc5Kt0Hua3R73dy+C9QlYvotvg+HK+id+0WZ8y8DuLVP9WE1WQoE4e1IXCrydYrBfArCOTmJz4NvJs679u//NBXxyp9bzowYjh9XItnzO8GNZZUxrUn46PT57NudAYWtl/VhqhM89PqzIltVTjOxmbOSe98YhwmX227vH8bzu3lsyPeGL/OD7co1Edempf5jk1mZ8NmoajD8lVkBPOP2hpsGqcOpEA1mwr2oJDhRvouhGattXohdO0t+WNdfeU9JnffvgW83w4C79EeZUJ3jYR7WNq0bEbz44C32gyFcboog8c7Pk8hvQEDtcGHR912gItzduHr0YaswXb8bdGWf9ugb76QEd9VOaSo7YtJoXnkT8RHMQ1BXw8kgGM9MDg5a+K/E75kT4oLAXPOzxv/s2tf4mWPfsK65E+wKd4y9+iCHb/CHWjkdkDMIve33S/DVUBVwOoMazQ4Kw2/2jhdSW0A1rvPIDaDA62zgcNsgf1IZnWmxrD1x6eFjOAPmGy/KYUiLfMeAsG9WoTmdPRcxsVmp4JUbi9sWd8pMhmC6zoO05LEiRaJfosNvkAl74MjO/T1EPVx8J3XIFBtb1ycgsX2cghP4EPQhEG1cv3kjw294zbOt6unKTxx3EfAuF/+5IExl2rIT2bPzHiAgR1m7TInHqEN1WCKnSbC6NERP6FqCnIkSYxY9TK+1v1I+p5xN0KYrNaR1CGT1Vmz41alL9ZTZJ8V0lMTZz4g4YAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the Day 23 Android tracking change caused the drop. The data points away from it, and the drop itself looks small enough to be normal variation.\n\n**Size of the drop.** Conversion averaged about 6.55% over Days 1-21 and 6.43% over Days 22-28, a relative drop of about 2%. Daily conversion in the earlier weeks ran from about 6.31% to 6.77%. Days 23, 26 and 27 (6.24-6.27%) are only slightly below Day 15's 6.31%, and Week 3 was already drifting down at 6.47%.\n\n**Tracking on Android.** If the Day 23 change had broken signup recording, analytics signups would fall relative to backend accounts. They didn't:\n- Android analytics/backend ratio was 1632/1658 = 98.4% before and 1540/1569 = 98.2% after, essentially unchanged.\n- The backend database also shows fewer Android accounts (-5.4%), so the Android dip is not just a measurement artifact.\n- Web, Android and iOS all show the same stable ratio, so there is no tracking gap on any platform.\n\n**Whether Android is really the problem.** Android's conversion fell 0.23 pp, but:\n- The decline is spread across many segments: AE -0.32 pp, US -0.17 pp, organic -0.15 pp, email -0.14 pp, paid -0.13 pp, firefox -0.23 pp.\n- iOS, UK and referral are flat.\n- Both Android versions dropped by similar amounts (7.5.1 -0.28 pp, 7.6.5 -0.21 pp), and the Android visit and conversion movements are modest.\n- This looks like diffuse noise rather than one broken segment. The Day 23 change also came after a weak Day 22 to Day 23 transition that isn't isolated to Android.\n\n**Other candidates.**\n- **iOS 7.11.0 release:** About 60% of iOS traffic moved to the new version. Its conversion (7.02%) is in line with the older versions (7.14% and 7.36%), so it did not hurt signup.\n- **Channel mix:** Visits fell about 2% across all channels, so there is no mix shift.\n- **Seasonality:** Last year's Week 4 conversion was higher than Week 3, so there is no seasonal dip.\n- **Bots:** There are no anomalous visit spikes.\n- **Product bug or pricing:** The Day 5 plan-description change didn't produce a visible step.\n\nMy conclusion is that this is normal variation, with a mild broad softness that does not trace to a single change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3673,
+          "output_tokens": 1568,
+          "output_tokens_details": {
+            "thinking_tokens": 668
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7402,
+  "collected": "2026-12-14T00:22:34"
+}

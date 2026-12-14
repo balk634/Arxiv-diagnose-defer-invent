@@ -1,0 +1,61 @@
+{
+  "custom_id": "D097__P1__sonnet",
+  "scenario_id": "D097",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 7.47% (Days 1-21) to about 7.32% (Days 22-28), a relative drop of roughly 2%. That is small, and it sits within the range of earlier daily and weekly swings (Day 14 was 7.07%, and Weeks 2 and 3 were already at 7.43%).\n\nChecking each candidate cause:\n\n- **Android 4.7.0 release (Day 23):** The signup button moved, but Android conversion is flat (6.58% to 6.57%), and 4.7.0 converts at 6.56%, in line with the older versions. This is not a product bug.\n- **Web event change (Day 24):** Backend accounts and analytics signups differ by a similar gap before and after. Web is 2907 vs 2829 before, a gap of 78, and 2856 vs 2779 after, a gap of 77. There is no sign of tracking drift, since the analytics count is not diverging from the backend.\n- **Pricing change (Day 24):** The drops are spread across all platforms, channels and countries, and they are small. No segment shows a sharp step-change.\n- **Traffic mix:** Visits per segment are essentially stable (about +1%), so there is no meaningful mix shift.\n- **Bots:** Visits are flat and signup-start rates look normal.\n- **Seasonality:** Year over year, conversion is roughly the same (7.32% vs 7.38%), so there is no unusual seasonal effect.\n- **Backend accounts:** These fell about 1.4% (5795 to 5715), consistent with the small noise in conversion.\n\nThe segment-level declines (iOS -0.32 pp, referral -0.34 pp, edge -0.32 pp) are modest and not concentrated in any single segment that has a corresponding change. The decline looks like normal variation, and no single cause stands out.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3674,
+    "output_tokens": 644,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D097__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC9io3f5Bvm7UEo8o",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 7.47% (Days 1-21) to about 7.32% (Days 22-28), a relative drop of roughly 2%. That is small, and it sits within the range of earlier daily and weekly swings (Day 14 was 7.07%, and Weeks 2 and 3 were already at 7.43%).\n\nChecking each candidate cause:\n\n- **Android 4.7.0 release (Day 23):** The signup button moved, but Android conversion is flat (6.58% to 6.57%), and 4.7.0 converts at 6.56%, in line with the older versions. This is not a product bug.\n- **Web event change (Day 24):** Backend accounts and analytics signups differ by a similar gap before and after. Web is 2907 vs 2829 before, a gap of 78, and 2856 vs 2779 after, a gap of 77. There is no sign of tracking drift, since the analytics count is not diverging from the backend.\n- **Pricing change (Day 24):** The drops are spread across all platforms, channels and countries, and they are small. No segment shows a sharp step-change.\n- **Traffic mix:** Visits per segment are essentially stable (about +1%), so there is no meaningful mix shift.\n- **Bots:** Visits are flat and signup-start rates look normal.\n- **Seasonality:** Year over year, conversion is roughly the same (7.32% vs 7.38%), so there is no unusual seasonal effect.\n- **Backend accounts:** These fell about 1.4% (5795 to 5715), consistent with the small noise in conversion.\n\nThe segment-level declines (iOS -0.32 pp, referral -0.34 pp, edge -0.32 pp) are modest and not concentrated in any single segment that has a corresponding change. The decline looks like normal variation, and no single cause stands out.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3674,
+          "output_tokens": 644,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7432,
+  "collected": "2026-12-14T00:22:34"
+}

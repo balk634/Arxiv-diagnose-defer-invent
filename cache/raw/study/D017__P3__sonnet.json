@@ -1,0 +1,66 @@
+{
+  "custom_id": "D017__P3__sonnet",
+  "scenario_id": "D017",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The overall dip is small, and the iOS tracking change is not what caused it. The one real decline is in Chrome on web.\n\n**Overall movement**\n- Conversion went from about 7.05% (Days 1-21) to about 6.92% (Days 22-28), a drop of roughly 0.13 pp, or about 2% relative.\n- Daily conversion in the earlier weeks already ranged from 6.67% to 7.39%, so the overall dip is within normal noise.\n- Year over year, conversion is about the same: 6.92% this week against 6.98% last year.\n- Visits are down only about 1.5%, with no unusual shift in channel mix.\n\n**The iOS tracking claim**\n- iOS conversion is flat (+0.05 pp).\n- Backend accounts and analytics signups for iOS move together (1121 to 1111 in the backend, 1109 to 1099 in analytics), and the gap between them is unchanged.\n- So the iOS recording change did not distort the numbers or drive the drop.\n\n**Android 7.8.0**\n- The new version took about 35% of the traffic from the older versions.\n- Its conversion (6.23%) is in line with the older versions (about 6.0-6.2%), so the moved signup button did no visible harm.\n\n**Where the real decline is**\n- Web conversion fell 0.37 pp, and the browser split shows it is concentrated in Chrome: 7.57% to 6.78%, down 0.79 pp.\n- Chrome sees about 84k visits a week, so that gap is far larger than sampling noise. Safari, Edge and Firefox are flat or up.\n- Backend account creation on web fell by about 6% (1657 to 1552), matching analytics (1632 to 1531). The fewer signups are real accounts, not a measurement artifact.\n- A decline that is real, limited to one browser, and confirmed by the backend points to something in the web signup flow misbehaving in Chrome. Web changes on Days 23-24 (the form help text and the plan descriptions) are candidates to check, but nothing in the export isolates which one.\n\nI am only moderately confident in the cause: the segment is clear, but the changelog does not name a Chrome-specific change.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 52",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1626,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D017__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCZ2zr1AJTNZhQgWw",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The overall dip is small, and the iOS tracking change is not what caused it. The one real decline is in Chrome on web.\n\n**Overall movement**\n- Conversion went from about 7.05% (Days 1-21) to about 6.92% (Days 22-28), a drop of roughly 0.13 pp, or about 2% relative.\n- Daily conversion in the earlier weeks already ranged from 6.67% to 7.39%, so the overall dip is within normal noise.\n- Year over year, conversion is about the same: 6.92% this week against 6.98% last year.\n- Visits are down only about 1.5%, with no unusual shift in channel mix.\n\n**The iOS tracking claim**\n- iOS conversion is flat (+0.05 pp).\n- Backend accounts and analytics signups for iOS move together (1121 to 1111 in the backend, 1109 to 1099 in analytics), and the gap between them is unchanged.\n- So the iOS recording change did not distort the numbers or drive the drop.\n\n**Android 7.8.0**\n- The new version took about 35% of the traffic from the older versions.\n- Its conversion (6.23%) is in line with the older versions (about 6.0-6.2%), so the moved signup button did no visible harm.\n\n**Where the real decline is**\n- Web conversion fell 0.37 pp, and the browser split shows it is concentrated in Chrome: 7.57% to 6.78%, down 0.79 pp.\n- Chrome sees about 84k visits a week, so that gap is far larger than sampling noise. Safari, Edge and Firefox are flat or up.\n- Backend account creation on web fell by about 6% (1657 to 1552), matching analytics (1632 to 1531). The fewer signups are real accounts, not a measurement artifact.\n- A decline that is real, limited to one browser, and confirmed by the backend points to something in the web signup flow misbehaving in Chrome. Web changes on Days 23-24 (the form help text and the plan descriptions) are candidates to check, but nothing in the export isolates which one.\n\nI am only moderately confident in the cause: the segment is clear, but the changelog does not name a Chrome-specific change.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 52",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1626,
+          "output_tokens_details": {
+            "thinking_tokens": 860
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7344,
+  "collected": "2026-12-14T00:22:34"
+}

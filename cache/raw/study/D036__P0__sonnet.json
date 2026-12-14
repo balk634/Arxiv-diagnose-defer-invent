@@ -1,0 +1,66 @@
+{
+  "custom_id": "D036__P0__sonnet",
+  "scenario_id": "D036",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 7.11% (Days 1-21) to 6.85% (Days 22-28), which is the 3.8% relative drop Maya noticed.\n- **Channel mix is the one segment that clearly moved.** Paid visits fell 19.4% (15.8k to 12.7k per day), while organic, referral and email were roughly flat. Paid is the highest-converting channel at about 9.8%, against 5.4-7.4% for the others. Paid's share of visits fell from about 27.5% to about 23.2%. That shift alone accounts for roughly 0.14 pp of the 0.26 pp drop.\n- **The rest of the drop is small and spread widely.** Within-channel conversion slipped slightly, mostly in paid (-0.31 pp). That fits the Day 23 change to paid campaign wording, which plausibly changed who clicks.\n- **Tracking looks fine.** Backend accounts and analytics signups track each other at about 98% on every platform, both before and after the Day 23 web event revision. There is no sign of undercounting on web.\n- **No product bug is visible.** Starts and completions fall together, and every platform and country is down by a similar small amount. The Android 7.7.0 rollout shows conversion in line with the older Android versions. The iOS 7.14.0 drop of 0.74 pp is on a small segment and looks like noise.\n- **Not seasonal.** Last year's conversion was flat across the same weeks (7.12% in week 4), and this year's visits are up year over year.\n- **Not bots or pricing.** No traffic spike or pricing change appears in the data or changelog.\n\n**Conclusion:** The drop is mostly a traffic mix change, with fewer high-converting paid visitors, plus a small dip in paid conversion likely tied to the campaign wording change. I can't fully rule out normal variation, since the drop is modest.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3626,
+    "output_tokens": 1427,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D036__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCS67gNq9QaECNEFD",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 7.11% (Days 1-21) to 6.85% (Days 22-28), which is the 3.8% relative drop Maya noticed.\n- **Channel mix is the one segment that clearly moved.** Paid visits fell 19.4% (15.8k to 12.7k per day), while organic, referral and email were roughly flat. Paid is the highest-converting channel at about 9.8%, against 5.4-7.4% for the others. Paid's share of visits fell from about 27.5% to about 23.2%. That shift alone accounts for roughly 0.14 pp of the 0.26 pp drop.\n- **The rest of the drop is small and spread widely.** Within-channel conversion slipped slightly, mostly in paid (-0.31 pp). That fits the Day 23 change to paid campaign wording, which plausibly changed who clicks.\n- **Tracking looks fine.** Backend accounts and analytics signups track each other at about 98% on every platform, both before and after the Day 23 web event revision. There is no sign of undercounting on web.\n- **No product bug is visible.** Starts and completions fall together, and every platform and country is down by a similar small amount. The Android 7.7.0 rollout shows conversion in line with the older Android versions. The iOS 7.14.0 drop of 0.74 pp is on a small segment and looks like noise.\n- **Not seasonal.** Last year's conversion was flat across the same weeks (7.12% in week 4), and this year's visits are up year over year.\n- **Not bots or pricing.** No traffic spike or pricing change appears in the data or changelog.\n\n**Conclusion:** The drop is mostly a traffic mix change, with fewer high-converting paid visitors, plus a small dip in paid conversion likely tied to the campaign wording change. I can't fully rule out normal variation, since the drop is modest.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3626,
+          "output_tokens": 1427,
+          "output_tokens_details": {
+            "thinking_tokens": 750
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7245,
+  "collected": "2026-12-14T00:22:34"
+}

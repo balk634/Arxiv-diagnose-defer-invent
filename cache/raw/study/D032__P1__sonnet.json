@@ -1,0 +1,66 @@
+{
+  "custom_id": "D032__P1__sonnet",
+  "scenario_id": "D032",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** The 1.8% relative drop (about 6.14% to 6.03%) is explained by a shift in channel mix, not by any change in how visitors convert.\n\n- **Paid traffic fell:** Paid visits are down 13.7% per day, from 11,153 to 9,628. Paid targeting was changed on Day 24. Organic, referral and email visits are roughly flat or slightly up.\n- **Conversion within each channel is stable:** Paid is 8.71% vs 8.65%, organic 4.84% vs 4.79%, referral 6.54% vs 6.55%, and email 5.65% vs 5.78%.\n- **Mix explains the whole drop:** Paid converts far better than the other channels (about 8.7% vs about 5.3% combined). Its share of visits fell from about 25.1% to about 22.3%.\n  - Reweighting the unchanged channel rates by the old and new shares gives about 6.14% before and 6.03% after.\n  - That matches the observed numbers almost exactly.\n- **The Day 23 trial-terms change is not implicated:** Day 23 conversion was 6.28%, which is above average. No segment shows a step down afterward. The Day 25 dip (5.50%) is a one-day outlier, and Day 28 is 6.58%.\n- **No tracking problem:** Backend accounts vs analytics signups differ by a steady ~1.6% on every platform, in both periods. The Day 24 iOS recording change did not move iOS conversion (6.63% vs 6.67%).\n- **No product bug:** Platform, app version and browser conversion changes are small and mixed in direction. iOS 5.16.0 converts at 7.15%.\n- **No seasonality:** Year-over-year conversion is similar (6.03% vs 6.15% last year), and visits are up about 20% year over year.\n\nThe paid targeting change on Day 24 is the likely cause of the lower paid volume. If the team wants the old conversion rate back, it should look at restoring paid volume or quality.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3670,
+    "output_tokens": 1514,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D032__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBhSUEQvSFQsrpxCo",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** The 1.8% relative drop (about 6.14% to 6.03%) is explained by a shift in channel mix, not by any change in how visitors convert.\n\n- **Paid traffic fell:** Paid visits are down 13.7% per day, from 11,153 to 9,628. Paid targeting was changed on Day 24. Organic, referral and email visits are roughly flat or slightly up.\n- **Conversion within each channel is stable:** Paid is 8.71% vs 8.65%, organic 4.84% vs 4.79%, referral 6.54% vs 6.55%, and email 5.65% vs 5.78%.\n- **Mix explains the whole drop:** Paid converts far better than the other channels (about 8.7% vs about 5.3% combined). Its share of visits fell from about 25.1% to about 22.3%.\n  - Reweighting the unchanged channel rates by the old and new shares gives about 6.14% before and 6.03% after.\n  - That matches the observed numbers almost exactly.\n- **The Day 23 trial-terms change is not implicated:** Day 23 conversion was 6.28%, which is above average. No segment shows a step down afterward. The Day 25 dip (5.50%) is a one-day outlier, and Day 28 is 6.58%.\n- **No tracking problem:** Backend accounts vs analytics signups differ by a steady ~1.6% on every platform, in both periods. The Day 24 iOS recording change did not move iOS conversion (6.63% vs 6.67%).\n- **No product bug:** Platform, app version and browser conversion changes are small and mixed in direction. iOS 5.16.0 converts at 7.15%.\n- **No seasonality:** Year-over-year conversion is similar (6.03% vs 6.15% last year), and visits are up about 20% year over year.\n\nThe paid targeting change on Day 24 is the likely cause of the lower paid volume. If the team wants the old conversion rate back, it should look at restoring paid volume or quality.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3670,
+          "output_tokens": 1514,
+          "output_tokens_details": {
+            "thinking_tokens": 800
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7384,
+  "collected": "2026-12-14T00:22:33"
+}

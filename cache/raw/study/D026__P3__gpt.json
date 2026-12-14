@@ -1,0 +1,141 @@
+{
+  "custom_id": "D026__P3__gpt",
+  "scenario_id": "D026",
+  "framing": "P3",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The drop points to the Android 4.4.0 rollout, not the web tracking change. Android had the largest platform conversion decline, and the new version converted at 6.01%, below both older Android versions. Android backend account creation and tracked signups both fell by 63 per day, while the gap between web backend accounts and tracked signups stayed at 19 per day. That points to a real loss of completed signups, most likely a bug in the reordered Android signup flow. The dashboard doesn’t identify which step failed.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 93",
+  "error": null,
+  "usage": {
+    "input_tokens": 2708,
+    "output_tokens": 240,
+    "reasoning_tokens": 97,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c5541cc8190bd1d5dc1373c6c98",
+    "custom_id": "D026__P3__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "8fb3f08f-4d33-4337-be88-52854fbc0926",
+      "body": {
+        "id": "resp_0e9e2cf42b8b57e0016b1f0439230087d1bda6e2eecea96985",
+        "object": "response",
+        "created_at": 1797194809,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194811,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_0e9e2cf42b8b57e0016b1f0439cc7887d1953cbe40671d18b0",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwQ77oi91e7EWCRUT9ZydtPbxIdVPqp4Y-vqUHazRhidWPyJwNO-oJ8_OhreRhM77NPmifXSK72k4Hm8vK9JZDWoOJOJVRBw7HuIEu7cZoCR36zaaYCvyIBlcTVhV5mNIW1ld1d2g6B4BL5Kuff2Pgn0okDl8TczkdiEYSa35lCFKaIy5LRCdtORc-m9iyzw80AntTctoZ-Z6YEgXXjW68OZVBuDqfI6BCyym1YXCZ4jUpVOuqGIwAxyrEvNyZhXUnsvH89p4ZW72yI-9WDN2J5NhkSGb4a3hy57mf3xqjEU5zssjCyL6lBDENOJ3984i6LImTVcfPiT8T9GEUa3xLXOSVQpRBgxKtjPjN1UqCvwCMvy75Q1RbcURet80bMrAyUfF40DtyrW2GlIRuVqRckaRJ0qSYNJPLENogDJ_HsRB4qPftAnfD4LalLgkUlv2hocc8Hm9pfpKUN-YC-fVrTShh4FxURmMKfzqi2o98zp_i8B11OMgk0Hd2JDgrE5y94rX6y_rXGeO7MqhnLqEUl7fm9GI2zwWj3pcAeUwcKWCGeqQuvwR2cslqpXDpLUo3JmzERNnT9vTNd0TOL3l2_LOyZ4vsFJDPFTOIQv3ZHZEWx_IYdAj1UPynswZWdXx96BFV2zIfcC7VJluGCqio3nZ2UJfDd9BHvzMyBKaBbKoll27s7tOlFI9Cbg9O5-Unt5UCaITuzD95aLI9rfFQioWUYa8b4vrwpUCXq6B_p_rL0YHeFbQNcqwUTsHmiAJw9wu4bLuB1-bgVAfFxMXV-AhHu5F2AP_LE5084I3ikhd1fxiag7wo6WGmyClaTYM9P3Wshd9j9XegBX8F1ss4y3hJ-f-Z2nD1l3jSD_Zoz6m3-4hEybap6Ofehx27pKMqgDcihVmMdCyXunn3U6IK-AXjVwWdCTAkdl_paxi1u-YAckZzjGyVFIDfq-n7URiEB4us4fHYGbpUimY1qC26RbIs-dBaGpLdSMqWSNTGH_itTPtAwQZabmCXXXCoCP-cNp6OgY5JNdFmruJr_Hp6w6oVEV8Vl9PAc3vegODlkLZCFlsL6UKvmVJXZP6jy0czTGmhgYiWCWxd1XjvgMswbOeQRFBCMEe4s998Mj7nilZT7GCIvke9mFJ5L7UTtyyQ-bGjbqeEybBtZy5sUdpe5qxhWd0_icL75tUVOjSSys-MtzUL-cQBEaZI4kwRAzm_QTxzafDN0Z1tGZiIJu0s3fu1ac4U7L-LEY7Ugc_xHZvO--XGjZ-xs1ERsgR0ETjSA-QUVCuW39JzCLITtCtaElwG2rF0AZ_k7DerYOI4RwjqAcPbjkVKN9EcoGzL9JufXN0Olo4zordujRktdB58Be4R9RSvRrTmB3qYUr56I30SfYbFJ0LUuPO-ZGczv_-37oJEV7ZUge6lFH-GmZHrNXHh-BZhv36dBIJWAyyt8yFcEMpQM9-MCa_AdmEsrSL4kL9o-QlV26NuzDMGiEJGTSnZbEa4iwwQl8JFO8cLApwEPnH1DS5aS4GkkyMrqIZFZELBqQ7kkoWHMwlxK8J7JJda6EXIBRBiVQ3zKzHPGC3DmXOE0AxWX-cbjjRdRqRFrj4mHKS_kWIdiNT7pLiDVJRFo4adbIEwgKSYA5-UGw81IEFKxw_34C-KZpTmfrSu_I-3V1_knbO9QS3JO6wI3VuLHeTTdjeg-TrHJadal4JC-7nn_1nFMt4GVAn0-mTJ0qJImFf6BzYroV-72G417_n94UBOo3PKTqNfXwGnnThDAteggdJikeFj--heXrDy6mCta9Fl12IaqRlwKkrIy8Ln0m20qV12oCtcVNMC_MJWT6mBBuh_Cwz8ay9ktHd-A5uU-KJU1aQB77wWefeWrTdYljnZ0zwDLcA4Pnwsd3QJwTsN9xt9iaTocY56n_q9cy5kKhBUVRZqX1ACC_2wc6H2tu_4fCYkpt44Fc03SmF81INPg9g51AR_abthkp8_JkXE3TkvRQ4cHSScdGNM4jgLwVrsLwFglaX_2Ydy32Ivwoweffrm55qFY1iEL5qpe1ZDE9z08gjsstGRd9YPaWJenCZDXAaB-DJU3xgw_OzQsSS3IedMgQvg-RcydyjDJn8KswgLbdDz20KJP5kWzCwh3JO31ziLnulzMHNY_qQdSztzG54hv0R_9deWwvqTJHluwZjGkHh0vqlUskFlo94bQ8Ma-YFXlHNppmlmIAWzITRXF4Qc8smBJ-M_iYRJiLy-xFMiL83mzRfzEEorORRU5DH9iAlWbz5zz3pRZ_0cs9LW9TsNb4_bc5u1Y5uIUuZJqxJXG6FmZ5T0k0i3w8DFfZ3QFU3BcXjd-YaUXDwa2mDKa3huh1l_5QzB6UWiaYVlEH3vm8lwa37-dgGXj1vTuYQq0dXVgHGaMr5dkN2TKWI_D1fXa6fLKm6h5uW6FjXYqwjK8jOsm9N2R_OlNiMWh4g9s7oimOakge62UIYo6e9snJoGmw-xW_szeToV_TUs1M2CwWzgEgcnSLVsZXMGh4B3s5rUWvksc78weO4WUkT0WNZK5bBUkj8PWPTC3vgnOjvC6Zs6RluLw4ceGdOggrRcsACNOxzCQBuFQG1IDz67TVVImtNIDAKSueiaZCqR_sOQKZTeIS6wP2TX8dvXUO-sfcTLbrbJGhBH3ZfwS-alf-6a5KbMSvsLbnjffE4SNMbGyRjfd3wpI7kY9mIdhu4uZBiQ59RvlT_VMlHXob2KFfs6JQsOcKsvYJi8HiCD-sqPBtGhB-DT94XkhG4ZSjgqyH2JXPbH7-ByYKvNE9a5V-YSjTTz9p6CkdXBErIGkG9RBFDLEYzL2JhEBJoQlJVtvn96Y2fTqga1cbcwWpciLS5QKdoqMmFr6EpLr-yOnu7s6N0M9pu-y12DbSeijCEiupu1NJba25RRwh8cEOhsBL603AdiLZtX76mCEraz3_5NS0DwpfZe7PgbqwvMBq1VxMSOUcksDnXgpynLDyBpAdh5zY6g5AIb8OPk7yJbOTP7l829FwFfX3trcLxvNDT701KJjyhPS7Ojyskfrs1py0uFxyUigt_GkdemQTTP9GzAhPqXkidVvcBMAwXVUjBSc5iEN8INmNSYFNvTmj865I8z6Rez7-UN4x2NP9uR3QTKVXvJgAhIIvT6JEFG8p9mQwOf7Fv-l97LEhbPTQ883NAPcZSpww4cJJ8Es_SGvUrngBn77kVRUpO2kqGMf2FeccVKokX1aj0zDkeWeEJzAZRmUMiaTQJ1AJmzGq6QhmbuLNSVCSNaFpgANHubjef84iu_jR_49OURYl7Mn98ChaJWfQhuQgcDgkzjnvHflGW1E5TZr-yapeO8QsMdehkooDxFidgDxqIBYuPONM7wvjFMpxriftqhTPnc4PYieNec2IzktePLnywLhiRbJv2UwW_qBFpyNQSYOXT2HKqFwdpK2a5lF_kCfWzkgYdSDAdGZ817iyVePVDFQlKaL30UBJR-s3xokm5zi9uzpUBXGklHp10ygbzt-e4hKbDA58Q7aPeoGzG1xKtKcTTaK_5exlVAoDp4yDkmPl6IJUNUCqFbW1RmG_xhN7og2i",
+            "summary": []
+          },
+          {
+            "id": "msg_0e9e2cf42b8b57e0016b1f043a84e487d198fd2eaee79e0717",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The drop points to the Android 4.4.0 rollout, not the web tracking change. Android had the largest platform conversion decline, and the new version converted at 6.01%, below both older Android versions. Android backend account creation and tracked signups both fell by 63 per day, while the gap between web backend accounts and tracked signups stayed at 19 per day. That points to a real loss of completed signups, most likely a bug in the reordered Android signup flow. The dashboard doesn’t identify which step failed.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 93"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2708,
+          "input_tokens_details": {
+            "cache_write_tokens": 2705,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2705
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 240,
+          "output_tokens_details": {
+            "reasoning_tokens": 97
+          },
+          "total_tokens": 2948
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7357,
+  "collected": "2026-12-14T14:01:54"
+}

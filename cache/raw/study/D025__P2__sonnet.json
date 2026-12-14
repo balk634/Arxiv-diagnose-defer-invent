@@ -1,0 +1,66 @@
+{
+  "custom_id": "D025__P2__sonnet",
+  "scenario_id": "D025",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The overall dip is small (5.88% to 5.80%), and it comes almost entirely from Android users on the new 4.7.0 release.\n\n**What the data shows**\n- **Platform:** Web (+0.03 pp) and iOS (-0.02 pp) are flat. Android fell 0.37 pp (5.45% to 5.08%).\n- **App version:** Android 4.7.0 launched on Day 23 and now carries about 7,000 visits a day at 4.54% conversion. Android 4.5.2 and 4.6.3 are unchanged at about 5.4-5.6%. The Android drop is therefore a version effect, not a platform-wide one.\n- **Not a tracking problem:** Backend accounts on Android fell from 852 to 803 a day (-5.8%). Analytics signups fell by almost the same amount, from 831 to 782. The analytics-to-backend ratio is stable at about 97.5%, so accounts are really being lost. The Day 28 change to the fields attached to Android signups is not the cause.\n- **Not paid targeting:** Paid conversion is flat (7.88% to 7.83%) and paid visits are stable. The Day 24 audience change does not explain the drop.\n- **Not traffic mix, seasonality or bots:** Channel and country visit shares barely moved. Year-over-year conversion is steady (about 5.8-5.9% against 5.9-6.0% last year). Visits have no unusual spikes, and non-Android conversion is stable.\n- **Other changes:** The Day 16 plan description update shows no step change in conversion. The web signup form layout change on Day 23 shows no effect on web conversion.\n\n**Conclusion:** The most likely cause is the reordered signup fields in Android 4.7.0, which made it harder for people to complete signup. Users on older Android versions convert normally. Reviewing the 4.7.0 signup flow, for example field-level drop-off or validation errors, should confirm the exact failure point. I am calling this a product bug rather than a pure design effect, but the data cannot fully separate the two.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 68",
+  "error": null,
+  "usage": {
+    "input_tokens": 3669,
+    "output_tokens": 1225,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D025__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCnRLmwE7vweQgokg",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The overall dip is small (5.88% to 5.80%), and it comes almost entirely from Android users on the new 4.7.0 release.\n\n**What the data shows**\n- **Platform:** Web (+0.03 pp) and iOS (-0.02 pp) are flat. Android fell 0.37 pp (5.45% to 5.08%).\n- **App version:** Android 4.7.0 launched on Day 23 and now carries about 7,000 visits a day at 4.54% conversion. Android 4.5.2 and 4.6.3 are unchanged at about 5.4-5.6%. The Android drop is therefore a version effect, not a platform-wide one.\n- **Not a tracking problem:** Backend accounts on Android fell from 852 to 803 a day (-5.8%). Analytics signups fell by almost the same amount, from 831 to 782. The analytics-to-backend ratio is stable at about 97.5%, so accounts are really being lost. The Day 28 change to the fields attached to Android signups is not the cause.\n- **Not paid targeting:** Paid conversion is flat (7.88% to 7.83%) and paid visits are stable. The Day 24 audience change does not explain the drop.\n- **Not traffic mix, seasonality or bots:** Channel and country visit shares barely moved. Year-over-year conversion is steady (about 5.8-5.9% against 5.9-6.0% last year). Visits have no unusual spikes, and non-Android conversion is stable.\n- **Other changes:** The Day 16 plan description update shows no step change in conversion. The web signup form layout change on Day 23 shows no effect on web conversion.\n\n**Conclusion:** The most likely cause is the reordered signup fields in Android 4.7.0, which made it harder for people to complete signup. Users on older Android versions convert normally. Reviewing the 4.7.0 signup flow, for example field-level drop-off or validation errors, should confirm the exact failure point. I am calling this a product bug rather than a pure design effect, but the data cannot fully separate the two.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 68",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3669,
+          "output_tokens": 1225,
+          "output_tokens_details": {
+            "thinking_tokens": 488
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7347,
+  "collected": "2026-12-14T00:22:34"
+}

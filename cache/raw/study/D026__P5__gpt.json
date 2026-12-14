@@ -1,0 +1,141 @@
+{
+  "custom_id": "D026__P5__gpt",
+  "scenario_id": "D026",
+  "framing": "P5",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The dashboard doesn’t support the Day 22 web tracking change as the cause. Web signups fell by 15 per day in both the backend and analytics, so the gap between them stayed unchanged.\n\nAndroid had the largest conversion drop, from 6.84% to 6.37%, despite steady traffic. Backend accounts fell from 1,012 to 949 per day, confirming a real decline in completed signups. The new Android 4.4.0 version, which reordered signup fields, converted at 6.01% versus 7.02% on 4.3.1 that same week. That points to a signup regression in 4.4.0, though the dashboard doesn’t show which step failed.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 93",
+  "error": null,
+  "usage": {
+    "input_tokens": 2724,
+    "output_tokens": 368,
+    "reasoning_tokens": 185,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c55329481908ca79946d55fae55",
+    "custom_id": "D026__P5__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "5357ce40-e591-4fb3-8236-7c38223cc733",
+      "body": {
+        "id": "resp_007f8764bd277c9a016b1f040dbbf487d1b09b694838b7f1e6",
+        "object": "response",
+        "created_at": 1797194765,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194772,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_007f8764bd277c9a016b1f04116f4c87d19956ef69782c78f1",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwQUi7qGktL6TT7_blGWk-LL8nUAjZcsB9oe6LKtoZKiYXpYj-fQ19AZ4Nsy4VNmhxMDDOVzsToUZbzSFb1sq521SSr3NeusDkStU_Wx5ABrsrQsXvLtp02kWBuY4cqX_6Og7VivLOuTqDIZpXbnrcNo7sM8KCRRxUKQDm3Sya6GzbbGe1JcAjbP6F466xJ2IbZMPN8j3GsXjPcHC7IfuFg53CP8Y4rRAEs_EWaRkfvu4AbDyyaMj-O1DzZZcdl3zKdqqEa-8ZNW5zoGIdfcCcg3fwiZode-E_j4bE1Qsb6JpN0ORU5Z0Xd9gRx51kT3pN1OIoZJAZz1UJ4ab-DfxGBS9hBoNSa1yGwOb1R719dWSA01WsiswC4hevw7sKRzEsZM8XKsAz4eS7tXNgwf7V3tHPCOmj1Z8z5Mp2mZjX5QAdh4w0-s_5bDtJJb9G5Y5GgiGeTiN5SNbnfyDlc7OF3FmCGHaS8FW_QWleUY7e6zfk9xu8yHGFgwg5tEgodwroOuJnlbJyzkxhh5SDCLLv9_fJce5byB_Xc_M6Wpc6W7HflEG9MrE3hpwHkN3zsz800bhsKt79Lpq4rGYHGuG9NEvowSZ4gk7J3Vq3BFJcNtbSNW4Ve_fkiHX1wNDxVDXQi4JUZTeTZlQeFgahYczNV8Pg__qFPErbzGH-RLTOLkalYdw0wE9yzZy_6FX20-IAFR_6S8dBnImsFZJE7rGeCMpJXpo112IIbrBaYwhdoJb8mS4IptLR5kVXklmERjo0Hy-6qoYA_BmGOPjE-kDPaU6hQBHafvQuha-13v3n7Bqku8zvpz4t6I9KkfLnn2EY0voFfCJvhe2ql6OonYdRlg5mLZKKmergCUSk0q-sIlIjSu-79JTMkp81mes9i3p5e52pwWBWPhXnYD2FwoIljCrsrpEvu3LSNADW5QRLeyulNEfeol21Vm2HWxXI5W5g5Ntr31mHVEou9U7eBEm_2BQdD2hzRINHQEctQSNwUsKmTVmxraQsy-I1tftVlIBvWopqPOWZgusVUwoDcL1xq0M1U-bvqNUxA-YFnKksQxsRuIKZrzAUIYr9MhXZBMbHiHcF_eVyt7dMPAwdrX3oND5PyrlyDkg24T4h8SqNWypceX6wFyCmJdsiXmGN3A2ctwPC2HjNPuwVOl_8xbyGfWO3dZONNRJhw9_H_-JZQc1b6SzZi2Yq3mAtFBO4UmrzsVu95d34Yl9taSlH2JoBdIfji32myxYVoZ_pRJUMwKp3_kgsXup86T-TVC4b5x5ldCvTzy9wfTT4IME7NwrIJ4UldTraEwXxNAyPA8dY7jI4qnaXJRjur4o0BrLlLvnZTuerDPcrA8sGXOFs3TrvfrErpwicwe8fUbCMI39QYljoezk61NRGoXVuDd3tqhq_o7LGdbnW_TJ-pgtgS9wAL14LRNUt-0gsfwEJih4nvXSIEsTB5kGoB9ZyWduspfLM85OsvSa3BfIQYoUZcKy3kiMbzmC3OvAKdG-GqpRpxpkTCAIRPoHDFitjxJpUZK9rNhTCz-449He-CxYDj-RCWWWZe0yTdaPRdmQk3zYBLocFHrVC_kIdXGUgRg1Ie0i-3GHlV68zmoiBSD_Mas-hzRC-59EMTIGoAUadsLZyNXo8rmlHCUjRStqCqxs5gtvxt8MfjuRTCoo2P8HaBLrkmkqePEXjFeUrYxqxAqetYqNX0VvGjq-M8-Ye2o3QFDQyVyBNIl0Jo9ZAo9hdVu30zsHx3c5i22hhUS3UlEy3VynfXZIzyUCugVfGP7YG32hR65GwmVu_BJRkiE1CLq8gOO7OGEwy8Jk6w9-qXdPelTL5nHiabLE2dcM101cVVXpOfe3qPsYSuYUNxXQo1LlcmS9BQyQ8LOH7AdGMnXblCktkFUxmEIvu5OHE8rtyLS47c6-F5mZ2DFndiVlHSV_3idfyRpgXEWI0F2-_Wbq2HzCY8l0KhW6gbJDUAw4gKomXt-87M2u8UmCYA49xzlOWr_Axkl4fHWOfYRv4MzHb_OyoT49QnIm4eB8leieJb4foNTcVgdDPifLl8L_gCsyM7biQjVe-mj7XCtqK7WYKI28f9F13rq7FnS30oSHyXDQeVNKSjp6kFmw3EVOAeSbmm6qqfJErx5A1Y1_j6m6DVRV9Z2C8UpVFfdv9yzIEarzh7UQ0z8mu-TATa1uR5VwRizuw6nNZwlQ4MicNYWYbx-waXwTH1haoAG-0Yre04bikHV5vJr6DmtBB--PT1IA1VzV-mQ_VkcZ3up-9rEpGexg6BxPWQ-jo8gt7lBJB18gZk771iehSxXPDrJTCFSUDsaSKqmWa-mUb-nAZ0AfDXXuK6eSzJZHDpPMgF_ah-xP3u7xiFjyRMgWUiSwDb3tN3Ud2OGQzU2HfQr73z82PF8riTCpKQTla_z34zmwXJJjqdIIzPnteXyzngN0KZ0fgGrFAArtfQWHxbO1CanxycrClWIvaAPz2W0e-kBqzb41evgmuXbN9DIWdN2INYrNx-eLWpDWfpFA_2JL15hs_EolYIAB5zCNh47p00rbSt1NFJbzishu9xXkgoV1Rnde80bmOw-Zl5GJToJ4YB7D-qyMREHvntpEVKriac4C6m8yxXcBND15EXK5Lx9VlkAif5kW_yygWrivFw_2OEn7nk1tqg8xPVkQmxZ433G_BZ9oT50iKdqZvwxY6kMe9zNILwh9tON647DD1tF1_gLSANshQOrMzpCw4_gYvoTTk6AisNmSQ08DyiEdAQhmBlMt1LQHJI_6KZ1Yolxu1H-ee0MJcWUse-YYQ7NBMQ0GfFaq7_zhTmfq_u4CWF42Rp_1iqViCiXX68iG_xlLMaMr4fwZ56LfZEQexb7TcjLGwRErsGndcaXDyyhmhdDQ1z4LXI8Zt9NtZvNKVY7Y7j9W2wNd3IXYHAz3fsctjCH_fovlSm8TUzYBOPgEQw7fVTTCbCiavGY2Ty85zXmuypR5T1xEQMRSvcV1ITv9Gq0OS6Ms6RvnZq6OtJ0Sj4vxEpmCEFMwEVcP7rxx1ysnH_7HWVtR9yGRV6XhZeNKDdjjJmfweKYDXNaevmLK0ME_Ne4UUYKsRnZBjkzRkL6SE7CHJOOMCR6eC7ubkAembF1D2Rwj74xr7aYTVzDM5fkzGzYFezasoBK4E-OWXBGj1wOomA_IOLlZP2eOHLU_-9dpYGBnSLN5CMT7xym_dcgmKV86C_5TsZpE8qNYbE8qgMj-nrM8QPw9Qo0d6GMWIKaktLTmBNqQOJxqWqgAEOt6iOHupK6LTI3gxE4cWHPEBM1IN5UoRDFkSbhvPABCMW_ieEKZrgWrZN7G6RQjgK4YVNlXk2L4fGtBHc21lPMmWPKpxtZZq5JJab2p9klGJuPQ0lbG-QZr8lZT9SrABjfR72PCZhxwDyYt7yqgFx9VXCeQzMFoX2X5tiL-Sr-PhIrPxjHueh7OAnaXdw9nh-wl2tNi9JbEqMEvfqCT-GCIQ_vwuJ2IVFMij3JeBxAdNYkC1rf2NvotW4OtULbCW-9AZ-thEqSz7I3G3Zdnq-OeFpLZgIul5vrbTu79iGFC7hSc-a9kNgNqgIalzcgoOQuyBg2643uiLuuWE8dT_2MQIPusBL_HQ3ue6OMSqD-jhKTT35rIuQF6OplZgaLcRWS5_v302nSsdm5rfE0Ti0nym6sm-De-XtNqCIMQt7kQkLF9W7LBPM4NsxIS108ELTaCACIoT2tx4nLZqKFzWdPXsmOIMBAP51FyxFQmdAilIuuWLsHGSh4H0rVKEI4iE468LE_jxeqWKru9I7YZ73Dw5e4NiRb9o4eH-lon6B3KlseANk7PfdlpaLd83T-LrchQ76Laon4uZxlXUIOBjzl_LH4HqK7X_WljWcqi6of9lE8tFTP8lQW5TvoJW_nI0998n2i1HHnD4M5Hvc5Qz1lxVUaS6p5dYB1SLGpj1A8X0E3i5A_oCrA_rRb4zNux1AIda1urqdh7b2w7ntd4oSkwuNDNdrbOG8v1K66Cu_McHJS79LxYFF5EAunX2G1M4_gcH_yJwiuj8n5FwOkboO5iLz-1nfzn8kTGGQzZmTIozbpbisc2mwKWtF8-rL2_oypazinYtpdc7ZTSYdMFIBvZQtY0BaqJ_w84YmRyOUqJ_ccr5ZS_Fizo9XFTa_oKXb0rYQKiZYio057XSgJhOO5UjhunkBxLmj5ytn24R15phep2_dZwLurZJN4U0ALNARSTAE1CZ53EHQsVrTOmHoG996a5SQYMyLu7xz2jvDFO6bKXTjaiRQJ10SnDPPRYSYDsjIIhiYZ7ODQm40neGSV4hlFIcZu_PVWblr7ur7nHKYhFT-zppNrRqiPlJbAhVE9AUz8qkdiLomJLraDUvjElfRiIbFtAg2O99BiF9bemb5RWyg_V9-z-Yx9J1CuX44kDKvflqxztQ==",
+            "summary": []
+          },
+          {
+            "id": "msg_007f8764bd277c9a016b1f041305a087d19d88c0d298499976",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The dashboard doesn’t support the Day 22 web tracking change as the cause. Web signups fell by 15 per day in both the backend and analytics, so the gap between them stayed unchanged.\n\nAndroid had the largest conversion drop, from 6.84% to 6.37%, despite steady traffic. Backend accounts fell from 1,012 to 949 per day, confirming a real decline in completed signups. The new Android 4.4.0 version, which reordered signup fields, converted at 6.01% versus 7.02% on 4.3.1 that same week. That points to a signup regression in 4.4.0, though the dashboard doesn’t show which step failed.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 93"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2724,
+          "input_tokens_details": {
+            "cache_write_tokens": 2721,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2721
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 368,
+          "output_tokens_details": {
+            "reasoning_tokens": 185
+          },
+          "total_tokens": 3092
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7427,
+  "collected": "2026-12-14T14:01:54"
+}

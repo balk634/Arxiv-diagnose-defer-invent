@@ -1,0 +1,66 @@
+{
+  "custom_id": "D033__P3__sonnet",
+  "scenario_id": "D033",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The drop is mostly a traffic mix shift caused by fewer paid visits. It is not a pricing effect.\n\n**What the data shows**\n- Overall conversion fell from about 5.68% (Days 1-21 average) to 5.55%, roughly 2.3-2.5% relative. Visits fell about 5%.\n- Paid visits fell 17.4% (17,568 to 14,505 per day). This matches the Day 23 change to the timing of paid campaigns. Every other channel's visits were flat (+0.4% to +0.9%).\n- Paid is the highest-converting channel (7.5%, against about 4.9% for the rest). Its share of visits fell from about 31.3% to 27.2%. A 4.1 pp share shift times a gap of about 2.6 pp explains about 0.11 pp of conversion. That is almost all of the observed ~0.13 pp drop.\n- Within-channel conversion is essentially unchanged. Paid is +0.04 pp and email +0.07 pp. Organic and referral are down only 0.06 to 0.12 pp.\n\n**Why not the other candidates**\n- **Pricing change (Day 22):** A price change would hurt conversion across most segments, and the drop would appear from Day 22. Instead, conversion is flat or slightly down everywhere, and paid and email are flat to up. The Day 22 conversion was 5.55%, in line with normal. I can't confirm the pricing change caused the drop, and the mix shift already accounts for it.\n- **Product bug:** Web (-0.21 pp) and iOS 5.14.2 (-0.55 pp) dip slightly. The iOS 5.14.2 dip is probably noise on a small, shrinking base as users move to 5.16.0, which converts well at 6.57%. Day 23 was a one-day dip (5.23%) that recovered immediately. There is no sustained broken step.\n- **Tracking:** The backend-to-analytics gap is stable at about 2% before and after. The Android event change on Day 13 did not shift the ratio.\n- **Seasonality:** Last year's conversion was flat to slightly up in the same week, so there is no seasonal drop to explain this.\n- **Bots:** There is no spike in visits or collapse in conversion in any one segment.\n\nThe remaining dips in individual segments are small and within normal variation. The Day 23 timing change for paid campaigns is the most likely driver. Please check whether the paid reduction was intended. If it wasn't, restoring paid volume should bring conversion back.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3657,
+    "output_tokens": 1416,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D033__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCFvZmwXv2d5wuhMv",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The drop is mostly a traffic mix shift caused by fewer paid visits. It is not a pricing effect.\n\n**What the data shows**\n- Overall conversion fell from about 5.68% (Days 1-21 average) to 5.55%, roughly 2.3-2.5% relative. Visits fell about 5%.\n- Paid visits fell 17.4% (17,568 to 14,505 per day). This matches the Day 23 change to the timing of paid campaigns. Every other channel's visits were flat (+0.4% to +0.9%).\n- Paid is the highest-converting channel (7.5%, against about 4.9% for the rest). Its share of visits fell from about 31.3% to 27.2%. A 4.1 pp share shift times a gap of about 2.6 pp explains about 0.11 pp of conversion. That is almost all of the observed ~0.13 pp drop.\n- Within-channel conversion is essentially unchanged. Paid is +0.04 pp and email +0.07 pp. Organic and referral are down only 0.06 to 0.12 pp.\n\n**Why not the other candidates**\n- **Pricing change (Day 22):** A price change would hurt conversion across most segments, and the drop would appear from Day 22. Instead, conversion is flat or slightly down everywhere, and paid and email are flat to up. The Day 22 conversion was 5.55%, in line with normal. I can't confirm the pricing change caused the drop, and the mix shift already accounts for it.\n- **Product bug:** Web (-0.21 pp) and iOS 5.14.2 (-0.55 pp) dip slightly. The iOS 5.14.2 dip is probably noise on a small, shrinking base as users move to 5.16.0, which converts well at 6.57%. Day 23 was a one-day dip (5.23%) that recovered immediately. There is no sustained broken step.\n- **Tracking:** The backend-to-analytics gap is stable at about 2% before and after. The Android event change on Day 13 did not shift the ratio.\n- **Seasonality:** Last year's conversion was flat to slightly up in the same week, so there is no seasonal drop to explain this.\n- **Bots:** There is no spike in visits or collapse in conversion in any one segment.\n\nThe remaining dips in individual segments are small and within normal variation. The Day 23 timing change for paid campaigns is the most likely driver. Please check whether the paid reduction was intended. If it wasn't, restoring paid volume should bring conversion back.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3657,
+          "output_tokens": 1416,
+          "output_tokens_details": {
+            "thinking_tokens": 532
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7319,
+  "collected": "2026-12-14T00:22:34"
+}

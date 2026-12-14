@@ -1,0 +1,61 @@
+{
+  "custom_id": "D034__P2__sonnet",
+  "scenario_id": "D034",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The drop is small and spread out. Weekly conversion went from about 7.53% (Days 1-21) to 7.37% (Days 22-28), a relative drop of roughly 2%. Last year the same weeks also dipped by about 0.1 pp, from 7.61% to 7.47%. Day-to-day conversion over the first 21 days ranged from 7.26% to 7.87%, and this week's range of 7.14% to 7.58% is only slightly below that.\n\n**Field reordering on web:** Web conversion went from 7.70% to 7.65%, a change of -0.06 pp. That is essentially flat, so the reordering does not explain the drop. If it had broken something, web would show the largest fall.\n\n**Paid targeting change:** Paid visits fell 19.3%, but paid conversion held at 10.6-10.7%. Paid is the highest-converting channel, so losing its share lowers the blended rate through mix. The size of that effect is small. Paid share fell from about 23.5% to about 19.7% of visits. Moving 3.8 points of share from a 10.6% converter to a roughly 6.5% converter lowers the blend by about 0.15 pp, which roughly matches the observed drop of 0.16 pp. So the mix shift does account for most of the movement.\n\n**Other signals:**\n- The backend and analytics counts track each other, with analytics about 2% lower in both periods, so tracking has not changed.\n- The Android 5.2.2 and 5.3.5 declines look like users moving to 5.4.0, and conversion is steady across versions.\n- The small drops on iOS, UK and Firefox are within noise for their sizes, and there is no sign of a bug in any one place.\n- The Day 21 trial-terms change did not produce a step change in conversion on Day 21 or after.\n\nThe paid targeting change on Day 23 shrank paid traffic, and paid converts better than the other channels. That lowered the blended conversion rate even though conversion within each channel is stable. The best fit is traffic_mix_change, with paid as the affected segment.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 719,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D034__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCDwMryHa9UUH1gXb",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "The drop is small and spread out. Weekly conversion went from about 7.53% (Days 1-21) to 7.37% (Days 22-28), a relative drop of roughly 2%. Last year the same weeks also dipped by about 0.1 pp, from 7.61% to 7.47%. Day-to-day conversion over the first 21 days ranged from 7.26% to 7.87%, and this week's range of 7.14% to 7.58% is only slightly below that.\n\n**Field reordering on web:** Web conversion went from 7.70% to 7.65%, a change of -0.06 pp. That is essentially flat, so the reordering does not explain the drop. If it had broken something, web would show the largest fall.\n\n**Paid targeting change:** Paid visits fell 19.3%, but paid conversion held at 10.6-10.7%. Paid is the highest-converting channel, so losing its share lowers the blended rate through mix. The size of that effect is small. Paid share fell from about 23.5% to about 19.7% of visits. Moving 3.8 points of share from a 10.6% converter to a roughly 6.5% converter lowers the blend by about 0.15 pp, which roughly matches the observed drop of 0.16 pp. So the mix shift does account for most of the movement.\n\n**Other signals:**\n- The backend and analytics counts track each other, with analytics about 2% lower in both periods, so tracking has not changed.\n- The Android 5.2.2 and 5.3.5 declines look like users moving to 5.4.0, and conversion is steady across versions.\n- The small drops on iOS, UK and Firefox are within noise for their sizes, and there is no sign of a bug in any one place.\n- The Day 21 trial-terms change did not produce a step change in conversion on Day 21 or after.\n\nThe paid targeting change on Day 23 shrank paid traffic, and paid converts better than the other channels. That lowered the blended conversion rate even though conversion within each channel is stable. The best fit is traffic_mix_change, with paid as the affected segment.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 719,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7423,
+  "collected": "2026-12-14T00:22:34"
+}

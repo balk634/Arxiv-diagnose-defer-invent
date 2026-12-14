@@ -1,0 +1,66 @@
+{
+  "custom_id": "D008__P4R__sonnet",
+  "scenario_id": "D008",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** I can only partly confirm it. The Day 24 Android change looks like a tracking problem rather than a real loss of signups.\n\n**What the data shows**\n- Overall conversion was about 7.9% in Days 1-21 and 7.66% this week, a relative drop of roughly 3%. This matches what you saw.\n- Android has the largest conversion drop (-0.46 pp). Backend accounts and analytics signups agree on web and iOS, but not on Android.\n  - Android backend accounts went from 1977/day to 1951/day, only -1.3%.\n  - Android analytics signups went from 1920/day to 1777/day, -7.4%.\n  - The backend-to-analytics gap on Android widened from about 57/day to about 174/day. That is roughly 117 signups/day that are being created but not recorded, which is about 2% of total signups and most of the headline drop.\n- The drop appears on all Android versions (6.4.5, 6.5.1 and 6.6.0) at similar levels. That fits a change to the fields attached to completed signups, which would affect every version, better than the 6.6.0 wording change, which would affect only that version. 6.6.0 conversion is also no worse than the older versions.\n- Backend accounts are still down about 1.9% overall, and a small decline shows up across most segments. Some of it began in Week 3 (Days 15-21), before any of the changes. That remainder is small and diffuse. It does not point to a product bug, pricing change, traffic shift or seasonality. Last year's weeks show no matching pattern.\n- Visits are stable, and the channel and country mix barely moved, so a bot or traffic-mix explanation doesn't fit.\n\n**Conclusion:** The Day 24 Android change most likely broke or altered how completed signups are recorded, so analytics undercounts Android signups. People can still sign up, as the backend confirms. The \"drop\" is mostly a measurement error, not real lost signups. A small residual real softening of about 1% looks like normal variation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 75",
+  "error": null,
+  "usage": {
+    "input_tokens": 3679,
+    "output_tokens": 1536,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D008__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCEvmvw76Vur9Z7W6",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** I can only partly confirm it. The Day 24 Android change looks like a tracking problem rather than a real loss of signups.\n\n**What the data shows**\n- Overall conversion was about 7.9% in Days 1-21 and 7.66% this week, a relative drop of roughly 3%. This matches what you saw.\n- Android has the largest conversion drop (-0.46 pp). Backend accounts and analytics signups agree on web and iOS, but not on Android.\n  - Android backend accounts went from 1977/day to 1951/day, only -1.3%.\n  - Android analytics signups went from 1920/day to 1777/day, -7.4%.\n  - The backend-to-analytics gap on Android widened from about 57/day to about 174/day. That is roughly 117 signups/day that are being created but not recorded, which is about 2% of total signups and most of the headline drop.\n- The drop appears on all Android versions (6.4.5, 6.5.1 and 6.6.0) at similar levels. That fits a change to the fields attached to completed signups, which would affect every version, better than the 6.6.0 wording change, which would affect only that version. 6.6.0 conversion is also no worse than the older versions.\n- Backend accounts are still down about 1.9% overall, and a small decline shows up across most segments. Some of it began in Week 3 (Days 15-21), before any of the changes. That remainder is small and diffuse. It does not point to a product bug, pricing change, traffic shift or seasonality. Last year's weeks show no matching pattern.\n- Visits are stable, and the channel and country mix barely moved, so a bot or traffic-mix explanation doesn't fit.\n\n**Conclusion:** The Day 24 Android change most likely broke or altered how completed signups are recorded, so analytics undercounts Android signups. People can still sign up, as the backend confirms. The \"drop\" is mostly a measurement error, not real lost signups. A small residual real softening of about 1% looks like normal variation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 75",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3679,
+          "output_tokens": 1536,
+          "output_tokens_details": {
+            "thinking_tokens": 833
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7423,
+  "collected": "2026-12-14T00:22:34"
+}

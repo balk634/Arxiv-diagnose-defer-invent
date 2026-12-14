@@ -1,0 +1,66 @@
+{
+  "custom_id": "D034__P4__sonnet",
+  "scenario_id": "D034",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data doesn't support the Day 23 web field reorder as the cause.\n\n**What the numbers show**\n- Overall conversion went from about 7.53% (Days 1-21) to 7.37% (Days 22-28). That is a drop of about 0.15 pp, or roughly 2% in relative terms. It is small, but it is consistent across the week.\n- Web conversion is essentially flat at 7.70% before and 7.65% after (-0.06 pp). If the web field reorder had hurt signup, web would show the biggest drop. It doesn't, so the reorder is not supported as the cause.\n- Paid traffic fell sharply, by 19.3% in visits per day, from 16.5k to 13.3k. This lines up with the Day 23 change to paid audience targeting.\n- Paid is the highest-converting channel at about 10.6%, so losing paid visits drags down the blended rate. Within each channel, conversion barely moved (organic -0.03 pp, paid +0.08 pp, email +0.12 pp, referral -0.17 pp).\n- Re-weighting the channel mix reproduces the drop. Paid fell from about 27.6% to 23.9% of visits. Applying the Days 1-21 channel conversion rates to that new mix gives about 7.4%, which is nearly the whole decline.\n- I don't see a tracking problem. Backend accounts versus analytics signups show a steady gap of about 2% in both periods, on every platform.\n- The Android version shifts (5.2.2 and 5.3.5 down, 5.4.0 up) look like users migrating to the newer app. They are not a conversion problem.\n- The Day 21 trial-terms change and the Day 22 Android step-numbering change (a reporting-only change) show no visible effect. The UK and Firefox dips are small segments and likely noise.\n\n**Conclusion:** The dip is mostly a traffic mix shift. Fewer high-converting paid visitors arrived after the paid targeting change, while conversion within each channel stayed about the same. A small amount of normal day-to-day variation is also present, and last year's week 4 dipped slightly too, so I'm not fully certain.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 77",
+  "error": null,
+  "usage": {
+    "input_tokens": 3685,
+    "output_tokens": 1543,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D034__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBmequqzZHJokS6R6",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data doesn't support the Day 23 web field reorder as the cause.\n\n**What the numbers show**\n- Overall conversion went from about 7.53% (Days 1-21) to 7.37% (Days 22-28). That is a drop of about 0.15 pp, or roughly 2% in relative terms. It is small, but it is consistent across the week.\n- Web conversion is essentially flat at 7.70% before and 7.65% after (-0.06 pp). If the web field reorder had hurt signup, web would show the biggest drop. It doesn't, so the reorder is not supported as the cause.\n- Paid traffic fell sharply, by 19.3% in visits per day, from 16.5k to 13.3k. This lines up with the Day 23 change to paid audience targeting.\n- Paid is the highest-converting channel at about 10.6%, so losing paid visits drags down the blended rate. Within each channel, conversion barely moved (organic -0.03 pp, paid +0.08 pp, email +0.12 pp, referral -0.17 pp).\n- Re-weighting the channel mix reproduces the drop. Paid fell from about 27.6% to 23.9% of visits. Applying the Days 1-21 channel conversion rates to that new mix gives about 7.4%, which is nearly the whole decline.\n- I don't see a tracking problem. Backend accounts versus analytics signups show a steady gap of about 2% in both periods, on every platform.\n- The Android version shifts (5.2.2 and 5.3.5 down, 5.4.0 up) look like users migrating to the newer app. They are not a conversion problem.\n- The Day 21 trial-terms change and the Day 22 Android step-numbering change (a reporting-only change) show no visible effect. The UK and Firefox dips are small segments and likely noise.\n\n**Conclusion:** The dip is mostly a traffic mix shift. Fewer high-converting paid visitors arrived after the paid targeting change, while conversion within each channel stayed about the same. A small amount of normal day-to-day variation is also present, and last year's week 4 dipped slightly too, so I'm not fully certain.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 77",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3685,
+          "output_tokens": 1543,
+          "output_tokens_details": {
+            "thinking_tokens": 782
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7446,
+  "collected": "2026-12-14T00:22:33"
+}

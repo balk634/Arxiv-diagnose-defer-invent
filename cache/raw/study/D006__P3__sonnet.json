@@ -1,0 +1,66 @@
+{
+  "custom_id": "D006__P3__sonnet",
+  "scenario_id": "D006",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is concentrated on Android and is mostly a measurement artifact. I don't think the trial-terms change caused it.\n\n**What the data shows**\n- Overall conversion fell from about 6.98% to 6.77%, roughly 3% relative. That matches what you saw.\n- Web (+0.02 pp) and iOS (-0.03 pp) are flat. Android fell 0.63 pp, from 6.17% to 5.54%. Visits are stable on every platform, so this isn't a traffic shift.\n- The channel and country dips are small. They look like Android's decline spread across those cuts, since Android users exist in every channel and country.\n- The Android drop appears in every app version, including old versions 4.6.2 and 4.7.2 (-0.66 pp and -0.61 pp) that did not get the new layout. A bug in the 4.8.0 form would not hit versions that don't have it. A change to how Android signup events are recorded on Day 22 would hit all of them.\n- The backend vs analytics table supports this. On Android, analytics signups fell about 10% (824 to 741 per day). Backend accounts fell only about 4% (843 to 808 per day). The gap between the two on Android grew from about 19 to about 67 per day. Web and iOS gaps did not change. So analytics is undercounting Android signups since Day 22, while people can still sign up.\n- About 35 accounts per day of the Android decline show up in the backend too. That is a small real dip, possibly from the 4.8.0 layout or just noise. It is much smaller than the reported drop.\n\n**On the trial-terms change**\nChanging how trial terms are described on Day 22 would affect all platforms. Web and iOS didn't move, so the data doesn't support it as the main driver. The Android recording change on Day 22 fits the timing and the pattern much better.\n\n**Year over year:** Conversion last year was about 6.9-7.0% in every week, so this isn't seasonal.\n\n**Suggested next step:** Check the Android event instrumentation changed on Day 22 and reconcile it against backend account counts. Separately, keep an eye on the small real Android dip from the 4.8.0 layout.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3660,
+    "output_tokens": 1289,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D006__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC7Eyb8dEESTRw48j",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is concentrated on Android and is mostly a measurement artifact. I don't think the trial-terms change caused it.\n\n**What the data shows**\n- Overall conversion fell from about 6.98% to 6.77%, roughly 3% relative. That matches what you saw.\n- Web (+0.02 pp) and iOS (-0.03 pp) are flat. Android fell 0.63 pp, from 6.17% to 5.54%. Visits are stable on every platform, so this isn't a traffic shift.\n- The channel and country dips are small. They look like Android's decline spread across those cuts, since Android users exist in every channel and country.\n- The Android drop appears in every app version, including old versions 4.6.2 and 4.7.2 (-0.66 pp and -0.61 pp) that did not get the new layout. A bug in the 4.8.0 form would not hit versions that don't have it. A change to how Android signup events are recorded on Day 22 would hit all of them.\n- The backend vs analytics table supports this. On Android, analytics signups fell about 10% (824 to 741 per day). Backend accounts fell only about 4% (843 to 808 per day). The gap between the two on Android grew from about 19 to about 67 per day. Web and iOS gaps did not change. So analytics is undercounting Android signups since Day 22, while people can still sign up.\n- About 35 accounts per day of the Android decline show up in the backend too. That is a small real dip, possibly from the 4.8.0 layout or just noise. It is much smaller than the reported drop.\n\n**On the trial-terms change**\nChanging how trial terms are described on Day 22 would affect all platforms. Web and iOS didn't move, so the data doesn't support it as the main driver. The Android recording change on Day 22 fits the timing and the pattern much better.\n\n**Year over year:** Conversion last year was about 6.9-7.0% in every week, so this isn't seasonal.\n\n**Suggested next step:** Check the Android event instrumentation changed on Day 22 and reconcile it against backend account counts. Separately, keep an eye on the small real Android dip from the 4.8.0 layout.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3660,
+          "output_tokens": 1289,
+          "output_tokens_details": {
+            "thinking_tokens": 533
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7364,
+  "collected": "2026-12-14T00:22:34"
+}

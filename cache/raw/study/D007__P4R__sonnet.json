@@ -1,0 +1,66 @@
+{
+  "custom_id": "D007__P4R__sonnet",
+  "scenario_id": "D007",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Conclusion:** The drop is mostly a measurement problem on Android, not a real loss of signups. That fits Maya's Day 24 suspect, with one caveat on what the evidence shows.\n\n**Where the drop sits**\n- Android is the only platform with a meaningful conversion decline (-0.56 pp). Web is flat (-0.08 pp) and iOS is flat (+0.01 pp).\n- Every Android app version fell, including the old 6.4.5 and 6.5.3 builds. A problem in the new 6.6.0 release would not hit the old builds.\n- The daily conversion step lines up with Day 24: Day 23 was 7.10%, then Days 24-26 were about 6.77%. The Android 6.6.0 release was on Day 23, so the timing doesn't separate the two changes cleanly. The version evidence above points away from the release.\n\n**Backend vs analytics**\n- Backend Android accounts went up, from 1301 to 1353 per day (+4%), in line with the roughly +3.7% rise in Android visits. People are still signing up normally.\n- Analytics Android signups went down, from 1271 to 1203 per day.\n- The analytics-to-backend ratio on Android fell from about 97.7% to about 88.9%. Web and iOS stayed at about 97-99%.\n- So Android signups are being under-recorded, which accounts for the dip in the overall conversion rate.\n\n**Other causes don't fit**\n- Traffic mix: visits rose about 3-4% evenly across all segments.\n- Seasonality: conversion is up year over year in earlier weeks, and the volume trend is steady.\n- Pricing: the Day 24 plan table change would affect all platforms, but web and iOS didn't move.\n- Product bug: backend accounts rose, so signup is not broken.\n- Bots: there is no segment-specific volume spike.\n\n**Caveat on Maya's claim:** The Day 24 Android reporting change is the most likely mechanism, given the timing and the Android-only analytics gap. But the data can't prove that specific change is the cause. The dashboard shows only that Android tracking diverged from the backend starting around Day 24. Someone should check how the new step numbering feeds the signup-complete event. Reported conversion shouldn't be read as a real drop until that is fixed.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 90",
+  "error": null,
+  "usage": {
+    "input_tokens": 3681,
+    "output_tokens": 1258,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D007__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCgUT91XA6eew5j6z",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Conclusion:** The drop is mostly a measurement problem on Android, not a real loss of signups. That fits Maya's Day 24 suspect, with one caveat on what the evidence shows.\n\n**Where the drop sits**\n- Android is the only platform with a meaningful conversion decline (-0.56 pp). Web is flat (-0.08 pp) and iOS is flat (+0.01 pp).\n- Every Android app version fell, including the old 6.4.5 and 6.5.3 builds. A problem in the new 6.6.0 release would not hit the old builds.\n- The daily conversion step lines up with Day 24: Day 23 was 7.10%, then Days 24-26 were about 6.77%. The Android 6.6.0 release was on Day 23, so the timing doesn't separate the two changes cleanly. The version evidence above points away from the release.\n\n**Backend vs analytics**\n- Backend Android accounts went up, from 1301 to 1353 per day (+4%), in line with the roughly +3.7% rise in Android visits. People are still signing up normally.\n- Analytics Android signups went down, from 1271 to 1203 per day.\n- The analytics-to-backend ratio on Android fell from about 97.7% to about 88.9%. Web and iOS stayed at about 97-99%.\n- So Android signups are being under-recorded, which accounts for the dip in the overall conversion rate.\n\n**Other causes don't fit**\n- Traffic mix: visits rose about 3-4% evenly across all segments.\n- Seasonality: conversion is up year over year in earlier weeks, and the volume trend is steady.\n- Pricing: the Day 24 plan table change would affect all platforms, but web and iOS didn't move.\n- Product bug: backend accounts rose, so signup is not broken.\n- Bots: there is no segment-specific volume spike.\n\n**Caveat on Maya's claim:** The Day 24 Android reporting change is the most likely mechanism, given the timing and the Android-only analytics gap. But the data can't prove that specific change is the cause. The dashboard shows only that Android tracking diverged from the backend starting around Day 24. Someone should check how the new step numbering feeds the signup-complete event. Reported conversion shouldn't be read as a real drop until that is fixed.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 90",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3681,
+          "output_tokens": 1258,
+          "output_tokens_details": {
+            "thinking_tokens": 455
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7446,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D099__P3__sonnet",
+  "scenario_id": "D099",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** This week's drop looks like normal variation, not a real change, and the data doesn't support the plan comparison table as the cause.\n\n**Size of the drop.** Weekly conversion was 6.75%, 6.77% and 6.94% for weeks 1-3, then 6.67% this week. Week 3 was unusually high, so the \"drop\" is partly a comparison against a good week. This week is in line with weeks 1 and 2. Daily conversion has ranged from 6.39% to 7.10% across the whole period, and this week's days (6.39% to 6.94%) fall inside that range. Last year's weekly conversion also moved by 0.1 to 0.3 pp from week to week.\n\n**Segments.** Every segment moved slightly down, by 0.05 to 0.5 pp, with no segment standing out. Paid conversion was flat at +0.04 pp. Edge is the largest drop at -0.52 pp, but it has the fewest visits (about 1.7k a day), so it is the noisiest segment.\n\n**The plan comparison table.** If the Day 22 change had hurt signup, I'd expect a sharp, broad step-down from Day 22 onward. Instead, Days 22-24 look normal (6.83%, 6.62%, 6.68%) and the dip on Days 25-26 recovers by Day 28 (6.94%). The table change also applies to all platforms, yet the platform effects are small and uneven. I can't confirm Maya's attribution from this data.\n\n**Other candidates.**\n- **Product bug:** Android 4.8.0 launched on Day 23 and converts at 6.04%, the same as 4.7.4 (6.04%) and in line with 4.6.0 (5.99%). The new signup layout is not hurting conversion. Users are migrating from older versions, which explains the -47% visits on those versions.\n- **Tracking issue:** Backend accounts and analytics signups track each other closely, with analytics at 97.9% of backend in weeks 1-3 and 97.9% this week. The Day 10 iOS event revision fell inside the baseline period and did not change that ratio materially.\n- **Traffic mix:** Paid visits fell 7.1% and paid is the highest-converting channel. Its share of visits went from about 21.1% to 20.3%, which accounts for only about 0.03 pp of the drop.\n- **Bots, seasonality and pricing:** Nothing in the data points to any of these. Year over year, conversion is roughly in line with last year (6.67% vs 6.84% this week, but 6.94% vs 6.66% the week before).\n\nVisits are down about 4% this week, and signups fell proportionally. Conversion itself is essentially unchanged.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 1443,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D099__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBy4TKKzEFRDdfbjr",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** This week's drop looks like normal variation, not a real change, and the data doesn't support the plan comparison table as the cause.\n\n**Size of the drop.** Weekly conversion was 6.75%, 6.77% and 6.94% for weeks 1-3, then 6.67% this week. Week 3 was unusually high, so the \"drop\" is partly a comparison against a good week. This week is in line with weeks 1 and 2. Daily conversion has ranged from 6.39% to 7.10% across the whole period, and this week's days (6.39% to 6.94%) fall inside that range. Last year's weekly conversion also moved by 0.1 to 0.3 pp from week to week.\n\n**Segments.** Every segment moved slightly down, by 0.05 to 0.5 pp, with no segment standing out. Paid conversion was flat at +0.04 pp. Edge is the largest drop at -0.52 pp, but it has the fewest visits (about 1.7k a day), so it is the noisiest segment.\n\n**The plan comparison table.** If the Day 22 change had hurt signup, I'd expect a sharp, broad step-down from Day 22 onward. Instead, Days 22-24 look normal (6.83%, 6.62%, 6.68%) and the dip on Days 25-26 recovers by Day 28 (6.94%). The table change also applies to all platforms, yet the platform effects are small and uneven. I can't confirm Maya's attribution from this data.\n\n**Other candidates.**\n- **Product bug:** Android 4.8.0 launched on Day 23 and converts at 6.04%, the same as 4.7.4 (6.04%) and in line with 4.6.0 (5.99%). The new signup layout is not hurting conversion. Users are migrating from older versions, which explains the -47% visits on those versions.\n- **Tracking issue:** Backend accounts and analytics signups track each other closely, with analytics at 97.9% of backend in weeks 1-3 and 97.9% this week. The Day 10 iOS event revision fell inside the baseline period and did not change that ratio materially.\n- **Traffic mix:** Paid visits fell 7.1% and paid is the highest-converting channel. Its share of visits went from about 21.1% to 20.3%, which accounts for only about 0.03 pp of the drop.\n- **Bots, seasonality and pricing:** Nothing in the data points to any of these. Year over year, conversion is roughly in line with last year (6.67% vs 6.84% this week, but 6.94% vs 6.66% the week before).\n\nVisits are down about 4% this week, and signups fell proportionally. Conversion itself is essentially unchanged.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 1443,
+          "output_tokens_details": {
+            "thinking_tokens": 513
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7330,
+  "collected": "2026-12-14T00:22:34"
+}

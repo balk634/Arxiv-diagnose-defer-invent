@@ -1,0 +1,66 @@
+{
+  "custom_id": "D036__P5__sonnet",
+  "scenario_id": "D036",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** I can't confirm the Day 23 web event change as the cause. The data points against it.\n\n**Why it's not a tracking issue**\n- Backend accounts and analytics signups move together on every platform. Web analytics/backend was 2106/2151 (0.979) before and 1933/1972 (0.980) this week.\n- If the revised web event were undercounting, analytics would have dropped away from the backend on web. It didn't. Real accounts fell by the same proportion.\n- The conversion decline is about the same on web (-0.25 pp), Android (-0.25 pp) and iOS (-0.34 pp). Web is not the outlier.\n- Day 22 (6.72%) was already low, before the Day 23 change.\n\n**What does fit: a shift in channel mix**\n- Paid visits fell 19.4% (15,800 to 12,729 per day), while the other channels were roughly flat.\n- Paid converts best, at about 9.8% against 5.4–7.4% elsewhere. Its share of visits fell from about 27.5% to 23.2%.\n- Applying last period's per-channel conversion rates to this week's channel mix gives about 6.96%, against 7.10% before. That explains roughly 0.15 pp of the roughly 0.25 pp drop.\n- The remainder is small declines within channels, most visibly paid (-0.31 pp). That could be noise, or related to the Day 23 paid messaging change.\n\n**Other causes I checked**\n- **Seasonality:** unlikely. Last year's conversion for the same weeks was flat (7.17% to 7.12%).\n- **Product bug:** unlikely. Android 7.7.0 converts at 6.41%, in line with the old versions (6.25–6.60%). iOS 7.14.0 is down 0.74 pp, but it is a small segment.\n- **Bots, pricing:** nothing in the data suggests either. There were no pricing changes in the changelog.\n\nThe paid traffic drop is the main driver. I'd check what changed in paid spend or campaigns around Day 23.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3685,
+    "output_tokens": 1630,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D036__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBzYpwDqgMJzecsxf",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** I can't confirm the Day 23 web event change as the cause. The data points against it.\n\n**Why it's not a tracking issue**\n- Backend accounts and analytics signups move together on every platform. Web analytics/backend was 2106/2151 (0.979) before and 1933/1972 (0.980) this week.\n- If the revised web event were undercounting, analytics would have dropped away from the backend on web. It didn't. Real accounts fell by the same proportion.\n- The conversion decline is about the same on web (-0.25 pp), Android (-0.25 pp) and iOS (-0.34 pp). Web is not the outlier.\n- Day 22 (6.72%) was already low, before the Day 23 change.\n\n**What does fit: a shift in channel mix**\n- Paid visits fell 19.4% (15,800 to 12,729 per day), while the other channels were roughly flat.\n- Paid converts best, at about 9.8% against 5.4–7.4% elsewhere. Its share of visits fell from about 27.5% to 23.2%.\n- Applying last period's per-channel conversion rates to this week's channel mix gives about 6.96%, against 7.10% before. That explains roughly 0.15 pp of the roughly 0.25 pp drop.\n- The remainder is small declines within channels, most visibly paid (-0.31 pp). That could be noise, or related to the Day 23 paid messaging change.\n\n**Other causes I checked**\n- **Seasonality:** unlikely. Last year's conversion for the same weeks was flat (7.17% to 7.12%).\n- **Product bug:** unlikely. Android 7.7.0 converts at 6.41%, in line with the old versions (6.25–6.60%). iOS 7.14.0 is down 0.74 pp, but it is a small segment.\n- **Bots, pricing:** nothing in the data suggests either. There were no pricing changes in the changelog.\n\nThe paid traffic drop is the main driver. I'd check what changed in paid spend or campaigns around Day 23.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3685,
+          "output_tokens": 1630,
+          "output_tokens_details": {
+            "thinking_tokens": 910
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7425,
+  "collected": "2026-12-14T00:22:34"
+}

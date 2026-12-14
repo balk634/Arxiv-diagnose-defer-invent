@@ -1,0 +1,66 @@
+{
+  "custom_id": "D052__P2__sonnet",
+  "scenario_id": "D052",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** the evidence doesn't point to a real problem, and the Android event change doesn't explain the drop.\n\n**Size of the drop.** Weekly conversion was 6.64%, 6.56% and 6.76% in weeks 1-3, then 6.51% in week 4. That is about 2% lower than the average of the previous three weeks, but week 2 was already at 6.56%. Last year's weeks ran between 6.58% and 6.78%, so this week sits inside the normal range. Visits are also up about 17% year over year, with no unusual traffic pattern.\n\n**The Android event change.** Maya's hypothesis would show up as a gap between backend accounts and analytics signups on Android. The two sources track each other the same way before and after Day 23:\n- Android analytics/backend ratio: 798/817 = 97.7% before, 771/790 = 97.6% after.\n- Web and iOS ratios are also steady.\n- Backend accounts fell about 3.7% (2680 to 2582), so the dip is real in the database rather than a measurement artifact. It is small, and visits fell about 1.6% over the same period.\n\n**Segment spread.** No segment stands out. Every platform, channel, country and browser is down only 0.04 to 0.34 pp. Safari shows the largest browser dip (-0.34 pp), but it is small and has no matching change in the changelog. Visits are down 1-2% in every segment, so there is no clear traffic-mix shift.\n\n**iOS versions.** The iOS visit shift from 6.12.3 and 6.13.3 to 6.14.0 is a rollout effect. Version 6.14.0 converts at 6.82% against about 7.25% for the older versions, which is slightly lower. Even so, iOS overall is only -0.13 pp, so it explains little.\n\n**Caveat.** Daily conversion slid from 6.94% on Day 22 to 6.08% on Day 28, which is worth watching. The slide is not concentrated in any segment, and the segment averages for the week show only small, even declines. If the decline continues next week, the iOS 6.14.0 form layout and the Day 24 plan comparison table would be the first things to check.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1701,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D052__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCDwRGqyxV4iLHXoV",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSuBQKEAgUGAI4AUIIdGhpbmtpbmcSDKaNhV/muYUqWYWJHRoMa0eqkaoMMh0Y1LXdIjDFJL+Gv1WX847ZHWL1K33DlPdBpc4/BkjZY1l+nym3KDVM0Ve7mM57zknr+l44UJwq1RMl2qjeoN0/ENWMdKicNP3r1O45nhwEOBboVC8eQLlbqGC+rUmwhbTKPhYCMeg58+aQkBdobJR0/hT4+qAkoDHmmK0r75jfvZU3rK6mpWBAaLlW61Dzikj4AswUgHv3uN+Ml2FB1Vr2Ic8Y6iQTxd7fCkV1Q/2HL6F7/aPLRt9UFiAubOlpFiSszEx2LU0r7ruoEnkODkmoldHvSS4uATZ2sUsZZ0IQGmCcGmceCUnkMQrM9lIvWtlW+tssTdmDIJLNGqnEMN+0ZRhuwb364qFbVMtOMIx4ahDe3nGex63J0xgjJEckX/eJ7pVgSMA1XMCxO2Sqh1CythMzcXXHVaGlimj7UWy+c/3Nd0SYQn3fVy3D9A8BT/ATp8mCVdWi7fLj/m2ddoGX/n0FWv54RRQbvO2q7L3dVrn5bs+0Vf3/YIhqaWHN5VpZ5Gmnja/Tvq6TzCMaazHa7cmXpyxIuM+Pv/Tnn/EsvhspdokR2wH1/Hoqex5fmK2a6GKhp7M3BcAgGZ9eUrT2otPjdJ/aE65Cctpb8JERlPNyGV1Vwm/OlFI0q5uzwdwofXpQgwtEKzfkEIUqnjDSpLWG4y7UQVKSHza4X1z8OeUdWJdEaSlrREw76hOirKLWdRPUzHvNrQWgMIv2xbF31oZUKwwSOKokAbtTkOQZIeyLVSUOVqe8lYCRdmQruhBTfuTJmronKIaosD/ulOx07DDM0n3h9WNn+M7Ae20PFYWsx1ApjHwylkDIfmOQlccAalw9Zfv4I/P3AR48zXIGT7auYxpObWd5URDxPUJU2+jTd2DiJbEOuk4vCjCL3KdjRCiy4Gz8r3NUKVa5xCtcPZZa6G61I6a78xx72hGBlLiFRAaI7ExwTXkKms1f9a8etASHup8PJ0httsT/a1H8MM1hSfx6AZkaP7I67fQzW4aGrYgmRy1uCer0gXNAgrkbfDwMRIe06FfbPATDPfXPW45eYsQKjmEbGI53uMP6nBNQ0vhNDVaE0d+Sy68Xnu/FIANs6NnBx6CpGYg08fJP3WfpMjOpxmYsKzlOG/dM7sXa9hG2tN+d2mz6+5G2pMb1jJX5anXRg+49X1bPsKd4NjaNWdBP/MKOjYrkX6iBIKc5Rpq1pvOs12UjLsb06oBfL2uI9Xg3o9eHngGfO8SJioz5xw68CnqrTZdB6zoHgpUm04bzRJGbT45MMxpnJcbE5GyQHgk963Hkyowr1Csu7uIidrBwBl1/ax3uCeZPg3VfAfcnAPrSk9BT/TVI7zUimKrNd+t9lS7goIXJWQPRxT+iifgtszZ1VJhblKZ7zHlaVrAiaQpMmcxs9qiTpVQRj1oBI/ZWgbZn0MUjf+aAJn98hTNc/vDwMIDk/XUxUqujyc5n9d3SbYAcLLUVEE9Oose5UbxfK/+2palmjR8/GxzGJs0kS8YZQfWF1s5VuArcmQbtG7vpVM+WZoHEvG0ArvAbM0cpPSuguPiu69PIegbOfTHLzyHr3j5YfwV4g3sGVEtJ/arb5P6Fjqc+rAJq1q2Nl3vFkReBrckM3YOIaBCpvv3vRJe2uUE7FEmnx6B4KOz+zdVteF50wjkU3UKFKIlaOTVpMAZQZNUx6tVtdOqMDOI7iuGkevODhNj1Pd0jpuDcO9MPJBf5G9JwNIazGcjcoQIGYtQm7WMeH52pyUZhhGE/pXQ893I53ORnpAfejv94g+upWheA2lhpxLMliHYvW01O7ErjSV+fbV3TeV4OnVWZAMLxGjhPDPN1S90jWJxADxGEjcJSpOaUHGJ7xuPwQ2LnFnVsj8BLDYjmnn/gDCN8HV9rVCXJsXKZ9yckMlS8rd4PAnMN5aAkXAb8nxoDqgEE/GJtHkDYEt5SSfh0nS1quMNPOT+sIcCDYzeXtOLsHouudOID5XuhfEGxTVUEp2fJiy5BINkfc25RdRJ59JK5p3kfH/6JT/INSMsfXQux2AN+kTrNVW4MaDYrQgzWyhYD/27zGqN7V38dFX9BPMeGJRv9tfqj7F9o/IllgniDTV/TCP2iBv/FLWVGgkEBgW9/adlu8mbqVsZ3rld3x5dd8TqFKuRmrtfVpbcQvGzrJEO3EQJfepkQCokH5WybnJrQ+GuZKabP3D0CyHe+veRhTTOzZZ2OEM8nECq5axHyRI162gNr1AUQX4QYKZuT3lOhdnWc4khmMrlgX9+HLOThW9JgbrhxnWjdP2r1fW6zXsTyAspsgvKwuoYirWBjJztVLmemMUkZVoCH9fhoYHrhXJSB+La8vL/Uv+HlE6oV0yYAnUBSmcHZentGsc3yFp/fXUMiXsn5gjB6iQ9wD2md8ewOfttwHVKMKXeObVI6vJ1VgccXBxKIf3ix6AEi/xaObAXoGgfghKORXz3w4+lhUiQcDH+sp06MkosZF4G0531crCyAnILHfgwXO/i7xz2lXr4rJVpMYW2tnM4RX61vvpnqxQjraIc7iktmJm5OpuOmUFVSkJ7We0pCSqUkbw51uonEPEw9E6/Tg+AJZCMIz0YzTu/ZRJ+ZvBaxTc4zL/8++64N1t2MNQSx7/b5+DmikDf3xLC2gvzj4hG5YNvgdk5H5wXP5fYBsq6nFJ3qRF3hygvcn7bhl6mdAv93G8o9Cr8eHjWBPfd5dDoxqGUDm2g1LdBdoSrKbiWioI/AaONNLt5iwvAjOrEADup9AgfnRE67zBIUfbciPsoZy/UQ0EOo6iEGZ61UxdnsiwG2UVkNMIxpoyVSA9bRsLAeVjKNIbsyRyo7BCekIR4qqfrf4ANGCNnbZLvsCQKgRBhq0PMaNx383EiKfv3QSTK5fYIyLj54JWTqjmG2lxX3UQwX4GZ9RMEe2CUgypZyKwZQdDEUUHkFVCAXTiK05OzNj1ctEC3GsaAv0IhaPm83QdrP0gEF8dgDbOMeyZDxGS4q8vZhdZcLEb/DPcU9hlNYzfzjLnTUIgX7eoNtTgf6nNhugWNfWIa2uhTabKyZgiFISlzOnmyJTq5ynHWrcO0kmxj529aWqxPG58M88vdcD4eBHuLOBvv7pj4A+1k+TAUUVPS/b/mAgRnuhs351hpXbcY5jSs0mqJtqInoIEvdc6iGSIcE6/NwJQAUbU3a/Ozr6vA3znX7lQhzBlGPJcvfxFh4xBCEi67feE4t71R/R7G/qj/spl4JvQikFupwof5PskXwwk+R+/XmiyzZuQSFxc1ne88ykJWe+mb0JDI60EGBZgnJKUl+s3PE+6kwaY3uv5nXqzLOa+vLg1Dn9TN0dMnqiEQPnMPNvx2+qywzlO814I+HRRlJLFl5HNXaRoZT55YNQ6A/VHKavXLd8dD3ErZJnxb5Vr5yORcSujM3LT56PlENXsYJCRoYAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** the evidence doesn't point to a real problem, and the Android event change doesn't explain the drop.\n\n**Size of the drop.** Weekly conversion was 6.64%, 6.56% and 6.76% in weeks 1-3, then 6.51% in week 4. That is about 2% lower than the average of the previous three weeks, but week 2 was already at 6.56%. Last year's weeks ran between 6.58% and 6.78%, so this week sits inside the normal range. Visits are also up about 17% year over year, with no unusual traffic pattern.\n\n**The Android event change.** Maya's hypothesis would show up as a gap between backend accounts and analytics signups on Android. The two sources track each other the same way before and after Day 23:\n- Android analytics/backend ratio: 798/817 = 97.7% before, 771/790 = 97.6% after.\n- Web and iOS ratios are also steady.\n- Backend accounts fell about 3.7% (2680 to 2582), so the dip is real in the database rather than a measurement artifact. It is small, and visits fell about 1.6% over the same period.\n\n**Segment spread.** No segment stands out. Every platform, channel, country and browser is down only 0.04 to 0.34 pp. Safari shows the largest browser dip (-0.34 pp), but it is small and has no matching change in the changelog. Visits are down 1-2% in every segment, so there is no clear traffic-mix shift.\n\n**iOS versions.** The iOS visit shift from 6.12.3 and 6.13.3 to 6.14.0 is a rollout effect. Version 6.14.0 converts at 6.82% against about 7.25% for the older versions, which is slightly lower. Even so, iOS overall is only -0.13 pp, so it explains little.\n\n**Caveat.** Daily conversion slid from 6.94% on Day 22 to 6.08% on Day 28, which is worth watching. The slide is not concentrated in any segment, and the segment averages for the week show only small, even declines. If the decline continues next week, the iOS 6.14.0 form layout and the Day 24 plan comparison table would be the first things to check.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1701,
+          "output_tokens_details": {
+            "thinking_tokens": 946
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7343,
+  "collected": "2026-12-14T00:22:34"
+}

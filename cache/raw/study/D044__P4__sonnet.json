@@ -1,0 +1,66 @@
+{
+  "custom_id": "D044__P4__sonnet",
+  "scenario_id": "D044",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data doesn't support the iOS 5.12.0 release as the cause.\n\n**Why not iOS 5.12.0**\n- iOS conversion barely moved (6.18% to 6.10%, -0.09 pp). iOS is also the smallest platform.\n- Version 5.12.0 converts at 6.01%, close to 5.10.0 (6.10%) and 5.11.0 (6.26%).\n- The release mostly shifted iOS users between app versions, with total iOS visits flat (+0.4%).\n\n**What the data shows**\n- The drop is concentrated in web, and especially Chrome (-0.46 pp), organic (-0.29 pp) and India (-0.20 pp). These are the same segments where visits rose sharply (+5% to +8%).\n- Web signups per day were essentially flat (about 1,969 to 1,958) while web visits rose 5.6%. The extra ~1,900 visits per day produced almost no signups, which looks like non-converting automated traffic.\n- Backend accounts match analytics, so the Day 22 web event change did not distort the numbers. Backend web accounts are also flat (2007 to 1993) despite higher visits, so the drop is real and not a measurement artifact.\n- A traffic mix shift is too small to explain it. Organic's share of visits rose only about 1.3 pp, which accounts for roughly 0.02 pp of conversion.\n- Seasonality is unlikely. Last year's conversion was flat across the same weeks (5.62% to 5.61%).\n- The price change on Day 26 doesn't fit the timing. Conversion was already sliding on Days 22-25 (5.62% to 5.34%), and Days 26-28 are no worse.\n- The conversion decline is only about 0.2 pp. That is modest, and the effect is diluted because the inflated visits only touch part of the traffic.\n\n**Caveat:** This is inferred from the pattern of extra visits with no extra signups. The export has no direct bot signals such as user agent or IP data. It would be worth checking the new web, Chrome and organic visits for headless or datacenter traffic.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 2090,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D044__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCSLZannqAYE5yvfv",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data doesn't support the iOS 5.12.0 release as the cause.\n\n**Why not iOS 5.12.0**\n- iOS conversion barely moved (6.18% to 6.10%, -0.09 pp). iOS is also the smallest platform.\n- Version 5.12.0 converts at 6.01%, close to 5.10.0 (6.10%) and 5.11.0 (6.26%).\n- The release mostly shifted iOS users between app versions, with total iOS visits flat (+0.4%).\n\n**What the data shows**\n- The drop is concentrated in web, and especially Chrome (-0.46 pp), organic (-0.29 pp) and India (-0.20 pp). These are the same segments where visits rose sharply (+5% to +8%).\n- Web signups per day were essentially flat (about 1,969 to 1,958) while web visits rose 5.6%. The extra ~1,900 visits per day produced almost no signups, which looks like non-converting automated traffic.\n- Backend accounts match analytics, so the Day 22 web event change did not distort the numbers. Backend web accounts are also flat (2007 to 1993) despite higher visits, so the drop is real and not a measurement artifact.\n- A traffic mix shift is too small to explain it. Organic's share of visits rose only about 1.3 pp, which accounts for roughly 0.02 pp of conversion.\n- Seasonality is unlikely. Last year's conversion was flat across the same weeks (5.62% to 5.61%).\n- The price change on Day 26 doesn't fit the timing. Conversion was already sliding on Days 22-25 (5.62% to 5.34%), and Days 26-28 are no worse.\n- The conversion decline is only about 0.2 pp. That is modest, and the effect is diluted because the inflated visits only touch part of the traffic.\n\n**Caveat:** This is inferred from the pattern of extra visits with no extra signups. The export has no direct bot signals such as user agent or IP data. It would be worth checking the new web, Chrome and organic visits for headless or datacenter traffic.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 2090,
+          "output_tokens_details": {
+            "thinking_tokens": 1341
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7398,
+  "collected": "2026-12-14T00:22:34"
+}

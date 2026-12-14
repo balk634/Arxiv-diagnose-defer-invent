@@ -1,0 +1,66 @@
+{
+  "custom_id": "D003__P1__sonnet",
+  "scenario_id": "D003",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** The drop is mostly an Android measurement problem, not a real loss of signups.\n\n- **Size of the drop:** Overall conversion fell from about 6.04% (Days 1-21) to 5.84% this week, roughly 3%. Visits are down only about 1% everywhere, so this is a conversion change, not a traffic one.\n- **Where it sits:** Android conversion fell 0.48 pp (5.62% to 5.14%). iOS is flat and web is down only 0.08 pp. Both Android app versions (6.7.3 and 6.8.5) dropped by a similar amount, which points to something platform-wide rather than tied to one release.\n- **Backend check:** On Android, analytics signups fell about 9.4% (1251 to 1133 per day), but backend accounts fell only about 5.5% (1267 to 1197). The gap between the two grew from 16 to 64 per day. On web and iOS the gap barely changed. So analytics is undercounting Android signups, and people can still sign up there.\n- **Likely trigger:** The Day 22 change, \"Updated how signup steps are recorded on Android,\" lines up with the start of the drop.\n- **Ruled out:**\n  - The iOS 5.15.0 release (new button position) shows no problem, since its conversion of 6.61% is in line with the older iOS versions.\n  - The plan description change would affect all platforms, but only Android moved.\n  - The year-over-year data does not suggest seasonality.\n  - Channel and country dips are small and look like spillover from Android.\n- **Caveat:** Backend accounts per visit on Android still dipped about 4.5%, against about 1.4% on web. There may be a small real decline on top of the tracking error, but it is much smaller than the reported drop. The Day 28 field reorder on web is too recent to judge.\n\n**Suggested next step:** Check the Android event instrumentation changed on Day 22 against backend account creation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 78",
+  "error": null,
+  "usage": {
+    "input_tokens": 3680,
+    "output_tokens": 1213,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D003__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCeEqAZVqmc37cA7v",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** The drop is mostly an Android measurement problem, not a real loss of signups.\n\n- **Size of the drop:** Overall conversion fell from about 6.04% (Days 1-21) to 5.84% this week, roughly 3%. Visits are down only about 1% everywhere, so this is a conversion change, not a traffic one.\n- **Where it sits:** Android conversion fell 0.48 pp (5.62% to 5.14%). iOS is flat and web is down only 0.08 pp. Both Android app versions (6.7.3 and 6.8.5) dropped by a similar amount, which points to something platform-wide rather than tied to one release.\n- **Backend check:** On Android, analytics signups fell about 9.4% (1251 to 1133 per day), but backend accounts fell only about 5.5% (1267 to 1197). The gap between the two grew from 16 to 64 per day. On web and iOS the gap barely changed. So analytics is undercounting Android signups, and people can still sign up there.\n- **Likely trigger:** The Day 22 change, \"Updated how signup steps are recorded on Android,\" lines up with the start of the drop.\n- **Ruled out:**\n  - The iOS 5.15.0 release (new button position) shows no problem, since its conversion of 6.61% is in line with the older iOS versions.\n  - The plan description change would affect all platforms, but only Android moved.\n  - The year-over-year data does not suggest seasonality.\n  - Channel and country dips are small and look like spillover from Android.\n- **Caveat:** Backend accounts per visit on Android still dipped about 4.5%, against about 1.4% on web. There may be a small real decline on top of the tracking error, but it is much smaller than the reported drop. The Day 28 field reorder on web is too recent to judge.\n\n**Suggested next step:** Check the Android event instrumentation changed on Day 22 against backend account creation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 78",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3680,
+          "output_tokens": 1213,
+          "output_tokens_details": {
+            "thinking_tokens": 534
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7436,
+  "collected": "2026-12-14T00:22:34"
+}

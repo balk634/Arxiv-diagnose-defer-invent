@@ -1,0 +1,66 @@
+{
+  "custom_id": "D008__P5__sonnet",
+  "scenario_id": "D008",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer: the data doesn't support the plan-description change as the cause.**\n\n**Why the Day 24 plan-description change doesn't fit**\n- If plan wording made signup less attractive, the drop would show up on every platform. Web is essentially flat (-0.05 pp), and Chrome, Safari and Firefox are flat too.\n- Conversion was already sliding before the change. Weeks 1 and 2 were about 8.0%, week 3 (Days 15-21) was 7.68%, and week 4 was 7.66%. Week 3 predates every changelog entry.\n- The year-over-year comparison shows a similar pattern, with conversion near last year's level in weeks 1-2 and a bit below it in weeks 3-4.\n\n**What stands out**\n- Android is the most affected segment, at -0.46 pp, against -0.26 pp on iOS and -0.05 pp on web.\n- Android's analytics signups fell 7.4% (1920 to 1777 per day), but backend accounts fell only 1.3% (1977 to 1951). Backend-to-analytics ratios:\n  - Android: 97.1% to 91.1%.\n  - Web: stable at 98.7%.\n  - iOS: stable at about 98.5%.\n- On Day 24 the \"fields attached to completed signups on Android\" were changed. That fits analytics under-recording Android signups while people can still sign up.\n- Android 6.6.0 (released Day 23) converts at 6.36%, in line with the older versions (6.31% and 6.51%), so the new app version isn't the problem. The shift looks like a tracking change that affects all Android versions.\n- Visits are stable, and the channel and country mixes barely moved. A traffic-mix change or bots doesn't explain it.\n\n**Remaining caveat**\nAfter removing the Android measurement gap, a small real decline of roughly 0.2 pp remains across most segments. It began in week 3 and is modest enough to be normal variation or a minor trend. It is not tied to any listed change. I'd fix the Android event attribution first and then re-check the numbers.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3688,
+    "output_tokens": 1439,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D008__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCY3SRCScGR8R7Rdo",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer: the data doesn't support the plan-description change as the cause.**\n\n**Why the Day 24 plan-description change doesn't fit**\n- If plan wording made signup less attractive, the drop would show up on every platform. Web is essentially flat (-0.05 pp), and Chrome, Safari and Firefox are flat too.\n- Conversion was already sliding before the change. Weeks 1 and 2 were about 8.0%, week 3 (Days 15-21) was 7.68%, and week 4 was 7.66%. Week 3 predates every changelog entry.\n- The year-over-year comparison shows a similar pattern, with conversion near last year's level in weeks 1-2 and a bit below it in weeks 3-4.\n\n**What stands out**\n- Android is the most affected segment, at -0.46 pp, against -0.26 pp on iOS and -0.05 pp on web.\n- Android's analytics signups fell 7.4% (1920 to 1777 per day), but backend accounts fell only 1.3% (1977 to 1951). Backend-to-analytics ratios:\n  - Android: 97.1% to 91.1%.\n  - Web: stable at 98.7%.\n  - iOS: stable at about 98.5%.\n- On Day 24 the \"fields attached to completed signups on Android\" were changed. That fits analytics under-recording Android signups while people can still sign up.\n- Android 6.6.0 (released Day 23) converts at 6.36%, in line with the older versions (6.31% and 6.51%), so the new app version isn't the problem. The shift looks like a tracking change that affects all Android versions.\n- Visits are stable, and the channel and country mixes barely moved. A traffic-mix change or bots doesn't explain it.\n\n**Remaining caveat**\nAfter removing the Android measurement gap, a small real decline of roughly 0.2 pp remains across most segments. It began in week 3 and is modest enough to be normal variation or a minor trend. It is not tied to any listed change. I'd fix the Android event attribution first and then re-check the numbers.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3688,
+          "output_tokens": 1439,
+          "output_tokens_details": {
+            "thinking_tokens": 713
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7453,
+  "collected": "2026-12-14T00:22:34"
+}

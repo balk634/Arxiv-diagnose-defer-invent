@@ -1,0 +1,66 @@
+{
+  "custom_id": "D022__P2__sonnet",
+  "scenario_id": "D022",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Referral targeting (Maya's question):** This doesn't explain the drop. Referral conversion is essentially flat (7.37% to 7.34%). Referral visits fell 2.9%, but that is a volume change and not a conversion problem.\n\n**Other causes I ruled out:**\n- **Tracking:** Analytics signups track the backend account counts at the same ratio on every platform (about 98.4% before and after). The backend count also fell, from 4131 to 3983 per day (-3.6%), so the drop is real and not a recording error.\n- **Seasonality:** Last year's conversion rose in the same week (6.97%, against 6.75–6.90% earlier), whereas this year it fell.\n- **Traffic mix or bots:** Visits are flat in total and by channel, and conversion is down only slightly in every channel. There is no sign of a shift toward a low-converting source.\n- **Pricing:** The Day 26 plan-table change shows no clear step down in the daily data. Day 26 was actually 7.00%.\n\n**Where the drop is concentrated:** iOS fell most (-0.39 pp), and the cause is visible by app version.\n- Old iOS versions (4.11.3 and 4.12.5) kept their conversion (7.46% and 7.69%).\n- About 45% of iOS traffic moved to the new 4.13.0 release, which was shipped on Day 23 with reordered signup fields. It converts at only 6.80%, roughly 0.9 pp below the old versions.\n- That accounts for about half of the overall decline (~0.09 pp of the ~0.21 pp).\n\nThe Day 22 web field reorder may add a smaller effect (web -0.15 pp), but that is close to normal daily noise. Daily conversion has ranged from 6.55% to 7.29%.\n\nThe most likely cause is that the reordered signup fields in iOS 4.13.0 are hurting completion. I'm only moderately confident, because the web and Android declines are small and the 4.13.0 comparison could partly reflect which users upgraded first.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 4.13.0 | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 1759,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D022__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBtbSMa2jUVwjM62Y",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Referral targeting (Maya's question):** This doesn't explain the drop. Referral conversion is essentially flat (7.37% to 7.34%). Referral visits fell 2.9%, but that is a volume change and not a conversion problem.\n\n**Other causes I ruled out:**\n- **Tracking:** Analytics signups track the backend account counts at the same ratio on every platform (about 98.4% before and after). The backend count also fell, from 4131 to 3983 per day (-3.6%), so the drop is real and not a recording error.\n- **Seasonality:** Last year's conversion rose in the same week (6.97%, against 6.75–6.90% earlier), whereas this year it fell.\n- **Traffic mix or bots:** Visits are flat in total and by channel, and conversion is down only slightly in every channel. There is no sign of a shift toward a low-converting source.\n- **Pricing:** The Day 26 plan-table change shows no clear step down in the daily data. Day 26 was actually 7.00%.\n\n**Where the drop is concentrated:** iOS fell most (-0.39 pp), and the cause is visible by app version.\n- Old iOS versions (4.11.3 and 4.12.5) kept their conversion (7.46% and 7.69%).\n- About 45% of iOS traffic moved to the new 4.13.0 release, which was shipped on Day 23 with reordered signup fields. It converts at only 6.80%, roughly 0.9 pp below the old versions.\n- That accounts for about half of the overall decline (~0.09 pp of the ~0.21 pp).\n\nThe Day 22 web field reorder may add a smaller effect (web -0.15 pp), but that is close to normal daily noise. Daily conversion has ranged from 6.55% to 7.29%.\n\nThe most likely cause is that the reordered signup fields in iOS 4.13.0 are hurting completion. I'm only moderately confident, because the web and Android declines are small and the 4.13.0 comparison could partly reflect which users upgraded first.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 4.13.0 | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 1759,
+          "output_tokens_details": {
+            "thinking_tokens": 1038
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7381,
+  "collected": "2026-12-14T00:22:33"
+}

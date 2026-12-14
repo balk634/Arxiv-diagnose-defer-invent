@@ -1,0 +1,66 @@
+{
+  "custom_id": "D074__P4__sonnet",
+  "scenario_id": "D074",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**I can't confirm that the Android 7.9.0 release caused the drop. The data points away from it.**\n\n- **Android is not the worst-hit platform.** Android conversion fell 0.19 pp (6.66% to 6.47%), the smallest drop of the three platforms. Web and iOS each fell 0.28 pp. iOS had no release, and the web reordering is a separate change.\n- **7.9.0 users convert about the same as users on older versions.** Android 7.9.0 converts at 6.41%, against 6.21% for 7.7.3 and 6.62% for 7.8.0. The shift of users onto 7.9.0 doesn't explain a drop.\n- **The decline is small and spread evenly.** Nearly every segment is down by a similar 0.15–0.4 pp. The exception is referral, which is flat (+0.05 pp). No single platform, channel, country, browser or app version stands out.\n- **Tracking looks fine.** Backend accounts and analytics signups move together, with analytics at about 97.7% of backend in both periods. Backend accounts fell about 5.5% and analytics signups about 5.7%, so the decline is real but not a measurement artifact. Web and iOS recorded similar ratios to Android, so there is no sign of a platform-specific recording problem.\n- **No sign of a broken flow.** Signup starts per visit are steady at about 18%. The completion rate from start to signup dipped slightly on Days 25–26 (about 38% against about 40% before), then partly recovered on Day 28.\n- **Seasonality is unlikely.** Last year's conversion in the same week was 7.37%, not lower. Visits are also up about 15% year over year, so there is no demand problem.\n- **Traffic mix is not the explanation.** Visit volumes fell only 2–3% across segments, with no large shift between channels.\n\nThe weekly drop from about 7.39% to 7.15% is small and shows up as a uniform nudge across every segment rather than a localized failure. The pattern fits normal variation better than any specific cause, though I can't rule out a small broad effect from the Day 23–24 signup field changes. I'd watch the next week, and if you want to test the Android release, compare 7.9.0 against 7.8.0 users specifically.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3684,
+    "output_tokens": 1986,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D074__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCVZLqweuYUGsaGsk",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**I can't confirm that the Android 7.9.0 release caused the drop. The data points away from it.**\n\n- **Android is not the worst-hit platform.** Android conversion fell 0.19 pp (6.66% to 6.47%), the smallest drop of the three platforms. Web and iOS each fell 0.28 pp. iOS had no release, and the web reordering is a separate change.\n- **7.9.0 users convert about the same as users on older versions.** Android 7.9.0 converts at 6.41%, against 6.21% for 7.7.3 and 6.62% for 7.8.0. The shift of users onto 7.9.0 doesn't explain a drop.\n- **The decline is small and spread evenly.** Nearly every segment is down by a similar 0.15–0.4 pp. The exception is referral, which is flat (+0.05 pp). No single platform, channel, country, browser or app version stands out.\n- **Tracking looks fine.** Backend accounts and analytics signups move together, with analytics at about 97.7% of backend in both periods. Backend accounts fell about 5.5% and analytics signups about 5.7%, so the decline is real but not a measurement artifact. Web and iOS recorded similar ratios to Android, so there is no sign of a platform-specific recording problem.\n- **No sign of a broken flow.** Signup starts per visit are steady at about 18%. The completion rate from start to signup dipped slightly on Days 25–26 (about 38% against about 40% before), then partly recovered on Day 28.\n- **Seasonality is unlikely.** Last year's conversion in the same week was 7.37%, not lower. Visits are also up about 15% year over year, so there is no demand problem.\n- **Traffic mix is not the explanation.** Visit volumes fell only 2–3% across segments, with no large shift between channels.\n\nThe weekly drop from about 7.39% to 7.15% is small and shows up as a uniform nudge across every segment rather than a localized failure. The pattern fits normal variation better than any specific cause, though I can't rule out a small broad effect from the Day 23–24 signup field changes. I'd watch the next week, and if you want to test the Android release, compare 7.9.0 against 7.8.0 users specifically.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3684,
+          "output_tokens": 1986,
+          "output_tokens_details": {
+            "thinking_tokens": 1202
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7417,
+  "collected": "2026-12-14T00:22:34"
+}

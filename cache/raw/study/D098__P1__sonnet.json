@@ -1,0 +1,61 @@
+{
+  "custom_id": "D098__P1__sonnet",
+  "scenario_id": "D098",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 7.2% (Days 1-21) to about 7.04% this week, a relative drop of roughly 2.3%. The daily values in the prior weeks range from 6.79% to 7.54%, and this week's range (6.72% to 7.38%) sits within that band. Weekends and Fridays run higher, and this week's weekdays were a bit low, but the pattern is not strongly different from earlier weeks.\n\nSegment checks:\n- Visits are stable across all segments. There is no channel mix shift (channel visits change by under 1%), so traffic_mix_change is not supported. Email visits are flat despite the targeting change, and email conversion fell only 0.25 pp, similar to the other channels.\n- Conversion dips are small and spread across nearly every segment (-0.1 to -0.3 pp), with no single segment collapsing. The exceptions are Safari (-0.42 pp) and iOS 7.13.3 (-1.41 pp). The iOS 7.13.3 drop is on a shrinking base of only 278 visits per day (users migrating to 7.15.0), so it is noisy and contributes very little to the total. iOS 7.15.0 conversion is essentially unchanged (7.97% to 7.82%).\n- Tracking: backend accounts and analytics signups track each other closely on all platforms (analytics is about 98.5% of backend before and after), and both fell by about the same ~1.8%. No tracking discrepancy emerged.\n- Year over year: conversion this year is 7.04% vs 7.09% last year for the same week, so there is no seasonal pattern; last year's weekly conversion varied from 6.88% to 7.27%.\n- Changelog: the email targeting change did not alter email visits or conversion in a distinctive way. The plan comparison table update on Day 24 could matter, but conversion recovered on Days 26-28 (7.30%, 7.38%, 7.30%), which are weekend/Friday days at typical levels. No sustained step change is visible.\n- Bots, product bug: no evidence, since signup starts to signups ratios are stable and no segment shows a cliff.\n\nThe drop is small, diffuse, and within normal day-to-day variation, and the backend confirms fewer accounts by roughly the same proportion, consistent with minor noise.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3674,
+    "output_tokens": 800,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D098__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCVZRRqTCe3obsU2x",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 7.2% (Days 1-21) to about 7.04% this week, a relative drop of roughly 2.3%. The daily values in the prior weeks range from 6.79% to 7.54%, and this week's range (6.72% to 7.38%) sits within that band. Weekends and Fridays run higher, and this week's weekdays were a bit low, but the pattern is not strongly different from earlier weeks.\n\nSegment checks:\n- Visits are stable across all segments. There is no channel mix shift (channel visits change by under 1%), so traffic_mix_change is not supported. Email visits are flat despite the targeting change, and email conversion fell only 0.25 pp, similar to the other channels.\n- Conversion dips are small and spread across nearly every segment (-0.1 to -0.3 pp), with no single segment collapsing. The exceptions are Safari (-0.42 pp) and iOS 7.13.3 (-1.41 pp). The iOS 7.13.3 drop is on a shrinking base of only 278 visits per day (users migrating to 7.15.0), so it is noisy and contributes very little to the total. iOS 7.15.0 conversion is essentially unchanged (7.97% to 7.82%).\n- Tracking: backend accounts and analytics signups track each other closely on all platforms (analytics is about 98.5% of backend before and after), and both fell by about the same ~1.8%. No tracking discrepancy emerged.\n- Year over year: conversion this year is 7.04% vs 7.09% last year for the same week, so there is no seasonal pattern; last year's weekly conversion varied from 6.88% to 7.27%.\n- Changelog: the email targeting change did not alter email visits or conversion in a distinctive way. The plan comparison table update on Day 24 could matter, but conversion recovered on Days 26-28 (7.30%, 7.38%, 7.30%), which are weekend/Friday days at typical levels. No sustained step change is visible.\n- Bots, product bug: no evidence, since signup starts to signups ratios are stable and no segment shows a cliff.\n\nThe drop is small, diffuse, and within normal day-to-day variation, and the backend confirms fewer accounts by roughly the same proportion, consistent with minor noise.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3674,
+          "output_tokens": 800,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7391,
+  "collected": "2026-12-14T00:22:34"
+}

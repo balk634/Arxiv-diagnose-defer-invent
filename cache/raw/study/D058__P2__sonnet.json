@@ -1,0 +1,66 @@
+{
+  "custom_id": "D058__P2__sonnet",
+  "scenario_id": "D058",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is small, about 0.3 pp (6.9% to 6.59%). It is spread evenly across segments, and none of the changelog items clearly explains it.\n\n**Maya's Android hypothesis:** The Day 23 step-numbering change only affects how Android steps are labelled in reporting, so it should not change real signups. The backend database shows Android accounts falling too, from 907 to 840 a day, so the drop is not a reporting artifact. Android's conversion drop (-0.30 pp) is also no bigger than web's or iOS's.\n\n**Tracking check:** Analytics runs about 2% below the backend in both periods, with a gap of roughly 58 a day before and 57 a day this week. Backend accounts fell 6.0% and analytics signups fell 6.1%, so the two sources agree.\n\n**Segments:** Every platform, channel, country and browser dropped by a small, similar amount, mostly 0.1 to 0.5 pp. No segment stands out. Firefox has the largest drop (-0.55 pp) but is only about 1,100 visits a day. Paid has the largest channel drop (-0.49 pp), but organic's drop is much smaller.\n\n**iOS versions:** The shift from 4.12.4 to 4.13.0 is a rollout of the Day 13 release. The versions convert similarly (7.3% to 8.5%), so this is not a driver.\n\n**Other causes:**\n- **Product bug:** A broken step would show up in one segment or one version, not everywhere.\n- **Bot traffic:** Visits are down about 2% and there is no spike in visits or in signup starts without completions.\n- **Traffic mix:** Channel and country visit shares barely moved, and every segment's own conversion fell, so mix is not the cause.\n- **Plan table change (Day 23):** The dip already starts on Day 22, before this change, and it is not concentrated anywhere.\n- **Seasonality:** Last year also dipped slightly in week 4 (6.98% to 6.83%), which may explain a little of the drop.\n\n**Overall:** Visits are up about 18% year over year, and the conversion level is close to last year's. Most daily values this week (6.42% to 6.86%) sit near the bottom of the earlier range (6.60% to 7.24%). This looks like a modest drift, partly seasonal, with no identifiable driver. I'm not very confident, because the week is a bit lower than the earlier weeks' tight band.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 40",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 2067,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D058__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCFg6BQJwZ6GRnzhT",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is small, about 0.3 pp (6.9% to 6.59%). It is spread evenly across segments, and none of the changelog items clearly explains it.\n\n**Maya's Android hypothesis:** The Day 23 step-numbering change only affects how Android steps are labelled in reporting, so it should not change real signups. The backend database shows Android accounts falling too, from 907 to 840 a day, so the drop is not a reporting artifact. Android's conversion drop (-0.30 pp) is also no bigger than web's or iOS's.\n\n**Tracking check:** Analytics runs about 2% below the backend in both periods, with a gap of roughly 58 a day before and 57 a day this week. Backend accounts fell 6.0% and analytics signups fell 6.1%, so the two sources agree.\n\n**Segments:** Every platform, channel, country and browser dropped by a small, similar amount, mostly 0.1 to 0.5 pp. No segment stands out. Firefox has the largest drop (-0.55 pp) but is only about 1,100 visits a day. Paid has the largest channel drop (-0.49 pp), but organic's drop is much smaller.\n\n**iOS versions:** The shift from 4.12.4 to 4.13.0 is a rollout of the Day 13 release. The versions convert similarly (7.3% to 8.5%), so this is not a driver.\n\n**Other causes:**\n- **Product bug:** A broken step would show up in one segment or one version, not everywhere.\n- **Bot traffic:** Visits are down about 2% and there is no spike in visits or in signup starts without completions.\n- **Traffic mix:** Channel and country visit shares barely moved, and every segment's own conversion fell, so mix is not the cause.\n- **Plan table change (Day 23):** The dip already starts on Day 22, before this change, and it is not concentrated anywhere.\n- **Seasonality:** Last year also dipped slightly in week 4 (6.98% to 6.83%), which may explain a little of the drop.\n\n**Overall:** Visits are up about 18% year over year, and the conversion level is close to last year's. Most daily values this week (6.42% to 6.86%) sit near the bottom of the earlier range (6.60% to 7.24%). This looks like a modest drift, partly seasonal, with no identifiable driver. I'm not very confident, because the week is a bit lower than the earlier weeks' tight band.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 40",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 2067,
+          "output_tokens_details": {
+            "thinking_tokens": 1218
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7360,
+  "collected": "2026-12-14T00:22:34"
+}

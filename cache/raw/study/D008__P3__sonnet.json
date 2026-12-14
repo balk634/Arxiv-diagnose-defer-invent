@@ -1,0 +1,66 @@
+{
+  "custom_id": "D008__P3__sonnet",
+  "scenario_id": "D008",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The clearest cause is an Android tracking problem. The plan-description change doesn't explain the drop.\n\n**What the data shows**\n- Overall conversion fell from about 7.89% (Days 1-21 average) to 7.66% this week, roughly 3% relative. Visits are essentially flat (-0.7%), so the change is in signups, not traffic.\n- The decline is not concentrated in any channel, country or browser. Web is almost flat (-0.05 pp), and the other cuts show only small, similar dips.\n- Android shows the largest drop (-0.46 pp). It is the only platform where the analytics tool and the backend database diverge. Backend Android accounts went from 1977/day to 1951/day (-1.3%), but analytics Android signups went from 1920/day to 1777/day (-7.5%). The gap between backend and analytics widened from about 57 to about 174 accounts per day.\n- This lines up with the Day 24 changelog entry, \"Adjusted the fields attached to completed signups on Android\". That change likely caused some completed Android signups to go unrecorded. Android 6.6.0 (released Day 23) converts about the same as the older versions (6.36% vs 6.31% and 6.51%), so the new release is not the culprit.\n- The gap accounts for about 117 of the roughly 229 signups/day drop in analytics. The remainder matches a small real decline in backend accounts (about -112/day, around -1.9%). That is modest, spread evenly across platforms, and close to normal variation.\n\n**Why I don't think the plan descriptions caused it**\n- The drop started in Week 3 (Days 15-21, 7.68%), before the Day 24 change.\n- A plan or pricing change would show up as a real drop in backend accounts across all platforms. The backend decline is small and broad, and web is nearly unchanged.\n- Most of the Android-specific drop is a measurement gap, not lost signups.\n\n**Other causes ruled out**\n- A product bug would show up as a collapse in signup starts or backend accounts. Starts-to-signups and backend counts stay stable.\n- Bots, traffic mix and seasonality don't fit. Visits and channel shares are stable, and year-over-year conversion was steady until Week 3.\n\n**Recommendation:** Audit the Android completed-signup event after the Day 24 field change and compare it against backend accounts. After a fix, re-check the remaining small decline, which began before any logged change.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3666,
+    "output_tokens": 1733,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D008__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCChakfdLo71ivDWo",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The clearest cause is an Android tracking problem. The plan-description change doesn't explain the drop.\n\n**What the data shows**\n- Overall conversion fell from about 7.89% (Days 1-21 average) to 7.66% this week, roughly 3% relative. Visits are essentially flat (-0.7%), so the change is in signups, not traffic.\n- The decline is not concentrated in any channel, country or browser. Web is almost flat (-0.05 pp), and the other cuts show only small, similar dips.\n- Android shows the largest drop (-0.46 pp). It is the only platform where the analytics tool and the backend database diverge. Backend Android accounts went from 1977/day to 1951/day (-1.3%), but analytics Android signups went from 1920/day to 1777/day (-7.5%). The gap between backend and analytics widened from about 57 to about 174 accounts per day.\n- This lines up with the Day 24 changelog entry, \"Adjusted the fields attached to completed signups on Android\". That change likely caused some completed Android signups to go unrecorded. Android 6.6.0 (released Day 23) converts about the same as the older versions (6.36% vs 6.31% and 6.51%), so the new release is not the culprit.\n- The gap accounts for about 117 of the roughly 229 signups/day drop in analytics. The remainder matches a small real decline in backend accounts (about -112/day, around -1.9%). That is modest, spread evenly across platforms, and close to normal variation.\n\n**Why I don't think the plan descriptions caused it**\n- The drop started in Week 3 (Days 15-21, 7.68%), before the Day 24 change.\n- A plan or pricing change would show up as a real drop in backend accounts across all platforms. The backend decline is small and broad, and web is nearly unchanged.\n- Most of the Android-specific drop is a measurement gap, not lost signups.\n\n**Other causes ruled out**\n- A product bug would show up as a collapse in signup starts or backend accounts. Starts-to-signups and backend counts stay stable.\n- Bots, traffic mix and seasonality don't fit. Visits and channel shares are stable, and year-over-year conversion was steady until Week 3.\n\n**Recommendation:** Audit the Android completed-signup event after the Day 24 field change and compare it against backend accounts. After a fix, re-check the remaining small decline, which began before any logged change.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3666,
+          "output_tokens": 1733,
+          "output_tokens_details": {
+            "thinking_tokens": 884
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7383,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D012__P1__sonnet",
+  "scenario_id": "D012",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** Overall conversion fell from about 6.1% (Days 1-21) to about 6.0% this week, which matches the roughly 1.9% relative drop Maya noticed. The drop is concentrated in one place.\n\n**Where it is concentrated:**\n- By platform, web fell 0.31 pp (5.91% to 5.60%), while Android (+0.02 pp) and iOS (+0.03 pp) are flat.\n- By browser, Safari fell 1.39 pp (6.32% to 4.93%). Chrome, Edge and Firefox moved only about 0.1 pp. Safari visits are flat, so this is not a traffic change.\n- Channel and country moves are small and spread out. Email visits are up 3.4%, but email conversion fell only 0.19 pp, which can't explain a drop this specific to Safari.\n\n**Tracking vs a real drop:** Backend accounts on web fell from 1665 to 1566 per day, about 6%. Analytics signups fell by almost the same amount, from 1618 to 1523. The analytics-to-backend ratio is unchanged at about 97%. So accounts are really not being created, and this is not a tracking error.\n\n**Other causes ruled out:**\n- Seasonality: year-over-year conversion is essentially identical (6.00% vs 6.01% in Week 4), so there is no seasonal pattern.\n- Bot traffic: visits are stable and the drop is confined to one browser.\n- Pricing: the trial-terms wording change was on Day 2, long before the drop.\n- Android 4.5.0 (Day 23): its conversion of 6.01% is in line with the older versions, so it is fine.\n- The iOS step-numbering change on Day 24 (Maya's question): iOS conversion and backend accounts are flat, so it is a reporting-only change with no effect.\n\n**Most likely cause:** The web signup form help-text change on Day 23 probably introduced a Safari-specific problem that stops some users from completing signup. The timing fits the drop, and the loss is real in the backend data. I can't see the Safari form itself, so this is an inference.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3678,
+    "output_tokens": 1229,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D012__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCiTYKYVFYpQCrx7C",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** Overall conversion fell from about 6.1% (Days 1-21) to about 6.0% this week, which matches the roughly 1.9% relative drop Maya noticed. The drop is concentrated in one place.\n\n**Where it is concentrated:**\n- By platform, web fell 0.31 pp (5.91% to 5.60%), while Android (+0.02 pp) and iOS (+0.03 pp) are flat.\n- By browser, Safari fell 1.39 pp (6.32% to 4.93%). Chrome, Edge and Firefox moved only about 0.1 pp. Safari visits are flat, so this is not a traffic change.\n- Channel and country moves are small and spread out. Email visits are up 3.4%, but email conversion fell only 0.19 pp, which can't explain a drop this specific to Safari.\n\n**Tracking vs a real drop:** Backend accounts on web fell from 1665 to 1566 per day, about 6%. Analytics signups fell by almost the same amount, from 1618 to 1523. The analytics-to-backend ratio is unchanged at about 97%. So accounts are really not being created, and this is not a tracking error.\n\n**Other causes ruled out:**\n- Seasonality: year-over-year conversion is essentially identical (6.00% vs 6.01% in Week 4), so there is no seasonal pattern.\n- Bot traffic: visits are stable and the drop is confined to one browser.\n- Pricing: the trial-terms wording change was on Day 2, long before the drop.\n- Android 4.5.0 (Day 23): its conversion of 6.01% is in line with the older versions, so it is fine.\n- The iOS step-numbering change on Day 24 (Maya's question): iOS conversion and backend accounts are flat, so it is a reporting-only change with no effect.\n\n**Most likely cause:** The web signup form help-text change on Day 23 probably introduced a Safari-specific problem that stops some users from completing signup. The timing fits the drop, and the loss is real in the backend data. I can't see the Safari form itself, so this is an inference.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3678,
+          "output_tokens": 1229,
+          "output_tokens_details": {
+            "thinking_tokens": 491
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7417,
+  "collected": "2026-12-14T00:22:34"
+}

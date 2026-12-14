@@ -1,0 +1,66 @@
+{
+  "custom_id": "D044__P5__sonnet",
+  "scenario_id": "D044",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the iOS 5.12.0 release caused the drop, because the data doesn't support it.\n\n**The iOS release isn't the cause**\n- iOS 5.12.0 converts at 6.01%, in line with the 6.06% and 6.24% on the older iOS versions.\n- iOS conversion overall moved only -0.09 pp, and iOS visits were flat.\n- Most of the drop sits elsewhere. Platform web fell 0.35 pp, and browser chrome fell 0.46 pp.\n\n**The drop is real, not a tracking artifact**\n- Backend accounts fell from 4246 to 4210 per day, and analytics signups fell by a similar amount.\n- The gap between the two sources is stable on every platform, so the Day 22 web event change didn't distort the numbers.\n\n**What does stand out**\n- Visits rose only in web, organic, India and Chrome (+5% to +8%).\n- Signups, both backend and analytics, stayed flat on web, so the extra visits produced almost no accounts.\n- The extra visits are concentrated in Chrome (about +1,500 per day), while Safari, Edge and Firefox are nearly flat.\n- Signup starts per visit also slipped, from about 15.4% to about 14.6–15.1%. The extra visitors aren't even beginning signup, which points to non-human traffic.\n\n**Other explanations are weaker**\n- **Seasonality:** last year's conversion was steady at about 5.6% across the same weeks.\n- **Pricing change:** the price change was on Day 26, but conversion was already sliding from Day 23 onward, with no step at Day 26.\n- **Channel mix:** organic's share of visits rose only about 0.8 points, which explains a tiny fraction of the 0.22 pp drop. Conversion also fell within segments.\n- **Other Day 22 changes:** the web help-text change is a possible secondary factor, but it wouldn't explain extra visits with no extra signups.\n\nThe most likely cause is a surge of low-quality or automated traffic, mainly organic Chrome visits on web. It's worth checking user agents, session duration and IP patterns for that segment to confirm.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3694,
+    "output_tokens": 1941,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D044__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC4Wp84xJJdRX3wiB",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the iOS 5.12.0 release caused the drop, because the data doesn't support it.\n\n**The iOS release isn't the cause**\n- iOS 5.12.0 converts at 6.01%, in line with the 6.06% and 6.24% on the older iOS versions.\n- iOS conversion overall moved only -0.09 pp, and iOS visits were flat.\n- Most of the drop sits elsewhere. Platform web fell 0.35 pp, and browser chrome fell 0.46 pp.\n\n**The drop is real, not a tracking artifact**\n- Backend accounts fell from 4246 to 4210 per day, and analytics signups fell by a similar amount.\n- The gap between the two sources is stable on every platform, so the Day 22 web event change didn't distort the numbers.\n\n**What does stand out**\n- Visits rose only in web, organic, India and Chrome (+5% to +8%).\n- Signups, both backend and analytics, stayed flat on web, so the extra visits produced almost no accounts.\n- The extra visits are concentrated in Chrome (about +1,500 per day), while Safari, Edge and Firefox are nearly flat.\n- Signup starts per visit also slipped, from about 15.4% to about 14.6–15.1%. The extra visitors aren't even beginning signup, which points to non-human traffic.\n\n**Other explanations are weaker**\n- **Seasonality:** last year's conversion was steady at about 5.6% across the same weeks.\n- **Pricing change:** the price change was on Day 26, but conversion was already sliding from Day 23 onward, with no step at Day 26.\n- **Channel mix:** organic's share of visits rose only about 0.8 points, which explains a tiny fraction of the 0.22 pp drop. Conversion also fell within segments.\n- **Other Day 22 changes:** the web help-text change is a possible secondary factor, but it wouldn't explain extra visits with no extra signups.\n\nThe most likely cause is a surge of low-quality or automated traffic, mainly organic Chrome visits on web. It's worth checking user agents, session duration and IP patterns for that segment to confirm.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3694,
+          "output_tokens": 1941,
+          "output_tokens_details": {
+            "thinking_tokens": 1177
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7439,
+  "collected": "2026-12-14T00:22:34"
+}

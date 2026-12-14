@@ -1,0 +1,61 @@
+{
+  "custom_id": "D031__P2__sonnet",
+  "scenario_id": "D031",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion went from about 6.1% (Days 1-21) to 5.95% this week, a drop of roughly 0.15 pp, or about 2.4% relative. That is small. Daily conversion over the prior three weeks ranged from 5.81% to 6.38%, and this week's range (5.62% to 6.33%) sits mostly inside it, with Day 27 at 5.62% slightly below.\n\nThe iOS event change on Day 23 does not explain it:\n- iOS conversion fell only 0.16 pp, the same as web (-0.14) and android (-0.15).\n- Backend vs analytics accounts for iOS are consistent: 728 vs 719 before, 665 vs 656 after. The gap is the same 9/day, so the event is not mis-recording.\n- The drop is spread evenly across platforms, countries, and channels, so no single segment stands out.\n\nOther checks:\n- Paid visits fell 20%, but paid conversion is unchanged and it is the highest-converting channel. The mix shift is small, and the channel conversion drops are only about 0.04 pp each. Mix explains only a bit of the aggregate change.\n- Edge conversion dropped 0.59 pp, but it is a small segment (about 4.7k visits/day) and is likely noise or a minor issue. It does not explain the overall pattern.\n- The Android 7.8.0 rollout moved traffic between versions, but conversion on 7.8.0 is flat relative to the others (5.39% to 5.23%, in line with android overall).\n- Year over year, last year's conversion was 6.05-6.15% in all weeks, so no seasonal dip is evident. Visits are higher than last year, but that is a volume matter.\n- Backend accounts fell in line with visits (-9%), consistent with fewer visits, not recording problems.\n\nThe movement looks like normal variation, with a slight downward drift that is not attributable to any single change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3678,
+    "output_tokens": 668,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D031__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCKtTXVFWdjfCcgrU",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion went from about 6.1% (Days 1-21) to 5.95% this week, a drop of roughly 0.15 pp, or about 2.4% relative. That is small. Daily conversion over the prior three weeks ranged from 5.81% to 6.38%, and this week's range (5.62% to 6.33%) sits mostly inside it, with Day 27 at 5.62% slightly below.\n\nThe iOS event change on Day 23 does not explain it:\n- iOS conversion fell only 0.16 pp, the same as web (-0.14) and android (-0.15).\n- Backend vs analytics accounts for iOS are consistent: 728 vs 719 before, 665 vs 656 after. The gap is the same 9/day, so the event is not mis-recording.\n- The drop is spread evenly across platforms, countries, and channels, so no single segment stands out.\n\nOther checks:\n- Paid visits fell 20%, but paid conversion is unchanged and it is the highest-converting channel. The mix shift is small, and the channel conversion drops are only about 0.04 pp each. Mix explains only a bit of the aggregate change.\n- Edge conversion dropped 0.59 pp, but it is a small segment (about 4.7k visits/day) and is likely noise or a minor issue. It does not explain the overall pattern.\n- The Android 7.8.0 rollout moved traffic between versions, but conversion on 7.8.0 is flat relative to the others (5.39% to 5.23%, in line with android overall).\n- Year over year, last year's conversion was 6.05-6.15% in all weeks, so no seasonal dip is evident. Visits are higher than last year, but that is a volume matter.\n- Backend accounts fell in line with visits (-9%), consistent with fewer visits, not recording problems.\n\nThe movement looks like normal variation, with a slight downward drift that is not attributable to any single change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3678,
+          "output_tokens": 668,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7393,
+  "collected": "2026-12-14T00:22:34"
+}

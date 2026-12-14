@@ -1,0 +1,66 @@
+{
+  "custom_id": "D021__P1__sonnet",
+  "scenario_id": "D021",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- **Timing:** Conversion was steady at about 7.6% through Day 23 (7.68% and 7.87% on Days 22-23). It then slipped to about 7.2-7.45% from Day 24 onward, the day of the Android 4.9.0 release and the other Day 24 changes.\n- **Where it dropped:** The one clear signal is Android app version 4.9.0, which converts at 5.90% against about 6.6% for the older Android versions. Those older versions lost about 31% of their visits as users moved to 4.9.0, which now has about 6,300 visits/day. Mixing in this weaker version explains the Android drop of -0.33 pp.\n- **Other segments:** Web (-0.12 pp) and iOS (-0.03 pp) are essentially flat. The small dips in US, UK, AE, paid and referral look like noise or a spillover from Android's mix. The web and iOS versions of the updated plan descriptions and form layout did not hurt them noticeably.\n- **Tracking:** This does not look like a tracking issue. The ratio of analytics signups to backend accounts is steady on every platform (web about 0.98, Android about 0.97, iOS about 0.97) before and after Day 24. The \"updated how signup steps are recorded on web\" change did not shift web's analytics-to-backend ratio. Backend Android accounts also fell (1259 to 1231/day) while Android visits rose 3%, so the drop is real.\n- **Other causes:**\n  - Traffic mix: no meaningful channel or country shift.\n  - Bots: nothing points to automated traffic.\n  - Seasonality: year-over-year conversion is similar (7.45% against 7.52% in Week 4).\n  - Pricing: the plan description update applied across platforms, but only Android 4.9.0 shows a drop.\n- **Likely cause:** The Android 4.9.0 release, with its updated signup screen wording, appears to be hurting completion in that version. The drop is real and specific to 4.9.0, though I can't confirm from this export whether it's a functional defect or just a weaker wording change. I'd have Android engineers check the 4.9.0 signup screens for a broken step or validation error.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3666,
+    "output_tokens": 1576,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D021__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCgDyCVd89bYCz1tE",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- **Timing:** Conversion was steady at about 7.6% through Day 23 (7.68% and 7.87% on Days 22-23). It then slipped to about 7.2-7.45% from Day 24 onward, the day of the Android 4.9.0 release and the other Day 24 changes.\n- **Where it dropped:** The one clear signal is Android app version 4.9.0, which converts at 5.90% against about 6.6% for the older Android versions. Those older versions lost about 31% of their visits as users moved to 4.9.0, which now has about 6,300 visits/day. Mixing in this weaker version explains the Android drop of -0.33 pp.\n- **Other segments:** Web (-0.12 pp) and iOS (-0.03 pp) are essentially flat. The small dips in US, UK, AE, paid and referral look like noise or a spillover from Android's mix. The web and iOS versions of the updated plan descriptions and form layout did not hurt them noticeably.\n- **Tracking:** This does not look like a tracking issue. The ratio of analytics signups to backend accounts is steady on every platform (web about 0.98, Android about 0.97, iOS about 0.97) before and after Day 24. The \"updated how signup steps are recorded on web\" change did not shift web's analytics-to-backend ratio. Backend Android accounts also fell (1259 to 1231/day) while Android visits rose 3%, so the drop is real.\n- **Other causes:**\n  - Traffic mix: no meaningful channel or country shift.\n  - Bots: nothing points to automated traffic.\n  - Seasonality: year-over-year conversion is similar (7.45% against 7.52% in Week 4).\n  - Pricing: the plan description update applied across platforms, but only Android 4.9.0 shows a drop.\n- **Likely cause:** The Android 4.9.0 release, with its updated signup screen wording, appears to be hurting completion in that version. The drop is real and specific to 4.9.0, though I can't confirm from this export whether it's a functional defect or just a weaker wording change. I'd have Android engineers check the 4.9.0 signup screens for a broken step or validation error.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3666,
+          "output_tokens": 1576,
+          "output_tokens_details": {
+            "thinking_tokens": 797
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7317,
+  "collected": "2026-12-14T00:22:34"
+}

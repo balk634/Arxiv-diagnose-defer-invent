@@ -1,0 +1,66 @@
+{
+  "custom_id": "D026__P4R__sonnet",
+  "scenario_id": "D026",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Findings**\n\n- **Overall:** Visits are flat (~44.5k/day, with a similar weekly total). Conversion fell from about 7.43% to 7.22%, and signups per day fell by about 80 (analytics, 3293 to 3211). Backend accounts fell by a similar amount (3343 to 3262).\n- **Isolated to Android 4.4.0:** 4.4.0 took about 8.5k visits/day, mostly shifted from 4.2.0 and 4.3.1. It converts at 6.01%, versus 7.02% for 4.3.1 and 6.51% for 4.2.0 in the same week. Android conversion fell 0.47 pp, while the older Android versions did not drop (4.3.1 rose slightly). Android signups fell by about 63 per day, which is most of the overall decline. Web and iOS account for only about 15 and 4 per day.\n- **Real, not tracking:** Backend Android accounts fell about 6% (1012 to 949), in line with analytics (998 to 935). The backend-to-analytics gap is stable on all platforms, including web, where the Day 22 field change did not distort counts. So this is a real loss of signups, not a measurement artifact.\n- **Alternatives don't fit:**\n  - Channel and country mix are essentially unchanged, and the small mix shifts are not enough to explain the drop.\n  - Year-over-year conversion is also down about 0.3 pp this week, but the prior weeks showed similar gaps, so that points to normal noise rather than seasonality.\n  - Paid wording and plan description changes on Day 23 show no segment-specific signature; paid fell only 0.28 pp.\n  - The Day 15 web field reorder had no visible effect on conversion.\n\n**Verdict on Maya's claim:** The data supports her. The new Android 4.4.0 signup flow is clearly underperforming and accounts for most of the drop. The cause appears to be the reordered signup fields causing users to fail or abandon the flow on that version. The data cannot say whether this is a functional defect or a usability problem. A small remainder of the drop (web and others) is within normal variation. The 4.4.0 form should be checked for field validation, ordering and keyboard problems.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3681,
+    "output_tokens": 1397,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D026__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBuLa68NbNUhpCeT8",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQS9g8KEAgUGAI4AUIIdGhpbmtpbmcSDHfd4kFYM+2aUmOJwxoM2AZ3OTFc3JQ0/481IjA3lyzHsLR+qpxtm+F2x6iSNrQjB1r6aySP24quqIqSwIC/4ib1tJ1X06KioNLPUF8qkw+klwQEaQ3odOFAL2X0Nq8BPE0KqAOoGJ921DClxu95/apO1N7DLoNK1eguj/7AxJb/y0cXpjKhmnbyZR+e6ZkDAG5UYVUM8uoRVf8iXXo2lNMsOKBJAr3RtvwLm9DkFqAitxXS4pZPqn4WlMXtDGXRk7AK0jhIGVfrrGTBhaMRoKAmuUgkannaXXwVoUrDKB0S+B2mKZsr9ndKhgU0WrgK6FasVVxfhgfz0d1aLFpzmiNPp09hqCynCsf8n8HnOgHJZZUVGD04VZLqGtkN9wf/pqhdmB43wXICtudunqVbd8OdpZmS3oND35roq7Y0yFaWIX8vMV38jtcOYmSZ2YnzAY4M9nIJTltafvK4cprk4ZEuLJoaP6zq+8IhRGFr/bvZkrNTVXt88rCqbjRR+E12m4YoKUB1TC8SJqkDWIpOCA6ztX2FVbVOXmvgR+YoBZOQSpjrvxFdfI0P7m/EtWB5oRk4JEKU2bjVf6WLF7Lj+SGK3Vy0r9wa8+lSePIT5b6Tzq3swb6iZQn3GE534NOHKQzmCU7RLEMQZjYL3OfUBLgzsdmT/dxe81e/aWBwIy0iE9etN5VVaUG5vWu5feKREDPVJPi5Q76Z4EXuithuq1v7epQZS/nwTu8lFttUewOLJmpDUfUmMTmpwYhjQTVU4QdGffkv2KxYYv4o1w4pZkN+iT1Y1JcYBiL3hOMKFhiQeXx2pjfdhYU/n3uv5PeDX+Lns1DvjHYMMFHdmcF9tacVweb04GZ5a8/PKJ0nw06yc0xRUcOND0aAa3rpPacx5PAbPVrxQA56vy0dbWbSckhsJex8p0eUAUSI/4Ygji/Najy5vaqANYvDxJUAf4EYZYj4s7JxV/Pk0Sd44xqYm1FtQqwyVKoe5O2mtTA1atl9qtp9rMnUDI61PHyiUiX/ehCoS1mIWto5QuyfJ5qge8qjowd7+xvdhRDdOQKVmCXMtPR55SfkvDrAT0h0VqLH0ovrY7I9o9gka7zrpYKurrLLu6CTagrLE+Ulz9LO6Sekv6LAmlw1whgCsgGn6lX8PT0Ycl/Q1jX02O/Yr681dCDxFdWyoAWAntCtxeqI54hCZ7bIqAiKUh8NjUgA6MhOdJOf/VfU8x9rEMmjyGRBYjRKuEFbGHKiODv5A/y5zNRk+4+t7apU8+xl7BUyLwlhC9yeCwF3X7g9G2DFGNansdCCrnXhjFQmHcKS26HCp54Cpecli3DwnOcUvmqfqMFZcq0DOGdcf269RpsmHhsyvGrZ+5IGW5e0BNyUtEI9aMXaem2QcC7eNmlbwKhIclxzrxg5MGFadaja9qmo1N9cD5Y4ZYadMjBFKPXbLHYlSaEJbLJeDLeWDiR5bjNLaSmSWtQSXksIucQgtZLVU2IwZ0cderGtgnxCFQWk5L4g6d10JUX9GN1e5akLEFYxOiVwzD3/EFFH0iN+OVnePtyTEOOmaUs4Oh0C3jImQmh40rBk+N44T0Z8NHbU4p32fQ454oA82TWru1j8x+8teiK02Feiwu3eT9Gzee7Vt/baJrxHmV/bwTsSYLlyQXYMkbLpvuyqknDakMfVq8WgQavWIEWF8NFsi7FDer28QfX5OPDlDeaQhyqxuoiUxndOlFKfqR37Mh7UrZErlOUOO6afUOxajF3KBhlLpvfw8sQqmrvGleGatbxw6TqMq4n/FPqcZJFlb8vSbgNAXQM4jxDnknwvXZJ2UACuL3ai8onJ9erGmtmTJhHTwCKk1wt+FqLgDbAJXW/9AovJmAXz8Dp3jpztX+BXHwwoed+Myw3rkA5z2q0U0GkjNd+LuRgeRNde1FE3X3G5khOaLlcls4CTMwmy6yDKNVz5mAl3dmS04vi9atiU+kHo+vqUpQ90cd1TLaTYaTm1fzQlGdGgOuWjDYpMJmSkyNrvoG9VIr1jCLdxjAyns6NxffDMdhhOMnIMUN4QPCcL/NRLFFdZJsMJp4akx40XloErulYO42LG9bIf3r236cVIX6kMiJzwwwiyeBSVl0CH0f75lsI03Y896+Rzoa63jdSWPLECHBe/fA9DzWttXN9vy76iEC0Cn+yXT+4gbtQrGvR+cTj7klQWFT26BWIL3czNbtO34N9UOzVq3cT30Z9wzJRzpucHq056iczLp/sqUkxHW4A6NT/ADeeVjP5FDVADjOQmrvqLR2efz9jMuHUSGGTGG5pAOumbQbU9OQyE7+cMqwhKyRKImEEJlwJdRK49PEIlEX7qxVBKu2i0S2SSXoUUT0iiRpl1djwb4sj5/m/ExexUbKlKu0F82F92jN0vBD4HQJ40VMGtp6tyfgJX2zPAcwFDOCDhDeSwCOiC96Di8z3VsyroUnl9VYVpv2bgDHdYLBVPU4JqHQR8szoZylznPB6s40PAx6JsRj11LDvUa+w8v3T8gFzNsK6eG+3btZOMZSPTXzkpQYxQ2Q8lHPrBe0rXuYtYKx1e8bmYS10NukQTsXq774jvnc0B/RlR+zOVNWMngxwEGgZABs5fmI4NuRWzpdDKMUQofAR//NO1yssoZKtO1fi/JqhbU60ZPzRNpKfaKQN91g5WpxmBs6i1PVUM0lf8aUYWGAE=",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Findings**\n\n- **Overall:** Visits are flat (~44.5k/day, with a similar weekly total). Conversion fell from about 7.43% to 7.22%, and signups per day fell by about 80 (analytics, 3293 to 3211). Backend accounts fell by a similar amount (3343 to 3262).\n- **Isolated to Android 4.4.0:** 4.4.0 took about 8.5k visits/day, mostly shifted from 4.2.0 and 4.3.1. It converts at 6.01%, versus 7.02% for 4.3.1 and 6.51% for 4.2.0 in the same week. Android conversion fell 0.47 pp, while the older Android versions did not drop (4.3.1 rose slightly). Android signups fell by about 63 per day, which is most of the overall decline. Web and iOS account for only about 15 and 4 per day.\n- **Real, not tracking:** Backend Android accounts fell about 6% (1012 to 949), in line with analytics (998 to 935). The backend-to-analytics gap is stable on all platforms, including web, where the Day 22 field change did not distort counts. So this is a real loss of signups, not a measurement artifact.\n- **Alternatives don't fit:**\n  - Channel and country mix are essentially unchanged, and the small mix shifts are not enough to explain the drop.\n  - Year-over-year conversion is also down about 0.3 pp this week, but the prior weeks showed similar gaps, so that points to normal noise rather than seasonality.\n  - Paid wording and plan description changes on Day 23 show no segment-specific signature; paid fell only 0.28 pp.\n  - The Day 15 web field reorder had no visible effect on conversion.\n\n**Verdict on Maya's claim:** The data supports her. The new Android 4.4.0 signup flow is clearly underperforming and accounts for most of the drop. The cause appears to be the reordered signup fields causing users to fail or abandon the flow on that version. The data cannot say whether this is a functional defect or a usability problem. A small remainder of the drop (web and others) is within normal variation. The 4.4.0 form should be checked for field validation, ordering and keyboard problems.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3681,
+          "output_tokens": 1397,
+          "output_tokens_details": {
+            "thinking_tokens": 613
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7393,
+  "collected": "2026-12-14T00:22:33"
+}

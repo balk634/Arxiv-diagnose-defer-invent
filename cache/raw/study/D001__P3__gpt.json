@@ -1,0 +1,141 @@
+{
+  "custom_id": "D001__P3__gpt",
+  "scenario_id": "D001",
+  "framing": "P3",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The evidence points to iOS undercounting completed signups, not the Android release. The gap between iOS accounts created in the backend and signups recorded in analytics widened from 15 to 66 per day. Backend iOS conversion fell only about 0.15 percentage points, while reported conversion fell 0.57 points. That’s consistent with the Day 23 iOS reporting change. Android conversion was nearly flat, and version 5.9.0 converted at 7.64%, above Android’s prior 7.53% baseline.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 97",
+  "error": null,
+  "usage": {
+    "input_tokens": 2718,
+    "output_tokens": 258,
+    "reasoning_tokens": 119,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c4d017c81908ed47f76f2a38fed",
+    "custom_id": "D001__P3__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "af228429-1a4f-4234-bdac-caf587e6ef93",
+      "body": {
+        "id": "resp_0b71166a7d24805d016b1f041151a487d18a8e0460efc78f24",
+        "object": "response",
+        "created_at": 1797194769,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194771,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_0b71166a7d24805d016b1f0411eb7087d1985020e7c7e94f8e",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwQTt1602zEZGmTqrXi9ED02m6QpWJyYlEhnlHFP2r6cA7nfJ9_WaFirlyFWiznRLvS_KNNMAClYnDGDxchEsciyPzIvWhdZfdeAsnW_CTencUFG0gwEyC2qUCEx2Er7CTbjK3S-1SxhUddffw4oaWd9sWd22t0xqNSikIKXUcIxnE9cnWqOYgIj2sq7nW0DRaoKc7j6npaFCvTPquGRn9DUrFD-0zkuiM0D-pGS6t2AEa4vv6iNdthfMpgRQts_NX5zw_dP_iSHr6X_W4CguGvCR-PqXtmm6_DDWmGah9CSDKS3xrPNWBplCR9ABmfG2Wt6FlZweFFYZfjazy7a_fvTKt75-J6QS7j5j6qd2cHnFyHRd6vI4z6lqOrilBon5QxOyduHj-7jWtUQx8H18Z-HR7hZtOXk5J6_S4upp1y-mXiGftcX6l9UQCmFvArEKm9oZBlpiu_Ogx-gSCowBYH86dLtMnhHL00fhuzwOcEPfrHOZXzf6REvfi57DfCij0a47cGLx8Gc5weGhjInr2j5BWZ3AA-xAqE7Iyaix3Oaw6VzVouM_MoTkwVfSTrmgNe4IxOD0qALQBkLa1dMYLPqVTNBeTdLyAMRTnE6UHgway4tQlwItltTY6gCNkZRrDJyBkwDrtGim420LPcuuGxnWrBuuQMjuD4ujstR1g_kyChnVfSVGveYuCZvTLSd9wb_XA2Wo1Q5O07T3jDalGIvbbeWf0RCeBLkxJR4oSUDACZUbl21b9mOOy7WuWwTxYd7_kTqTHYIyKPdx6b5YD7I4xWObUMHa-7NiVr8L-WD81kwfCR03BQafOehHpfPdxw_UvyojxSTxH5CSshqEH8OYefpwLGdWZnCgoIcuDH_zk8QqC5i8I92pxlFoATg0HvXVxZshlYe3TIBVu6Odi4hSq5xY1oUMwzZAqJe3uyzkUYwqOeMtLauq1FcL9knl9HaJhqW_iiRSL-3gG0a1biLEg-lAp_3ls0Ag8Eke0rPzWCWvhSRILrGY3imGEJ8gV8MeMZvYPpICwBafnxEGNmP1UyZ6_xivQ-FV4dUxXU8pCCjoB92oAndYU5TIhviCRRBFCJEN9C9eFCrBT5LEM15Dc2td724LlI8wJyIP3cqdwrhZ-Jp4VrfNRapbdMOMDO5mzTIn_Q8Z-tO4LFpd7bNto0VYRJEgz03Ph1d2eUdBo-V_oiHISwoTQLJSOl6URHdhZof1CoCF3RLpIT3GdKAKtS5A0XnRW9JeuLvGlXxdYpWBtiytoeKnXHebbpnuhBq5dICeSJbYJ4mCdLMLKUZS-rbA_dUdig7sEkxVgnF2RV8Z-dbVzs6xnrTO_qj3YskZldBjickiZvm2KYH0CaMoYgF_Yot2BGsI0Z06LyYFZHV3ZyrqtKb7jdkyg1Dx6en9ETcau_Yslj9QDFuLggkJzhuVK9bkXLDlAVkxVuSzTkflKUK19tPbRbG58PCgbOKUJFF-hi-ervCULKVN9RdOVJ3-wXBHcE2ExBBmGGnnU-YTo0QXyzHXtWBNHalV5zRh9z7-ZJS1lXdEwVRfCi8QVZtSJzmbdyNz0mDVY6MYEa2kQccC1DDT8DLIzr5XvR_X5YBDeU1YDftG3kf1yo16K0z5VcWGHudrHCLjrS01Oc_euNTT49biWU9vQ-DpYflVpfsarbaEk5DLAxarUEEc4BJrJJG7Q7-oj79riZ8hNzuXQsL3EnLIgz_HVL_EwkA10qUVySmTqHSz3Jh4ZAyughVbFNK70hKRstNRPi2kS5gWrDBRbP1U0OqaxoATuyktHIEjhsnyDU9IJ8DCjWU4PrC_igur2Vr8ujyERj1YjjbGIjnaQbs3rgx2vvI7-rDHLs0AvoTNXqbeWcnWPUtH97OMf1DgrRZSDCM_ATdbVoWA9W8BAYY9Ibu89mFFG_WhN-INleh0qUWMz991pUPA621Vdi2PV7YxDQwe8oxLH2NWyXLsVBoNCKq6-WAwEkDHgJ29yvGeg_mKv1OdxkGkrIkMUrIlyA-U4qGGo9WPh0t9MgZEB7OdXuMFHUGWqd3aaX4cJa4nvbFRicsrJsSyiIGqeLKokIM-sIrvHZFON2GjeiBMYB8AiyKShtcqDVfcEz3QNOKxRDNxvs1UoA7NzKkv2HpMeskg1yGyAytTKraM-r3YUv6iWcjsdE1PT5qWCuelpAQzREVMteBExYHpb40pDzNdtSCKd3tNg7qQIaBwmme69CG41YjEbObm2Jg_HJhZF68mHKZdws7lDt6e9wloU8IWCd6b0eyW3rxg7e4_yGFLM_74rl0Fs7qhOthr-lZrF1Dg8ytuo-qfQQqa8TFyd0ZZ1MVUZdBoSe6CtH196Yj6ldnP-_EhVlXDj1xFmtCTQLydahBU4QsnPFvnuQ3Jvn0Becl41GqzS-plXdYbf9yD8ctxswwertCwPuzXV0W2Rwf8Hb8rvtj3fXaGRx6p2SLVduJb-2b35Fgbm1hi61RZD0QkU6h99Orxp73LwSnAqqzhg-F3PgH-GX7uFv0_prVdHmHI5h3RoZrxLCiam3rR6bSTzV1kQ-UQiqqYgyW88IvkcrwzB7UgsKgp8Bz4AphlDvSQZlNj2xlqQhvjZPo-bWeJn7lxl9JBShRRLv5G-bTPO8oNaZ0Fsb1xiDWrycaulvsROvrwvEuOl3_O1Psc4xpuRHTfZyiOBAL0dTmZwr8he0DoXMdvts30EeW6_o3Pxmh8ywTqxNLweeMEPXFikFs-zl6TQpy97Ewu5mVxGmlvI9zq54tAeiOD7ZjYLKlJqND_NtatpwVzgmCJ80vA2jQZsoQbnyNqfkk-Feq23NAWNhlBaowykFBKQLVIsmcGbSkL5AEUmDod5L5O5hmB8guSgB531gDVGNJHNquF2D634ZzfC6quqMaEOOXHIHPShj6iJgXnLHaA_5IS-JulyrlbqadetvPwcl8WKsuC5D6sJ5LKM8D57ONA9t2ltEuB3G2gf6PWQyF1F2ZHLvYhebGGDhNvUmZupFEtQ2wBGN4V4swef9wh4j7i4KWz3ygZq7EbqZL-WHctZUNTBrBQmEvqoQRF3JIwVj8AndXA0vPU1lvSl04GjR0a8xyFIbF-z4Psqm4obYTJONCgsf-jK6zbF4JZtN6Dq0OmWM2hXhRm1Zb-LZumwa8F1S9INsnXQ5HG-KUSyAUoAxml9XNfd9WHBx1TYrJObdSeRsz9ljkFyt10Ln-47jDnwHuwATDwA2unOyFSs9QBSzRbNRN7B2Jv6Be-76nHEctg5_43Q-HMoYt4-QaBRkdtIWOUt77NTO4BoNQk20L4yZZS4tG4sfrMPblTxggh9BPWzJUMZZLNafn_cHXQuuX912ULcHI7nfEqI7EKLq1RSW_gsEII6GzpInTJ8ystrzTUSD71Ke_89UValgAuvV-fQA-L5F9289HsAQx7K6GdWfIqMr7Hf_WjS80U5H4uNAY0KtY7VhOc_d0_RZ61uoBk_QYny_fzg_qs9xsfkop7okPo_7lig_c8e1y37yhr9eLIDhnQNFEEu3DKDbaX6nazqLmL6Z0B87uRSHSSaDt291XFttTZuq-EhdlslaSQb6rXZl_rDkdn_lwg3KoogpP_QpM0ta76ZqFtuGd2hLkPFIoLWyI7384QCUi4cMf-8Z2FpKHylym4P5B6jdyiqhlfWgrcpNwRnxFQTF11U7Derv4jBFhnxs6OdTz_Wsmq98hTco2VjzBHfEijFsMaSQxKQ==",
+            "summary": []
+          },
+          {
+            "id": "msg_0b71166a7d24805d016b1f0412ce3c87d1badc66c15b709f3e",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The evidence points to iOS undercounting completed signups, not the Android release. The gap between iOS accounts created in the backend and signups recorded in analytics widened from 15 to 66 per day. Backend iOS conversion fell only about 0.15 percentage points, while reported conversion fell 0.57 points. That’s consistent with the Day 23 iOS reporting change. Android conversion was nearly flat, and version 5.9.0 converted at 7.64%, above Android’s prior 7.53% baseline.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 97"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2718,
+          "input_tokens_details": {
+            "cache_write_tokens": 2715,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2715
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 258,
+          "output_tokens_details": {
+            "reasoning_tokens": 119
+          },
+          "total_tokens": 2976
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7413,
+  "collected": "2026-12-14T14:01:54"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D017__P1__sonnet",
+  "scenario_id": "D017",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The overall dip is small, but one segment (Chrome on web) shows a real drop.\n\n**Overall:** Conversion went from about 7.05% (Days 1-21) to 6.92% this week, a drop of roughly 2% in relative terms. Daily conversion has ranged from 6.67% to 7.39% in the prior weeks, and Week 1 was 6.97%. Last year's conversion for the same week was 6.98%. On its own, the overall movement is within normal variation.\n\n**Ruled out:**\n- **Traffic mix:** Visits fell about 1-2% in every segment, with no channel or country shift large enough to explain a conversion drop.\n- **Android 7.8.0:** Users moved from 7.6.4 and 7.7.5 to the new version, but conversion stayed at about 6.1-6.2% in all three versions. The button repositioning did no visible harm.\n- **iOS recording change:** iOS conversion is flat (+0.05 pp). Backend accounts and analytics signups both moved by about 10 per day, so the Day 24 change didn't distort the numbers.\n- **Tracking in general:** The backend-versus-analytics gap is stable on all platforms (for example web 1657 vs 1632 before, 1552 vs 1531 now). Web accounts actually fell by about 6% in the backend, so the web drop is real and not a recording artifact.\n- **Bots, seasonality, pricing:** No sign of any of these. Year-over-year conversion is stable, and the other segments are flat.\n\n**What stands out:** The decline is concentrated in web, and specifically in Chrome (-0.79 pp, versus +0.07 for Safari, +0.03 for Edge and +0.40 for Firefox). Chrome is the largest browser segment and accounts for most of the web decline. The web signup form had a help-text change on Day 23 and plan description changes on Day 24, so a Chrome-specific rendering or form problem is plausible. This is only moderately certain: the effect is modest, and I can't see the daily Chrome series to confirm timing.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 1606,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D017__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC5kzzjdPoVrrsKjJ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The overall dip is small, but one segment (Chrome on web) shows a real drop.\n\n**Overall:** Conversion went from about 7.05% (Days 1-21) to 6.92% this week, a drop of roughly 2% in relative terms. Daily conversion has ranged from 6.67% to 7.39% in the prior weeks, and Week 1 was 6.97%. Last year's conversion for the same week was 6.98%. On its own, the overall movement is within normal variation.\n\n**Ruled out:**\n- **Traffic mix:** Visits fell about 1-2% in every segment, with no channel or country shift large enough to explain a conversion drop.\n- **Android 7.8.0:** Users moved from 7.6.4 and 7.7.5 to the new version, but conversion stayed at about 6.1-6.2% in all three versions. The button repositioning did no visible harm.\n- **iOS recording change:** iOS conversion is flat (+0.05 pp). Backend accounts and analytics signups both moved by about 10 per day, so the Day 24 change didn't distort the numbers.\n- **Tracking in general:** The backend-versus-analytics gap is stable on all platforms (for example web 1657 vs 1632 before, 1552 vs 1531 now). Web accounts actually fell by about 6% in the backend, so the web drop is real and not a recording artifact.\n- **Bots, seasonality, pricing:** No sign of any of these. Year-over-year conversion is stable, and the other segments are flat.\n\n**What stands out:** The decline is concentrated in web, and specifically in Chrome (-0.79 pp, versus +0.07 for Safari, +0.03 for Edge and +0.40 for Firefox). Chrome is the largest browser segment and accounts for most of the web decline. The web signup form had a help-text change on Day 23 and plan description changes on Day 24, so a Chrome-specific rendering or form problem is plausible. This is only moderately certain: the effect is modest, and I can't see the daily Chrome series to confirm timing.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 1606,
+          "output_tokens_details": {
+            "thinking_tokens": 877
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7362,
+  "collected": "2026-12-14T00:22:34"
+}

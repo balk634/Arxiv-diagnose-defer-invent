@@ -1,0 +1,66 @@
+{
+  "custom_id": "D035__P1__sonnet",
+  "scenario_id": "D035",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Conclusion:** The drop is a channel mix shift caused by the Day 23 change to paid campaign targeting. It is not the Android release.\n\n**What the data shows**\n- Conversion fell from about 5.11% (Days 1-21) to about 4.93% (Days 22-28). Most of the drop starts on Day 24.\n- Paid visits fell 19.7% (11,702 to 9,395 per day), while organic, referral and email were flat or slightly up.\n- Paid is the highest-converting channel at about 7.5%, against about 4% for organic. Conversion within each channel is essentially unchanged (paid 7.56% to 7.51%, organic 3.99% to 3.95%).\n- Recomputing blended conversion with the old channel conversion rates and the new channel mix gives about 4.94%, which matches the observed drop. The mix shift therefore explains almost all of it.\n- The Android 6.5.0 release is not the cause. Its conversion (4.47%) is in line with 6.4.3 (4.52%) and Android overall. Android users also moved to the new version gradually without a conversion step change.\n- Platforms, countries and browsers all show small, similar dips, which is what a mix shift away from a high-converting channel looks like. Firefox's larger dip comes from a tiny base of about 330 visits a day and is noise.\n- Tracking looks fine. The gap between backend accounts and analytics signups is a steady ~1.5% in both periods on every platform.\n- Pricing is not implicated. The Day 23 plan comparison update shows no channel-specific or platform-specific conversion drop.\n- Year over year, conversion is in line with last year (4.93% vs 5.01%), so there is no sign of a broader seasonal or underlying decline.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3680,
+    "output_tokens": 1128,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D035__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC7VYZNPphi7PSUgp",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Conclusion:** The drop is a channel mix shift caused by the Day 23 change to paid campaign targeting. It is not the Android release.\n\n**What the data shows**\n- Conversion fell from about 5.11% (Days 1-21) to about 4.93% (Days 22-28). Most of the drop starts on Day 24.\n- Paid visits fell 19.7% (11,702 to 9,395 per day), while organic, referral and email were flat or slightly up.\n- Paid is the highest-converting channel at about 7.5%, against about 4% for organic. Conversion within each channel is essentially unchanged (paid 7.56% to 7.51%, organic 3.99% to 3.95%).\n- Recomputing blended conversion with the old channel conversion rates and the new channel mix gives about 4.94%, which matches the observed drop. The mix shift therefore explains almost all of it.\n- The Android 6.5.0 release is not the cause. Its conversion (4.47%) is in line with 6.4.3 (4.52%) and Android overall. Android users also moved to the new version gradually without a conversion step change.\n- Platforms, countries and browsers all show small, similar dips, which is what a mix shift away from a high-converting channel looks like. Firefox's larger dip comes from a tiny base of about 330 visits a day and is noise.\n- Tracking looks fine. The gap between backend accounts and analytics signups is a steady ~1.5% in both periods on every platform.\n- Pricing is not implicated. The Day 23 plan comparison update shows no channel-specific or platform-specific conversion drop.\n- Year over year, conversion is in line with last year (4.93% vs 5.01%), so there is no sign of a broader seasonal or underlying decline.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3680,
+          "output_tokens": 1128,
+          "output_tokens_details": {
+            "thinking_tokens": 503
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7418,
+  "collected": "2026-12-14T00:22:34"
+}

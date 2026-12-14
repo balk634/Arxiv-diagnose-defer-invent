@@ -1,0 +1,61 @@
+{
+  "custom_id": "D051__P0__sonnet",
+  "scenario_id": "D051",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 7.3% (Days 1-21) to about 7.13% this week, roughly 0.15 to 0.2 pp, or about 2.3% relative. That is small.\n\n**Is it a real change?**\n- The drop is spread across almost every segment, at about -0.15 to -0.2 pp each. Platform, channel, country and browser all show similar small declines.\n- Daily conversion in the first three weeks ranged from 7.03% to 7.48%. Days 24-28 (7.03%, 7.36%, 6.94%, 6.90%, 6.99%) sit at the low end of that range, but only just below it. The weekend days 26-28 are a bit lower, though the range is not far outside what we saw earlier.\n- Visits are down about 5% across all segments, and year-over-year conversion is essentially the same as last year (7.13% vs 7.10%). Last year's pattern shows no seasonal dip either.\n\n**Candidate explanations I checked**\n- Tracking issue: Backend accounts vs analytics signups differ by about 1.5-2% on every platform, both before and after. The gap is stable, so analytics is not diverging on any platform. The Day 24 Android field change shows no discrepancy in the backend comparison.\n- Product bug: No segment shows a collapse. Safari (-0.56 pp), iOS 5.16.0 (-0.55 pp) and Android 4.7.1 (-0.33 pp) are small, low-volume segments with noisy estimates. The iOS version volume shift is just the migration to 5.17.0, which looks normal, and 5.17.0 conversion is flat.\n- Traffic mix: Channel and country visit shares barely changed, and every channel dropped in conversion, so mix doesn't explain it.\n- Bot traffic: There is no spike in visits or a segment with anomalous conversion.\n- Pricing/plan change: The plan table change was on Day 4, well before the drop, and conversion was stable afterwards.\n- Email targeting change (Day 24) shows the largest channel drop (-0.28 pp), but it is small and similar to US/AE country drops. It is not enough to call it a cause.\n\nThe most consistent explanation is ordinary day-to-day variation with a slightly weak weekend, not a specific cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3652,
+    "output_tokens": 795,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D051__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBexk4GahRNxjNKSs",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 7.3% (Days 1-21) to about 7.13% this week, roughly 0.15 to 0.2 pp, or about 2.3% relative. That is small.\n\n**Is it a real change?**\n- The drop is spread across almost every segment, at about -0.15 to -0.2 pp each. Platform, channel, country and browser all show similar small declines.\n- Daily conversion in the first three weeks ranged from 7.03% to 7.48%. Days 24-28 (7.03%, 7.36%, 6.94%, 6.90%, 6.99%) sit at the low end of that range, but only just below it. The weekend days 26-28 are a bit lower, though the range is not far outside what we saw earlier.\n- Visits are down about 5% across all segments, and year-over-year conversion is essentially the same as last year (7.13% vs 7.10%). Last year's pattern shows no seasonal dip either.\n\n**Candidate explanations I checked**\n- Tracking issue: Backend accounts vs analytics signups differ by about 1.5-2% on every platform, both before and after. The gap is stable, so analytics is not diverging on any platform. The Day 24 Android field change shows no discrepancy in the backend comparison.\n- Product bug: No segment shows a collapse. Safari (-0.56 pp), iOS 5.16.0 (-0.55 pp) and Android 4.7.1 (-0.33 pp) are small, low-volume segments with noisy estimates. The iOS version volume shift is just the migration to 5.17.0, which looks normal, and 5.17.0 conversion is flat.\n- Traffic mix: Channel and country visit shares barely changed, and every channel dropped in conversion, so mix doesn't explain it.\n- Bot traffic: There is no spike in visits or a segment with anomalous conversion.\n- Pricing/plan change: The plan table change was on Day 4, well before the drop, and conversion was stable afterwards.\n- Email targeting change (Day 24) shows the largest channel drop (-0.28 pp), but it is small and similar to US/AE country drops. It is not enough to call it a cause.\n\nThe most consistent explanation is ordinary day-to-day variation with a slightly weak weekend, not a specific cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3652,
+          "output_tokens": 795,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7348,
+  "collected": "2026-12-14T00:22:33"
+}

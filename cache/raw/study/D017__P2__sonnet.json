@@ -1,0 +1,66 @@
+{
+  "custom_id": "D017__P2__sonnet",
+  "scenario_id": "D017",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** the iOS recording change doesn't explain it. The overall drop is small, and the only segment that clearly moved is Chrome on web.\n\n**Size of the drop**\n- Overall conversion went from about 7.05% (Days 1-21) to about 6.92% (Days 22-28), roughly a 2% relative decline.\n- Daily conversion has ranged from 6.67% to 7.39% in the prior weeks, so much of this is within normal variation.\n- Year over year, conversion is flat (6.92% this week vs 6.98% last year), so there is no seasonal or structural shift.\n\n**iOS recording change**\n- iOS conversion is unchanged (+0.05 pp).\n- Backend accounts and analytics signups for iOS agree closely in both periods (1121 vs 1109, then 1111 vs 1099).\n- The change doesn't distort the data and doesn't explain the drop.\n\n**Other candidates**\n- **Android 7.8.0:** Android conversion is flat (-0.05 pp) even though 7.8.0 now carries about a third of Android traffic. The button repositioning isn't hurting it.\n- **Traffic mix:** Visits fell about 1.5% evenly across every segment. Channel and country conversions barely moved, so there is no meaningful mix shift.\n- **Tracking:** Backend accounts and analytics signups fall by the same amount on web (-6.3% vs -6.2%). The drop is real, not a recording artifact.\n- **Bots:** Nothing in the data points to automated traffic.\n- **Pricing:** The plan-description edit on Day 24 shows no broad effect. Conversion is flat or only slightly down in every platform and channel except web.\n\n**What did move**\n- Web conversion fell 0.37 pp, and that decline sits almost entirely in Chrome (7.57% to 6.78%, -0.79 pp). Safari and Edge are flat, and Firefox is slightly up.\n- Chrome's visit volume is large enough that a 0.79 pp shift is unlikely to be noise. It accounts for about 100 fewer signups per day, essentially the whole web decline.\n- The Day 23 change to the help text on the website signup form is the most plausible trigger. It could be rendering or validation behaving badly in Chrome.\n- The signup-start to signup-complete rate for Chrome on web is the first thing to check.\n- Confidence is only moderate. The overall decline is small, and the export has no daily or per-browser starts data to confirm the timing.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 45",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 2494,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D017__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBr7ruxecRYZs7Ydw",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSsiAKEAgUGAI4AUIIdGhpbmtpbmcSDHOE3Khq1Jq0X0nsyRoMuAUiZ/euLsGCYjaQIjAZ2DQsAeAqXvFBUvKI60pjekZ0h2IKtdkAaSxf3JQp9kRuIcSVk0H8BAmw0W08GVgqzx8iXVZUukg6F40crRozLtufHNITsjx7vzT9Nk9Lm7DyxlkZ1QBnK5j7cmbnv4mcIw++1jAXS6BMHcMaRqynXdtDO9S0ErTzLQWbe9romnSgbszraYgZlmuVCy3ILg0dHivMgDZWEMIhFa4WycBLqvpDrNQYsf0EqWDtaFDaaU4oU3iahVygjne/xb6q8rMugK/aeO4fU96pKCQ6jU2jKZYzF0zdkO1f9lPilu6i5tVuYz2jUuQWAorpGZTiKK9m9ekaEQb+vH92sWki9fJUQRfgw0o2KSQyUes2ukZV/zDwTjQn3mbSXqT2Z4dPq+7Lrk5x4KimisR+bihhj3YLvKctrFRIVKIX22xN2YdyqMFlikF7dHShmJT5Xd6DyKqGa1tfgktXhm+YtnKgnKksWD8xkJH42trtSqf74m3Q/A2sYpP3nVboo1XT3TUeRnuuE5N52ih2dHXYZCPpyhkaXAEoGmInfTu+A/2e77h5Ib0Kxugfrt7qdn5F2bia6SNMhTLdu0G0hgCAhgCFDZx9KFQzZeKV4bR/IfU8y2nfM8/5/SKGi9YeQ5ScR3n2f156cJoIjJSJF+XiZillIRqdmCB0x0lTs4+d7ek8co7WbEmzhkIChZSg5N4fMyDSXZv90OZ1ncJexRAKccMgEXaDHxeCL2xOoHOp76Aa1DIL5tEZAxbCWdrQ038vi0ZT1qb/d2OuFN6nGZArXse2YSINSzXkDfb+ciYlXOYnGVZdeKeMSZ+qdv7KQ9mAaHKTWIDBb0q3U4PeRFsFOSzqTwHoc+vz3FDru5zb80KUOGy15Ina0U9n5RyAxrpn91/kjqkCj0Bybmy4nirn7tMww6t0BFucnyv6zxDD/expQOSus/43/tUX6rkQ+m9C5282ZniQrcKgsMGnBQ4Rs+RCVXHopZH2GpOsQxaAJzlC7UKcXDEnyZDP586SBA23zbC6j6vk8NnsaeaAdibcw0cfsQhWIOwya1B4xbNBbJfm8MzAXH1xSZ7+MKYIRverX1NtmzNSScOWOM81RbH4m8Vcw18E2SPigFPLOko/j5xqdImaWuw94m7qtr6KkGi0lrXG9NoczRQQPdYzcivQNlr09gaf1GEbD7c9BJ1+/KBOE7Oi3MEl3y7+0Hiq9hvDNyYl4Dz2JvHtCKg16m+c96SO6z3ZNLUEEVOTQAyasNNhE7Rwyntj0C4oBNOmh+/CTw7QvMSb4aWVl1iS6TgwDy87Jm8l7ENYFV8WNmocRBPbrfOL3uFm//kh7kxB2PBoMF8c2n2wx2imcoAueC/UCXkyJwzMblyG+4iO3BRJxBDbuNVRmPhfJb67xMsZjntSpPczWAQc+89kbAEIgje1ZigeN5ihwK5nb9tj4lJBbnm9Yp/z3AyFJLpk303KCNlSwZDUZMEqFmQlYCATkHQm9y5aml4MkKtGi131aUNrG9cTtqp/ly6UYTAw2FN5369orA4TzdbmDeW/1Pf3lik7aDDpHkyrd8Ho0ufLn8Ntz1VqfvQCPtglfYSlnjGv3wk7CTILIl/zsGJJjmPOcLtSAiuBrPijGS/CCsfm/+9+Q2p1Y7s+mhNJAo14b0bTvF2TghbKn1anN9gSnLl83xFwfOC5yRTzraJvbw3/j13/q+x4VDNqCaPzs+nXvWsI/i5LHTTLAO7Y/0is0ucTRUABEjP5BZor9b6OX808QTj0kLUis2q3SNOZB2XxIspGBplVs2hmQisFnz6KVuY9AaCR5V+055L/i1K04wSwAUda+4EJuWVn+VpRl4A8MglggvCHHgTLz6Q59Ny3JKlMLgjan+lhUsSrraYKWZTwsqtLCOrBkd2hNc3/q3FhRmWKnlMiu151q8h2DpOkWJ4nT2pcKJfI0HBueGyCi36xP8YDv7nu6UN9TAySwowQkH3HvK5BdCwmA8Q1ofqU21WqdaxZTHk/Aa6+ZACCphaji3i4YqF04Pkfs0qK/7Iil/wo1gm1/xHUewabnxGZG0xsFTmVYlP4ry5i3QM6kNFiJyYLvNyfwFJ2exW9shX7AKOv+7Nbnge7G8dDZAmxqcGLQo8MH7z8n0fLSjEZPiG2uzFxdTuwUvvAjg5OH//uWZRJN8aZmzx+HMm8e9zBsqB3OUcIfKHZ4Neq2EsSxXCO6c/0/TvL5zWFAMD7fNJojwGh836xTTXkDz+C4h8gUOl66XvfiryfexILpErFfg+HZHsOl52AUDm2JUe0n3xfRBeAdLvHdQg2yJujy75O6vRH1/me13OTLUjIJZ8fl2y0hF+XdSh+oFGc3YUTOdn9Coqm/J8rV08VODDT5g+bD2TaSzi6bHKquTOIr833n78bIyRC49iwF61z9QnRTyyLcDy5SBFJxYpBhwxTyQjcaPpsRAwXHXfkD+dzoJJdmWkyYeFxfwDycLnfgH50I7zi6VrhAHz5b42t8Dxki9YhbxyVMcQVHuC+r1p5LTAVswg+cxGqUD2DCzcdoX0Fy9SQV+jdjvP6Be0Slw6s19opxUfzCkfTe9bd7/y5gjJ33t8PZRf6fGNMXTWF1/YBkVKju0O3WnQFwfP+Jh1T9ggPEZv5HXW9iSxNZIGRVn5KaeeUS28PyvicqMyj7/35U2yWo0ID4HoKSBHDA7n1RCX1wOtLdUYfhFBRSRCvHqYMJ7GywYzmr0YENb1gAJzif87WZ1QeGdvizKI59A1mHwRhXewEwIioT+jrBp4dL/ZLFD+oiCWHMOEooWZxZfRvkpEsUvhB33IyxZf+BIeH/VeomWQxQ1/C7YOHJ7rNPuL5iVkDrwAp4F/BTsjbHbffX8pFqzyxoRIGBqSTNl2emDRzANNuaN/nKnSnz8civwHDKze3djLDsDMmYidY/SMsgmEgSPNDtQeLeUscaowQAvd7G3XUsoeyOYUcIHPw0M0W1MIIe7vn+HHu8V4FuAn4x5kfmNDIunXjhSCyYpIJgmcsaAYQacYo6qCpyY0rgDZQ3hdkMQlHS3PatwxVyvT1jR++8SoW4noS0K2K7J544hvQh653XrOBAavx0djPyyivOxSm75I+/7uDCohNyteluVUu7+3qdiFt6V0BtTk3dxmQXWKhSJZ0muoUDlxnLS153jpq6H5yEqn274xN2zkDBAvkE6vk2gDmFpemguUWzc/BDQC5rNn371A3fVl9Ot3pDncAKuqrsrlMMsUnziA2RWgEJs8ewVpExMlyYJW7IM2TMpYO8DS5DdnCZtW7OZYlJ9CXMEPltaVoyqU31/VHIDCplWsMy3xi3+MdSakqIp9EkYoK3Hw6cYiNCremuN/ve7BXy81OSEE/F1GGWqTBeoHxw2bmCakvPPsPuNmSL6cGIVOWy68qSnZE1rOrBOkMWWkQPeuSdCCMOe4+bb4lYvjZ/HUcE9Ld3U9FZT6Bckd6NLhgGVHsFGT8mtERnE1krApXToodJa+O6G20DrMoRhLZpoq71h4EI9wc5NcDxrS1urPKKYOswtd4WunRP5kv3pFGe5JB6/oHXfqIyidxy8dX6fY7S2HqbffYPub4Lg+vwG16PmOOuv1mwmZtOf1aOcIMXsKEaLBhMjQZEA45PV6D8jkrUBcWS0Tq2Dmqr2G2GUs6RxStJ9XIakBYKXmlVOu8HOtZfV8L2fXbGMPUw0Jb+klJ0LIl1WIh5MwomFbiAb4d5p8GQhXmD51+/ZWD2gc5verSV92lDz5ZYB56fdqSCnP0st/o8eC4zRaeGTJEQr+UotZPWCXAhMKe0lq0s0P1tLvhJixcOqW/bO2KBB+sO0j2/yz+zYTCqUNPIACC4kr6/2rMY51yvJs2cIxBhknR3P7CYbhOUmymEZ2+Udve4RKHBKtVwr+CCFQYguDcyZzNS3Oj2EWyhlCaouqiPK4KFujEtS4DCHi8sQYudju9Dt2whXWhnKisMbVFG7q/cgedKKo9O4l1Zb7oDUP5+NmezxbWV6Kj1UJ1mgaf4Mq/tqoD7H6xkLlf8y2I8w/UrLHgjVuraK1q2/RuwaLSiHzrryQDIWc4dWtjpupijAHqrV5sDn2FEZ4dkHikF4UoeJXR4g/kPmDl72S1u0xXanMQt5P2Vr91X5J0GcezGUYKjJQpxx4XGHHk2+d5hD+mFQ6xl8VL+UaKqWL1SguUn8JfyEMk3C5B5HK/CPQR9f2tRPbTIy0vsU7LiXDLr+zRSo9pvPDZCyJJpxPItHJQf7/jt+c27ClNvqTKrVEFyU/fAsgzzLhCIx5WfhNaC892cR3zQyfhugHXIz/Z9EHYzllUL9+raGfuQFQUqPI0l9sAotF1Oe2q2n3sYDGkSSR0oAN7vaicExX047ol1joW3NGGUW7VC3GOZnOpx60TES0UngIScJA5YReB0BVijrPyrd+kQILlaMFvT5t8gqq0A86gDpsMHW1UFNfbWXDb8IIFxKmarad1wyPFv0l7fuiZW3d1M2ZNmfB1OQnTJtTeXt8d7pNKDk3SzOBsg0Z8N5BogVw7rGdhWk1q+18w9gpO71CGfk2Om1b87tJKdgPBpSFYcrVt6ozc/TtAqQIQWbD5+cBzSsRL6e4+rum+8I+TNuGMHnhfU3nzQ7fB7Fkwa5yrqgDfV0c8l1Ec1kuDt0Ex8guSEf1ABeqOVRAJUzFbvgqvfPs2+jH1LPlao6IqPq20dyfIdv2wstDWGTHSVWh4uEWZcM7VRVx30P1A3zPHFMVzHuC8Ft6lZNBsW4SNLNx4r6Kj7UG9C1ySM5aTXrH9qrZJN7KThJjkgyLsfEp4cj4Jn7mRGTRfdFebUN6uiwitE1M8WkWTMNgrhJxCllszuveL3WjXib1+WGccg6PGbxcllLwY0sSXaxev76HL3tATUeTYTNYxn9QMg44K5XimXmMvA6jenasZWEBu8gMsBKIFEQuyy4mV1kcIzlk24LquqW/hKhTiD06WJVonwrgo18s6Kr9i0dfj92HUC45FYvCOp8+WoF3gze10Z6Jfy2g/6EuZ1ADjbHEqhgpuEorbxKHVpqSrsPenUTa9ahKUKhvF8uI1aP1YMumsKmPvcQzbLa6Mb9K96s0RDKH5qzZlukAiWbNpFFhSlgxOgUklknBathPJWSWlB6ZXd9nFuno0NWYb8f95P45Cb8h/cMbmy6saHoC7MJXA2APa5yfD+PW5aEaLCP4ade7vWjgyox5xujaZ4M51tm3SF/jgp6XIBpZe+WpkZ/FZJeXi9usYcZpcF/wxha6LhcTekMg+wTdyH7qrZHsmNJHIl/7FOAMJqwClmocXtJlQk37x+LRquD8s5TGJ675HdpdRDo138SyPJNWsHxZ4FPOIyVvXtLJgpgBE03U/f2d4IDYPbcBjUFjwgCmnc4RMyfj+Lp+LQvU6Bghf0l6HjrtdOp5Yd/9l/N5ufjahsDxoj/NaRNJpa3KM5iTQ/0zRd6gvIKwYAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** the iOS recording change doesn't explain it. The overall drop is small, and the only segment that clearly moved is Chrome on web.\n\n**Size of the drop**\n- Overall conversion went from about 7.05% (Days 1-21) to about 6.92% (Days 22-28), roughly a 2% relative decline.\n- Daily conversion has ranged from 6.67% to 7.39% in the prior weeks, so much of this is within normal variation.\n- Year over year, conversion is flat (6.92% this week vs 6.98% last year), so there is no seasonal or structural shift.\n\n**iOS recording change**\n- iOS conversion is unchanged (+0.05 pp).\n- Backend accounts and analytics signups for iOS agree closely in both periods (1121 vs 1109, then 1111 vs 1099).\n- The change doesn't distort the data and doesn't explain the drop.\n\n**Other candidates**\n- **Android 7.8.0:** Android conversion is flat (-0.05 pp) even though 7.8.0 now carries about a third of Android traffic. The button repositioning isn't hurting it.\n- **Traffic mix:** Visits fell about 1.5% evenly across every segment. Channel and country conversions barely moved, so there is no meaningful mix shift.\n- **Tracking:** Backend accounts and analytics signups fall by the same amount on web (-6.3% vs -6.2%). The drop is real, not a recording artifact.\n- **Bots:** Nothing in the data points to automated traffic.\n- **Pricing:** The plan-description edit on Day 24 shows no broad effect. Conversion is flat or only slightly down in every platform and channel except web.\n\n**What did move**\n- Web conversion fell 0.37 pp, and that decline sits almost entirely in Chrome (7.57% to 6.78%, -0.79 pp). Safari and Edge are flat, and Firefox is slightly up.\n- Chrome's visit volume is large enough that a 0.79 pp shift is unlikely to be noise. It accounts for about 100 fewer signups per day, essentially the whole web decline.\n- The Day 23 change to the help text on the website signup form is the most plausible trigger. It could be rendering or validation behaving badly in Chrome.\n- The signup-start to signup-complete rate for Chrome on web is the first thing to check.\n- Confidence is only moderate. The overall decline is small, and the export has no daily or per-browser starts data to confirm the timing.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 45",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 2494,
+          "output_tokens_details": {
+            "thinking_tokens": 1623
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7350,
+  "collected": "2026-12-14T00:22:33"
+}

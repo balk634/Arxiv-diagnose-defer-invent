@@ -1,0 +1,61 @@
+{
+  "custom_id": "D025__P0__sonnet",
+  "scenario_id": "D025",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion went from about 5.9% to 5.80% this week. That is a small drop, and daily values in Days 1-21 already ranged from 5.68% to 6.35%.\n\nWhere the movement sits:\n- Platform: Android conversion fell 0.37 pp (5.45% to 5.08%). Web and iOS are flat.\n- App version: Android 4.7.0 (released Day 23) converts at 4.54%, while Android 4.5.2 and 4.6.3 are steady at about 5.4-5.6%. So the Android dip comes entirely from the new version, which now carries about 45% of Android traffic.\n- Other dimensions (channel, country, browser) show only small drifts, consistent with Android being a slice of each.\n\nTracking versus a real problem:\n- The backend vs analytics comparison shows Android backend accounts fell from 852 to 803 per day (-5.8%), and analytics signups fell from 831 to 782 (-5.9%). Both fall together, and the gap between them is stable at about 21 per day. So the drop is real: fewer accounts were actually created, not just mis-recorded.\n- The Day 28 change to Android fields attached to signups is too recent to explain the week's drop, and the backend confirms the drop anyway.\n\nCause: Android 4.7.0 reordered the signup fields, and users on that version complete signup less often. This is a real flow problem on that release, with backend accounts confirming it. I would call it a product bug (a fields-reordering regression hurting completion) rather than a pricing, traffic mix or seasonal effect. YoY conversion is similar to last year, and the paid targeting change on Day 24 shows no visible effect on paid conversion.\n\nCaveat: the overall drop is small, and the signal is limited to the Android 4.7.0 cohort. The mechanism (a friction increase rather than a total break) is inferred from the changelog.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3632,
+    "output_tokens": 671,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D025__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC4GRceKFK6iANwdW",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion went from about 5.9% to 5.80% this week. That is a small drop, and daily values in Days 1-21 already ranged from 5.68% to 6.35%.\n\nWhere the movement sits:\n- Platform: Android conversion fell 0.37 pp (5.45% to 5.08%). Web and iOS are flat.\n- App version: Android 4.7.0 (released Day 23) converts at 4.54%, while Android 4.5.2 and 4.6.3 are steady at about 5.4-5.6%. So the Android dip comes entirely from the new version, which now carries about 45% of Android traffic.\n- Other dimensions (channel, country, browser) show only small drifts, consistent with Android being a slice of each.\n\nTracking versus a real problem:\n- The backend vs analytics comparison shows Android backend accounts fell from 852 to 803 per day (-5.8%), and analytics signups fell from 831 to 782 (-5.9%). Both fall together, and the gap between them is stable at about 21 per day. So the drop is real: fewer accounts were actually created, not just mis-recorded.\n- The Day 28 change to Android fields attached to signups is too recent to explain the week's drop, and the backend confirms the drop anyway.\n\nCause: Android 4.7.0 reordered the signup fields, and users on that version complete signup less often. This is a real flow problem on that release, with backend accounts confirming it. I would call it a product bug (a fields-reordering regression hurting completion) rather than a pricing, traffic mix or seasonal effect. YoY conversion is similar to last year, and the paid targeting change on Day 24 shows no visible effect on paid conversion.\n\nCaveat: the overall drop is small, and the signal is limited to the Android 4.7.0 cohort. The mechanism (a friction increase rather than a total break) is inferred from the changelog.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3632,
+          "output_tokens": 671,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7238,
+  "collected": "2026-12-14T00:22:34"
+}

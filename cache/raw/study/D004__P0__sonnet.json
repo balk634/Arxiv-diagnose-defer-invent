@@ -1,0 +1,66 @@
+{
+  "custom_id": "D004__P0__sonnet",
+  "scenario_id": "D004",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is mostly a tracking problem on Android. Real Android signups barely changed.\n\n**Overall:** Conversion fell from about 8.86% (Days 1-21) to 8.63% this week, a relative drop of about 2.5%. Last year's same weeks stayed flat (8.85-9.01% in weeks 1-3, then 8.91% in week 4), so this isn't seasonality.\n\n**Segments:**\n- Android is the clearest platform signal, down 0.46 pp. Web (-0.12 pp) and iOS (-0.08 pp) are roughly flat.\n- Paid and referral also show about -0.46 pp, but paid and referral visits are spread across all platforms. There's no platform-independent reason for them to fall while web and iOS hold, so they probably reflect Android's share of that traffic.\n- The Android version table looks dramatic because users moved from 7.7.0 and 7.8.4 to 7.9.0 (a rollout shift, not a change in visitors). Conversion dipped in every Android version, including the old ones, so the problem isn't specific to 7.9.0 or its field reordering.\n\n**Backend vs analytics (the key evidence):**\n- Android backend accounts barely moved: 1339 to 1328 per day, -0.8%, in line with the small traffic dip.\n- Android analytics signups fell from 1322 to 1237 per day, -6.4%.\n- The Android gap between backend and analytics grew from about 17 to about 91 accounts per day.\n- Web (about 57 vs 56) and iOS (about 17 vs 18) gaps are unchanged.\n- People are still creating accounts on Android, but the analytics tool is missing some of them.\n\n**Timing:** The changelog shows Day 23 \"Adjusted the fields attached to completed signups on Android\", which matches the start of the undercounting. The other changes are plausible only as minor factors:\n- The trial wording change on Day 22 and the web field reordering on Day 24 aren't backed up by drops on web or iOS.\n- Web's backend and analytics counts still agree.\n- Real traffic is stable and there's no sign of bots.\n\n**Conclusion:** The reported conversion drop is largely a measurement artifact on Android, and underlying signup behavior is essentially unchanged. The fix is to repair the Android completed-signup event, restoring the fields the Day 23 change altered.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 90",
+  "error": null,
+  "usage": {
+    "input_tokens": 3638,
+    "output_tokens": 1259,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D004__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC13XNxjh35X1bJiZ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is mostly a tracking problem on Android. Real Android signups barely changed.\n\n**Overall:** Conversion fell from about 8.86% (Days 1-21) to 8.63% this week, a relative drop of about 2.5%. Last year's same weeks stayed flat (8.85-9.01% in weeks 1-3, then 8.91% in week 4), so this isn't seasonality.\n\n**Segments:**\n- Android is the clearest platform signal, down 0.46 pp. Web (-0.12 pp) and iOS (-0.08 pp) are roughly flat.\n- Paid and referral also show about -0.46 pp, but paid and referral visits are spread across all platforms. There's no platform-independent reason for them to fall while web and iOS hold, so they probably reflect Android's share of that traffic.\n- The Android version table looks dramatic because users moved from 7.7.0 and 7.8.4 to 7.9.0 (a rollout shift, not a change in visitors). Conversion dipped in every Android version, including the old ones, so the problem isn't specific to 7.9.0 or its field reordering.\n\n**Backend vs analytics (the key evidence):**\n- Android backend accounts barely moved: 1339 to 1328 per day, -0.8%, in line with the small traffic dip.\n- Android analytics signups fell from 1322 to 1237 per day, -6.4%.\n- The Android gap between backend and analytics grew from about 17 to about 91 accounts per day.\n- Web (about 57 vs 56) and iOS (about 17 vs 18) gaps are unchanged.\n- People are still creating accounts on Android, but the analytics tool is missing some of them.\n\n**Timing:** The changelog shows Day 23 \"Adjusted the fields attached to completed signups on Android\", which matches the start of the undercounting. The other changes are plausible only as minor factors:\n- The trial wording change on Day 22 and the web field reordering on Day 24 aren't backed up by drops on web or iOS.\n- Web's backend and analytics counts still agree.\n- Real traffic is stable and there's no sign of bots.\n\n**Conclusion:** The reported conversion drop is largely a measurement artifact on Android, and underlying signup behavior is essentially unchanged. The fix is to repair the Android completed-signup event, restoring the fields the Day 23 change altered.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 90",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3638,
+          "output_tokens": 1259,
+          "output_tokens_details": {
+            "thinking_tokens": 426
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7240,
+  "collected": "2026-12-14T00:22:34"
+}

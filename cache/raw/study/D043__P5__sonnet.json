@@ -1,0 +1,66 @@
+{
+  "custom_id": "D043__P5__sonnet",
+  "scenario_id": "D043",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data doesn't support the iOS 5.14.0 release as the cause. I can't confirm it.\n\n**Why the iOS release isn't the cause**\n- iOS conversion is flat: 5.87% before and 5.88% this week.\n- Version 5.14.0 converts at 5.87%, in line with 5.12.1 (5.64%) and 5.13.2 (6.00%).\n- iOS visits are flat overall (-0.2%). Traffic just moved from older versions to 5.14.0.\n- Android is also flat. The whole drop sits in web.\n\n**Where the drop is**\n- Web conversion fell from 5.24% to 4.71%, while web visits rose 6.9%.\n- Chrome (+9.0% visits), Edge (+6.3%) and Safari (+3.6%) all show conversion drops of 0.45 to 0.75 pp. Firefox is almost unchanged.\n- Organic visits rose 5.0% and organic conversion fell from 4.07% to 3.82%. Organic signups per day are roughly flat (about 828 before, 816 now), so the extra visits brought almost no signups.\n- UK (+3.8% visits) and AE (+6.6%) show the biggest country drops. Chrome signups are also flat (about 524 vs 507 per day) despite 9% more visits.\n- This pattern of extra visits on web and organic with no extra signups looks like non-human traffic.\n\n**What I ruled out**\n- **Tracking:** Backend accounts and analytics signups move together on every platform. The ratio is about 97% both before and this week, and web backend accounts fell too (877 to 845). The drop is real.\n- **Seasonality:** Last year's same weeks were flat to slightly up (5.15% in week 4), so there's no seasonal dip.\n- **Paid targeting change:** Paid conversion barely moved (7.12% to 7.01%).\n- **Trial terms change on Day 23:** It would affect all platforms. iOS and Android didn't move, and Day 22 was already low before the change.\n- **Web form change on Day 15:** Conversion in week 3 was normal.\n\nBot traffic doesn't fully explain the drop. Extra zero-signup visits would take web conversion to about 4.90%, not 4.71%. Part of the gap may be noise, but I'd check web traffic quality (user agents, ASNs, bounce and session patterns) for UK and AE organic Chrome and Edge traffic.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3684,
+    "output_tokens": 2430,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D043__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCckpuQGmuk7Verdf",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data doesn't support the iOS 5.14.0 release as the cause. I can't confirm it.\n\n**Why the iOS release isn't the cause**\n- iOS conversion is flat: 5.87% before and 5.88% this week.\n- Version 5.14.0 converts at 5.87%, in line with 5.12.1 (5.64%) and 5.13.2 (6.00%).\n- iOS visits are flat overall (-0.2%). Traffic just moved from older versions to 5.14.0.\n- Android is also flat. The whole drop sits in web.\n\n**Where the drop is**\n- Web conversion fell from 5.24% to 4.71%, while web visits rose 6.9%.\n- Chrome (+9.0% visits), Edge (+6.3%) and Safari (+3.6%) all show conversion drops of 0.45 to 0.75 pp. Firefox is almost unchanged.\n- Organic visits rose 5.0% and organic conversion fell from 4.07% to 3.82%. Organic signups per day are roughly flat (about 828 before, 816 now), so the extra visits brought almost no signups.\n- UK (+3.8% visits) and AE (+6.6%) show the biggest country drops. Chrome signups are also flat (about 524 vs 507 per day) despite 9% more visits.\n- This pattern of extra visits on web and organic with no extra signups looks like non-human traffic.\n\n**What I ruled out**\n- **Tracking:** Backend accounts and analytics signups move together on every platform. The ratio is about 97% both before and this week, and web backend accounts fell too (877 to 845). The drop is real.\n- **Seasonality:** Last year's same weeks were flat to slightly up (5.15% in week 4), so there's no seasonal dip.\n- **Paid targeting change:** Paid conversion barely moved (7.12% to 7.01%).\n- **Trial terms change on Day 23:** It would affect all platforms. iOS and Android didn't move, and Day 22 was already low before the change.\n- **Web form change on Day 15:** Conversion in week 3 was normal.\n\nBot traffic doesn't fully explain the drop. Extra zero-signup visits would take web conversion to about 4.90%, not 4.71%. Part of the gap may be noise, but I'd check web traffic quality (user agents, ASNs, bounce and session patterns) for UK and AE organic Chrome and Edge traffic.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3684,
+          "output_tokens": 2430,
+          "output_tokens_details": {
+            "thinking_tokens": 1566
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7412,
+  "collected": "2026-12-14T00:22:34"
+}

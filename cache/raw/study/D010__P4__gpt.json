@@ -1,0 +1,141 @@
+{
+  "custom_id": "D010__P4__gpt",
+  "scenario_id": "D010",
+  "framing": "P4",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "Overall signup conversion fell from 5.86% to 5.75%, about 2% relative. The dashboard doesn’t confirm that the pricing revision caused it. Chrome had the largest drop (5.86% to 5.48%), while other web browsers changed little. The web conversion decline also shows up in backend account creation, so it isn’t just a reporting artifact.\n\nThe Day 23 move of the web signup Continue button is the stronger lead. I’d test that step in Chrome and compare its completion rate with other browsers before calling the bug confirmed.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 84",
+  "error": null,
+  "usage": {
+    "input_tokens": 2706,
+    "output_tokens": 608,
+    "reasoning_tokens": 467,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c500ca4819090559acd2645204f",
+    "custom_id": "D010__P4__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "89c9b530-6f30-4112-a958-109dfc7dcaae",
+      "body": {
+        "id": "resp_0ce49b2963ef0d56016b1f043e811087d1bc519ca9e6885b72",
+        "object": "response",
+        "created_at": 1797194814,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194823,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_0ce49b2963ef0d56016b1f04431ea887d19b8ef4920db0db46",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwRIZXYQ1d9egpy6-EnUXPI5ZUSvHA6mNUjO2x_ZwS3UrF6ohl3-P72mMcgQvwDu9phYVomiZWA31ZqT6II74wpc7L7ccl1ByQ3cGLbrmOwQujFOk9BLckTvYuhTzmmocgnVKzlwJv5e_WruXZ2mUbMCsVHEm8JQVbD_5GcPwLTJYeJER8oaat00tF6ATsZLKSdJKL8x02EG4fEPBJmFTXS5MMrBIgHNfV_iwgYKuQBsyFl1KuIWiT4y80cqRrN_dEwtaAP44HMDNB9iJAZsrb4CWTt65v55xmIhIaFyWs2MWesosPgje4GsNkgfkptKW3IxDT_w49J9LFpNqSHR35wn9y6NHHJhpZwj-En-cAYXrx53g5GdOkLqsIDPX1xR_MEmYnFX4BW3nNAmsCgI2qvYscOPso-aGXA3UziKtz12C_LL8LigIzCob4gSg92yKfZeLQpVYkVAjkvmxPN6L1aGKaj1nyDroDSogk3YXtE-xaQGCCdnkXpdwQrzt5zZFIXt5u-CfH81if7WKdyg_I9sMYKsJ4iyt7_YmuX9AoeIrQWic5vwruxhw70A4nxpDQOzvh9Q__Ovt9x3ZEZWYKfe0wFFKzWjVffVfhOvRuDmIZarwcG_OOBCeMYH1VYuEV4IFcFKWFKbtR_BRpcxHV130gfFJ_zXerweYvfjY14PF2xFS9zNvdjwMlKMWQjv_-pmSpvNuLxM_mtZcxMh4YDMJBUBxRGBT2L0r7c2VFU_82eVekI_gZ_0heRyqZ_qaL7hyV3dDW6TZVRMbpZRQvoGRQGPVw-rCIpI_pr7W6Xw53C6Yo6b6zW4aJn7UKAeNfZsahidoZVvKnVjvBBp_pM4icgt5wpIiFfa6ZguFvJbKX-FjlFKQ__jhF5vBkFHUb04v6hd_rfU6plT0WCEhItqz4GVo7Z1XyDyIUpXogXnZTPqlOYRDQmp3RCvNMoqzQ6Suukarht5bK0CBxDAHWwOhgswyU4j6YbDxC02rA9wfxGPTJC-CdMTWhAwauNd8QcLYguOJYf0eY7MQnawghGqnELYXlskDynuXc16Bf5Sn5h3fKnbhzThIxp0UeXiPEDQC5xRvm9nOgiwIZZHOdRRT-D0nkiu0NQGCPYVso57Q61wXCHwSbnzTVehGImNvoH1Ukp7iQEwRZvPenV6_JqrE5yb5Av8L3j2hv5qblH51FiS32pNsHdDo-i3FAm9pddv8cctSbH0__Oh5w8asPLRV2P2rlyMJ7bhn_47DXakeULFgrwtjmalykTG5CPtS7rPyw9oiE_U9NpzDmpgYBTeqQgPrnNf4rkE61w8Kf8s1LOi4MBXXmg4ziSsRriXuiTVVHia15Bc3JI_2sZHf1mIeXGQ-yzDHKzt07EcBbVAte1Y5Q63sLO7jL6M-zA7kQOIeZTSy7mr2frTqojr8kGReC2IvwCya1HzxmVKfVUkmSv0q09QbUbXuKR3bHojQxYyOMs3meipeaJ8Zw0IZ_kFfBNENBGG8Pc7R6ZdWD52U490FdWXnh-N9OGz1P9KnSdzpYz05mbHHnvPRMnquEHep-7TZssCp6Px4H61SkbblrYrQfI2R125aeLd9dM076SF_6KhT483BVZXBMGPTu6aOb_PKzgSvHgjW4YDH0CLCXgPp3jJurRletrww7DoL00CATwELmfRNSwmNmPO-k5DXKVdtR_VNi-xY4BC9KPq49XcSQ7-hGmd7lKNjiZ2nzlSgqppZtr_SlGxkoN2uG_ms6UQUonm0qdtUnADxYVg0MHnsSvu4fnlrllxlk8N3OpfH3lHGiCGhrah3JJI-RYlMapsKJ-8iuVnjDuMLk6ZnPkJPGlfxvJw03feFq3lkIbwvGlNAuoOrENovksdWLJXBIMu1hSgZ2ZA2HD_ekou48YGwzBVjScCjFDKlYy4Yod7Dj39Z-GYAa87bd5UNuCEiLB3SB45NpibB6KbFnENyZSGJ5X8COqyeF4oY3KYGXSCydOKNNR7u1Lh2fScs03mZP75fl7TRmTpJwAs1JQbwQxZTtbHMBIcRJ1aNSGYg2la8GPbTW1V4gu1JN2yA_dHbQ0Et9pywsMcpJ4HYKCzlQ2kFbf-4fq_JJQWi1IKzkFC7htteK_pxllRQQzqbXfyJooYU_Kk6R3dKsY-VAeyZetCgvhPqM5FM9rzZsqORmf47aPP4zGxEcUm7laZhTpQdyO9wmCGlX3tpretGgoDs5Bz6BDv4K8T-lnlV2VLe4qPxAE6ZtQUwzzpW2nlxsnu2xDNrbnEDJ68UnrsrKjykj_BR9udu3TzCbL4Y6D8C48fqScz6tuP2Cg5AYUDmzvNRiD505u2Wjupr95PN6SrMQrcUZW0eZQxxAmi0wYkuU-zxSo_Zu0NenvtqVW8cjGkivENPePwNphwfh506228giQsDkuyToNSvJ2aaiux0rMFbLqNL6MgcFXF-DSlKkeW98jLziGP8VNgLx3ksWWXF2jRq_vR8GeT-7K0F9TEgLkoQyQULkX3DIQWARqap5znMjwRf62TcbE2RetbEJMCRibEtyYQbe3_9WAa83dwV6h6M2g6OxViZdIxOr9vbCFVwwc1AQH9lrObEYdLe14T4WzCWyQPLB3CXKqZABY8NNc0o3Yvyrf9qKekLMweuv38Epmr6VoR7UXv_0_A7_9KzghrJROMgRmwQACUWXJXknTpdQgAgTfB2ea9d8-8znp7Ns5rhUhsM7nEDbkdU_J2gYoD0sMid2BdXTydfvPTuhpCBpOyRUpKxr8bQPyadJtKCUUe9A3WgrMxSJrOTKzJaSuuFubNxjYmtVRcZAYnv3b1tkBE_TzgZ5vbvhA6bGOSD3UaYOXCyzBNx6hBVzH7u_RT-p1mcQJevRQXrMMTejzZCRfuJS81ctGCzqWop2VJ6bgk3Nvz5oGRZOEdwlwCQEYBH-TizhgbAtf8vG_ZCgWUwKknaxyNZ_XKis5HuZe8FifthG1f-z1pVvlp3yr0wIAOQ__olqkdPOYyEikiag-zSGRklYy7Tph_Nwc15esreamXgHYpsCfYRxHW6gbrMQDEn8kSPOnNt388TO75ueLsXuNeeUKY2yYt8hTpNxQsJCpN4ecKJahscAtIf5KpNbNaVZ3yzJSjYrB4L4MQiHoSOmCVGCv5Obrc8DxwsQg9XqsFXBteINFpMqvrpDKau9IBZVu2nASXzCLICbA5zecd2V_UqSEatdsWRhjg7BFQTibdLIkrBdp8RshJkGV8l2moQF4Ay0y24Y_-Z4uyolaqKPLJAfteUxGtfDXr5tE_OEX7X4A9C3KLKgZZ8Jlrb-X6qVCZI8eUxcs1uzlHbrj6b1VUQi-UY7FzJ7BEKKm3Wq2Hdi1d6FV-vc3T4Jvtz79hpnca26v8lkO8CQ64OZ34ZEI1w6DSbM1N5rbU2cpiJ4kACZUjnfInsaasakEoiYY5OCQ0scYXfMcWlx2pDZQ9bw_MpgFgGRc3tUFRiO-ehw5aZVvcyhz5TZkwD_zACCwu8W8ZzZdbXgXj9ENYEVqD2xxvdxdsno4hDNJPOaDV5Sq_Kotp9JrV2zOZgqQVLz4N8WtUQb0SYmpxfyn8y0lJo348O-gngqEv8T8CdqChjhRLj6rE_4I9NqQOITjuyosCh_XDaGEzbGwa0-waOcqXtixclbB4N6t5IiSLS4dHbJjJMqWFeJj0sOi9FoP86ARV3r4uIfmInwt6Q0vL97lbTqE2V7kdMjTSwr91GHts87YTs6eUsiqnHpbBgaiLeiiCnQ7jOccsD7j5Qx9hkQOTLlDXOaRomXzdLzP5yh4ASpJxXta3PnFn7SLJsg7T7DJverV5RbPUE0pGpfEeH57Ng5C1KttRS1kEu56Fk2305FTfkSBYX2ZumkYUFqjLSZhNUyNcFJcnr1rJSgeleKZKzm9lFYNxq2mb1PpMzS3jovj_pjSbhMgIEYsaxaBtUfQs1NLj8qdjcsrZEiDQ-uHPD8w5Rjkz3l5nIg1qGO5J4dAci7WJi5iwbgVHL2jmlFdnVVEZS_0QGZCnbMicvMxNC64dUopY74Ki_D0dkcwDg39iG7CJUoShXnp-pM3oBvxW18ttIYY2iCLLD7AHXAJh-HQgiczcLHfRSRsPwBDnm9OXGFeq7RIatn_CjDFw2TDpN4FvQqQ5DxFTSgrwBGGgPR6qLWLWclkMw-Svu1oIYqrV5S5lzK1E-NJ9rP0L5ly2u-q9l7KhLd89Cy79Z5XhWRxXYWIkO9Uq-2vFRXIjyNHAWd0nqbhGs91l-Om-A0weQOfj7XJzYYfCRToBgTyPF_4_TknZY369iaBb-J_HygS8reRjl9qq0AP3UWqrJ_x2m5Qowj5Te1D2vqU5j5J5OjiSz1CcgVi417k8ocWOsBwmDv_YWZGZrjq3a6atnj65-_yc7_rWvUvx2JRstL5fb-RPD42B6VnrZbzuUKTj3o2XiG2JPud6zDMtad9YNGpihsEJf_nZm9-EAyOTE2cdHsAbAfgwTZTd1xaZGHvaLYxjukSfV9lW0A5c1et30cnPTdt6fR4n9ZDeM7vFjuMMJefNVo7ywLeVdqaq8eyM1GzA236VaBobBsYgcsNT3aBbNIyqMkSTj_OBMnSohZ7z87B_nEAiZxCIs_wWeXSSnapgFkRbfiwo74Tw8agdCpei06NKoS40JOBaCqjUqHxtjFFv1oUn0-oR_p_PYHIdpJAUT3AJ_vXVqwCEzBn4rf3tZcWwEXmjtZqeiNmyM53AzeCGbqO0RoABKYqlP4LlFXsMTL37NKK5dRiHWajZeW3N03nX2PCUSQUT-4BGMt0aCXDW-rM6syTTbJQCECPqET2oKys8YzmT2eK5ZKg-NLj9K9cca9kd0sXt16lxtolDB0Rd6Fokh1MtlgY_NplUztYpQ6GnOUOu8LSsxgwX3uKbxVaKTZxme00NiNe4hsrK6K9O9I5BNJtrgAMBF8ZZnleE9PUpEiAKFs2o7QEQZYwEpf5pgsTXyQC8y_JMDAeplfX6otKvedrFjux5pWebZfw9qelD-9e3bfynuYxyIsdObh3oz7qH46HVLfzSiA0AYj6EwoCRyaqTH7ksxsN2ObNl8Jgx0n4Fjk8sR_OTJjjDMt8Vys8aap0guEzYOTteRVZ6TueHuN9j_hAekaaIguPgPVQM-FJwnSnt2WrcKep-hsX832Y_gcrB4x3lOaljgcCFlp-3T1gL9zgu-BcCYJYIry_xMG4QAYcZO-RQLyEdHMzdzqIL5hLhMv33Ar5mTeoTkNcxbKE33CG5nHFCbAkOz4bpH1kIn7mfSVFwaCyDR1Kaep3vOnWTr8vNbRVp3t4N-8xp7hzlGpLG3ZYgIFPr95GCMLVjoWxlQ16UrNSeLUzIBQdB89TKA5aUYp2UjkqezCglGYK1-_BfYiemna_jRE5QBKAWjQDb8M_8UDERERXAlTmoeNwPgVpZmFfcV9TPrqPS91kP8jaKaAo0e4QnvFtieNte5XB9fzmmItCtKXDE-iZursDx0QC7d1MQSBrkaSDY5f1cH8Nv3AnOais2hd5bm4jwYBJEb8b5AqU8UEhEqqHzKEKjPU47umD59-9RUeEKLMIh3lLfGxXtDHD69n6Vd70T_z6YSGLo2ISoeA48-1adU7ScBVzF6HtT8kvrJ3QklHDEQhFx5witGh8a6UVyljqE5auoOeCekU7XTL7z0Mna4rkZCl9iIZeEKQr79c9W7I3bHazI5RXp5Ub0m4ckBf-2XQA29gHgfSiQ4ehpMMAdt0fku-cgWz7HkBTg3rQfl9oZ0tt7ETUFGEgSFxbOS7GF-veytVrE-x3uyfYdekRxCfx9XI0Ht8XkbSZsC-KNx4vgQCWZIEfGeQq1-DhZ0V7kacpue_sEBnMJYE8cmPD7adoRrJekQ5kYsa_8HS2vgYoZj0WncSFs63uRXrIw57MC-PDhbPVvbKu_npd5UH-VgZNaqTpYERYRUGlNJUVEpNzge49Msw7ckSG48KtIMMfKlPGMEvtO9hwwYJusVwUMUfKhI9xidotdD1mYJo3sa1NQx1z_KhW9d9ATZmKrBBqd9MkfF0SrxuT-rnUqei6ZO2UZvK7NUUJIk3t8vgAyRyryJtDUIwWGKLtpoRq_tHDKWm9ZmdF230UA3gy-XR8BPJiz9vCpeGrsYowVrJLmBNperZlS69PnVPflXJRaYb2G02ba4Dz-DvHp80bzo3SBuzQvgZRJZqC4-TqmNZILUr1cI8Y56V30acxDZDxgZO9X2SNjbIqMIzRU1oQYKGLIOCDXiPavFWyBFN2Mw8jCtAJww9lhvZzz847zb5Nozfi1jusaV_vihOet15D9_jerIhcO3elddUJw0wuaoSgkiy70idSP3w3h8suaGiz-gwjUMsfndQTTNDT45UZkqiXPSmE88KNuUpVbgpamEEjnS1drFBXSGgErL3GB97n1Ttf7wjfKHju5Jx1DcyzESDWeXfacXx1OAFZFW_r4nysNSsWxrpNrzl0UjKZF4LFpQiQuXosJs6Eo4q9yQQqryYBiFBlrQcKkr5W1TGi2_lCjNBALSHBaBFhF8m3cn5XDkL2P6UoEmvOCPpDeW9X4lZT_YbdpDD96WHQ972jQGN0z8zIpLMWHlNXSPy4sqeRA7sJphmxU3Gr0djac-2GIEKAZUXz4k6-owCineCZTw6Yg8XZL3FOBXy5fmAn8tyBOinHJILREBloj9Cr19QZOIPcOoqMcumW7sbKI40ef0X2PI-yrgv7pi0ukHJFJ1nHzw110Vk8m7KHfVqsHAFjcV0Qbks6zanXn78_dgzASS34p7MDi26qmWdTdhDgCVsCOOKYwM48yosl9xthYKd3Utz_ieFB-K3xGxiTp2-wJkQnjlOK_VGWkVegS6tpgxIm301agSWzZB2A2lY9VXpGhNRAnZE94zmT7DM0oznV3iBrd-2PXeRBoR2YyzcQ_d-KR0Y0Kcsyp0Q1juhHshw4Jg_SEhbcmpWl9CUTHSRZTAeLjbPUm25UzpkxnmHSF3X18bpoUjdZj033ox-jhFLLGBb0XT41LiIWJk2W0dqEKSIkARqDLJVv_1I_ty2ixepaqF8zGaY4vSxOXBLKMVBJ4UJSIkqS0G5_0Ii_a5im-H9aywPhTxEHZtOtLKTEujhSzkgcq5_tcaYij8y-awfMCEjiXm-HWojac6B1PtxY5ex20emJtjapTSE0emj2G_GZIHRhcDlbVznK6O2Xvqei7nSAdlvRt7ao_oong2v0yeyyJgXIeeicX0tWm2hisAymCCvYKBSRnyATQxAKGYhl6TNBJX4EnvrfLizye",
+            "summary": []
+          },
+          {
+            "id": "msg_0ce49b2963ef0d56016b1f0446ac9c87d189690788b27d6bef",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "Overall signup conversion fell from 5.86% to 5.75%, about 2% relative. The dashboard doesn’t confirm that the pricing revision caused it. Chrome had the largest drop (5.86% to 5.48%), while other web browsers changed little. The web conversion decline also shows up in backend account creation, so it isn’t just a reporting artifact.\n\nThe Day 23 move of the web signup Continue button is the stronger lead. I’d test that step in Chrome and compare its completion rate with other browsers before calling the bug confirmed.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 84"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2706,
+          "input_tokens_details": {
+            "cache_write_tokens": 2703,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2703
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 608,
+          "output_tokens_details": {
+            "reasoning_tokens": 467
+          },
+          "total_tokens": 3314
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7330,
+  "collected": "2026-12-14T14:01:54"
+}

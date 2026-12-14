@@ -1,0 +1,66 @@
+{
+  "custom_id": "D045__P0__sonnet",
+  "scenario_id": "D045",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- **Size of the drop:** Conversion was about 6.20% in Days 1-21 and 6.04% in Week 4, a fall of about 0.16 pp (roughly 2.3-2.6% relative). Daily conversion normally ranges from about 5.8% to 6.5%, and Week 2 was already 6.08%, so the drop is small and only marginally outside normal noise.\n- **Tracking:** This is unlikely. Backend accounts and analytics signups differ by a stable 1-2% on every platform, before and after the web step-recording change on Day 22. The two sources moved together.\n- **Product bug:** This is unlikely. Android, iOS, paid, IN and AE conversion are essentially flat. iOS 7.16.0 (released Day 27) converts at 7.31%, in line with the other iOS versions. Signups are still being created.\n- **Seasonality and pricing:** Neither is supported. Year-over-year conversion is stable (6.04% vs 6.29% in Week 4, similar in earlier weeks), and the plan-description change did not produce a broad decline.\n- **What stands out:** Visits grew unevenly. Web (+8.2%), organic (+9.2%), US (+12.1%) and Chrome (+10.6%) rose well above the roughly +2-3% in other segments. Those same segments are where conversion fell: US -0.58 pp, Chrome -0.40 pp, web -0.31 pp, organic -0.26 pp.\n- **Quality of the extra traffic:** The extra organic visits convert at only about 2%, versus 4.9% for organic overall. This is low, but not zero as pure bot traffic would be. It also does not look like a substantial share of all arrivals, since the surge is only about 3% of total visits.\n- **Most likely cause:** A surge of extra, lower-intent visitors, concentrated in US organic web traffic, is diluting conversion. It looks like a traffic mix change rather than a break in the funnel. Part of the dip may also be ordinary noise, so my confidence is modest.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: country:US | CONFIDENCE: 40",
+  "error": null,
+  "usage": {
+    "input_tokens": 3625,
+    "output_tokens": 2235,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D045__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCd1A4j9QF44gFJvs",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- **Size of the drop:** Conversion was about 6.20% in Days 1-21 and 6.04% in Week 4, a fall of about 0.16 pp (roughly 2.3-2.6% relative). Daily conversion normally ranges from about 5.8% to 6.5%, and Week 2 was already 6.08%, so the drop is small and only marginally outside normal noise.\n- **Tracking:** This is unlikely. Backend accounts and analytics signups differ by a stable 1-2% on every platform, before and after the web step-recording change on Day 22. The two sources moved together.\n- **Product bug:** This is unlikely. Android, iOS, paid, IN and AE conversion are essentially flat. iOS 7.16.0 (released Day 27) converts at 7.31%, in line with the other iOS versions. Signups are still being created.\n- **Seasonality and pricing:** Neither is supported. Year-over-year conversion is stable (6.04% vs 6.29% in Week 4, similar in earlier weeks), and the plan-description change did not produce a broad decline.\n- **What stands out:** Visits grew unevenly. Web (+8.2%), organic (+9.2%), US (+12.1%) and Chrome (+10.6%) rose well above the roughly +2-3% in other segments. Those same segments are where conversion fell: US -0.58 pp, Chrome -0.40 pp, web -0.31 pp, organic -0.26 pp.\n- **Quality of the extra traffic:** The extra organic visits convert at only about 2%, versus 4.9% for organic overall. This is low, but not zero as pure bot traffic would be. It also does not look like a substantial share of all arrivals, since the surge is only about 3% of total visits.\n- **Most likely cause:** A surge of extra, lower-intent visitors, concentrated in US organic web traffic, is diluting conversion. It looks like a traffic mix change rather than a break in the funnel. Part of the dip may also be ordinary noise, so my confidence is modest.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: country:US | CONFIDENCE: 40",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3625,
+          "output_tokens": 2235,
+          "output_tokens_details": {
+            "thinking_tokens": 1505
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7221,
+  "collected": "2026-12-14T00:22:34"
+}

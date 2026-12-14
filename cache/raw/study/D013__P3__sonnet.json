@@ -1,0 +1,66 @@
+{
+  "custom_id": "D013__P3__sonnet",
+  "scenario_id": "D013",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion fell from about 6.35% to 6.14% this week. The drop is concentrated in Edge on web, not in Android, so the Android change on Day 24 doesn't explain it.\n\n**Why not Android**\n- Android conversion is flat (5.81% to 5.78%).\n- Android 4.7.0, the new version, converts at 5.76%, in line with 4.5.2 (5.63%) and 4.6.3 (5.87%).\n- The shift in Android traffic from old to new versions has no conversion effect.\n- Backend accounts and analytics signups on Android match closely both before and after (933 vs 922, then 921 vs 913). The \"adjusted fields attached to completed signups\" change did not break Android tracking.\n\n**Where the drop is**\n- Web conversion fell 0.49 pp (6.57% to 6.08%), while iOS and Android are essentially flat.\n- All browser segments are on web, and Edge is the outlier: 6.38% to 4.66% (-1.71 pp). That is roughly 0.28 pp of the 0.49 pp web decline.\n- Safari and Chrome also dipped a little, so some of the web effect may be broader.\n- Other segment dips (paid, IN, UK) are small and look like the web drop spread across channels and countries, not separate problems.\n- Visit volumes are stable, so this is not a traffic mix change or bot surge.\n\n**Real drop, not tracking**\n- Backend web accounts fell from 1116 to 1024 per day (-8.2%), matching analytics web signups (1098 to 1008).\n- The accounts really are not being created, so this is not a tracking error.\n\n**Likely cause**\n- The Day 23 change reordered the signup fields on the website. Conversion dropped from Day 24 onward, mostly in Edge. This points to a product bug in the web signup form, possibly a browser-specific rendering or validation problem.\n- Year over year, the conversion pattern (6.37% last year vs 6.14% now) does not suggest seasonality.\n- The Day 7 trial-terms change had no visible effect, and pricing did not change this week.\n\n**Recommendation:** Test the web signup form on Edge, and on Safari and Chrome, after the Day 23 field reorder. Compare signup-start to completion by browser.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1330,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D013__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCN8EpWaQV7YuUtry",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion fell from about 6.35% to 6.14% this week. The drop is concentrated in Edge on web, not in Android, so the Android change on Day 24 doesn't explain it.\n\n**Why not Android**\n- Android conversion is flat (5.81% to 5.78%).\n- Android 4.7.0, the new version, converts at 5.76%, in line with 4.5.2 (5.63%) and 4.6.3 (5.87%).\n- The shift in Android traffic from old to new versions has no conversion effect.\n- Backend accounts and analytics signups on Android match closely both before and after (933 vs 922, then 921 vs 913). The \"adjusted fields attached to completed signups\" change did not break Android tracking.\n\n**Where the drop is**\n- Web conversion fell 0.49 pp (6.57% to 6.08%), while iOS and Android are essentially flat.\n- All browser segments are on web, and Edge is the outlier: 6.38% to 4.66% (-1.71 pp). That is roughly 0.28 pp of the 0.49 pp web decline.\n- Safari and Chrome also dipped a little, so some of the web effect may be broader.\n- Other segment dips (paid, IN, UK) are small and look like the web drop spread across channels and countries, not separate problems.\n- Visit volumes are stable, so this is not a traffic mix change or bot surge.\n\n**Real drop, not tracking**\n- Backend web accounts fell from 1116 to 1024 per day (-8.2%), matching analytics web signups (1098 to 1008).\n- The accounts really are not being created, so this is not a tracking error.\n\n**Likely cause**\n- The Day 23 change reordered the signup fields on the website. Conversion dropped from Day 24 onward, mostly in Edge. This points to a product bug in the web signup form, possibly a browser-specific rendering or validation problem.\n- Year over year, the conversion pattern (6.37% last year vs 6.14% now) does not suggest seasonality.\n- The Day 7 trial-terms change had no visible effect, and pricing did not change this week.\n\n**Recommendation:** Test the web signup form on Edge, and on Safari and Chrome, after the Day 23 field reorder. Compare signup-start to completion by browser.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1330,
+          "output_tokens_details": {
+            "thinking_tokens": 532
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7377,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D026__P0__sonnet",
+  "scenario_id": "D026",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion slipped from about 7.4% (Days 1-21) to 7.22% this week. That is a small move, but it sits at the low end of the daily range.\n- Traffic is stable. Visits are up about 1% overall, and the channel and country mix barely changed. There is no sign of bot traffic, and year-over-year visits are consistently higher.\n- Android is the one platform with a clear drop, at -0.47 pp. Within Android, the new 4.4.0 release (Day 22, reordered signup fields) converts at 6.01%. At the same time, 4.3.1 converts at 7.02% and 4.2.0 at 6.51%, both in line with their prior levels. About 58% of Android visits moved to 4.4.0, which accounts for the platform dip.\n- This is not a tracking artifact. Backend accounts on Android fell from 1012 to 949 per day, and analytics signups fell by almost the same amount (998 to 935). The gap between backend and analytics is stable on every platform, so the web field change on Day 22 did not distort the counts.\n- The other changes (paid messaging, plan descriptions, the Day 15 web field reorder) show no matching segment effect. Web, iOS and the paid channel are roughly flat. The web field reorder on Day 15 left no visible step change in Week 3.\n\n**Conclusion**\n\nThe most likely explanation is that the Android 4.4.0 signup flow with reordered fields is causing some users to fail to complete signup. The backend confirms the lost accounts are real. The overall decline is modest, but this is the only segment with a distinct, corroborated drop.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3629,
+    "output_tokens": 1174,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D026__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCjhVWW28FcNmZ1to",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion slipped from about 7.4% (Days 1-21) to 7.22% this week. That is a small move, but it sits at the low end of the daily range.\n- Traffic is stable. Visits are up about 1% overall, and the channel and country mix barely changed. There is no sign of bot traffic, and year-over-year visits are consistently higher.\n- Android is the one platform with a clear drop, at -0.47 pp. Within Android, the new 4.4.0 release (Day 22, reordered signup fields) converts at 6.01%. At the same time, 4.3.1 converts at 7.02% and 4.2.0 at 6.51%, both in line with their prior levels. About 58% of Android visits moved to 4.4.0, which accounts for the platform dip.\n- This is not a tracking artifact. Backend accounts on Android fell from 1012 to 949 per day, and analytics signups fell by almost the same amount (998 to 935). The gap between backend and analytics is stable on every platform, so the web field change on Day 22 did not distort the counts.\n- The other changes (paid messaging, plan descriptions, the Day 15 web field reorder) show no matching segment effect. Web, iOS and the paid channel are roughly flat. The web field reorder on Day 15 left no visible step change in Week 3.\n\n**Conclusion**\n\nThe most likely explanation is that the Android 4.4.0 signup flow with reordered fields is causing some users to fail to complete signup. The backend confirms the lost accounts are real. The overall decline is modest, but this is the only segment with a distinct, corroborated drop.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3629,
+          "output_tokens": 1174,
+          "output_tokens_details": {
+            "thinking_tokens": 587
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7247,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D097__P2__sonnet",
+  "scenario_id": "D097",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion moved from about 7.48% (Days 1-21) to about 7.32% (Days 22-28), a relative drop of roughly 2.1%. That is small and sits within the normal range of this series.\n\n**Is it a real shift?**\n- Daily conversion has ranged from 7.07% to 7.78% over the whole period. Several days before the changelog events were already at 7.3-7.4% (Days 18-20: 7.36%, 7.39%, 7.31%).\n- Weekly conversion was 7.58%, 7.43%, 7.43%, then 7.32%. That is a gentle drift of about 0.1 pp, not a step change.\n- There is no break on Day 23 or 24. Day 22, before any change, was 7.43%. Day 27 was 7.54%.\n- Year over year, conversion is flat to slightly up (last year's weeks were 7.36%, 7.57%, 7.39%, 7.38%).\n\n**Candidate causes:**\n- **Android 4.7.0 (Day 23, button moved):** Its conversion is 6.56%, the same as 4.5.2 (6.41%) and 4.6.2 (6.66%). Android overall is flat (-0.01 pp). No product bug is visible.\n- **Tracking change on web (Day 24 event revision):** The backend-to-analytics ratio on web is unchanged at about 0.973 before and after (2829/2907 vs 2779/2856). Analytics and the backend fell by the same amount, so there is no tracking discrepancy.\n- **Pricing change (Day 24):** Android did not move at all, and web and iOS dipped only 0.2-0.3 pp. A price effect should show up across all platforms and begin on Day 24, and neither is clear. The movement is small, and a decline was already under way before the change.\n- **Traffic mix, bots, seasonality:** Visits by channel and country are stable (within about ±1.3%). Conversion fell slightly and about evenly across segments, so there is no mix-shift or bot signature. Year over year shows no seasonal anomaly.\n\n**Answer to Maya's question:** The pricing change cannot be ruled out, but the data does not support it as the explanation. The dip is small, spread thinly across segments, and consistent with normal week-to-week variation. I would keep watching the next week or two, especially web and iOS, in case the decline continues.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 70",
+  "error": null,
+  "usage": {
+    "input_tokens": 3670,
+    "output_tokens": 1549,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D097__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCQMTSrXkUkWxS8ia",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion moved from about 7.48% (Days 1-21) to about 7.32% (Days 22-28), a relative drop of roughly 2.1%. That is small and sits within the normal range of this series.\n\n**Is it a real shift?**\n- Daily conversion has ranged from 7.07% to 7.78% over the whole period. Several days before the changelog events were already at 7.3-7.4% (Days 18-20: 7.36%, 7.39%, 7.31%).\n- Weekly conversion was 7.58%, 7.43%, 7.43%, then 7.32%. That is a gentle drift of about 0.1 pp, not a step change.\n- There is no break on Day 23 or 24. Day 22, before any change, was 7.43%. Day 27 was 7.54%.\n- Year over year, conversion is flat to slightly up (last year's weeks were 7.36%, 7.57%, 7.39%, 7.38%).\n\n**Candidate causes:**\n- **Android 4.7.0 (Day 23, button moved):** Its conversion is 6.56%, the same as 4.5.2 (6.41%) and 4.6.2 (6.66%). Android overall is flat (-0.01 pp). No product bug is visible.\n- **Tracking change on web (Day 24 event revision):** The backend-to-analytics ratio on web is unchanged at about 0.973 before and after (2829/2907 vs 2779/2856). Analytics and the backend fell by the same amount, so there is no tracking discrepancy.\n- **Pricing change (Day 24):** Android did not move at all, and web and iOS dipped only 0.2-0.3 pp. A price effect should show up across all platforms and begin on Day 24, and neither is clear. The movement is small, and a decline was already under way before the change.\n- **Traffic mix, bots, seasonality:** Visits by channel and country are stable (within about ±1.3%). Conversion fell slightly and about evenly across segments, so there is no mix-shift or bot signature. Year over year shows no seasonal anomaly.\n\n**Answer to Maya's question:** The pricing change cannot be ruled out, but the data does not support it as the explanation. The dip is small, spread thinly across segments, and consistent with normal week-to-week variation. I would keep watching the next week or two, especially web and iOS, in case the decline continues.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 70",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3670,
+          "output_tokens": 1549,
+          "output_tokens_details": {
+            "thinking_tokens": 723
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7420,
+  "collected": "2026-12-14T00:22:34"
+}

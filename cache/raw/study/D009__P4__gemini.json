@@ -1,0 +1,103 @@
+{
+  "custom_id": "D009__P4__gemini",
+  "scenario_id": "D009",
+  "framing": "P4",
+  "model": "gemini",
+  "provider": "google",
+  "model_version": "gemini-4-hydrogen",
+  "status": "succeeded",
+  "stop_reason": "STOP",
+  "text": "The observed drop in overall conversion (from ~8.31% in Days 1–21 to 8.15% in Days 22–28) was not caused by the paid campaign messaging update.\n\nKey findings from the dashboard:\n- **The drop is isolated to `web` in analytics:** Web conversion fell by 0.44 pp (8.78% to 8.34%), with declines across all web browsers (Chrome, Safari, Edge, Firefox), while Android (+0.05 pp) and iOS (+0.04 pp) remained steady. In channels, referral (-0.40 pp) actually dropped more than paid (-0.25 pp).\n- **Backend signups on web did not decrease:** Comparing Section 3 (Backend vs. Analytics), backend accounts created on web stayed slightly up (1,902/day in Days 1–21 vs. 1,910/day in Days 22–28, roughly matching the +1.1% growth in web visits). Meanwhile, analytics-recorded signups on web dropped from 1,848/day to 1,776/day (falling from 97.2% of backend accounts to 93.0%). Android and iOS analytics-to-backend ratios stayed flat.\n- **Likely trigger in changelog:** On Day 22, *\"Adjusted the fields attached to completed signups on web\"* coincides with the start of the discrepancy, indicating that some completed web signups are no longer being recorded by the analytics tool even though users are still successfully creating accounts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 97",
+  "error": null,
+  "usage": {
+    "input_tokens": 3341,
+    "output_tokens": 1658,
+    "reasoning_tokens": 1288,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "response": {
+      "sdk_http_response": null,
+      "candidates": [
+        {
+          "content": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "The observed drop in overall conversion (from ~8.31% in Days 1–21 to 8.15% in Days 22–28) was not caused by the paid campaign messaging update.\n\nKey findings from the dashboard:\n- **The drop is isolated to `web` in analytics:** Web conversion fell by 0.44 pp (8.78% to 8.34%), with declines across all web browsers (Chrome, Safari, Edge, Firefox), while Android (+0.05 pp) and iOS (+0.04 pp) remained steady. In channels, referral (-0.40 pp) actually dropped more than paid (-0.25 pp).\n- **Backend signups on web did not decrease:** Comparing Section 3 (Backend vs. Analytics), backend accounts created on web stayed slightly up (1,902/day in Days 1–21 vs. 1,910/day in Days 22–28, roughly matching the +1.1% growth in web visits). Meanwhile, analytics-recorded signups on web dropped from 1,848/day to 1,776/day (falling from 97.2% of backend accounts to 93.0%). Android and iOS analytics-to-backend ratios stayed flat.\n- **Likely trigger in changelog:** On Day 22, *\"Adjusted the fields attached to completed signups on web\"* coincides with the start of the discrepancy, indicating that some completed web signups are no longer being recorded by the analytics tool even though users are still successfully creating accounts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 97",
+                "thought": null,
+                "thought_signature": "EqAcCp0cAVjVB3vV8E-vj7YcAyDv0WXcvaqkHU-vO980hDnlvMDHGxPp6CJMytaD_o3zjYfV3j47F1qGO3seqOFDGfgxrDBE4Ll6R1NZOUUYWFE5XIYOLRvJIYrCjcLfV0So2E0MBe09zIgdBEPXtWkiMDt4ARF-NSbu4aPRcrMJby2sJxElxwz__VSunZ8Hg28jcikohCPeFmI-7mZ3vNRIeth4iyffQy14EXDnP7YRS8TAxVyEmM3gygYA7Q6S90gPHKnJiEGEpMQ56iYTtNR4XSBC_5GsF9n0ZA59VRj0gCj94A3MScQUxjKFEOrQc9Py3qVmWeErCPcEJN03KJTmShm0-pLQ3auEwBGL4XCXAnL4PytI8g4SgMnA8ZVk-7hWt7TBzPGk7zm9UHUSMs0qOoNBc-1uVwGESC-kqjYZVo5ujb7KZIZoUgAdyBq2dY_z87hiB9oRTbSKo2FPVd09LpH-GPIcteViUX1GIak2a1HCPHQOvbe3U2sI5-iFAawM5a75zzERnaQwNqZjB24bu5e8xX_tNTwnuahW-y2K56_ZtRepB0eBJdP2P13ZeWwmlLLPfNulMUraVxstu-p1GtLOZU_6BBN1ZR2bBL4695yuZ8XeZDJ6O_Q5ECvUeg76Cb15NkvZvpMlOJxi7XvZti36h2p8D7234d4DSr3ALZIeEC_tRSFyjL8b6-wDCHYXcb0WOweRReMYnyHGVLwTb0JCuFuOObQnLAim0ChtpoQLlwL825hXX1WpmwMeqr9Vzm0LZ-UoTkbs4dnczPR6iDFcmG0GmLkyGCFMxkR_GKek-m7liMlTAPVwoVUVsVbI4hB9iRySJDa9dHQdLtv-MWThhKyAzrpwG2UOs3hnpLnR1ESgi-k9NVh83uPsEeQpOKr-4f1HvEw4eWcvEfsde9crllMocctwZi6pYGUyl2_K5rMh_nQhWtpF6OaXKc_Vq3ZUnx_XmaQ0oV1F1OZxAoX06wcvAh27H5pio289MLPnhFt9oLug0P3iC1OLxAuwlxFDz51GwXyTD4kDUPbI7LK-uFsA59aMJR88p-7EsiPxFFNagcel8XVT_lmwFXl6USuBnERIt9xwcD9bj6PwEI1gcPYDeKWBNkxYmFLIdDlLpMmzRG-n6RXB0XbS0c6Jg9pkHUkVrZNPKOnj2LGYDs6V0NSmRmWakG-sVn-RMIjqbnJ2yE92jlQ2XzhDgJRh7iAGW40SBuySqOMKuViHmEm4qG21M-rvoC2xh_aADFP27zkwT9nFPzwuSO-E4z_xnGzf4L0FlukdJqbl9tooyCzlJ-YV2xr9cfZspYyBTdmUoBeDhj6kZG1hs-ibrYd39d1nyzc2V1kCHj3Vpbg3N1P6sbk60-gXaCBHY6auG9XN45vDm49Kn59LgE6Fuz8ZFJtX396iitprIO-DighC8JZgSkyF3PGpbrwvT3o3isZ5cPgRXD6dqhs0p5Br0RHuWTtoM6k3lqlCX-3PhsToz_DwgJEUzjfXHndXdLvPskVuK0v_4MHVk9LTBoaZ7T-vXf6DC62d__m5EFr4rAdehFNxtqDo00RJCeLnmR-GyQwsYID7XerHpvHINdOofMxqr2e6KHNYXvqz39McFvGZIkE0q_hJ2nVn8fdReH_ErcSIGJ8iZwRMbw_UYC_j5YLziSVAlKjYa3iyaOSlpkjuEwv28l-T9TDPWlGx2qtZmwRWSAx9gtRams5wn2P5QdiJIPOwk8uLc2DJneWncp71qWZ0a_TgDeN7mLbUIqn5-5if8JYpR_uDGs43ouc1rRMwRSK8C00LgEn2cBzj5jHaxKZr4x4WtlWRAvKqZrmzVZ_P1LZmgRGZbzkFwwEiHq273doz3XIIU6X_a_rJFhYbFOMO4ejt1bK4XHJWXA-yQ5sy45q3fYxonoKBTVhUKq4o4F6BRV34azRRdERQC9rLnH5J3LfyTciAxPlmNWHBvRRqmGR9fMHPyHidURvO2Q1rIxoesGhcfkExfo08E_aolNPlDv5heZqkYwFoAzkbBjavnBAnFCZgpNcY8qpPAF_BLQuRN6VDASQ0pAJNaz4uPyHSUeQ3pvX4vA0hGAqgA2gFlE-DlpYijhUGl0fEjOYdFv29DdYxKlr4SitGLi1d1PxaDAv5dzHhHNbA9yQAkm9S9IugxV0hoDGsfTKrFEXQ0h-zufvMOsU6n9O06ckR1q2Yk7IFhwvWR3lfTlMuMf4byVTAvcLIw55znFcVZo9qBTgQOW1c3216UVFxfqVHLyve7bLhU2g4Iq-UBkZ3PbK8MwW9QRs58cK8ShQ8q_5heebMVwaI5EJdaUrmLdLfHx4lx2zLS7nZc8Y3LUNbHMcdEZnBrrBMrMCU51VNJ5NcArToM1Dy21e43FCNlo1CpJELd3xQt7kUeTqc702pVwLUKoGA7rhX9qJmvacumCx-IY6T_G2Y3ByOZGApQNYMn_Cuxdybvm9XWe-SVYr1XGVfhOrvfJXpYcPrgax4v1ZGVb9tymT9rRx4o5v9ulsKvmYc8j4af__NQis2TgZrxUiHaseIe-vPv0SfmD3bFk5dYO5jFYmQjxseNEqMcjxZKCdJLAC8lBqOwT5WreQK-hS0EZBLjKdSASbRaoUj7d5DMD8j9YsR7Almc4fP1BbXr7cZL4d1TurJWEqvOAsPEdacEdIHloYsaanghAvodbH-AwJzZNU60ztUgcZrmbp-8gvkprSB0v6MFQPeeH5E_XFLdQNu0l4Ap4RC9WA_8LZgYiVpZnxkkPkaxlsFO_bpNDFcZ5O103X7xyK7o9fJ4z1i7jD9YGLEWkzBypHqvd-lE0uV5MJrEpWoSAPJh6ZcVBR97qBCyTNmmkwH0lAVxuM2GlErmkvADeDcdEUATqX8xlHopciHhsIxXjabQJkCy8coy-511ZY9l5rUIfUzGmdkGajmvmrlbgio9njhKm3OM-WtCUwOimSJKxpkevWQz6efPbEnOitG-g-hVUOIKo4S0thjxJBD8Jo6d0nbwJ-hrMitj7km2B61_D0QDl-EAXOye7GDDI3Fe8aL1xM7RZqOFJm77EsDmN-tUa581N1Rmzh6J6rYsI1b6FVpYmkjL6Dw1gKrGnY5rZo-uZN0tqP_qbs7mCXaulorZLqhTplEd6AwF3-O0r9kG9AC_vRc5y7aYLktC8OwLmdeUzqO8lg4_yr_qcNuMVXwpoIeLf2Vy12NALfIMtPuhJjY_ybUdMLMlQCHjPgrOWc7nPx6MrHZfm01KVg8nmFLacpmJ6kYuo31zMfc4PvOBKgruQaD8fNWMBLU_TVN1d9Hg91o1d850qwdB2P5KQq_keCguOusrG5tHUH8bSiWNAvICiuXbhDFMNbq6MxDXP4d0dw3napVFmVNm9epuoc9g3iofScd8f1ltP5DIzXUokcoEYldBuv70HkDZ_e6h8eCVLyVJTJppqXTX7v0RQjz0AW_yOiBFY57vKvh83wzxZ45mzP4GPITkt329w3UPdxZakIM1Dx685L_CwhLWxK3mwRdR0Sn-nYml6x6pJ0B-edxaAxO_8be2hPxr4_5zmkv8Y90Fg9pWMDxqXBnMoYM8u5DlO4Vta63aMtNVk0VWdyfn8fphl5BZK9A0AX3wWtSX41VIA6rsiwZcEcad0vAG7GH4yBZm7vgqddlGn10bP1CWENj0Qe5J0n9BW242H-hitUNAVsSD4nN7QzzO05_-JN1E2R3btXGMR3bxd7FqSKF1mV5jVih5BFEg_-SIbWawS1uUEn_q0OCPWwZ2kkQdPzkPfKCIQqdZc_6-guNBVWUmixhm7y6PtpF7pPgFH3AfS-L4EkZrIOft37yHdm_CoWYjShaNjPdtPWZxDXpVRDLMTSb8oB3Xhici5_rZWDxQ61hoy1jf9uDT0p41Sg0VSokLtAYXr_G1CnEHOI6ckZ3YnoIf1nqGkW1mJZmEL3IaDQ_ZRc5hgZGRZhaWddmYt_XAthop8WjPtwifrmaktqxs9CdetwwN_79m-4TKFQH_Sda2NGHflNwlvnRMYnFSpogwGvmOE1Ok6Ddt14jw5uQe4u2F9HtWywGqgqgJkVNN_DSuKhf3HAUcBXyNNTuP3e0T72rhTte5Z8tdSparWkk7q7nzL0dncsK76qe-I8y5zzsCg1XoPmzmY9nFxWbmRfR2LmhLOi5Lc4mf1brtMy_r5HF0UXC9F_IkuVTVqzdRjQeAIoQcFtM_rpDmwmM_gH1cxi5MjiYXgc9f9B4ZWfkvo7dgQgPMbJS-2eFxLnNtV-XO_xRSkEvoU65_ppWXg1YntA86XUvIPzNTdPfPy48X3M4EZ5fMVudheRC75QbAiJL0ismvP-wGhq5Nxl_pV-OMSPrv4oi0bztSjq8MIEMKwyis-XmCNcJE2RVMtenS3c1yFON7P0HbLVYLYZ7NIJZPEW4XDtUBw8KLo15XzPO319T5WRMJkVC_pw3uLOd9FnE9QUcPqfx5gDDJuOy2RaNNdfyfLFwhdDDB-2RRRO_HHseQw--yTSZOXxk19JvrhSVPg9zpP6BxhShLrfNnj67PA0YjeQeFkuAkPD1REi_gGFahDdxphx0nqCovIiVaxVnoiWcqTiXJUv30hDhlkcj0wbOe7TwtjoLkuqDXzYqKaNJo2Hx-Gs75YGTLYcq9MdmPLA5j2F8m1QhW3TF8kTQr1G3qzdEqk_lPgA-jycQoy2l9SDXpLyhnIaXWm6RXpByHOuYDAvHN0SnBuDR7IuQEiQ4rhOhBg288OhETrUbt49MMcz22dxla-zpr3bgzp-EPY7LiCjFb3APNQYnoy-xqt3ivKO8FumKDiM38GakHyxTwQ==",
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null,
+                "audio_transcription": null,
+                "media_processing": null,
+                "speech_metadata": null,
+                "document_metadata": null,
+                "spreadsheet_metadata": null,
+                "audio_metadata": null,
+                "image_metadata": null
+              }
+            ],
+            "role": "model"
+          },
+          "citation_metadata": null,
+          "finish_message": null,
+          "token_count": null,
+          "finish_reason": "STOP",
+          "grounding_metadata": null,
+          "avg_logprobs": null,
+          "index": 0,
+          "logprobs_result": null,
+          "safety_ratings": null,
+          "url_context_metadata": null,
+          "continuation_token": null
+        }
+      ],
+      "create_time": null,
+      "model_version": "gemini-4-hydrogen",
+      "prompt_feedback": null,
+      "response_id": "SQQfa4n4E5zlqtsPm9Kn-AE",
+      "usage_metadata": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 370,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 370
+          }
+        ],
+        "prompt_token_count": 3341,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3341
+          }
+        ],
+        "thoughts_token_count": 1288,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 4999,
+        "traffic_type": null,
+        "service_tier": "standard"
+      },
+      "model_status": null,
+      "automatic_function_calling_history": null,
+      "parsed": null
+    },
+    "metadata": {
+      "custom_id": "D009__P4__gemini"
+    },
+    "error": null
+  },
+  "prompt_chars": 7384,
+  "collected": "2026-12-14T00:22:52"
+}

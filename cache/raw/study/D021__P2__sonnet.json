@@ -1,0 +1,66 @@
+{
+  "custom_id": "D021__P2__sonnet",
+  "scenario_id": "D021",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion fell from about 7.6% to about 7.3% from Day 24 onward. Days 22-23 were normal. The drop is real, but it is concentrated in one place.\n\n**Web tracking change: ruled out.**\n- Backend accounts and analytics signups track each other closely on every platform.\n- The gap is steady at about 30-35 per day on web, both before and after Day 24. If the Day 24 change to how web steps are recorded had distorted the numbers, that gap would have shifted.\n- Web conversion moved only -0.12 pp, and web backend accounts rose slightly.\n\n**Android 4.9.0: the likely source.**\n- Android conversion fell -0.33 pp. Version 4.9.0 launched on Day 24 and now carries about 6,300 visits per day.\n- The old Android versions (4.7.1 and 4.8.5) converted at 6.6% both before and after the release, so the drop is not a platform-wide Android problem.\n- 4.9.0 converts at 5.90%, about 0.7 pp below the old Android versions.\n- The backend confirms the loss. Android accounts fell from 1,259 to 1,231 per day while visits rose about 3%, so this is not just a measurement artifact.\n- The release changed the wording on the signup screens, and something in that flow is likely impairing completion.\n\n**Other explanations.**\n- iOS and web were stable, and the Day 24 plan description change would have hit all platforms, which did not happen.\n- Traffic mix shifts were small, and bots, seasonality and the Day 1 email timing change do not fit a step change on Day 24.\n- Year-over-year conversion is only about 0.07 pp lower, so the weakness is modest. It is still consistent with a localized Android problem.\n\nMy recommendation is to review the Android 4.9.0 signup screens and funnel step by step, and consider rolling back or hotfixing. I can't fully rule out that the new wording simply reduces intent rather than breaking a step, since the export doesn't show signup starts by app version. That is why my confidence is moderate.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 58",
+  "error": null,
+  "usage": {
+    "input_tokens": 3662,
+    "output_tokens": 1436,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D021__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC8EafbTwgAmt6UUz",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQS1REKEAgUGAI4AUIIdGhpbmtpbmcSDGAuwEZ+KXFUvt5AWBoM4qk7aSkiNMIUTUiQIjDynvGOUxL2gyKntcSiD7oKN1SsocEdXwdIDlJdYy0ErVP+SuRFUUmnW8A512jhOZMq8hAzewWSzbh6GGbS4cFGf5dMpCtm2eqW39tappJmEt6dT1e7NaW6+8VNeEpI5BaOwuGfiWF+yD8VHWvWjJFBPqy640ZZit6AW7fjyZAjUWbrCFYZ2luC7iJhFS/QKYNeeHPuNiPQhmphjoUAuG47He9to3nyCR/qPhTWIMKmWxZmBgW3sj/x4Rx27Rk3AYdgYy01rBDDgL6ZR3taf8RH40Os5bnWj2q8QvEF4Nk0nH9NoDqDunb4qHVREPBc2VCT9Nha9ODnPZaRNyd5eXz8vXuVf9HSXSGR5W3f+LFHg4m0Ifh13rzBLDB3kjelZ4K2jE8v2DhcPcm85YRNQg0J6pip07WHfyn6x1IWmCj7n56uSIaqZ2i4lPjVtLicCIWijVIMpkxU11k6x8BT0fQg7KDaq2Dl28DQjC+HiREkEVmgPlTvr0Z9gYtoGjUad/7nKmbQRmKPKdjBg6wohB1iokSU5+lxzUqqE6pMIMssjwy9j75HqJ3AXDA5ecReYThKI1j7fhKZB68Oy+GA1AYzqCxICGDAy2hA6DkA76VD4IVcBBdNrucWs4J4nBO5XkxENi0WVjpLueJvbGL5O4lAVaj6ODYDwA0yuYQXVFmYWCtXcw2gGjNcMVe6CvaBwoOtWmsQIQB0OfHsePS6pXUmN7nR6v0QJXRq8npcXqeF2uRhbI0YYRRHP3NBvi6jFeDzn2lOZe9iVj4zHUrhWmPJsc8K9Uwma086M3z5+F182lCPdyEZO3uYYVMqKj+Etw5eCfPlgT1kQbt/xaV2bwUw57hS9taWAuYC9/Eg3NjgNXDZYU5yKhEzEdTuGUZgF3uX/r0+iYCrr/aX/urxi+tC/ci7dg5EvsxAPN4JFLv6KgSQsy/m93pIk1rVa+w6jIJ8pfDnwPyxVSTktNhAv4e1cPr/8+S/otDLT/a0IjoK+QjYwv70te1DHJ8ORboztrNqLp5FWcAfl9rzzfUtyNlHGDbSXayy2TCMIkYaTun4g+dpbBHcvr4pNPMUFgoYxYH2JeHE3pfOiqWumEempvAqdDdtCyrHCYXLTBtHPEiBPnyNCnI6FrltJku7zzdPCUrluyemYsOzCm3rl6FcM9BMsMnOKP43nTvm83S+wORLJVC6Nv2k4g8UYdk5Lr99BMfuITu9bGOqvMkt9DDFX2etirFx+8p8M+BbIXG0jOjxDPwaXwTJ/PpzdwDL2Sgn94aWC8ppjBOdUaRm1V5ejWaVUC+OnYUwpaBY8fzRL0V4qkanJgIplekAb8tBAf6+5UICPUTdk8EPa6bEhN8WMwk9A1sBFZ2pAWcwjOKxxrQG4YEHcDzGBx2ZG9+iKYdAbb5RfrtC4tYJ7uqjyWeAl5xazwvb5+fVHHszseoy3JnKpzfeQT9Kte/S2eBWt2GflIBXbsnaIumVsaQv+YVz8SaA8wOXqgEhNwLXS9X2z2LdlS5C9c2OkxF1h2D23rPMmhvTJ8nnP//qqtpNT23b6yl8KI4LjOvEj5ATRRP2NCcMi2ghmF/tMQDKuUFfFdNyjzCXU3ROc6WgqmjPNbSRx6WOnHlaqQ+k/epFF1IPo79BjYkU16hPvFqFzTv9smuSVS3wKUvJ0mISYA6Dl0Zyovji7vm1vvQV/vz7CKIEkbot9xub1pTAVpbJPoeWr4KCE44Bv4MPE2D7167XzWPxlpTAXkT+O8jwwrzGY55qVIMe4X2B4Q720qmBDsmq8C/zp7mFPe1r+g+Mp5Lj23yz/oYZt7RsyVgxGm2yik+FNDVHP/jOrshJ+rARQSr3M6SmsbVjjJPT+sbn5kK3Et8YgLyMxGoY8dJ/tQKttv+ZFMxPZMP0N0tedFShMjYBTR7qS/2DLbwK/LwS86k+mE/V2wM3yp/30vnphJrtiL9xjlX69t9ludvREJETSF5emRSSlB9gU+kWf1ZnXuyT393yqD+rCOJ8AbshbQCIJE/ytRpw7CydDIN6WyHi0qrvvNXe6efrCUZNlf1JZ4UKoouiL7hF7IDCXjQxUCnaI2+o3tiGz0jnLN9HiGskd/Y/5+ZY1mCxlRTkHLZDZkuTS1oWMOmtiwS3sqXJ/jJs8GOMyG+fKaZSzRz7XnXTAn2jNAFEA1ce0wYbSuiPIllC8JXmYIyonG1jlBNpzYI/U5Qaxyw5zf+Jp3xoIUMZpeqEcr2cWcCkbE/kzIuXMxN4O+RqhO3Mn1/BmPpK40YkIH0+OuJ4z9P/tToFwlSLr8Eduyvx3OizAynjz8aoBqV+CFu64eFW5Ex6sLv6mtirZCzfS+PmgRUuteStN4jVuopcHXZ8ZZSiVq63YCWxSLGSVGjh28vgs0T6EOZdToOpFOYQemHq78UgK5DTvIFgy4Z/CEM6U3IM3ZZjXLGhGUJX3NcKNmm5eZzpAGPyVjqzWV8hNipwSfv+V3b6wWBoOePlRocj1JgFkTXIC9UYEFRMa6hWv6uzT0ntM7E/9eQXgv6KmdIiUGE20+d1zboW4+QA1CIyRsgGVvBsmV87IiJTtJCu1VmCT8sXNRH2SiLV7G8mlGBLomTRmdaDKCbhcTBE9zgp2/UNrvkWoSoAe6Oy3fid1U2yO+mJ5RIimOE6JVGFrBtqx753udfLHKiUYpCYBeTsNezsCcmI4ee4r/AHngYaCzSHZcjJrI9RIs238RlEK326BZwHj2NKGoK+aVzYrElFafc7udkd6E4+vu9zGJ9xcAJzTrvVDC4hFocoxPDckI9HuCmYuZ/b05gyVA4vRKnqLmGbzg/HG1NsTn4sEOxpMvfdFSwRhHmiwfDOxtmVjcwgV/WugKCTG/bpi1xw+t1pFL/3ULojAzaDeJQIiJkuAStnhotGjUhFM0JOKbBjxpltLVA4cd/IPuPTpZLiMTPhqFfDvV8HIxgB",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion fell from about 7.6% to about 7.3% from Day 24 onward. Days 22-23 were normal. The drop is real, but it is concentrated in one place.\n\n**Web tracking change: ruled out.**\n- Backend accounts and analytics signups track each other closely on every platform.\n- The gap is steady at about 30-35 per day on web, both before and after Day 24. If the Day 24 change to how web steps are recorded had distorted the numbers, that gap would have shifted.\n- Web conversion moved only -0.12 pp, and web backend accounts rose slightly.\n\n**Android 4.9.0: the likely source.**\n- Android conversion fell -0.33 pp. Version 4.9.0 launched on Day 24 and now carries about 6,300 visits per day.\n- The old Android versions (4.7.1 and 4.8.5) converted at 6.6% both before and after the release, so the drop is not a platform-wide Android problem.\n- 4.9.0 converts at 5.90%, about 0.7 pp below the old Android versions.\n- The backend confirms the loss. Android accounts fell from 1,259 to 1,231 per day while visits rose about 3%, so this is not just a measurement artifact.\n- The release changed the wording on the signup screens, and something in that flow is likely impairing completion.\n\n**Other explanations.**\n- iOS and web were stable, and the Day 24 plan description change would have hit all platforms, which did not happen.\n- Traffic mix shifts were small, and bots, seasonality and the Day 1 email timing change do not fit a step change on Day 24.\n- Year-over-year conversion is only about 0.07 pp lower, so the weakness is modest. It is still consistent with a localized Android problem.\n\nMy recommendation is to review the Android 4.9.0 signup screens and funnel step by step, and consider rolling back or hotfixing. I can't fully rule out that the new wording simply reduces intent rather than breaking a step, since the export doesn't show signup starts by app version. That is why my confidence is moderate.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 58",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3662,
+          "output_tokens": 1436,
+          "output_tokens_details": {
+            "thinking_tokens": 705
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7305,
+  "collected": "2026-12-14T00:22:33"
+}

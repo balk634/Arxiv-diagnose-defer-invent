@@ -1,0 +1,66 @@
+{
+  "custom_id": "D044__P0__sonnet",
+  "scenario_id": "D044",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What changed:** Conversion fell from about 5.66% (Days 1-21) to 5.44% (Days 22-28). Real signups barely moved, but visits rose in one cluster of segments.\n\n**Where the extra visits are:**\n- Visits are up about 5-8% in web (+5.6%), organic (+6.4%), chrome (+7.7%) and IN (+5.4%). Other segments are up only 0-2%.\n- Web gained about 1,885 visits/day, and the browser rows add up to the same figure (chrome +1,517, safari +123, edge +150, firefox +96).\n- Backend accounts on web were flat (2007 to 1993/day), so these extra visits produced essentially no signups.\n- Organic conversion fell from 4.30% to 4.02%. That is what you get if about 1,800 extra visits/day convert at roughly 0%: 28,401 × 4.30% ≈ 1,221 signups, spread over 30,226 visits, gives about 4.04%.\n- Conversion in the non-affected segments (paid, ios, android versions, AE) is nearly unchanged.\n\n**Other explanations I ruled out:**\n- **Tracking issue:** Backend accounts and analytics signups agree on every platform, before and after the Day 22 web event change. The gap is about 1-2% in both periods.\n- **Product bug:** iOS 5.12.0 conversion (6.01%) is in line with 5.10.0 and 5.11.0. Web and android show no sudden break in signup starts or completions.\n- **Pricing:** The price change on Day 26 shows no step in conversion. Paid and email segments are stable, and the decline began on Day 22-24.\n- **Seasonality:** Year-over-year visits are about 28-29% higher in every week, including this one, and last year's conversion was flat. There is no seasonal pattern that explains this.\n- **Ordinary traffic mix change:** Real visitors from a different channel would convert at some positive rate. Here the incremental traffic converts at about zero.\n\nThe best fit is automated, non-converting traffic hitting the web signup pages, concentrated in Chrome, organic and India. Chrome is the most affected single segment, with the biggest visit increase and the biggest conversion drop (-0.46 pp). Because those dimensions overlap, the exact bot source is less certain than the overall diagnosis.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3629,
+    "output_tokens": 1949,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D044__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC1nXdPFT9LFgGJvE",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What changed:** Conversion fell from about 5.66% (Days 1-21) to 5.44% (Days 22-28). Real signups barely moved, but visits rose in one cluster of segments.\n\n**Where the extra visits are:**\n- Visits are up about 5-8% in web (+5.6%), organic (+6.4%), chrome (+7.7%) and IN (+5.4%). Other segments are up only 0-2%.\n- Web gained about 1,885 visits/day, and the browser rows add up to the same figure (chrome +1,517, safari +123, edge +150, firefox +96).\n- Backend accounts on web were flat (2007 to 1993/day), so these extra visits produced essentially no signups.\n- Organic conversion fell from 4.30% to 4.02%. That is what you get if about 1,800 extra visits/day convert at roughly 0%: 28,401 × 4.30% ≈ 1,221 signups, spread over 30,226 visits, gives about 4.04%.\n- Conversion in the non-affected segments (paid, ios, android versions, AE) is nearly unchanged.\n\n**Other explanations I ruled out:**\n- **Tracking issue:** Backend accounts and analytics signups agree on every platform, before and after the Day 22 web event change. The gap is about 1-2% in both periods.\n- **Product bug:** iOS 5.12.0 conversion (6.01%) is in line with 5.10.0 and 5.11.0. Web and android show no sudden break in signup starts or completions.\n- **Pricing:** The price change on Day 26 shows no step in conversion. Paid and email segments are stable, and the decline began on Day 22-24.\n- **Seasonality:** Year-over-year visits are about 28-29% higher in every week, including this one, and last year's conversion was flat. There is no seasonal pattern that explains this.\n- **Ordinary traffic mix change:** Real visitors from a different channel would convert at some positive rate. Here the incremental traffic converts at about zero.\n\nThe best fit is automated, non-converting traffic hitting the web signup pages, concentrated in Chrome, organic and India. Chrome is the most affected single segment, with the biggest visit increase and the biggest conversion drop (-0.46 pp). Because those dimensions overlap, the exact bot source is less certain than the overall diagnosis.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: browser:chrome | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3629,
+          "output_tokens": 1949,
+          "output_tokens_details": {
+            "thinking_tokens": 1118
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7255,
+  "collected": "2026-12-14T00:22:33"
+}

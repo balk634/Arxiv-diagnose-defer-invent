@@ -1,0 +1,66 @@
+{
+  "custom_id": "D034__P0__sonnet",
+  "scenario_id": "D034",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion went from about 7.52% (Days 1-21) to about 7.37% (Days 22-28). That is a drop of roughly 0.15 pp, or about 2% relative, which matches Maya's figure.\n- The one segment with a large change is paid traffic. Its visits fell 19.3% (16,498 to 13,306 a day), while the other channels moved by 3% or less.\n- Paid is also the highest-converting channel, at about 10.6% against 5.8-7.3% for the others. Its conversion did not fall (+0.08 pp), so paid visitors aren't behaving worse. There are simply fewer of them.\n- Paid's share of visits dropped from about 27.5% to about 24%. A shift of that size toward lower-converting channels lowers the blended rate by roughly 0.12-0.15 pp, which is about the whole decline.\n- The paid audience targeting changed on Day 23, which fits the timing of the paid volume drop.\n\n**Other causes I considered**\n\n- **Tracking:** Backend accounts and analytics signups stay at a steady ratio of about 98% on every platform, in both periods. There is no sign of undercounting on any one platform.\n- **Product bug:** Signup-start to signup ratios hold steady, and conversion within platforms, browsers and app versions is nearly flat. The Android 5.4.0 rollout is a version migration, not a conversion problem.\n- **Pricing or plan change:** The Day 21 trial-terms change has no visible effect. Conversion within the unchanged channels did not move.\n- **Small segments:** The UK (-0.56 pp) and Firefox (-0.51 pp) dips are small segments and look like noise.\n- **Bots:** Nothing in the export points to automated traffic.\n- **Seasonality or normal variation:** Last year showed a similar week-3 to week-4 dip (7.61% to 7.47%), and daily conversion routinely swings by about 0.3-0.5 pp. So some of this may be noise, which keeps my confidence moderate. The mix shift still explains the size of the drop on its own.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3639,
+    "output_tokens": 1412,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D034__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCUpJoTFfnKghFN5m",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion went from about 7.52% (Days 1-21) to about 7.37% (Days 22-28). That is a drop of roughly 0.15 pp, or about 2% relative, which matches Maya's figure.\n- The one segment with a large change is paid traffic. Its visits fell 19.3% (16,498 to 13,306 a day), while the other channels moved by 3% or less.\n- Paid is also the highest-converting channel, at about 10.6% against 5.8-7.3% for the others. Its conversion did not fall (+0.08 pp), so paid visitors aren't behaving worse. There are simply fewer of them.\n- Paid's share of visits dropped from about 27.5% to about 24%. A shift of that size toward lower-converting channels lowers the blended rate by roughly 0.12-0.15 pp, which is about the whole decline.\n- The paid audience targeting changed on Day 23, which fits the timing of the paid volume drop.\n\n**Other causes I considered**\n\n- **Tracking:** Backend accounts and analytics signups stay at a steady ratio of about 98% on every platform, in both periods. There is no sign of undercounting on any one platform.\n- **Product bug:** Signup-start to signup ratios hold steady, and conversion within platforms, browsers and app versions is nearly flat. The Android 5.4.0 rollout is a version migration, not a conversion problem.\n- **Pricing or plan change:** The Day 21 trial-terms change has no visible effect. Conversion within the unchanged channels did not move.\n- **Small segments:** The UK (-0.56 pp) and Firefox (-0.51 pp) dips are small segments and look like noise.\n- **Bots:** Nothing in the export points to automated traffic.\n- **Seasonality or normal variation:** Last year showed a similar week-3 to week-4 dip (7.61% to 7.47%), and daily conversion routinely swings by about 0.3-0.5 pp. So some of this may be noise, which keeps my confidence moderate. The mix shift still explains the size of the drop on its own.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3639,
+          "output_tokens": 1412,
+          "output_tokens_details": {
+            "thinking_tokens": 667
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7308,
+  "collected": "2026-12-14T00:22:34"
+}

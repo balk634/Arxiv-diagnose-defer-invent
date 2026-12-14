@@ -1,0 +1,61 @@
+{
+  "custom_id": "D010__P4__sonnet",
+  "scenario_id": "D010",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 5.87% (Days 1-21) to about 5.75% this week, a relative drop of roughly 2%. That is small and sits within the normal daily range (5.5% to 6.1%). No segment shows a large, concentrated decline.\n\n**Checking the pricing change (Day 24):**\n- If the price revision had hurt signups, we would expect a clear step down from Day 24 onward, concentrated in price-sensitive segments such as paid or particular countries. Paid conversion is basically flat (8.18% to 8.12%), and India is flat (5.17% to 5.10%).\n- Daily conversion before and after Day 24 is noisy. Day 27 (5.97%) and Day 28 (5.85%) are back at baseline. There is no sustained shift.\n- I can't confirm the pricing change caused anything.\n\n**Other checks:**\n- Android 4.8.0 (released Day 23) converts at 5.70%, in line with the older versions (5.45% to 5.59%). The reordered fields did not hurt.\n- Web conversion fell by 0.22 pp and Chrome by 0.38 pp, the largest segment moves. The web continue-button move on Day 23 and the step-numbering reporting change on Day 22 are candidates. But Chrome is only part of web, and the effects are modest. The backend vs analytics comparison shows no tracking gap: analytics is consistently about 1.5% below backend in both periods, including web. So signups are not being undercounted on web, and the people did sign up at the recorded rate.\n- Visits fell about 3.3% broadly across all segments, with no specific channel mix shift (email is -7.1% but is a small share). Conversion changes are small everywhere.\n- Year over year, conversion is flat to slightly lower (5.75% vs 5.85%), and visits are well above last year. No unusual seasonal signal.\n\n**Conclusion:** The movement is small, spread across segments, and consistent with normal variation. The web/Chrome dip is slightly larger than the others but not strong enough to call a product bug. I don't see evidence that the pricing change drove the drop.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 70",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 740,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D010__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCjhPsXmyiBXxTiPQ",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 5.87% (Days 1-21) to about 5.75% this week, a relative drop of roughly 2%. That is small and sits within the normal daily range (5.5% to 6.1%). No segment shows a large, concentrated decline.\n\n**Checking the pricing change (Day 24):**\n- If the price revision had hurt signups, we would expect a clear step down from Day 24 onward, concentrated in price-sensitive segments such as paid or particular countries. Paid conversion is basically flat (8.18% to 8.12%), and India is flat (5.17% to 5.10%).\n- Daily conversion before and after Day 24 is noisy. Day 27 (5.97%) and Day 28 (5.85%) are back at baseline. There is no sustained shift.\n- I can't confirm the pricing change caused anything.\n\n**Other checks:**\n- Android 4.8.0 (released Day 23) converts at 5.70%, in line with the older versions (5.45% to 5.59%). The reordered fields did not hurt.\n- Web conversion fell by 0.22 pp and Chrome by 0.38 pp, the largest segment moves. The web continue-button move on Day 23 and the step-numbering reporting change on Day 22 are candidates. But Chrome is only part of web, and the effects are modest. The backend vs analytics comparison shows no tracking gap: analytics is consistently about 1.5% below backend in both periods, including web. So signups are not being undercounted on web, and the people did sign up at the recorded rate.\n- Visits fell about 3.3% broadly across all segments, with no specific channel mix shift (email is -7.1% but is a small share). Conversion changes are small everywhere.\n- Year over year, conversion is flat to slightly lower (5.75% vs 5.85%), and visits are well above last year. No unusual seasonal signal.\n\n**Conclusion:** The movement is small, spread across segments, and consistent with normal variation. The web/Chrome dip is slightly larger than the others but not strong enough to call a product bug. I don't see evidence that the pricing change drove the drop.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 70",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 740,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7330,
+  "collected": "2026-12-14T00:22:34"
+}

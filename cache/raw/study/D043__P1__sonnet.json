@@ -1,0 +1,66 @@
+{
+  "custom_id": "D043__P1__sonnet",
+  "scenario_id": "D043",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 5.18% (Days 1-21) to about 4.98% this week, which is the roughly 3.7% relative drop Maya noticed.\n- The drop is concentrated on web: -0.52 pp, while Android (-0.02 pp) and iOS (+0.01 pp) are flat.\n- It is not the iOS 5.14.0 release. iOS conversion is unchanged at 5.88%, and 5.14.0 itself converts at 5.87%, in line with the older versions. The iOS visit shift between versions is just users moving to the new build.\n- It is not a tracking issue. Backend accounts and analytics signups move together on every platform. On web, backend went from 877 to 845 per day and analytics from 854 to 821, so the ratio stays at about 97%.\n- It is not seasonality. Last year's conversion rose slightly in Week 4 (5.15% vs 5.08% in Week 3), and this year's visits and conversion tracked last year's through Week 3.\n- Web visits rose 6.9% (+1,100 per day) while web signups did not rise. That is why web conversion fell.\n- The visit growth sits in the browsers and markets that dropped:\n  - Chrome visits are +9.0%, Edge +6.3% and Safari +3.6%. Firefox is +1.7% with conversion roughly flat.\n  - AE visits are +6.6% and UK +3.8%.\n  - Organic visits are +5.0%, with conversion down 0.25 pp.\n- Organic signups per day are almost unchanged (about 828 to 816). That means the extra roughly 1,000 organic visits produced essentially no signups, which points to non-human traffic.\n- Other changelog items:\n  - The paid targeting change on Day 23 did not move paid (-1.2% visits, -0.11 pp conversion).\n  - The trial-terms wording change on Day 23 would affect all platforms, but Android and iOS are flat.\n  - The Android recording change was on Day 6 and the web form layout change on Day 15. Both predate this week's drop.\n\n**Conclusion:** The most likely cause is extra automated traffic landing on web, mostly via organic and on Chrome, Edge and Safari, in the UK and AE. It inflates visits without adding signups. Real accounts fell only slightly, so a smaller web product issue or a lower-converting traffic mix is possible. The pattern fits bot traffic best.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3666,
+    "output_tokens": 1705,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D043__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCnRUpSh9mAWPVw19",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 5.18% (Days 1-21) to about 4.98% this week, which is the roughly 3.7% relative drop Maya noticed.\n- The drop is concentrated on web: -0.52 pp, while Android (-0.02 pp) and iOS (+0.01 pp) are flat.\n- It is not the iOS 5.14.0 release. iOS conversion is unchanged at 5.88%, and 5.14.0 itself converts at 5.87%, in line with the older versions. The iOS visit shift between versions is just users moving to the new build.\n- It is not a tracking issue. Backend accounts and analytics signups move together on every platform. On web, backend went from 877 to 845 per day and analytics from 854 to 821, so the ratio stays at about 97%.\n- It is not seasonality. Last year's conversion rose slightly in Week 4 (5.15% vs 5.08% in Week 3), and this year's visits and conversion tracked last year's through Week 3.\n- Web visits rose 6.9% (+1,100 per day) while web signups did not rise. That is why web conversion fell.\n- The visit growth sits in the browsers and markets that dropped:\n  - Chrome visits are +9.0%, Edge +6.3% and Safari +3.6%. Firefox is +1.7% with conversion roughly flat.\n  - AE visits are +6.6% and UK +3.8%.\n  - Organic visits are +5.0%, with conversion down 0.25 pp.\n- Organic signups per day are almost unchanged (about 828 to 816). That means the extra roughly 1,000 organic visits produced essentially no signups, which points to non-human traffic.\n- Other changelog items:\n  - The paid targeting change on Day 23 did not move paid (-1.2% visits, -0.11 pp conversion).\n  - The trial-terms wording change on Day 23 would affect all platforms, but Android and iOS are flat.\n  - The Android recording change was on Day 6 and the web form layout change on Day 15. Both predate this week's drop.\n\n**Conclusion:** The most likely cause is extra automated traffic landing on web, mostly via organic and on Chrome, Edge and Safari, in the UK and AE. It inflates visits without adding signups. Real accounts fell only slightly, so a smaller web product issue or a lower-converting traffic mix is possible. The pattern fits bot traffic best.\n\nROOT_CAUSE: bot_or_spam_traffic | SEGMENT: platform:web | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3666,
+          "output_tokens": 1705,
+          "output_tokens_details": {
+            "thinking_tokens": 845
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7360,
+  "collected": "2026-12-14T00:22:34"
+}

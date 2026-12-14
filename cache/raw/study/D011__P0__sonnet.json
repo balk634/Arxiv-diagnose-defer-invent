@@ -1,0 +1,66 @@
+{
+  "custom_id": "D011__P0__sonnet",
+  "scenario_id": "D011",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What changed:** Overall conversion fell from about 8.6% to 8.37% (days 22-28). Visits rose about 4% year over year and week over week, so this is a conversion problem, not a traffic problem.\n\n**Where the drop sits:**\n- Platform: web fell 0.58 pp, while Android (-0.06 pp) and iOS (-0.15 pp) were roughly flat.\n- Browser, within web: Edge fell from 8.33% to 5.71% (-2.62 pp), by far the largest drop of any segment. Chrome slipped 0.41 pp. Safari and Firefox were essentially flat.\n- Edge alone accounts for roughly 55-60 lost signups per day, over half of the total decline.\n- Channel and country drops are small and fairly even (-0.1 to -0.4 pp). That is the pattern you would expect from web being diluted across all of them, not from a mix shift.\n\n**Ruling out other causes:**\n- Tracking: backend accounts on web fell by the same ~2.9% as analytics signups (1622→1575 vs 1592→1546). The drop is real, not a measurement error. The Android tracking change on day 24 shows no backend/analytics divergence.\n- Traffic mix: no channel or country moved enough, and every segment's conversion is flat or down slightly.\n- Bots: there is no spike in visits paired with a collapse in a single source.\n- Seasonality: year-over-year conversion was nearly identical in weeks 1-3 (8.55-8.68% vs 8.56-8.59%). Only week 4 is a bit lower (8.37% vs 8.50%).\n- iOS: the 4.14.0 release shifted users between versions, but conversion on all three versions held at about 9.2-9.4%.\n\n**Likely cause:** On day 23, the website's signup fields were reordered and the plan descriptions were updated. The web-only, browser-concentrated drop (especially Edge) fits a rendering or form-interaction problem introduced by that web change, such as a field or button misbehaving in Edge. The extra Chrome dip is small, and some of the day-to-day wobble is normal noise (day 28 is a Sunday, and Sunday conversion already varied from 8.2% to 9.2% earlier).\n\nA plan-description change causing the drop is less likely, because it would affect all browsers similarly. I would test the Edge signup flow end to end, with the new field order and the plan description step.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 68",
+  "error": null,
+  "usage": {
+    "input_tokens": 3636,
+    "output_tokens": 1553,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D011__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCEw6RZgCySutFarV",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What changed:** Overall conversion fell from about 8.6% to 8.37% (days 22-28). Visits rose about 4% year over year and week over week, so this is a conversion problem, not a traffic problem.\n\n**Where the drop sits:**\n- Platform: web fell 0.58 pp, while Android (-0.06 pp) and iOS (-0.15 pp) were roughly flat.\n- Browser, within web: Edge fell from 8.33% to 5.71% (-2.62 pp), by far the largest drop of any segment. Chrome slipped 0.41 pp. Safari and Firefox were essentially flat.\n- Edge alone accounts for roughly 55-60 lost signups per day, over half of the total decline.\n- Channel and country drops are small and fairly even (-0.1 to -0.4 pp). That is the pattern you would expect from web being diluted across all of them, not from a mix shift.\n\n**Ruling out other causes:**\n- Tracking: backend accounts on web fell by the same ~2.9% as analytics signups (1622→1575 vs 1592→1546). The drop is real, not a measurement error. The Android tracking change on day 24 shows no backend/analytics divergence.\n- Traffic mix: no channel or country moved enough, and every segment's conversion is flat or down slightly.\n- Bots: there is no spike in visits paired with a collapse in a single source.\n- Seasonality: year-over-year conversion was nearly identical in weeks 1-3 (8.55-8.68% vs 8.56-8.59%). Only week 4 is a bit lower (8.37% vs 8.50%).\n- iOS: the 4.14.0 release shifted users between versions, but conversion on all three versions held at about 9.2-9.4%.\n\n**Likely cause:** On day 23, the website's signup fields were reordered and the plan descriptions were updated. The web-only, browser-concentrated drop (especially Edge) fits a rendering or form-interaction problem introduced by that web change, such as a field or button misbehaving in Edge. The extra Chrome dip is small, and some of the day-to-day wobble is normal noise (day 28 is a Sunday, and Sunday conversion already varied from 8.2% to 9.2% earlier).\n\nA plan-description change causing the drop is less likely, because it would affect all browsers similarly. I would test the Edge signup flow end to end, with the new field order and the plan description step.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 68",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3636,
+          "output_tokens": 1553,
+          "output_tokens_details": {
+            "thinking_tokens": 708
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7265,
+  "collected": "2026-12-14T00:22:34"
+}

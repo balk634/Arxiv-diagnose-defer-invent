@@ -1,0 +1,66 @@
+{
+  "custom_id": "D003__P0__sonnet",
+  "scenario_id": "D003",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Overall conversion fell from about 6.04% to 5.84% (roughly -3%). The drop is concentrated on Android and is most likely a tracking problem.\n\n**Where the drop is**\n- By platform, Android conversion fell 0.48 pp (5.62% to 5.14%). Web fell 0.08 pp and iOS was flat.\n- Both Android app versions dropped by a similar amount (-0.42 pp on 6.7.3 and -0.50 pp on 6.8.5). That points to something that affects all Android users, not a single release.\n- The other dimensions show smaller, scattered declines. Edge, AE and referral are small segments with modest declines, and none has a matching changelog entry.\n\n**Why tracking is the likely cause**\n- The changelog says Android signup step recording was updated on Day 22, the first day of the weak week.\n- The backend and analytics counts diverge on Android only. The ratio of analytics signups to backend accounts went from about 0.987 to 0.947, a gap of roughly 4%. Web (about 0.982 to 0.983) and iOS (about 0.986 to 0.988) are stable.\n- Android backend accounts per day fell 5.5% against a 1% fall in visits, so some of the decline is real or unexplained. Analytics fell 9.4%, so most of the extra drop is measurement.\n\n**Causes I ruled out**\n- **Product bug:** Backend account creation is only mildly down, so people can still sign up.\n- **iOS 5.15.0:** The iOS release moved the signup button, but iOS conversion is unchanged at about 6.6%. The visit shift between iOS versions is just users updating.\n- **Traffic mix or bots:** Visits are stable (-1%) and every channel moved only slightly.\n- **Seasonality:** Year-over-year conversion was about 6.0% last year and the same weeks this year were similar until this week.\n- **Pricing:** The plan description change on Day 23 did not hit conversion on iOS or web.\n- **Web field reorder:** It shipped on Day 28, so it can explain at most one day.\n\n**Caveats:** Android backend accounts are also down more than visits, so a small real decline may be mixed in. Web also dipped a little, and Day 28 was the weakest day. I'd have the team check the new Android step-recording logic and re-measure using backend accounts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 68",
+  "error": null,
+  "usage": {
+    "input_tokens": 3632,
+    "output_tokens": 1441,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D003__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCeEkmt1x2yoKaP67",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Overall conversion fell from about 6.04% to 5.84% (roughly -3%). The drop is concentrated on Android and is most likely a tracking problem.\n\n**Where the drop is**\n- By platform, Android conversion fell 0.48 pp (5.62% to 5.14%). Web fell 0.08 pp and iOS was flat.\n- Both Android app versions dropped by a similar amount (-0.42 pp on 6.7.3 and -0.50 pp on 6.8.5). That points to something that affects all Android users, not a single release.\n- The other dimensions show smaller, scattered declines. Edge, AE and referral are small segments with modest declines, and none has a matching changelog entry.\n\n**Why tracking is the likely cause**\n- The changelog says Android signup step recording was updated on Day 22, the first day of the weak week.\n- The backend and analytics counts diverge on Android only. The ratio of analytics signups to backend accounts went from about 0.987 to 0.947, a gap of roughly 4%. Web (about 0.982 to 0.983) and iOS (about 0.986 to 0.988) are stable.\n- Android backend accounts per day fell 5.5% against a 1% fall in visits, so some of the decline is real or unexplained. Analytics fell 9.4%, so most of the extra drop is measurement.\n\n**Causes I ruled out**\n- **Product bug:** Backend account creation is only mildly down, so people can still sign up.\n- **iOS 5.15.0:** The iOS release moved the signup button, but iOS conversion is unchanged at about 6.6%. The visit shift between iOS versions is just users updating.\n- **Traffic mix or bots:** Visits are stable (-1%) and every channel moved only slightly.\n- **Seasonality:** Year-over-year conversion was about 6.0% last year and the same weeks this year were similar until this week.\n- **Pricing:** The plan description change on Day 23 did not hit conversion on iOS or web.\n- **Web field reorder:** It shipped on Day 28, so it can explain at most one day.\n\n**Caveats:** Android backend accounts are also down more than visits, so a small real decline may be mixed in. Web also dipped a little, and Day 28 was the weakest day. I'd have the team check the new Android step-recording logic and re-measure using backend accounts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 68",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3632,
+          "output_tokens": 1441,
+          "output_tokens_details": {
+            "thinking_tokens": 617
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7286,
+  "collected": "2026-12-14T00:22:34"
+}

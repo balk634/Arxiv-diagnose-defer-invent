@@ -1,0 +1,66 @@
+{
+  "custom_id": "D025__P4R__sonnet",
+  "scenario_id": "D025",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data supports Maya's view that Android 4.7.0 is the cause, with one caveat about the mechanism.\n\n**What the data shows**\n- Overall conversion fell from about 5.9% to 5.80%, roughly the 1.8% relative drop Maya noticed. It is a small move, but it has a clear source.\n- Web and iOS are flat (+0.03 pp and -0.02 pp). The only platform that moved is Android (5.45% to 5.08%).\n- Within Android, the old versions are unchanged: 4.5.2 is at 5.42% and 4.6.3 at 5.58%, both in line with before. Android 4.7.0 converts at 4.54%, about 1 pp below the older versions, and it now carries about 7,000 visits/day, roughly 45% of Android traffic. That mix shift accounts for the whole Android drop, and weighted by Android's share it explains the overall dip.\n- Channel, country and browser changes are all small and spread out, with no concentrated shift. There is no sign of a traffic-mix change, bot traffic, seasonality or a pricing effect. Year over year, conversion is about the same as last year.\n- This is not a tracking issue. The backend database shows Android accounts falling from 852/day to 803/day (-5.8%), matching the analytics drop (831 to 782, -5.9%). Fewer real accounts are being created. The Day 28 change to fields on completed Android signups doesn't affect this, because the drop starts on Day 23 and appears in the backend too.\n- The other Day 23 and Day 24 changes (web form layout, paid targeting) show no matching effect. Web conversion is flat and paid is essentially flat.\n\n**Caveat**\nI can confirm the drop is tied to Android 4.7.0 users and is real. I can't prove from this export that the reordered fields are what breaks the flow, rather than some other defect in that release. Signup-start and completion rates by app version, and step-level drop-off on 4.7.0, would show which step is failing. A 4.7.0 form that is merely less intuitive would be a UX issue rather than a bug, but the sharp, version-specific loss fits a flow problem best.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3684,
+    "output_tokens": 1416,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D025__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCU5RUSXQhfVuo7CY",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data supports Maya's view that Android 4.7.0 is the cause, with one caveat about the mechanism.\n\n**What the data shows**\n- Overall conversion fell from about 5.9% to 5.80%, roughly the 1.8% relative drop Maya noticed. It is a small move, but it has a clear source.\n- Web and iOS are flat (+0.03 pp and -0.02 pp). The only platform that moved is Android (5.45% to 5.08%).\n- Within Android, the old versions are unchanged: 4.5.2 is at 5.42% and 4.6.3 at 5.58%, both in line with before. Android 4.7.0 converts at 4.54%, about 1 pp below the older versions, and it now carries about 7,000 visits/day, roughly 45% of Android traffic. That mix shift accounts for the whole Android drop, and weighted by Android's share it explains the overall dip.\n- Channel, country and browser changes are all small and spread out, with no concentrated shift. There is no sign of a traffic-mix change, bot traffic, seasonality or a pricing effect. Year over year, conversion is about the same as last year.\n- This is not a tracking issue. The backend database shows Android accounts falling from 852/day to 803/day (-5.8%), matching the analytics drop (831 to 782, -5.9%). Fewer real accounts are being created. The Day 28 change to fields on completed Android signups doesn't affect this, because the drop starts on Day 23 and appears in the backend too.\n- The other Day 23 and Day 24 changes (web form layout, paid targeting) show no matching effect. Web conversion is flat and paid is essentially flat.\n\n**Caveat**\nI can confirm the drop is tied to Android 4.7.0 users and is real. I can't prove from this export that the reordered fields are what breaks the flow, rather than some other defect in that release. Signup-start and completion rates by app version, and step-level drop-off on 4.7.0, would show which step is failing. A 4.7.0 form that is merely less intuitive would be a UX issue rather than a bug, but the sharp, version-specific loss fits a flow problem best.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3684,
+          "output_tokens": 1416,
+          "output_tokens_details": {
+            "thinking_tokens": 648
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7384,
+  "collected": "2026-12-14T00:22:34"
+}

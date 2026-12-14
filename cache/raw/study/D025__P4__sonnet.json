@@ -1,0 +1,66 @@
+{
+  "custom_id": "D025__P4__sonnet",
+  "scenario_id": "D025",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the paid-targeting explanation. The data points to Android 4.7.0.\n\n**Size of the drop:** Overall conversion went from about 5.90% (Days 1-21) to 5.80% (Days 22-28), which is the roughly 1.8% relative drop Maya saw. Daily conversion is noisy, but the segment data shows where the decline sits.\n\n**Paid targeting is not the cause:**\n- Paid conversion barely moved (7.88% to 7.83%), and paid visits are up only 0.7%.\n- If a change to paid audiences had caused the drop, paid would show a clear mix or conversion shift. It doesn't.\n- The channel mix is stable, with all channels moving by +0.7% to +1.2% in visits. A traffic mix change is therefore unlikely.\n\n**Android 4.7.0 is the cause:**\n- Android conversion fell 0.37 pp (5.45% to 5.08%), while web and iOS were flat.\n- Android 4.7.0 was released on Day 23 and now carries about 7,000 visits/day. Its conversion is 4.54%, against about 5.4-5.6% on the older Android versions.\n- The older Android versions (4.5.2 and 4.6.3) held steady at 5.42% and 5.58%. Users didn't get worse; the new build converts worse.\n- The 4.7.0 release reordered the signup fields. That is the most plausible mechanism for fewer completions.\n\n**Tracking is not the issue:**\n- Backend accounts on Android fell from 852/day to 803/day (-5.8%), while Android visits rose 1%. The real account count dropped, not just the analytics count.\n- The backend-to-analytics ratio is stable at about 97.5% on every platform. The Day 28 change to the fields attached to Android signups doesn't explain the gap, since the drop starts on Day 23.\n\n**Other explanations don't fit:**\n- Seasonality: year over year, conversion is similar (5.80% vs 5.91%), and visits are up about 25%.\n- Pricing: the Day 16 plan description change shows no step change afterward.\n- Bot traffic: nothing in the export points to it.\n\nThe Android 4.7.0 signup form should be reviewed, for example by checking the field order and validation and by looking at drop-off between signup start and completion on that version.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3679,
+    "output_tokens": 1403,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D025__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCiTPLKDnPwDmpDUD",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the paid-targeting explanation. The data points to Android 4.7.0.\n\n**Size of the drop:** Overall conversion went from about 5.90% (Days 1-21) to 5.80% (Days 22-28), which is the roughly 1.8% relative drop Maya saw. Daily conversion is noisy, but the segment data shows where the decline sits.\n\n**Paid targeting is not the cause:**\n- Paid conversion barely moved (7.88% to 7.83%), and paid visits are up only 0.7%.\n- If a change to paid audiences had caused the drop, paid would show a clear mix or conversion shift. It doesn't.\n- The channel mix is stable, with all channels moving by +0.7% to +1.2% in visits. A traffic mix change is therefore unlikely.\n\n**Android 4.7.0 is the cause:**\n- Android conversion fell 0.37 pp (5.45% to 5.08%), while web and iOS were flat.\n- Android 4.7.0 was released on Day 23 and now carries about 7,000 visits/day. Its conversion is 4.54%, against about 5.4-5.6% on the older Android versions.\n- The older Android versions (4.5.2 and 4.6.3) held steady at 5.42% and 5.58%. Users didn't get worse; the new build converts worse.\n- The 4.7.0 release reordered the signup fields. That is the most plausible mechanism for fewer completions.\n\n**Tracking is not the issue:**\n- Backend accounts on Android fell from 852/day to 803/day (-5.8%), while Android visits rose 1%. The real account count dropped, not just the analytics count.\n- The backend-to-analytics ratio is stable at about 97.5% on every platform. The Day 28 change to the fields attached to Android signups doesn't explain the gap, since the drop starts on Day 23.\n\n**Other explanations don't fit:**\n- Seasonality: year over year, conversion is similar (5.80% vs 5.91%), and visits are up about 25%.\n- Pricing: the Day 16 plan description change shows no step change afterward.\n- Bot traffic: nothing in the export points to it.\n\nThe Android 4.7.0 signup form should be reviewed, for example by checking the field order and validation and by looking at drop-off between signup start and completion on that version.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.7.0 | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3679,
+          "output_tokens": 1403,
+          "output_tokens_details": {
+            "thinking_tokens": 585
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7370,
+  "collected": "2026-12-14T00:22:34"
+}

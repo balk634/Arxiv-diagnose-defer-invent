@@ -1,0 +1,66 @@
+{
+  "custom_id": "D012__P4__sonnet",
+  "scenario_id": "D012",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the iOS step-numbering change caused the drop. The data points elsewhere.\n\n**Size of the drop:** Conversion is 6.00% this week against about 6.12% over Days 1-21, roughly a 2% relative dip. Daily conversion in the earlier weeks ranged from 5.78% to 6.44%, so the overall movement is close to normal noise. Year over year, conversion is flat (6.00% vs 6.01%). One segment does show a real decline.\n\n**iOS:** Conversion is flat (6.77% to 6.79%), and both iOS app versions are stable. Backend accounts and analytics signups for iOS are also unchanged (1193 to 1192 and 1169 to 1166). The Day 24 change only altered how steps are numbered in reporting, and it left no trace in the iOS numbers.\n\n**Where the drop is:**\n- Web conversion fell 0.31 pp (5.91% to 5.60%). Android and iOS are flat.\n- Within web, Safari fell 1.39 pp (6.32% to 4.93%). That is about 52 signups per day, over half of the roughly 95 per day web lost. Chrome, Edge and Firefox each moved by only about 0.1 pp.\n- The other channel and country shifts are small and spread out. Visit volumes by channel are stable apart from email at +3.4%. There is no sign of a traffic-mix shift or bot traffic.\n\n**Tracking:** Backend accounts for web also fell, from 1665 to 1566 per day. The ratio of analytics signups to backend accounts stayed at about 0.97. So the web signups are really being lost, not just mis-recorded.\n\n**Likely cause:** The Day 23 change to the help text on the website signup form is the best candidate. It may have broken something specific to Safari, such as a rendering or validation problem. Android 4.5.0, released the same day, shows normal conversion, so the Android wording change did not hurt. The Safari link is an inference from timing and segment, and I can't confirm it from this export.\n\n**Suggested next step:** Test the web signup form in Safari, with attention to the help text and field validation. Check the Safari daily conversion trend from Day 23 onward to confirm when the decline began.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3684,
+    "output_tokens": 1391,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D012__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBq89a7BU4ciijNZG",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the iOS step-numbering change caused the drop. The data points elsewhere.\n\n**Size of the drop:** Conversion is 6.00% this week against about 6.12% over Days 1-21, roughly a 2% relative dip. Daily conversion in the earlier weeks ranged from 5.78% to 6.44%, so the overall movement is close to normal noise. Year over year, conversion is flat (6.00% vs 6.01%). One segment does show a real decline.\n\n**iOS:** Conversion is flat (6.77% to 6.79%), and both iOS app versions are stable. Backend accounts and analytics signups for iOS are also unchanged (1193 to 1192 and 1169 to 1166). The Day 24 change only altered how steps are numbered in reporting, and it left no trace in the iOS numbers.\n\n**Where the drop is:**\n- Web conversion fell 0.31 pp (5.91% to 5.60%). Android and iOS are flat.\n- Within web, Safari fell 1.39 pp (6.32% to 4.93%). That is about 52 signups per day, over half of the roughly 95 per day web lost. Chrome, Edge and Firefox each moved by only about 0.1 pp.\n- The other channel and country shifts are small and spread out. Visit volumes by channel are stable apart from email at +3.4%. There is no sign of a traffic-mix shift or bot traffic.\n\n**Tracking:** Backend accounts for web also fell, from 1665 to 1566 per day. The ratio of analytics signups to backend accounts stayed at about 0.97. So the web signups are really being lost, not just mis-recorded.\n\n**Likely cause:** The Day 23 change to the help text on the website signup form is the best candidate. It may have broken something specific to Safari, such as a rendering or validation problem. Android 4.5.0, released the same day, shows normal conversion, so the Android wording change did not hurt. The Safari link is an inference from timing and segment, and I can't confirm it from this export.\n\n**Suggested next step:** Test the web signup form in Safari, with attention to the help text and field validation. Check the Safari daily conversion trend from Day 23 onward to confirm when the decline began.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3684,
+          "output_tokens": 1391,
+          "output_tokens_details": {
+            "thinking_tokens": 613
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7428,
+  "collected": "2026-12-14T00:22:34"
+}

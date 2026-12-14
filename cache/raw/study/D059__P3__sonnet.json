@@ -1,0 +1,66 @@
+{
+  "custom_id": "D059__P3__sonnet",
+  "scenario_id": "D059",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The data doesn't support the iOS 5.14.0 release as the cause. The movement looks like normal variation.\n\n**Size of the drop.** Conversion averaged about 5.99% over Days 1-21 and about 5.89% over Days 22-28. That is a drop of roughly 0.1 pp. Daily conversion in the first three weeks already ranged from 5.77% to 6.28%, and this week's days (5.71% to 5.97%) sit near the low end of that range.\n\n**The iOS 5.14.0 claim.**\n- iOS 5.14.0 converts at 6.52%, in line with iOS 5.12.5 (6.56%) and 5.13.3 (6.56%).\n- Total iOS conversion fell only 0.10 pp, the same as the other platforms (web -0.14 pp, Android -0.11 pp).\n- Users moved from older iOS versions to 5.14.0, so iOS visits stayed flat (+1.6%). A button-position bug would show up as lower conversion on 5.14.0 specifically, and it doesn't.\n\n**Other causes.**\n- **Tracking:** Backend accounts and analytics signups track each other closely. Android shows about 1.8-1.9% under-reporting both before and after the Day 24 field change, so nothing broke there.\n- **Traffic mix:** Visits grew evenly across channels and countries, and every segment declined by a similar small amount. There is no concentrated segment that would point to a mix shift, bots, a product bug, or a pricing effect.\n- **Seasonality:** Year over year, conversion is within about 0.1 pp both weeks.\n- **Pricing:** The trial-terms wording change on Day 24 shows no segment-specific effect. The decline is spread across all segments and began before the change.\n\n**Conclusion.** The small, broad dip is within normal variation. The Day 24 changes, including iOS 5.14.0, don't show a measurable impact. I'd keep monitoring, and if the dip persists, run a proper test on the trial-terms wording.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3680,
+    "output_tokens": 1182,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D059__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCUKSB8Rjrt4Ns4Ds",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The data doesn't support the iOS 5.14.0 release as the cause. The movement looks like normal variation.\n\n**Size of the drop.** Conversion averaged about 5.99% over Days 1-21 and about 5.89% over Days 22-28. That is a drop of roughly 0.1 pp. Daily conversion in the first three weeks already ranged from 5.77% to 6.28%, and this week's days (5.71% to 5.97%) sit near the low end of that range.\n\n**The iOS 5.14.0 claim.**\n- iOS 5.14.0 converts at 6.52%, in line with iOS 5.12.5 (6.56%) and 5.13.3 (6.56%).\n- Total iOS conversion fell only 0.10 pp, the same as the other platforms (web -0.14 pp, Android -0.11 pp).\n- Users moved from older iOS versions to 5.14.0, so iOS visits stayed flat (+1.6%). A button-position bug would show up as lower conversion on 5.14.0 specifically, and it doesn't.\n\n**Other causes.**\n- **Tracking:** Backend accounts and analytics signups track each other closely. Android shows about 1.8-1.9% under-reporting both before and after the Day 24 field change, so nothing broke there.\n- **Traffic mix:** Visits grew evenly across channels and countries, and every segment declined by a similar small amount. There is no concentrated segment that would point to a mix shift, bots, a product bug, or a pricing effect.\n- **Seasonality:** Year over year, conversion is within about 0.1 pp both weeks.\n- **Pricing:** The trial-terms wording change on Day 24 shows no segment-specific effect. The decline is spread across all segments and began before the change.\n\n**Conclusion.** The small, broad dip is within normal variation. The Day 24 changes, including iOS 5.14.0, don't show a measurable impact. I'd keep monitoring, and if the dip persists, run a proper test on the trial-terms wording.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3680,
+          "output_tokens": 1182,
+          "output_tokens_details": {
+            "thinking_tokens": 466
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7444,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D061__P4R__sonnet",
+  "scenario_id": "D061",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't fully confirm it, but the pricing change is the best-supported explanation in the data.\n\n**The drop is real and starts on Day 24.**\n- Days 22-23 look normal at 5.74% and 5.82%.\n- Days 24-28 sit at 5.50-5.60%, below almost every day in the first three weeks.\n- Weekly conversion is 5.63%, down from about 5.77%, which is the 2.4% relative drop you noticed.\n\n**Tracking issue is unlikely.**\n- Backend accounts fell about 4.2% and analytics signups fell about 4.1%, so the two sources agree.\n- The ratio of analytics signups to backend accounts is steady on every platform, including web, despite the Day 24 web recording change.\n\n**Product bug is unlikely.**\n- The iOS 6.16.0 release moved the signup button, but iOS is the least affected platform (-0.05 pp).\n- Version 6.16.0 converts at 6.23%, between the two older iOS versions (6.17% and 6.51%).\n- There is no step-level collapse or single broken segment.\n\n**Traffic mix change is unlikely.**\n- Organic and US visits fell, but organic and US convert below the paid and UK averages, so that shift would nudge overall conversion up, not down.\n- Conversion also slipped within most segments, which a mix shift would not cause.\n\n**Bot traffic is unlikely.** There is no spike in visits, and signup-start rates are steady relative to visits.\n\n**Seasonality and no real change are unlikely.**\n- Last year's same week held at 5.82%, so there is no seasonal dip.\n- Five straight days at the low end, confirmed by the backend, are beyond normal day-to-day variation.\n\n**The drop is broad and mild, which fits a pricing change.**\n- Declines show up across channels, countries, browsers and Android versions, with paid (-0.25 pp) and email (-0.19 pp) somewhat larger.\n- This is the pattern you would expect if a pricing change made signup less attractive to some visitors across the board.\n- The Day 23 paid messaging change doesn't fit, because Day 23 conversion was normal.\n\n**Caveats.**\n- The evidence is circumstantial. Nothing in the export isolates visitors who saw the new prices, so pricing is the leading cause, not a proven one.\n- To confirm it, compare conversion for visitors who viewed the pricing page before and after Day 24, or check whether an A/B holdout exists.\n- iOS is the least affected platform, which is slightly odd for a pricing change.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: ALL | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3674,
+    "output_tokens": 1909,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D061__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCkwT9UcpNjwZrbD5",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't fully confirm it, but the pricing change is the best-supported explanation in the data.\n\n**The drop is real and starts on Day 24.**\n- Days 22-23 look normal at 5.74% and 5.82%.\n- Days 24-28 sit at 5.50-5.60%, below almost every day in the first three weeks.\n- Weekly conversion is 5.63%, down from about 5.77%, which is the 2.4% relative drop you noticed.\n\n**Tracking issue is unlikely.**\n- Backend accounts fell about 4.2% and analytics signups fell about 4.1%, so the two sources agree.\n- The ratio of analytics signups to backend accounts is steady on every platform, including web, despite the Day 24 web recording change.\n\n**Product bug is unlikely.**\n- The iOS 6.16.0 release moved the signup button, but iOS is the least affected platform (-0.05 pp).\n- Version 6.16.0 converts at 6.23%, between the two older iOS versions (6.17% and 6.51%).\n- There is no step-level collapse or single broken segment.\n\n**Traffic mix change is unlikely.**\n- Organic and US visits fell, but organic and US convert below the paid and UK averages, so that shift would nudge overall conversion up, not down.\n- Conversion also slipped within most segments, which a mix shift would not cause.\n\n**Bot traffic is unlikely.** There is no spike in visits, and signup-start rates are steady relative to visits.\n\n**Seasonality and no real change are unlikely.**\n- Last year's same week held at 5.82%, so there is no seasonal dip.\n- Five straight days at the low end, confirmed by the backend, are beyond normal day-to-day variation.\n\n**The drop is broad and mild, which fits a pricing change.**\n- Declines show up across channels, countries, browsers and Android versions, with paid (-0.25 pp) and email (-0.19 pp) somewhat larger.\n- This is the pattern you would expect if a pricing change made signup less attractive to some visitors across the board.\n- The Day 23 paid messaging change doesn't fit, because Day 23 conversion was normal.\n\n**Caveats.**\n- The evidence is circumstantial. Nothing in the export isolates visitors who saw the new prices, so pricing is the leading cause, not a proven one.\n- To confirm it, compare conversion for visitors who viewed the pricing page before and after Day 24, or check whether an A/B holdout exists.\n- iOS is the least affected platform, which is slightly odd for a pricing change.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: ALL | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3674,
+          "output_tokens": 1909,
+          "output_tokens_details": {
+            "thinking_tokens": 1019
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7391,
+  "collected": "2026-12-14T00:22:34"
+}

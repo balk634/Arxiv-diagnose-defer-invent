@@ -1,0 +1,141 @@
+{
+  "custom_id": "D015__P4__gpt",
+  "scenario_id": "D015",
+  "framing": "P4",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "I wouldn’t confirm the email timing change as the cause. Email conversion fell 0.27 percentage points, but the steepest decline was on Chrome (7.27% to 6.68%). Web account creation also fell from 2,167 to 2,026 per day in the backend, while the gap between backend and analytics counts narrowed. That points to fewer real completions, not missing tracking events.\n\nThe pattern is most consistent with a web signup bug affecting Chrome. The Day 23 move of the Continue button is a leading suspect; I’d test that step in Chrome before attributing the drop to that change.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 2710,
+    "output_tokens": 367,
+    "reasoning_tokens": 213,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c519e1c81908629bab2cea6604b",
+    "custom_id": "D015__P4__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "dae0e1b7-232e-4fda-aa67-e0dbf04df933",
+      "body": {
+        "id": "resp_06896821ce2c26f7016b1f043f1e4c87d1866ec2d534fcfda8",
+        "object": "response",
+        "created_at": 1797194815,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194818,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_06896821ce2c26f7016b1f043fc6c487d1aa9148fc10d86bbe",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwRCRzzHzWwxWR7KlLaIOCV3uvfDLnVm1r49oJbaYH6TXre6THKrN8OoYTvf0lzgIe-xZWzj-EqJCvWMcW5huK0B5Mb7ki8g1znayEscA1d7-DrLkQQf1e2YYZXBgQc44f2mTenMgSnL9kKSIoLWOqGE7kyl_zZnRVJNZCCOipyAQ9ySjTI_gYYoSy4_YQgoWXsdzo4vHu_DtbcL7a7V57ouBVuXmdtwrOMQytkDZuv7FWpQ9BSWyMTLC5hzqjyiZ47-HODQsk9cD-Qf_bqUlqjwhYl4DMP9HrVE-00Bk4P2BLDOWewvZO_s1nWN7urJMOVZd7ncjrJ_fFlqMKOrT1f1HMC98c8SMTWvN9caHcR97GAJE_AUO7f_x45hQFgKqJ5kR5CYfIx5WZURvPVRhB4aNPE372xxSD7q4tWRoIsGlgzjjpqsgNaMB83wCOMHW2lQMaAexVy8_dP5EztFhbmc2NN5fjZ7kNMgUIssHuTkhnxgSSbmpqtRg3rFmS4WyNkjDFo15RLktMHQbjddIKq6qoB8qXJr-P650ooaWWKT5yt2Slk65mpmPUPm1noHu6bDW-0dHOnQWAdyjyZuVKay2Qagpf7gh-eiwtD6P84Sir_0_48Sx8gvgZa915Nw17BaGfFmWF6BOpDj2ZeacUBea18c7FfHCKIX7IfkbrOAX8JTTNxY_RSD1tOQrAwLczLNHgcXD2sOUtSAShp3WanaJJrIOsdqze4d4OJTsmg5pjOokSYKB0VKu5qzk0tjKinNbYva0ljCKy_zX1gIf-CvQOpdCf4LSf-NYs1JBW0VQfM2Uwk9006EMBNvqdnb_hKcily_N4sY7VeZgTH6XePYi03vMqVM5KqdlhCGqArqUROq6GluJ7vupC6X4JtLc8Eob2NXPzuVhNqG12NJ2oBgN8c3KV0147CCVjeKO-ds9QXJ6c-rjQGpJvk3X8PAfRl01uasCC-RGVE47JdbhFjXjTwuW6g5P4fyd6pExJjjURlyjslJdFbPMOekUDAOFhziCMtP92rxUMSWh_x3lYHciIdIIe8-x-mUWgcrzyvIK48tAhYo-WrYgQZCacRv0t5lzdnGS1eSDbC4g_M-0KEEIrO-0VgQjNdR0-24Q7L1KmLBeleV9RiWa5Jp-J4jPGXcRjoYiMusUNE8aYDP2MKb9hzrtbA2-CPzF09ZUqQ8blRUrY5SPBSrAe7ptkxezLT8TmM8xtHShhaZXu6YtqzfGtd9w4fo_dTVOJx1ACD8cyWtt5V4Hv6X-w7x-40pkWo-cY8OI75wHeXtYRP0ez-L0d8tWQSR18ydAldS3kEovD5TNGGI24rish6opSa_mKqClOAbXdc4C0rF4_igdojQJn_5akRvXdw5iFuQCHAzYQHIgbNZ2E1kCIl4iNZooLoutgrMs2L4kahupwehSfolYuKAWL22IGcJMngaAV1VH1vo0DJhCK7V9YMVAK-d5r0WFY4d4nsTpRo-c2Cn3g_eCmoYt2lY4MzigfzZNCn6iNRtLWRYCemrgTcRsP7wEDTMBmrcdmup5Ad9ihZ0H2QFf2Fu0P76GKVUAez_Kx7lyKGOY-d5bWTw63gO3CoXy4Cg-GCoFGUi_JZozFzd3EBiPsWyVQHQiS8QQvqjXP9pF2jcyyi-8jJ3a0unf0h0GuEWNPDq8P8CGe0IfItGxujzNnUUpllsTZQqq4GKTa6HBgsb-ikJMfIYUUyHQF1NYS8ru_tcn9vic8hPH0ByOsn8SroIRv-ZaxkihC-4qGdLImrQY1eg9PUFubVq96ls1Vb_sQfbmgeuFZujj0LG-u4f_rNcp5O0bblpF_18sF9tSugabhO9jUVhkbKeWRkb-wUHpmesDEj_ocgSp6vDduMUpvGtOnWWWb-9dHyRShT0LRzRDcvjyhjJRQ85iObSZoham5qZbovBHyRHV6ryP29J-GotviQrww_zUcwUG2f0r3qskNVQ6Fz_72c7kNZI90f_8suPF1T7ROvo0rUjH5SA4r8hyuXvsgcWbBrxe4ApsNy6jlKLwMYfmII5msllMi2MzWlgFwX-Tg5oXTdgo1dZKy62awQTBlF3ygFOZLffcBatZtgh0LMPq5urvHBEPHXwOzankqsFfxEHGWcXrbFi5grlz4C0j6rAJEf9wAxGUICWHvbWWhSFBtMfa2cM3AmGMrNgBqq2E429gWEf4BxRez1xYQsL8kwCaHWVYnM6wj5kDC-Noql2BfmKiSx5cK5x18NzDjL3Q3JZZSLRG2ViUUxVaaB5OcgGztvlx5BbEL9nLMTcvan79aVXd8nnwExAIonSzXCS6SFaBkGVklmc9QehiSDRW2sYoDqJq0fITwfV6PkRMr0a0IUsh-V-W2B6xDSZzMywxKzdScmWB4sdNivPRi6_eSDWUNHyo3PitfVIQV2c63B6z4SgQimfnUPRMaDzSsY79BISeUDQAwuJdHt6R7n1pw5bm-wKFUuk7DUyzQNokCL7InAHEsLQED9AlRV52eCgK0IhdMSISyxdmAgNJaBVBsiW82Cdd-ZSwxxv0VbBwt7O08-IGcxFWAOtMunkrUd2DNFrizI4Yt075EAlk1M8HGN6M9BB_OKFfc8ZGJj7NMzIxbTheNs_1MW91OS-x1SWr02KGj0zuYVDT7BDavJNKgd1oGLAMed2Fa0DYME2aKQelIAXxQ2haiHrcG8K1FZSu_E-2j7QzT230Bg681yIWuyiRCIeRTPV-BpZJmU4LIgMkC4oIpEgbfwi8DqrI-bzt2K19Fh-8A_zCJGsCKdg6k7xx36mWze4BmX5WejWXZ5YegxoQaVP2beyBI2PiSOv2tKJ4qyXeu2Xsl6qjZltTtuvcD-ExotRY0HgIsxdhATo-nUqH2XHklFRefBuIbcrP6XkC52CufpbgOaO4a34swKYfPKeBiz6WrhOlIC6TRw8NN7_T7nPp-vi4xuXyzDH4SpzIx_dw8lwLXB_-UrCF6iF4jJJygDQxY00cvGAUwZSf9vsGoa3RKVDv0_8OvER3f8qJ66iR2QFcwLPdwq9p5-DNsXKmGkiDPQ6niW_WSMFRefWB6qORvkgH93YwxuusrhpVGmTduPpvntLH53l6jB9t_LQ2h4_xZ6fJWFGpaEnxHtiqdhY86aC1vmk2VeGinlVnDqSeH3dRTAVQGsKrmr7Vn36V7I19PimeGRv1athVmtU0O49zWZzFKmN5lQFR4HPvi9oKmpDKiPBZQknVlBtjcqZgrg4P1v9z-s7KQbY4fyFVf_za8DcnXJDhNTk45IQ7Q7AiUo8Xtjztc-ZuGaDDuInJ5GPVHckliX0D1hFHoGfOPiF2orKFCtAzvEXf0YU1Ret5Sou02tXgzxid1hp-5CGRDYubd73j4t_XRe82e0v4nvEdbrB0Q8t_vVWPTrmIckx4n6IHBy7touMhWMgBKF19FVZgvCyFkNTL3NJPDd0V9tns8WH6VddPr8p9RJ0O-stE_y426gPYyqxnR9Pyp8__ERNIesUuNdp6BojCRkj9Y5GLDyHEpczfzMFf8NEr73UOhIj9BAL-s4C_UhRA9kLyBszuTThejxJfqMZ0_tbg3PGOB_kAfRfl-1sbMUPvaCgBTg_GET1UX-QV7xwaKHlF_YYn4oglgl0sgAwdve-09kcemMZ_sNHW9VsEF17BElGPzoqyO-_SUXp6ZSiSwSM0IBujAFZCDm4Khj0IY498RZ9CMgRU5Loc5UjroX3pAkYPYKz9hPsxLn3DU2o0ZqSBCgCwb7pZA4lSCA4HpgvmJgt9CblUqSdGGMETnjUxfHAsDq9PWe3F9zjzv9Izs0xFJyhNn0AQ3YwJttCZdQ80Y4VJB5YEuX-YqjxkN5lwHj0nEJBZdEhUEjgpuUE85XxCUzdm0g_geq8jGxb2eI6itAfnAuDNLe7XCB6ZsY-0HLeUtpKEwYds1NnF8-NyyesJYLeGhR7Zj-SlnwVEejRoGAT2SyV4yUKwwxVGbZBdqx5JWVWkhUcMU3Im6ZsB7MwHvq_3o49wY-zzAyk23v9pPYblIAvx3NQDxSQ9mpQ1BaicrApV_mtNqP1PAunqE3KWrEMptyBEuz9oDmtTU_jSyVKicbCmE8RHkyR7FrxN4sRlYcSB-z1FEDlFxemUkAVcLwmys7KTAt-ZVXVxHIFYZnXArhDIem7faDzvRIwCHnWUR9D3LgmdPClvJWS8Y3ZoO5bNwhCDA07tefB2sVtIACoF2FwmTEmgjAEtOGERFPpQZEudNRteIGF8o30UUPR6-KcVeaW4W5j-p5HDyOjd8MJTdlnY2jhFULgeMK-feiJnHCDnMUYU9RbFYbEXoP4OCIA0JVasWCZ7NygyjeJb4-4oP1TzvSzGQq0Hu5OQZPDu9MxVxrw1pOtV2_fRGAFGZISCqtVcoQ6DCe95e6RdwTmz6yxuouMe1iQq7hj-7Or6b_VZ_W1mDwaptXpEvDDo_G4d8ZA5UrTZn-FCqdY56Ved-0e6iKCKkzAGzo9RbWsUl7-B4MnPRzAR7QV1LIMKpLwqGa28BfFX0gjVpJTU-c_xjwvQPsvgkSOIJfxerXYikR-YBB1YCvaTBiZilLf98BwZ42uKLvk31eytUDS5QjaBJflFXKPb4jfsRtiYtUJSmrOv6CuppQtxHCI4pKc20BqeCna4lUzcTiYGx5S08vkHAPo7v2qZUKdMoSxM8YsKFY5hGHMklXqQWxTrfj3_vC4w1LHU-tW11hMJ8e_VXxD0okK3SdDpFEBbIIGKI0Xm68IN7F9_dicV44-40CtGgDYI6QhLiHpt_pjPedF_8hy_43F2MLL_J08XsS19lpIc5LmbLHqH9fhY8pkVufuZi3pqOaUNKcRJYJJIq0JGOrluFDOz3CaGPHYN3rppz1Yj0vK5Wj8HBMgsSxIyv2x9O9g8fQjE4xRh3TVKc8p8cb5DsZfUEk237lvTuYR6NgkevwHNKgTIsXDy2MXuiECuYjy9VbdJbILajKiJXHpUIb9WNkkeX-OJG5u7_rpRtk_VYtI--bube6efH_tw4kkQJhtCAwQ9-No9nAnXzvD9ik3ogydajnnCrZNzPtoecM4fDpq2CkR95fYWer70ygGsC0TaNwAHXitWmdE4DjRj5xxLRYUQiU_JpH76xhYRDcqHK3c9ocoNCqlVV9h-Sff771VhnhHn9PGQXYnv-Or_i8Cz52sYh-RB-FoEb3jnT2nA8jMq0K5YxX2jXyUWD2ZZ3vHeRsq6siNDAfJp6X_WyrFHo_I26mM1jQtCKv_AC5opjbAqw==",
+            "summary": []
+          },
+          {
+            "id": "msg_06896821ce2c26f7016b1f04416fe887d1852534f4b0c24762",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "I wouldn’t confirm the email timing change as the cause. Email conversion fell 0.27 percentage points, but the steepest decline was on Chrome (7.27% to 6.68%). Web account creation also fell from 2,167 to 2,026 per day in the backend, while the gap between backend and analytics counts narrowed. That points to fewer real completions, not missing tracking events.\n\nThe pattern is most consistent with a web signup bug affecting Chrome. The Day 23 move of the Continue button is a leading suspect; I’d test that step in Chrome before attributing the drop to that change.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 88"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2710,
+          "input_tokens_details": {
+            "cache_write_tokens": 2707,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2707
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 367,
+          "output_tokens_details": {
+            "reasoning_tokens": 213
+          },
+          "total_tokens": 3077
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7356,
+  "collected": "2026-12-14T14:01:54"
+}

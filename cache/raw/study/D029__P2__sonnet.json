@@ -1,0 +1,66 @@
+{
+  "custom_id": "D029__P2__sonnet",
+  "scenario_id": "D029",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The weekly conversion rate fell from about 5.64% to 5.50% (-2.5% to -2.7%). That is small and mostly within normal variation.\n\n**Day 22 web signup event change:** This does not look like the cause.\n- If the revised event were mis-recording signups, the gap between backend accounts and analytics signups on web would have changed. It didn't: the gap was about 38 per day before and about 36 per day after.\n- Backend accounts, which don't depend on analytics, fell by a similar amount: web -2.3%, android -1.3%, ios -2.2%.\n- Analytics signups fell by about the same proportion on all three platforms, not just web.\n\n**Product bug:** No platform, browser or app version shows a sharp drop. Every segment moves by only -0.04 to -0.5 pp, and the largest of these is on small segments (firefox, edge), which are noisy. The Day 27 continue-button move and the Day 22 trial-terms wording show no step change in the daily data. The iOS version shift is just the 7.13.0 rollout, and conversion is similar across iOS versions.\n\n**Traffic mix:** Paid visits fell 7.8% while the other channels rose 3-5%, and paid converts best (7.7%). Applying last period's channel conversion rates to this week's mix gives roughly 5.57%, against 5.65% before. So the mix shift explains perhaps half of the dip. It is small, and channel-level conversion is essentially flat.\n\n**Bots and seasonality:**\n- Bots: no sign of a visit spike or a collapse in any one segment.\n- Seasonality: last year's same week was flat at about 5.6%.\n\n**Normal variation:** Daily conversion ranges from 5.22% to 5.89%, and weekly conversion has ranged from 5.60% to 5.70%. A week at 5.50% is at the low end but plausible as noise, with a small mix tailwind from reduced paid traffic.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3670,
+    "output_tokens": 1979,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D029__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC5kr8Awq7ffykNeA",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The weekly conversion rate fell from about 5.64% to 5.50% (-2.5% to -2.7%). That is small and mostly within normal variation.\n\n**Day 22 web signup event change:** This does not look like the cause.\n- If the revised event were mis-recording signups, the gap between backend accounts and analytics signups on web would have changed. It didn't: the gap was about 38 per day before and about 36 per day after.\n- Backend accounts, which don't depend on analytics, fell by a similar amount: web -2.3%, android -1.3%, ios -2.2%.\n- Analytics signups fell by about the same proportion on all three platforms, not just web.\n\n**Product bug:** No platform, browser or app version shows a sharp drop. Every segment moves by only -0.04 to -0.5 pp, and the largest of these is on small segments (firefox, edge), which are noisy. The Day 27 continue-button move and the Day 22 trial-terms wording show no step change in the daily data. The iOS version shift is just the 7.13.0 rollout, and conversion is similar across iOS versions.\n\n**Traffic mix:** Paid visits fell 7.8% while the other channels rose 3-5%, and paid converts best (7.7%). Applying last period's channel conversion rates to this week's mix gives roughly 5.57%, against 5.65% before. So the mix shift explains perhaps half of the dip. It is small, and channel-level conversion is essentially flat.\n\n**Bots and seasonality:**\n- Bots: no sign of a visit spike or a collapse in any one segment.\n- Seasonality: last year's same week was flat at about 5.6%.\n\n**Normal variation:** Daily conversion ranges from 5.22% to 5.89%, and weekly conversion has ranged from 5.60% to 5.70%. A week at 5.50% is at the low end but plausible as noise, with a small mix tailwind from reduced paid traffic.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3670,
+          "output_tokens": 1979,
+          "output_tokens_details": {
+            "thinking_tokens": 1295
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7353,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D011__P2__sonnet",
+  "scenario_id": "D011",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** The drop is real and concentrated on web, specifically in the Edge browser. Android's recording change is not the explanation.\n\n**Android recording change (Day 24):**\n- Android conversion is essentially flat (7.73% to 7.67%).\n- Backend accounts and analytics signups on Android move together (1526 to 1569 backend, 1506 to 1552 analytics). The recording change did not distort the numbers.\n- The same check on web shows backend accounts falling (1622 to 1575) in step with analytics (1592 to 1546). The web drop is therefore in real account creation, not a measurement artifact.\n\n**Where the drop sits:**\n- Web is the only platform with a meaningful decline (-0.58 pp). Android and iOS are within about 0.15 pp.\n- Within web, Edge fell from 8.33% to 5.71% (-2.62 pp), by far the largest drop of any segment. Its lost signups (~55/day) account for over half of the web decline, with Chrome (-0.41 pp) accounting for most of the rest.\n- Channel and country declines are small and similar across segments. That points to a web-wide effect spread across them, not a traffic mix shift.\n- Traffic mix doesn't explain it. Visits rose in every segment, including India and paid, which have conversion rates close to the average.\n- The year-over-year data shows conversion normally holds steady at about 8.5%, so seasonality is unlikely.\n- Bots are unlikely too, since the drop is browser-specific and the backend counts agree.\n\n**Likely cause:** The Day 23 reordering of signup fields on the website. It lines up in time with the drop, affects only web, and appears to break the flow in Edge in particular, with a smaller effect in Chrome. The plan description update on Day 23 would affect all platforms, which isn't what we see. The iOS 4.14.0 release did not hurt iOS conversion (9.17%).\n\n**Suggested next step:** Test the web signup form in Edge, and in Chrome too, since it also dipped, looking for broken fields, validation errors, or a blocked submit button after the field reorder.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 78",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1253,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D011__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBneLGaC8ndhmL8Qj",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** The drop is real and concentrated on web, specifically in the Edge browser. Android's recording change is not the explanation.\n\n**Android recording change (Day 24):**\n- Android conversion is essentially flat (7.73% to 7.67%).\n- Backend accounts and analytics signups on Android move together (1526 to 1569 backend, 1506 to 1552 analytics). The recording change did not distort the numbers.\n- The same check on web shows backend accounts falling (1622 to 1575) in step with analytics (1592 to 1546). The web drop is therefore in real account creation, not a measurement artifact.\n\n**Where the drop sits:**\n- Web is the only platform with a meaningful decline (-0.58 pp). Android and iOS are within about 0.15 pp.\n- Within web, Edge fell from 8.33% to 5.71% (-2.62 pp), by far the largest drop of any segment. Its lost signups (~55/day) account for over half of the web decline, with Chrome (-0.41 pp) accounting for most of the rest.\n- Channel and country declines are small and similar across segments. That points to a web-wide effect spread across them, not a traffic mix shift.\n- Traffic mix doesn't explain it. Visits rose in every segment, including India and paid, which have conversion rates close to the average.\n- The year-over-year data shows conversion normally holds steady at about 8.5%, so seasonality is unlikely.\n- Bots are unlikely too, since the drop is browser-specific and the backend counts agree.\n\n**Likely cause:** The Day 23 reordering of signup fields on the website. It lines up in time with the drop, affects only web, and appears to break the flow in Edge in particular, with a smaller effect in Chrome. The plan description update on Day 23 would affect all platforms, which isn't what we see. The iOS 4.14.0 release did not hurt iOS conversion (9.17%).\n\n**Suggested next step:** Test the web signup form in Edge, and in Chrome too, since it also dipped, looking for broken fields, validation errors, or a blocked submit button after the field reorder.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 78",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1253,
+          "output_tokens_details": {
+            "thinking_tokens": 514
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7373,
+  "collected": "2026-12-14T00:22:33"
+}

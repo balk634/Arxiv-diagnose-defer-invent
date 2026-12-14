@@ -1,0 +1,141 @@
+{
+  "custom_id": "D090__P2__gpt",
+  "scenario_id": "D090",
+  "framing": "P2",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "Web accounts fell from 1,816 to 1,754 per day in the backend, while analytics signups fell by almost exactly the same amount. That makes the Day 24 tracking change unlikely to explain the drop: fewer accounts were actually created.\n\nThe largest conversion drop was on Edge, from 8.84% to 8.13%, while Safari was essentially flat and the channel mix barely shifted. That points to a browser-specific signup bug, though the dashboard doesn’t identify the failing step.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 2694,
+    "output_tokens": 378,
+    "reasoning_tokens": 250,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c698e488190bdf382aae9bfa37e",
+    "custom_id": "D090__P2__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "3748b3e9-cb15-4c3d-a596-8b503c53699b",
+      "body": {
+        "id": "resp_03acc909c9a7ae09016b1f0428344087d1a6109e0d07cec375",
+        "object": "response",
+        "created_at": 1797194792,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194795,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_03acc909c9a7ae09016b1f0429110487d1a793532e2a117004",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwQrqPzgb6AcI5AzvdTtn1XybA3REkfQqnls1adsF0GjRBzkkTCrxNiL5wqmxJKYJ6yQ1nKII9zecZcTDa58meB9CTr7oeqVsnhpswxqqX3hQzq8ZY33wY81DhyrJnWpALWUm8f-CEN9Lmh1eSKtkRpPPMr1Oh6LqNrW50PGL6Ngk_Jo3WjV5c17FATHvoZuQw-YDtchtiQwxSNYv1ukkqMFFbJLhNZQXHlttmOn2IsNW-mFUblEZoCfHJy78QpM4QPMgiDLA8fZhzoCaP_avSRrYch0x0Bur1MIQccmb0GXgzm_8iGAvSjM2MvWNITxz1ha00l85qlefM-aletmmlSMkwJucfxqKl4nolqAKABEGkAM1eCr2qB0bZ6LuuheJWLKZ-uh-qfNaXj6QrbiqSg3ccp4tOt4oSUJomWjlZ1h6panD3BjeJgO5jgFE6DVmfbBnHF0OWDdk6uVYPqPskGGiWvvBrQx8wl0Pl9O4GkvyuNS3J8GddfHvSz9QUqFu77z8bClQSX3ODE30h6J2Bkn3-1T_DC8llWFwGHnWovkzGDPEvWg4fw2ltEf-CLDylbKBU1fRm3mgKrv8bONnnfIhQ7DzGjN7pfPymaLTAwOIHCEfhMd1v-R8tQI2P8cc6M-gS7zgqmxNIQ78UlUFX7Zyl_VvYH7eOQoEsQUBixCeJkQk58PPC_IClWBlZpW7EwVntqW3OEsudZIXtW-SYMLgbCWIqioWLqF-6wqbWtOzOMUZxyQ1GdxbbAlzKujbw9m3B9c_AVRKYciivsty_xmEw1UO92iHSHhhcgZPy6h4ruTcQMSYPdvC1JMuunn0z_hvE6Lp-WgyWa-nHfuIPxFmcoDtVUtUlQKz5OZZzVFJfuEZnwWrmMR5TIZO3be0UzaK9izFzdaDtsgavK6_hyBIWS5Sse8keksQ5YgnrgjiZDePOXGsTb87Em06hYQNw3xGKPkuxH0vIewXuZ49R_QONo7vVNlb4rO0eM5SoICub16wXU5iHwOJzhLfpqAFp9X1ksFzFbEHSA160VqyrCZdLf-rLbPWaESnURJBfl8dtlWDx6UEC6vYefzZiMWFxVQPaK-Q3OtXfCmUncree4PhpIBFOZZPpkKFl68Kubzn2Ejlj4It06Uz7LgbsMjuBTa4gJFRYtyMbp3g-GhxCCZDDGxO5fCBDQ0wrJm56T52b5htQlRJlYxKO_1Ih-PzGWJqmeUmuoCdO-RohMrqYaEYTzLqFOoksXhU6GhHEOKYScSungTZU842lYC6BymVVNbcN4CduCfRFf3iagB-hb6bqfTgT_UBb8zf5Efvi9xz41wkXzOquP0i9aXw5NvMcpcL8c-aM_HcOVcnRFfPyntzbUGh6xQ5lzPQ3dk51WrVrPiHjfIf9hxToqWSyeFlJUJXv-6YClrOGerxuAyq2xQylJyxCOvqqJ5ThxKxYFywBKFfVQ-Ck9UN4ebZSvHxJlIMfAlT5u7K7qVZVpwW-err2rECtZyxptI3JQ5OlEB_f69spGWjMoFceCPiGl6hKI9bUJNvoqXglbbcoOr0KBXu31BmbtecEbJ_F7eF2bUkUeDXcgQPraHONlhPonwmaSqTtRAWEB481z52BgYdtwJai6xvAD-52lMsqQ2u3Au8NdU0nIHZFCVFJQbofn8BeEdviOp5seOSqs15Gd9k6mFjCRuFU1EOfn7rC69d1pRbVHTZBEaj9AXFst-NUM4BC-jcoE5Ss5HsuYVvlt_4-8fghrw7eGn26omx_ygGF2qXmP3JJ8GHUr_bbQIsTM-g4u4F05I7kSKgwQR6gRrpy4TlSp-tfCQUpwVbxH67jAY1pxa52hz2N0cVjviSMRBS9shOtbQGIEBoP9P0_nKNaw2gTdPYVUa0bhf7MpZ1Abw7JbbjN9p7Hp5tGgTbjHP_hS6YUIJOVASJSBSpzX6UNHsViOXciwHMSqZVTT4bZ5l48aJ88qUVe5f64ZYrjq07kVjGLwKFevGV89_ea5MHlCLzoE73NQ_4Op52-U-XSmUUZtUzDqOTelL0cSY8-rHFKFB1_nOgwoS769ab6uiASBUtYOTMFQ_nMae8arjF_BmuuTJ99hamnRdgViEoPf0519DhZX69boXVUTwe2u3xDNfNAV2pL1XrIMjcKiSFBwpNzBnhX3MybXGdSHT6HAmvKdwZnQSYcK9ppMdDTrdg6QNleVtySuN4U8rv3zA2ihh0IAOCtVwtZ-MMYjIvz3WRlurusgjV3hsN5_0AcpRC0ifLWESkpS59npSYaM5Gbd11FKbNl3neBohWBq2w9YF79QiCLFwPT78IluPUOh46256E1ANqkNuWliu6kqt6kacsxG87QhGCPgHPEB0PbrzZd3sF4Clh6WpFyVdvFaFaezkfkVKy-cJ6QBFuxKmCw5aSyz4FC3IhUmlGbBXmI40DnQsdT3nGoVlaj2QgbFHhmgFtDEKSUS5y8U5TcAZwK9a9Q90z4LzRqenFWzuEeLMjqSAdSMyiHV5jrHTDHlRA6ZILFaguXyuxFpRp7Vvfb3PIyc9lp1FpGFIM-8hGaSUnSoueGLB-wddWrAjR-pEKYGenumeUQxxnOOrHcQuMc1pUsB2tTrjkX_M2onGHK2mNrRS_w6qO9nTPqEmQp_NSRfg80yp96jaeRr5Qyocr990teGbn7m03IZQpJ19oeZSALMh4FVTpSStoWXmwlzNCKjA32zpXz3L9enE-JaPN2bH0SXfP8CiNwh-imD7FyDP9KRz-BfjzTsew-0SMaTEylgHAPxJj87K128DCSITi7E4tYRl0dSiMH-vmR7VK41voJfe3XvXs36V5f9_yvqr5nhg0VkMnvi11j3rbdaKqzoP7cHTwRuuHYouQfbCfVFDoOMm6Te9_EKPQVI7FPdG7zIpkjpmYifAs8CVd-oCf7Vl6bG2EDstXyqGHh5uDgOubU0WF6RWC9mNlB7CZXm7wHzsnABcy-G1DGKNaIgjnd1SMIi9lDWmAotkN4Ii8Jb3Ib-IQfrezosKB_mXoGpFoMI_wjpzq3aQ466fJIQBl-o75LFA-bNfBh26if-Kx5aZFJjSJqqUX_p2r5CIyU5_el1SBdbjbJJWvJelFg4XBA_LtIop61FTAETS9cF4L1BJ_mLYAmtfCmQiNEkcr0n47pXoeV2rBoM42padoDumif1IhVoR_OgHCkF8vJOw6shLY1Dh54NeDpO_okyWoTbHVPMr5c0nF2zo2WaHkkDcBsUWDE2bvfz_yLmWHom8uoqAnTtWVujH9qaOgytNyNuoLdqgvUSsc8xFzXPZ3K-7ZJuEQwlJP2x0p5EoalHcADiX87ETADZ_qAyJtO7x-rX6TDyWnVPGjUriceZh-i3KglrWxj5kTB3L_g_M_iZe-KZ0IhwmVJOBtsVgrHrLBtDDL6HbEz9Xg3ZS4KM3E6aCJ2oapUvLtR_oaPUZTcbOGnuQ-HvlmmyF_e6l1TI9QMUhGzWSPCEukuK5sWksP1dytWMOvckoBRVfI0Lry2vP1KpI0gs67xvizS370jRO_gdOwTVdvxGMEogLo0QWV9LkBPdRKIZEKja6eMs-Sv2f4oS_2yfFtt0DqpXTVH5PwxH2XY2Mf_TCUX2Gdj5tl0uUnAyd44nswE0pjtubklXu5fL7zFDJ7Sb65Y338hBvq22U0ixocKHV4rLr5ZMin5DsdmL0gicAH1w9kgOMedkVQdmP7TPT8BoLHUITozRCdKWsSFHdu29_USQLgF7Is-YJtpvznG9WFqBsFgs5JJddpcYoN7gzW01agxknLOVpwAGzZ4npROnfEHzLJt30KVDBhquJvbeslC4ANb7dSQ9EnqUmjuTwl1hRKC4WB-NhaHQZKaJXRgt1rAOgOxX60-EvBcSgEUs02H9CCynISFjrnPClFdH6uB-a46MDDQSm6A35Bsederu83KSS2YxnJHxL86KrR7BsyW29HWOesMaEF-cmzvcyX5QoGxvPmLiCqSV-903knxwmcJLj-TPPN-2itSvcNJ-lnv5sPhX2z5XMCZf6ztJxwIudSDtBgy3jggE6pfJBAmAcVGpEywZ5p8cDkPPpDqWs7cHk-YcNiF3XiICsf4BIMCbk_Npphca88xVrZxce7TqIZyguI2X7fq9bN2wsaQm5E3lDp5ZKIruNB_tmjicBTRuzmpLTh0FxNXrMwNxi0uox2qUjHP2eo3Pqj2dSKL9yXPWyvX94-Ol-OpjpXn8mEiQNB16Juk4EyTO_FNGMq1I_9_6t_jhgxoIi9_m6ezfajKvvUVO4Cpn4EuLMsJiRURjVyE9fWRX9x_JhYhi_ymJPL6iPBzJSd-_Hqlh1L6566lTZeqnzu6HCg3QyrxCKB9xtBiT4rdG6BRARD_6NtadvcV83vybnFkBSVBU-HJ08ResQtSfA21b4nipO1cdL5pzSHLsOTckOeGkQuo0D60Nf5koDUJplBLkx-zuP5Wdg2wk6WVfn6L7GXIbew3dw3YGPQfojXVqjZJ-QLuL-iNJIjlIDbjq2Nov-uA9Y3HhnGS7iStupMyXftGElFSZVqJHcDrXhK_Ea7uoPDSncZE0VhDeZO7QBWmHfJwUnNOdf5T0H4_DE7egTtLnwMwtO7C8DdI59A-9bXwxydzUg9qk0xzuaoht8zhjzPVLKjNID8iJkl0mL1_osCr4A8QzM7bXiH41Ew-aQC9apWyfYEE35wsJNA3PUpBbrNfg6UcEYuFSlUsl0TzJRjz2ru9RpzlqSsNTQCZasykNLOOiwHN2LC6kbQtokcvT5Dpf62bDSYhSbh_6B8BkcLD9R4j-L8_Jj9XGJep45pvDXUOGw_P_TQ0Lli9tKwGF4W-tdigXdXbScx1zGitDycrn2q50Oy6MDl-wCiv1hiGV78og9cY5_SEaXvk1NwPazxGigWHNRrSXfbWIqSeQQ7Ds58QnRNloQbVn6QDRNAtEDhmCjLP7LmGjrnpnomBdIuLm6QS_tRhFZlKrwZ60Sm79Xg1I8pAhKeS_BQo__luJtX7oA0C4aKREcy70jGD2RZuUAhV3cn6wlzEU80MUFITIUHe_nRNIVhx_TjsMogV3irlbvoJLOHyzsvo_bilkn8JXKfHnq9bBBmhRaq2LKjcdEteyAXXbh7of-KWDJzV4Figld1ipm4jk7Z4SdHDUoZDqThrwuFEQazPe0h3jvJnrbH8EWtDrTusMeculRHGJK4iirdmYEAfATkU9M-87fqJPylLzeBInsDaoX3lWTUIMISCrdCNraykOrjGcE8oTdECLoaWokzCfMw6Xx1eyBsuSWIE1p4Zr5z4sQyVUrhiVwc8pNneqLZ8N4H9jxzv3aVzmbf1s9FCcpf93zy_kgtVDckAQtMFeFwkOnbwEk4h9dwZGddAgJhNUZppHH0D-YBXQ1QS5jBdXOaD2vsbC0m3lC_ZFYvdTxF5PmHvUsj-OINZEyJ1OgPLpClv9BLC2W_JkOADL4w7nEoJy0LdwMMBW6nBhAedMMnlzqul0fLDj0PStK4CKS3FKCy6m5FzbpzSAHMlkz-fIREkbqlOLNSmwEbuz9csmvYFk5GF-jHd7ppOENakTtcQjBx_tvU3Z0ccuZwX8oiNXKCiTW4hSgyQMhUL866oy6k8peIFJjf86CwMPW",
+            "summary": []
+          },
+          {
+            "id": "msg_03acc909c9a7ae09016b1f042aeef487d18d471eb1b243eb1a",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "Web accounts fell from 1,816 to 1,754 per day in the backend, while analytics signups fell by almost exactly the same amount. That makes the Day 24 tracking change unlikely to explain the drop: fewer accounts were actually created.\n\nThe largest conversion drop was on Edge, from 8.84% to 8.13%, while Safari was essentially flat and the channel mix barely shifted. That points to a browser-specific signup bug, though the dashboard doesn’t identify the failing step.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 72"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2694,
+          "input_tokens_details": {
+            "cache_write_tokens": 2691,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2691
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 378,
+          "output_tokens_details": {
+            "reasoning_tokens": 250
+          },
+          "total_tokens": 3072
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7316,
+  "collected": "2026-12-14T14:01:54"
+}

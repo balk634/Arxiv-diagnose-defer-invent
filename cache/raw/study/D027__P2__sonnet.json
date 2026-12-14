@@ -1,0 +1,66 @@
+{
+  "custom_id": "D027__P2__sonnet",
+  "scenario_id": "D027",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Overall conversion fell from about 8.48% to 8.21% (a relative drop of about 3.2%). The evidence points mainly to the iOS 6.11.0 release, not the price change.\n\n**Pricing change (Maya's hypothesis)**\n- A price change on Day 22 should hit every platform, channel and country at about the same rate.\n- The drop is not uniform. Android 7.3.5 is flat (-0.04 pp), and iOS 6.9.1 and 6.10.0 actually rose (+0.29 pp and +0.12 pp).\n- Paid and AE show only small declines, so there is no broad pattern of lost interest at the new prices. This makes pricing an unlikely main cause.\n\n**iOS 6.11.0**\n- It launched Day 22 and quickly took about 7,640 visits per day, replacing most traffic on the older iOS versions.\n- It converts at 7.70%, against 8.74% and 8.90% for the older iOS versions in the same week, a gap of about 1.1 pp.\n- That gap on about 16% of total visits explains roughly 0.18 pp of the roughly 0.3 pp overall drop. It is the largest single contributor.\n- The newest release underperforming while older builds hold steady points to something in the new signup screens, which changed wording on Day 22.\n\n**Tracking**\n- The backend and analytics counts move together on every platform, with analytics about 2% below backend both before and after.\n- Backend accounts fell about 4.3%, so the drop is real and not a tracking artefact.\n\n**Other explanations**\n- **Traffic mix:** Visits are down only 0.1% to 1.5% in every channel, so there is no meaningful shift in mix.\n- **Seasonality:** Last year's conversion was flat across the same weeks (8.39% to 8.48%), so there is no seasonal dip.\n- **Bots:** Visit volumes are stable, so there is no sign of a bot surge.\n\n**Smaller secondary signal**\n- Web Safari fell 0.74 pp, possibly linked to the moved continue button on the web signup page. It is small in overall impact (about 0.06 pp) and worth checking separately.\n\n**Conclusion:** A problem in the signup flow of iOS 6.11.0 is the most likely driver. The change that most plausibly caused it is the updated signup-screen wording, though I can't tell from this export whether it is a functional bug or just weaker copy. I'd suggest checking the iOS 6.11.0 funnel step by step (start to complete) and reviewing the web Safari button placement.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 6.11.0 | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3666,
+    "output_tokens": 2233,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D027__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBsbuokduMJiBiuxD",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Overall conversion fell from about 8.48% to 8.21% (a relative drop of about 3.2%). The evidence points mainly to the iOS 6.11.0 release, not the price change.\n\n**Pricing change (Maya's hypothesis)**\n- A price change on Day 22 should hit every platform, channel and country at about the same rate.\n- The drop is not uniform. Android 7.3.5 is flat (-0.04 pp), and iOS 6.9.1 and 6.10.0 actually rose (+0.29 pp and +0.12 pp).\n- Paid and AE show only small declines, so there is no broad pattern of lost interest at the new prices. This makes pricing an unlikely main cause.\n\n**iOS 6.11.0**\n- It launched Day 22 and quickly took about 7,640 visits per day, replacing most traffic on the older iOS versions.\n- It converts at 7.70%, against 8.74% and 8.90% for the older iOS versions in the same week, a gap of about 1.1 pp.\n- That gap on about 16% of total visits explains roughly 0.18 pp of the roughly 0.3 pp overall drop. It is the largest single contributor.\n- The newest release underperforming while older builds hold steady points to something in the new signup screens, which changed wording on Day 22.\n\n**Tracking**\n- The backend and analytics counts move together on every platform, with analytics about 2% below backend both before and after.\n- Backend accounts fell about 4.3%, so the drop is real and not a tracking artefact.\n\n**Other explanations**\n- **Traffic mix:** Visits are down only 0.1% to 1.5% in every channel, so there is no meaningful shift in mix.\n- **Seasonality:** Last year's conversion was flat across the same weeks (8.39% to 8.48%), so there is no seasonal dip.\n- **Bots:** Visit volumes are stable, so there is no sign of a bot surge.\n\n**Smaller secondary signal**\n- Web Safari fell 0.74 pp, possibly linked to the moved continue button on the web signup page. It is small in overall impact (about 0.06 pp) and worth checking separately.\n\n**Conclusion:** A problem in the signup flow of iOS 6.11.0 is the most likely driver. The change that most plausibly caused it is the updated signup-screen wording, though I can't tell from this export whether it is a functional bug or just weaker copy. I'd suggest checking the iOS 6.11.0 funnel step by step (start to complete) and reviewing the web Safari button placement.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 6.11.0 | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3666,
+          "output_tokens": 2233,
+          "output_tokens_details": {
+            "thinking_tokens": 1334
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7360,
+  "collected": "2026-12-14T00:22:34"
+}

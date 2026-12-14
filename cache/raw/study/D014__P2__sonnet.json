@@ -1,0 +1,66 @@
+{
+  "custom_id": "D014__P2__sonnet",
+  "scenario_id": "D014",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion fell from about 5.27% (Days 1-21) to 5.12% this week, a drop of roughly 3%. The drop is concentrated in Safari, not spread across the board.\n\n**Where the drop is**\n- Platform: web is down 0.30 pp, while Android (+0.05 pp) and iOS (-0.04 pp) are flat.\n- Browser: the web browsers add up to web's visits. Safari fell 0.73 pp (5.23% to 4.50%) on about 6,460 visits a day, which is roughly 47 signups a day. That is most of web's drop. Chrome (-0.16 pp) is small, and Edge and Firefox are flat.\n- Channel and country: these show small, uniform dips of 0.0 to 0.2 pp. There is no shift in visit mix, since visit volumes are up 1 to 5% everywhere.\n\n**What I ruled out**\n- **Tracking issue:** Backend accounts and analytics signups fall together on web, both down about 3.9%. The ratio between them is stable, so people really are completing fewer signups on web. Analytics is not undercounting them.\n- **Seasonality:** Last year's same weeks were flat to slightly up (5.16% to 5.21%), so there is no recurring dip.\n- **Traffic mix change or bots:** Visits are steady and the drop is in one browser, not in any channel or country.\n- **Android 5.6.0:** Its conversion (5.02%) is slightly better than the older versions it replaced.\n- **iOS Day 9 field change:** This is not relevant, because iOS is flat.\n\n**Your Day 24 trial terms question**\nThe change to how trial terms are described applies to every platform and browser. If it had made signup less attractive, I would expect declines on Android, iOS, Chrome and Firefox too, and those are flat. A drop confined to Safari fits a technical break better. The Day 24 website signup form help text change is a more plausible trigger, for example a rendering or validation problem in Safari. That is an inference from timing and scope, not something the data proves. Daily numbers are noisy, with dips on Days 25 and 28 but not on Day 24 itself.\n\n**Suggested next step:** Test the web signup form in Safari, focusing on the Day 24 help text change. Compare the start-to-complete rate for Safari before and after Day 24.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 58",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1726,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D014__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCW4TDbHhXkjACQQu",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion fell from about 5.27% (Days 1-21) to 5.12% this week, a drop of roughly 3%. The drop is concentrated in Safari, not spread across the board.\n\n**Where the drop is**\n- Platform: web is down 0.30 pp, while Android (+0.05 pp) and iOS (-0.04 pp) are flat.\n- Browser: the web browsers add up to web's visits. Safari fell 0.73 pp (5.23% to 4.50%) on about 6,460 visits a day, which is roughly 47 signups a day. That is most of web's drop. Chrome (-0.16 pp) is small, and Edge and Firefox are flat.\n- Channel and country: these show small, uniform dips of 0.0 to 0.2 pp. There is no shift in visit mix, since visit volumes are up 1 to 5% everywhere.\n\n**What I ruled out**\n- **Tracking issue:** Backend accounts and analytics signups fall together on web, both down about 3.9%. The ratio between them is stable, so people really are completing fewer signups on web. Analytics is not undercounting them.\n- **Seasonality:** Last year's same weeks were flat to slightly up (5.16% to 5.21%), so there is no recurring dip.\n- **Traffic mix change or bots:** Visits are steady and the drop is in one browser, not in any channel or country.\n- **Android 5.6.0:** Its conversion (5.02%) is slightly better than the older versions it replaced.\n- **iOS Day 9 field change:** This is not relevant, because iOS is flat.\n\n**Your Day 24 trial terms question**\nThe change to how trial terms are described applies to every platform and browser. If it had made signup less attractive, I would expect declines on Android, iOS, Chrome and Firefox too, and those are flat. A drop confined to Safari fits a technical break better. The Day 24 website signup form help text change is a more plausible trigger, for example a rendering or validation problem in Safari. That is an inference from timing and scope, not something the data proves. Daily numbers are noisy, with dips on Days 25 and 28 but not on Day 24 itself.\n\n**Suggested next step:** Test the web signup form in Safari, focusing on the Day 24 help text change. Compare the start-to-complete rate for Safari before and after Day 24.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 58",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1726,
+          "output_tokens_details": {
+            "thinking_tokens": 905
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7369,
+  "collected": "2026-12-14T00:22:34"
+}

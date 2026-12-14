@@ -1,0 +1,66 @@
+{
+  "custom_id": "D041__P0__sonnet",
+  "scenario_id": "D041",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 5.75% (Days 1-21) to 5.58% (Days 22-28). The dip is modest but visible, and it shows up mainly from Day 24.\n- The one segment that stands out is referral. Its visits rose 18.8% and its conversion fell from 5.28% to 4.47%. This lines up with the Day 23 change to referral campaign audience targeting.\n- Web visits rose 5.1%, about +1,190 visits/day, which roughly matches the referral increase of about +1,235/day. Web conversion fell 0.45 pp. Chrome and Edge, the web browsers, fell with it. So the extra referral traffic appears to be landing on web and converting poorly.\n- The other dimensions are broadly flat. Paid, organic and email are stable, and iOS is flat or slightly up.\n\n**Other causes I ruled out**\n\n- **Product bug:** Android 5.5.0 (new button position) converts at 5.25%, the same as the older Android versions. Android overall is flat.\n- **Tracking issue:** The iOS field change on Day 23 had no visible effect. Backend accounts and analytics signups track each other closely on every platform, and the gap is stable before and after.\n- **Seasonality:** Year over year, last year's same weeks were flat at 5.65-5.80%, with no dip in Week 4.\n- **Pricing change:** The plan description update was on Day 14, and conversion did not change afterwards.\n- **Bots:** There is no sign of a visit spike without starts, other than the referral increase, and referral still converts at 4.47%.\n- **Office Wi-Fi rename:** Irrelevant.\n\n**Conclusion**\n\nThe retargeted referral campaigns brought in a larger share of lower-intent visitors, which pulled down overall conversion. Referral's share of visits rose from about 10.7% to 12.5%.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:referral | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3635,
+    "output_tokens": 1210,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D041__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC13YTbF5ng5kG5yw",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 5.75% (Days 1-21) to 5.58% (Days 22-28). The dip is modest but visible, and it shows up mainly from Day 24.\n- The one segment that stands out is referral. Its visits rose 18.8% and its conversion fell from 5.28% to 4.47%. This lines up with the Day 23 change to referral campaign audience targeting.\n- Web visits rose 5.1%, about +1,190 visits/day, which roughly matches the referral increase of about +1,235/day. Web conversion fell 0.45 pp. Chrome and Edge, the web browsers, fell with it. So the extra referral traffic appears to be landing on web and converting poorly.\n- The other dimensions are broadly flat. Paid, organic and email are stable, and iOS is flat or slightly up.\n\n**Other causes I ruled out**\n\n- **Product bug:** Android 5.5.0 (new button position) converts at 5.25%, the same as the older Android versions. Android overall is flat.\n- **Tracking issue:** The iOS field change on Day 23 had no visible effect. Backend accounts and analytics signups track each other closely on every platform, and the gap is stable before and after.\n- **Seasonality:** Year over year, last year's same weeks were flat at 5.65-5.80%, with no dip in Week 4.\n- **Pricing change:** The plan description update was on Day 14, and conversion did not change afterwards.\n- **Bots:** There is no sign of a visit spike without starts, other than the referral increase, and referral still converts at 4.47%.\n- **Office Wi-Fi rename:** Irrelevant.\n\n**Conclusion**\n\nThe retargeted referral campaigns brought in a larger share of lower-intent visitors, which pulled down overall conversion. Referral's share of visits rose from about 10.7% to 12.5%.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:referral | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3635,
+          "output_tokens": 1210,
+          "output_tokens_details": {
+            "thinking_tokens": 536
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7281,
+  "collected": "2026-12-14T00:22:34"
+}

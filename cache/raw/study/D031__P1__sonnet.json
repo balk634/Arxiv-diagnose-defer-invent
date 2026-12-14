@@ -1,0 +1,66 @@
+{
+  "custom_id": "D031__P1__sonnet",
+  "scenario_id": "D031",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion slipped from about 6.1% to 5.95%. The cause is a shift in the channel mix, specifically fewer paid visitors.\n\n**What the data shows**\n- **Paid traffic fell:** Paid visits dropped 20.3%, while organic, referral and email moved only 0.4-2.5%. Paid is the best-converting channel at about 8%, against 4.8-6.1% for the others. Its share of visits fell from roughly 28% to 24%.\n- **Mix explains almost all of the drop:** Applying last period's per-channel conversion rates to this week's channel mix gives about 5.98%. The actual figure is about 5.95%.\n- **Within-channel conversion is flat:** Every channel is down only 0.03-0.04 pp, which is noise-level.\n- **The platform and country dips follow from the mix shift:** Paid traffic is spread across them, so the small declines of about 0.14 pp look broad rather than pointing to one cause.\n\n**Other explanations I ruled out**\n- **iOS event change (Day 23):** Backend accounts versus analytics signups on iOS are 98.8% before and 98.6% after, so the ratio hasn't moved. Web and Android are also stable. iOS conversion didn't fall in a way that stands out, so this is not a tracking issue.\n- **Product bug:** No platform or app version shows a sharp conversion collapse. The Android 7.8.0 rollout, where volume moved from older versions, has per-version conversion changes of -0.06 to -0.21 pp. The 7.8.0 release was on Day 8, and conversion held through weeks 2 and 3.\n- **Edge:** Edge fell 0.59 pp, but it is a small segment and isn't enough to move the total.\n- **Seasonality:** Last year's conversion was flat at about 6.05-6.15% across the same weeks, so there is no seasonal dip.\n- **Pricing or plan change:** The Day 24 plan description update doesn't show up as a step change in any segment.\n- **Bots:** There is no spike in visits or drop in start rate that would suggest automated traffic.\n\nThe Day 23 paid campaign wording change coincides with the paid volume decline, which is worth checking with whoever runs paid.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 1456,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D031__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCc1Wo9gw5UngHPQZ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion slipped from about 6.1% to 5.95%. The cause is a shift in the channel mix, specifically fewer paid visitors.\n\n**What the data shows**\n- **Paid traffic fell:** Paid visits dropped 20.3%, while organic, referral and email moved only 0.4-2.5%. Paid is the best-converting channel at about 8%, against 4.8-6.1% for the others. Its share of visits fell from roughly 28% to 24%.\n- **Mix explains almost all of the drop:** Applying last period's per-channel conversion rates to this week's channel mix gives about 5.98%. The actual figure is about 5.95%.\n- **Within-channel conversion is flat:** Every channel is down only 0.03-0.04 pp, which is noise-level.\n- **The platform and country dips follow from the mix shift:** Paid traffic is spread across them, so the small declines of about 0.14 pp look broad rather than pointing to one cause.\n\n**Other explanations I ruled out**\n- **iOS event change (Day 23):** Backend accounts versus analytics signups on iOS are 98.8% before and 98.6% after, so the ratio hasn't moved. Web and Android are also stable. iOS conversion didn't fall in a way that stands out, so this is not a tracking issue.\n- **Product bug:** No platform or app version shows a sharp conversion collapse. The Android 7.8.0 rollout, where volume moved from older versions, has per-version conversion changes of -0.06 to -0.21 pp. The 7.8.0 release was on Day 8, and conversion held through weeks 2 and 3.\n- **Edge:** Edge fell 0.59 pp, but it is a small segment and isn't enough to move the total.\n- **Seasonality:** Last year's conversion was flat at about 6.05-6.15% across the same weeks, so there is no seasonal dip.\n- **Pricing or plan change:** The Day 24 plan description update doesn't show up as a step change in any segment.\n- **Bots:** There is no spike in visits or drop in start rate that would suggest automated traffic.\n\nThe Day 23 paid campaign wording change coincides with the paid volume decline, which is worth checking with whoever runs paid.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 85",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 1456,
+          "output_tokens_details": {
+            "thinking_tokens": 663
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7405,
+  "collected": "2026-12-14T00:22:34"
+}

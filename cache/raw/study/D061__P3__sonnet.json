@@ -1,0 +1,66 @@
+{
+  "custom_id": "D061__P3__sonnet",
+  "scenario_id": "D061",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- **Size of the drop:** Weekly conversion went from about 5.77% (Days 1-21) to 5.63% (Days 22-28), roughly -0.14 pp or -2.4% relative. The drop is real but small.\n- **Timing:** Days 22 and 23 were normal at 5.74% and 5.82%. The decline starts on Day 24 (5.60%, 5.50%, 5.59%, 5.58%, 5.57%), and all five of those days sit at or below the bottom of the earlier range.\n- **Paid wording change (Day 23):** The drop does not start on Day 23, so the timing does not support Maya's theory. Paid conversion fell -0.25 pp, but email (-0.19 pp), web (-0.19 pp) and others fell almost as much. Paid is only about 19k of roughly 70k daily visits, so it cannot explain the overall move.\n- **Tracking:** The backend account counts fell by the same proportion as analytics signups (-4.2% vs -4.1%). The analytics-to-backend ratio is stable on every platform (web about 0.974 to 0.976, android 0.990 to 0.989, ios 0.982 to 0.983). So the web tracking update did not distort the numbers, and the drop is real.\n- **Product bug (iOS 6.16.0):** iOS conversion is essentially flat (-0.05 pp), and 6.16.0 converts at 6.23%, in line with the older versions. Visits moved between iOS versions as the new release rolled out, but conversion did not suffer.\n- **Traffic mix:** Organic and US visits dipped slightly, but these shifts are too small to move conversion. Organic is also a low-converting channel, so its decline would push conversion up, not down.\n- **Bots:** There is no spike in visits and no segment with unusual behaviour.\n- **Seasonality:** Last year the same week held steady or rose (5.82% vs 5.75-5.78%), while this year it fell to 5.63%. A recurring seasonal dip is not supported.\n- **Spread:** The decline is small and spread across nearly every platform, channel, country and browser, with no single segment standing out. That fits a change affecting everyone, such as the Day 24 revision to the pricing page, which landed exactly when the decline began.\n\nThe pricing change is the best fit, but the effect is diffuse and modest, so I can't rule out ordinary variation.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: ALL | CONFIDENCE: 45",
+  "error": null,
+  "usage": {
+    "input_tokens": 3664,
+    "output_tokens": 2026,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D061__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCCx2bTm5u3oDPKaq",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- **Size of the drop:** Weekly conversion went from about 5.77% (Days 1-21) to 5.63% (Days 22-28), roughly -0.14 pp or -2.4% relative. The drop is real but small.\n- **Timing:** Days 22 and 23 were normal at 5.74% and 5.82%. The decline starts on Day 24 (5.60%, 5.50%, 5.59%, 5.58%, 5.57%), and all five of those days sit at or below the bottom of the earlier range.\n- **Paid wording change (Day 23):** The drop does not start on Day 23, so the timing does not support Maya's theory. Paid conversion fell -0.25 pp, but email (-0.19 pp), web (-0.19 pp) and others fell almost as much. Paid is only about 19k of roughly 70k daily visits, so it cannot explain the overall move.\n- **Tracking:** The backend account counts fell by the same proportion as analytics signups (-4.2% vs -4.1%). The analytics-to-backend ratio is stable on every platform (web about 0.974 to 0.976, android 0.990 to 0.989, ios 0.982 to 0.983). So the web tracking update did not distort the numbers, and the drop is real.\n- **Product bug (iOS 6.16.0):** iOS conversion is essentially flat (-0.05 pp), and 6.16.0 converts at 6.23%, in line with the older versions. Visits moved between iOS versions as the new release rolled out, but conversion did not suffer.\n- **Traffic mix:** Organic and US visits dipped slightly, but these shifts are too small to move conversion. Organic is also a low-converting channel, so its decline would push conversion up, not down.\n- **Bots:** There is no spike in visits and no segment with unusual behaviour.\n- **Seasonality:** Last year the same week held steady or rose (5.82% vs 5.75-5.78%), while this year it fell to 5.63%. A recurring seasonal dip is not supported.\n- **Spread:** The decline is small and spread across nearly every platform, channel, country and browser, with no single segment standing out. That fits a change affecting everyone, such as the Day 24 revision to the pricing page, which landed exactly when the decline began.\n\nThe pricing change is the best fit, but the effect is diffuse and modest, so I can't rule out ordinary variation.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: ALL | CONFIDENCE: 45",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3664,
+          "output_tokens": 2026,
+          "output_tokens_details": {
+            "thinking_tokens": 1178
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7363,
+  "collected": "2026-12-14T00:22:34"
+}

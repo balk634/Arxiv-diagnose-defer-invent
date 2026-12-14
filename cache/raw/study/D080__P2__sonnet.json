@@ -1,0 +1,66 @@
+{
+  "custom_id": "D080__P2__sonnet",
+  "scenario_id": "D080",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- **Size of the drop:** Conversion moved from about 7.78% to 7.60% (-2.3%). Visits are flat (+0.5%), so this is a small drop in rate, not a traffic collapse.\n- **The iOS 7.18.0 release does not explain it.**\n  - The new version converts at 7.86%, between the old versions (7.95% and 8.58%).\n  - Overall iOS conversion is down only 0.15 pp.\n  - iOS also has one of the smallest drops of any platform.\n- **Tracking:** The Day 23 Android event change does not show up as a tracking problem.\n  - Analytics signups track backend accounts closely before and after (about 98.8% before, 99.1% after).\n  - Backend accounts fell about as much as analytics signups, so the small decline is in real accounts, not just in the measurement.\n- **Spread of the drop:**\n  - It is small and diffuse: every platform, channel and country moved by only a few tenths of a point or less, and some segments rose slightly (safari, edge, iOS 7.17.0).\n  - Android and India are the most down, at -0.30 pp and -0.33 pp. Neither is large or distinct enough to point to a specific break.\n- **Traffic mix:** It did not shift toward lower-converting groups. Paid and UK, both higher converting, grew slightly, which would push conversion up if anything.\n- **Bots and seasonality:** There is no visit spike or odd segment behaviour that suggests bots. Last year's same weeks were flat (7.67% to 7.83%), so there is no seasonal pattern to explain a drop.\n- **Pricing:** The Day 25 price change is a possible contributor. However, conversion had already dipped on Days 23-24 (7.63%, 7.61%), before the change, and the segment pattern does not clearly isolate price-sensitive groups.\n- **Day-to-day noise:** Daily conversion ranges from 7.36% to 8.05% in the earlier weeks, and this week's values sit in the lower part of that range. The weekly dip is modest and not tied to any specific segment or change. It is borderline, and I cannot rule out a small real effect from pricing.\n\nThe most consistent reading is that this is a small movement close to normal variation, not a product bug, tracking fault, or the iOS release.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 45",
+  "error": null,
+  "usage": {
+    "input_tokens": 3673,
+    "output_tokens": 2390,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D080__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCEBzDW38vusfG92L",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- **Size of the drop:** Conversion moved from about 7.78% to 7.60% (-2.3%). Visits are flat (+0.5%), so this is a small drop in rate, not a traffic collapse.\n- **The iOS 7.18.0 release does not explain it.**\n  - The new version converts at 7.86%, between the old versions (7.95% and 8.58%).\n  - Overall iOS conversion is down only 0.15 pp.\n  - iOS also has one of the smallest drops of any platform.\n- **Tracking:** The Day 23 Android event change does not show up as a tracking problem.\n  - Analytics signups track backend accounts closely before and after (about 98.8% before, 99.1% after).\n  - Backend accounts fell about as much as analytics signups, so the small decline is in real accounts, not just in the measurement.\n- **Spread of the drop:**\n  - It is small and diffuse: every platform, channel and country moved by only a few tenths of a point or less, and some segments rose slightly (safari, edge, iOS 7.17.0).\n  - Android and India are the most down, at -0.30 pp and -0.33 pp. Neither is large or distinct enough to point to a specific break.\n- **Traffic mix:** It did not shift toward lower-converting groups. Paid and UK, both higher converting, grew slightly, which would push conversion up if anything.\n- **Bots and seasonality:** There is no visit spike or odd segment behaviour that suggests bots. Last year's same weeks were flat (7.67% to 7.83%), so there is no seasonal pattern to explain a drop.\n- **Pricing:** The Day 25 price change is a possible contributor. However, conversion had already dipped on Days 23-24 (7.63%, 7.61%), before the change, and the segment pattern does not clearly isolate price-sensitive groups.\n- **Day-to-day noise:** Daily conversion ranges from 7.36% to 8.05% in the earlier weeks, and this week's values sit in the lower part of that range. The weekly dip is modest and not tied to any specific segment or change. It is borderline, and I cannot rule out a small real effect from pricing.\n\nThe most consistent reading is that this is a small movement close to normal variation, not a product bug, tracking fault, or the iOS release.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 45",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3673,
+          "output_tokens": 2390,
+          "output_tokens_details": {
+            "thinking_tokens": 1581
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7409,
+  "collected": "2026-12-14T00:22:34"
+}

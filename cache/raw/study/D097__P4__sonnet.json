@@ -1,0 +1,66 @@
+{
+  "custom_id": "D097__P4__sonnet",
+  "scenario_id": "D097",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the pricing change caused the drop. The data points to a small movement within normal variation.\n\n**Size of the drop:** Conversion went from about 7.48% (Days 1-21) to 7.32% (Days 22-28), a relative decline of about 2.1%. Week 2 (7.43%) and Week 3 (7.43%) were already below Week 1 (7.58%). Daily conversion has ranged from 7.03% to 7.78% throughout the period, and Day 14 (7.07%) was as low as anything this week. Year over year, conversion is 7.32% against 7.38% last year, which is essentially flat.\n\n**Pricing change (Day 24):** If it had hurt signups, the drop should start on Day 24 and be sharpest among price-sensitive segments such as paid or particular countries. Instead, Day 22 (7.43%) and Day 23 (7.23%) were already at or below the later days. Day 27 (7.54%) was higher than most days before it. The segment declines are small and spread across the board: no segment has a drop that stands out from the rest.\n\n**Other candidates:**\n- **Android 4.7.0 (Day 23):** The new button position had no visible effect. Android conversion is flat (6.58% → 6.57%) and 4.7.0 converts at 6.56%, in line with 4.5.2 and 4.6.2. The version shift is just users migrating between versions. This rules out a product bug.\n- **Web event change (Day 24):** Backend accounts versus analytics signups on web are 2907/2829 (97.3%) before and 2856/2779 (97.3%) after. The gap is unchanged, so tracking is not distorting counts. iOS shows a similar decline without any tracking change.\n- **Traffic mix:** Visits are up about 1% or less in most segments and channel shares barely moved, so there is no mix shift. No segment shows a bot-like pattern.\n- **Seasonality:** The year-over-year pattern is flat, so there is no sign of a seasonal effect.\n\nBackend accounts fell about 1.4% while visits rose about 0.8%, which is consistent with a small drift rather than a localised failure. I'd keep monitoring, and if you want to test the pricing change specifically, compare pricing-page-to-signup-start rates before and after Day 24.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3680,
+    "output_tokens": 1297,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D097__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCCwo39oSSixghu4E",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the pricing change caused the drop. The data points to a small movement within normal variation.\n\n**Size of the drop:** Conversion went from about 7.48% (Days 1-21) to 7.32% (Days 22-28), a relative decline of about 2.1%. Week 2 (7.43%) and Week 3 (7.43%) were already below Week 1 (7.58%). Daily conversion has ranged from 7.03% to 7.78% throughout the period, and Day 14 (7.07%) was as low as anything this week. Year over year, conversion is 7.32% against 7.38% last year, which is essentially flat.\n\n**Pricing change (Day 24):** If it had hurt signups, the drop should start on Day 24 and be sharpest among price-sensitive segments such as paid or particular countries. Instead, Day 22 (7.43%) and Day 23 (7.23%) were already at or below the later days. Day 27 (7.54%) was higher than most days before it. The segment declines are small and spread across the board: no segment has a drop that stands out from the rest.\n\n**Other candidates:**\n- **Android 4.7.0 (Day 23):** The new button position had no visible effect. Android conversion is flat (6.58% → 6.57%) and 4.7.0 converts at 6.56%, in line with 4.5.2 and 4.6.2. The version shift is just users migrating between versions. This rules out a product bug.\n- **Web event change (Day 24):** Backend accounts versus analytics signups on web are 2907/2829 (97.3%) before and 2856/2779 (97.3%) after. The gap is unchanged, so tracking is not distorting counts. iOS shows a similar decline without any tracking change.\n- **Traffic mix:** Visits are up about 1% or less in most segments and channel shares barely moved, so there is no mix shift. No segment shows a bot-like pattern.\n- **Seasonality:** The year-over-year pattern is flat, so there is no sign of a seasonal effect.\n\nBackend accounts fell about 1.4% while visits rose about 0.8%, which is consistent with a small drift rather than a localised failure. I'd keep monitoring, and if you want to test the pricing change specifically, compare pricing-page-to-signup-start rates before and after Day 24.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3680,
+          "output_tokens": 1297,
+          "output_tokens_details": {
+            "thinking_tokens": 497
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7443,
+  "collected": "2026-12-14T00:22:34"
+}

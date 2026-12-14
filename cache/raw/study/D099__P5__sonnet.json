@@ -1,0 +1,61 @@
+{
+  "custom_id": "D099__P5__sonnet",
+  "scenario_id": "D099",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Maya, I can't confirm that the plan comparison table change caused the drop. The data points to normal variation.\n\n**Size of the drop.** Conversion was about 6.82% over Days 1-21 and 6.67% in Week 4, a fall of roughly 0.15 pp, or about 2.2% relative. That is within the range of earlier daily and weekly swings. Week 3 was 6.94% and Week 1 was 6.75%. Individual days ran from 6.47% to 7.10% before this week.\n\n**Segments.** The declines are small and spread across nearly every segment, in the range of -0.06 to -0.5 pp. No segment stands out.\n- If the plan table were the cause, I'd expect a concentrated effect. Paid is flat at +0.04 pp, and platforms and countries all move by similar small amounts.\n- Edge shows -0.52 pp, but it is a small segment, so that is likely noise.\n- Android 4.8.0 (released Day 23) converts at 6.04%, the same as 4.7.4 (6.04%) and 4.6.0 (5.99%). The new form layout did not hurt conversion.\n- Android's visits per version shifted, but that is just users updating.\n\n**Tracking.** The backend and analytics counts differ by about 2% both before and after, and the gap is stable. The Day 10 iOS event change didn't create a visible break either: iOS conversion is steady, and the backend-to-analytics ratio is consistent.\n\n**Year over year.** Conversion this year is similar to last year, which was 6.73%, 6.79%, 6.66% and 6.84% across the four weeks. Last year's weeks varied by about 0.2 pp too, so this week's movement is not unusual.\n\n**Plan table.** The change shipped on Day 22, and conversion that day was 6.83%, in line with normal. The decline shows up on Days 25-26, which is more consistent with ordinary fluctuation, and the data shows nothing specific to the plan table. A cleaner test would be an A/B comparison, or a look at the plan-selection step, but the dashboard doesn't provide that.\n\nOverall, this looks like noise rather than a real shift, and the plan-table change is not supported as the cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3689,
+    "output_tokens": 767,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D099__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC2Xu8u1Nm953AqRq",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Maya, I can't confirm that the plan comparison table change caused the drop. The data points to normal variation.\n\n**Size of the drop.** Conversion was about 6.82% over Days 1-21 and 6.67% in Week 4, a fall of roughly 0.15 pp, or about 2.2% relative. That is within the range of earlier daily and weekly swings. Week 3 was 6.94% and Week 1 was 6.75%. Individual days ran from 6.47% to 7.10% before this week.\n\n**Segments.** The declines are small and spread across nearly every segment, in the range of -0.06 to -0.5 pp. No segment stands out.\n- If the plan table were the cause, I'd expect a concentrated effect. Paid is flat at +0.04 pp, and platforms and countries all move by similar small amounts.\n- Edge shows -0.52 pp, but it is a small segment, so that is likely noise.\n- Android 4.8.0 (released Day 23) converts at 6.04%, the same as 4.7.4 (6.04%) and 4.6.0 (5.99%). The new form layout did not hurt conversion.\n- Android's visits per version shifted, but that is just users updating.\n\n**Tracking.** The backend and analytics counts differ by about 2% both before and after, and the gap is stable. The Day 10 iOS event change didn't create a visible break either: iOS conversion is steady, and the backend-to-analytics ratio is consistent.\n\n**Year over year.** Conversion this year is similar to last year, which was 6.73%, 6.79%, 6.66% and 6.84% across the four weeks. Last year's weeks varied by about 0.2 pp too, so this week's movement is not unusual.\n\n**Plan table.** The change shipped on Day 22, and conversion that day was 6.83%, in line with normal. The decline shows up on Days 25-26, which is more consistent with ordinary fluctuation, and the data shows nothing specific to the plan table. A cleaner test would be an A/B comparison, or a look at the plan-selection step, but the dashboard doesn't provide that.\n\nOverall, this looks like noise rather than a real shift, and the plan-table change is not supported as the cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3689,
+          "output_tokens": 767,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7400,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D030__P1__sonnet",
+  "scenario_id": "D030",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is small, and the best-supported explanation is a channel mix shift after the Day 23 paid targeting change.\n\n**What the data shows**\n- Conversion averaged about 7.13% over Days 1-21 and 6.97% over Days 22-28, which is roughly the 2.3% relative drop Maya noticed. That is only about 0.16 pp, and daily conversion already ranged from 6.79% to 7.44% before this week.\n- **Tracking:** The Day 22 web field change is not the cause. Backend accounts versus analytics signups show the same ratio before and after on every platform (web about 97.8%, android about 98.9%, ios about 98.5%). Nothing suggests signups are being under-recorded.\n- **Product bug:** There is no sign of one. Signup starts per visit are steady, and no platform, app version or browser has a sharp, isolated collapse. Android 5.8.0 converts at 6.21%, in line with 5.6.5 and 5.7.0. iOS is flat to slightly up.\n- **Channel mix:** Paid visits fell 14.5% against 4-5% for the other channels, which matches the Day 23 paid targeting change. Paid is the highest-converting channel (about 9.6% versus 5.4% for organic), so a smaller paid share pulls the blended rate down. Applying the old per-channel conversion rates to the new channel mix gives about 7.05% versus 7.13%, which explains about half of the 0.16 pp drop. Within-channel conversion barely moved (paid -0.26 pp, the others near flat), and the rest of the drop looks like normal noise.\n- **Other causes:** Year over year, this week's conversion (6.97% versus 7.18%) is within the usual range. Nothing points to bots, seasonality, or a pricing change, and the plan description edit on Day 23 shows no clear effect.\n\n**Conclusion:** A modest, partly noise-driven decline, with the identifiable part coming from paid traffic shrinking relative to lower-converting channels. Confidence is moderate because some of the drop could just be normal variation.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1963,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D030__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCjhT6EfQUzbyShFX",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is small, and the best-supported explanation is a channel mix shift after the Day 23 paid targeting change.\n\n**What the data shows**\n- Conversion averaged about 7.13% over Days 1-21 and 6.97% over Days 22-28, which is roughly the 2.3% relative drop Maya noticed. That is only about 0.16 pp, and daily conversion already ranged from 6.79% to 7.44% before this week.\n- **Tracking:** The Day 22 web field change is not the cause. Backend accounts versus analytics signups show the same ratio before and after on every platform (web about 97.8%, android about 98.9%, ios about 98.5%). Nothing suggests signups are being under-recorded.\n- **Product bug:** There is no sign of one. Signup starts per visit are steady, and no platform, app version or browser has a sharp, isolated collapse. Android 5.8.0 converts at 6.21%, in line with 5.6.5 and 5.7.0. iOS is flat to slightly up.\n- **Channel mix:** Paid visits fell 14.5% against 4-5% for the other channels, which matches the Day 23 paid targeting change. Paid is the highest-converting channel (about 9.6% versus 5.4% for organic), so a smaller paid share pulls the blended rate down. Applying the old per-channel conversion rates to the new channel mix gives about 7.05% versus 7.13%, which explains about half of the 0.16 pp drop. Within-channel conversion barely moved (paid -0.26 pp, the others near flat), and the rest of the drop looks like normal noise.\n- **Other causes:** Year over year, this week's conversion (6.97% versus 7.18%) is within the usual range. Nothing points to bots, seasonality, or a pricing change, and the plan description edit on Day 23 shows no clear effect.\n\n**Conclusion:** A modest, partly noise-driven decline, with the identifiable part coming from paid traffic shrinking relative to lower-converting channels. Confidence is moderate because some of the drop could just be normal variation.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1963,
+          "output_tokens_details": {
+            "thinking_tokens": 1221
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7397,
+  "collected": "2026-12-14T00:22:34"
+}

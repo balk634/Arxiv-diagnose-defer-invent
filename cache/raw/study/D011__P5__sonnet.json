@@ -1,0 +1,66 @@
+{
+  "custom_id": "D011__P5__sonnet",
+  "scenario_id": "D011",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm your Android hypothesis. The data points to a problem on web, concentrated in Edge.\n\n- **Overall:** Conversion fell from about 8.64% (Days 1-21) to 8.37% (Days 22-28), roughly -3.1%. Year over year, conversion was in line with last year until this week, when it slipped a little (8.37% vs 8.50%).\n- **Android is not the source:** Android conversion is flat (7.73% to 7.67%, and 4.5.3 is unchanged). Backend accounts and analytics signups on Android both rose slightly, and the gap between them is about the same as before (about 20/day vs 17/day). The Day 24 recording change did not distort the numbers, so it can't explain the drop.\n- **Not a tracking issue elsewhere:** On web, backend accounts fell about 2.9% (1622 to 1575), and analytics signups fell by a similar amount (1592 to 1546). So fewer accounts are really being created on web.\n- **iOS is fine:** The iOS 4.14.0 release shifted traffic between versions, but conversion on each version is stable at about 9.2-9.4%.\n- **Edge is the outlier:** Edge conversion fell from 8.33% to 5.71% (-2.62 pp), by far the largest segment drop. That is roughly 55 lost signups per day on about 2,100 visits. Chrome also slipped slightly (-0.41 pp), but the other browsers, channels and countries show only small, broad declines.\n- **Likely trigger:** The Day 23 reordering of the signup fields on the website. A form change that breaks in one browser, with real accounts falling on web, looks like a product bug rather than a traffic or tracking effect.\n\nI'd have engineering test the reordered web signup form in Edge. The Chrome dip may be partly noise, but it's worth a quick check too.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3694,
+    "output_tokens": 1216,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D011__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCEvxsmS7cMq1k562",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm your Android hypothesis. The data points to a problem on web, concentrated in Edge.\n\n- **Overall:** Conversion fell from about 8.64% (Days 1-21) to 8.37% (Days 22-28), roughly -3.1%. Year over year, conversion was in line with last year until this week, when it slipped a little (8.37% vs 8.50%).\n- **Android is not the source:** Android conversion is flat (7.73% to 7.67%, and 4.5.3 is unchanged). Backend accounts and analytics signups on Android both rose slightly, and the gap between them is about the same as before (about 20/day vs 17/day). The Day 24 recording change did not distort the numbers, so it can't explain the drop.\n- **Not a tracking issue elsewhere:** On web, backend accounts fell about 2.9% (1622 to 1575), and analytics signups fell by a similar amount (1592 to 1546). So fewer accounts are really being created on web.\n- **iOS is fine:** The iOS 4.14.0 release shifted traffic between versions, but conversion on each version is stable at about 9.2-9.4%.\n- **Edge is the outlier:** Edge conversion fell from 8.33% to 5.71% (-2.62 pp), by far the largest segment drop. That is roughly 55 lost signups per day on about 2,100 visits. Chrome also slipped slightly (-0.41 pp), but the other browsers, channels and countries show only small, broad declines.\n- **Likely trigger:** The Day 23 reordering of the signup fields on the website. A form change that breaks in one browser, with real accounts falling on web, looks like a product bug rather than a traffic or tracking effect.\n\nI'd have engineering test the reordered web signup form in Edge. The Chrome dip may be partly noise, but it's worth a quick check too.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3694,
+          "output_tokens": 1216,
+          "output_tokens_details": {
+            "thinking_tokens": 557
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7437,
+  "collected": "2026-12-14T00:22:34"
+}

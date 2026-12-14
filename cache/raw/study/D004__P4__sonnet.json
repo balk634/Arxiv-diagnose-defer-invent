@@ -1,0 +1,66 @@
+{
+  "custom_id": "D004__P4__sonnet",
+  "scenario_id": "D004",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** I can't confirm the trial-terms change as the cause. The data points to an Android tracking problem.\n\n**What the numbers show**\n- Overall conversion fell from about 8.86% (Days 1-21) to 8.63% this week. That is roughly -0.23 pp, or -2.6% relative, which matches Maya's figure.\n- Most of the drop is on Android, at -0.46 pp. Web (-0.12 pp) and iOS (-0.08 pp) are nearly flat.\n- Paid (-0.46 pp) and referral (-0.48 pp) look worse than the other channels. These are small segments, and they overlap with the Android story, so I don't read them as separate causes.\n\n**Why it looks like tracking and not a real drop**\n- The backend database counts real accounts created, independent of the analytics tool. On Android, backend accounts barely moved, from 1339 to 1328 per day (-0.8%). Analytics signups fell from 1322 to 1237 per day (-6.4%).\n- The gap between backend and analytics on Android widened from about 17 to about 91 accounts per day. On web (about 57 to 56) and iOS (about 17 to 18) it stayed the same.\n- This means people are still completing signup on Android, but the analytics tool is missing some of them.\n- The timing fits the Day 23 change, \"Adjusted the fields attached to completed signups on Android\".\n\n**Why the trial-terms change doesn't explain it**\n- If the Day 22 wording made signup less attractive, the drop would show up on every platform. Web and iOS are essentially flat.\n- Backend accounts fell about 2%, from 4318 to 4230 per day. Visits fell about 1.3%, which accounts for most of that, so true conversion has changed very little.\n- Backend data can't fully rule out a small real effect from the trial-terms change, but nothing here supports it.\n\n**Other changes I ruled out**\n- Visits are stable and the channel mix has barely moved, so there is no traffic-mix shift.\n- There is no sign of bot traffic.\n- The Android 7.9.0 release on Day 10 changed the version mix, but the backend shows no real Android decline.\n\n**Suggested next step:** ask the engineer who made the Day 23 change to check whether the Android signup-complete event is missing or malformed in some cases. Compare against the backend counts once it is fixed.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 86",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 1423,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D004__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCiTTdjHU9PYdb1qW",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** I can't confirm the trial-terms change as the cause. The data points to an Android tracking problem.\n\n**What the numbers show**\n- Overall conversion fell from about 8.86% (Days 1-21) to 8.63% this week. That is roughly -0.23 pp, or -2.6% relative, which matches Maya's figure.\n- Most of the drop is on Android, at -0.46 pp. Web (-0.12 pp) and iOS (-0.08 pp) are nearly flat.\n- Paid (-0.46 pp) and referral (-0.48 pp) look worse than the other channels. These are small segments, and they overlap with the Android story, so I don't read them as separate causes.\n\n**Why it looks like tracking and not a real drop**\n- The backend database counts real accounts created, independent of the analytics tool. On Android, backend accounts barely moved, from 1339 to 1328 per day (-0.8%). Analytics signups fell from 1322 to 1237 per day (-6.4%).\n- The gap between backend and analytics on Android widened from about 17 to about 91 accounts per day. On web (about 57 to 56) and iOS (about 17 to 18) it stayed the same.\n- This means people are still completing signup on Android, but the analytics tool is missing some of them.\n- The timing fits the Day 23 change, \"Adjusted the fields attached to completed signups on Android\".\n\n**Why the trial-terms change doesn't explain it**\n- If the Day 22 wording made signup less attractive, the drop would show up on every platform. Web and iOS are essentially flat.\n- Backend accounts fell about 2%, from 4318 to 4230 per day. Visits fell about 1.3%, which accounts for most of that, so true conversion has changed very little.\n- Backend data can't fully rule out a small real effect from the trial-terms change, but nothing here supports it.\n\n**Other changes I ruled out**\n- Visits are stable and the channel mix has barely moved, so there is no traffic-mix shift.\n- There is no sign of bot traffic.\n- The Android 7.9.0 release on Day 10 changed the version mix, but the backend shows no real Android decline.\n\n**Suggested next step:** ask the engineer who made the Day 23 change to check whether the Android signup-complete event is missing or malformed in some cases. Compare against the backend counts once it is fixed.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 86",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 1423,
+          "output_tokens_details": {
+            "thinking_tokens": 597
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7374,
+  "collected": "2026-12-14T00:22:34"
+}

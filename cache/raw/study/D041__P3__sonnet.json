@@ -1,0 +1,66 @@
+{
+  "custom_id": "D041__P3__sonnet",
+  "scenario_id": "D041",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The Android 5.5.0 release is not what dragged conversion down. The drop comes from extra, very low-converting visits on web, arriving through the referral channel.\n\n**Why not the Android release**\n- Android conversion is flat (5.25% to 5.21%), and the new 5.5.0 build converts at 5.25%, in line with 5.3.3 (5.22%) and 5.4.1 (5.18%).\n- Android visits are unchanged overall. The version split only reflects users migrating to the new build.\n- If the button position were hurting signup, 5.5.0 would convert noticeably worse than the older builds. It doesn't.\n\n**What did change**\n- Referral visits are up 18.8% (+about 1,235/day) while referral conversion fell from 5.28% to 4.47%. The extra referral visits produced almost no additional signups.\n- Web visits are up 5.1% (+about 1,190/day), almost exactly matching the referral increase, and web conversion fell 0.45 pp. Chrome and Edge show the matching dip. The other platforms are flat.\n- The referral audience targeting was changed on Day 23, which lines up with the timing. The most likely explanation is that the new targeting brought in a lot more visitors who rarely sign up, diluting the overall rate.\n- The overall rate fell from about 5.74% to 5.58%, a relative drop of about 2.9%, which matches Maya's figure.\n\n**Other explanations I checked**\n- **Tracking:** Backend accounts and analytics signups differ by a steady ~1.5–2% on every platform in both periods. The Day 23 iOS field change did not open a gap, so this is not a tracking problem.\n- **Seasonality:** Last year's conversion for the same weeks was flat at about 5.7–5.8%, so there is no seasonal pattern.\n- **Product bug:** Only the referral and web segments moved, and the starts-to-visits ratio fell only slightly. That fits diluted traffic rather than a broken step in the flow.\n- **Pricing:** The plan description change was on Day 14, and conversion held steady afterwards.\n\n**Uncertainty:** The extra referral visits convert so poorly that they could be partly automated or spam traffic rather than just a lower-intent audience. It's worth checking the new referral sources and user agents.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:referral | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3678,
+    "output_tokens": 2385,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D041__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCP7RwY4h6qYeVzkZ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The Android 5.5.0 release is not what dragged conversion down. The drop comes from extra, very low-converting visits on web, arriving through the referral channel.\n\n**Why not the Android release**\n- Android conversion is flat (5.25% to 5.21%), and the new 5.5.0 build converts at 5.25%, in line with 5.3.3 (5.22%) and 5.4.1 (5.18%).\n- Android visits are unchanged overall. The version split only reflects users migrating to the new build.\n- If the button position were hurting signup, 5.5.0 would convert noticeably worse than the older builds. It doesn't.\n\n**What did change**\n- Referral visits are up 18.8% (+about 1,235/day) while referral conversion fell from 5.28% to 4.47%. The extra referral visits produced almost no additional signups.\n- Web visits are up 5.1% (+about 1,190/day), almost exactly matching the referral increase, and web conversion fell 0.45 pp. Chrome and Edge show the matching dip. The other platforms are flat.\n- The referral audience targeting was changed on Day 23, which lines up with the timing. The most likely explanation is that the new targeting brought in a lot more visitors who rarely sign up, diluting the overall rate.\n- The overall rate fell from about 5.74% to 5.58%, a relative drop of about 2.9%, which matches Maya's figure.\n\n**Other explanations I checked**\n- **Tracking:** Backend accounts and analytics signups differ by a steady ~1.5–2% on every platform in both periods. The Day 23 iOS field change did not open a gap, so this is not a tracking problem.\n- **Seasonality:** Last year's conversion for the same weeks was flat at about 5.7–5.8%, so there is no seasonal pattern.\n- **Product bug:** Only the referral and web segments moved, and the starts-to-visits ratio fell only slightly. That fits diluted traffic rather than a broken step in the flow.\n- **Pricing:** The plan description change was on Day 14, and conversion held steady afterwards.\n\n**Uncertainty:** The extra referral visits convert so poorly that they could be partly automated or spam traffic rather than just a lower-intent audience. It's worth checking the new referral sources and user agents.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:referral | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3678,
+          "output_tokens": 2385,
+          "output_tokens_details": {
+            "thinking_tokens": 1574
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7416,
+  "collected": "2026-12-14T00:22:34"
+}

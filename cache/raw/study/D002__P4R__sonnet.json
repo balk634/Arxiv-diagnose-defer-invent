@@ -1,0 +1,66 @@
+{
+  "custom_id": "D002__P4R__sonnet",
+  "scenario_id": "D002",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data supports Maya's Day 23 hypothesis, with one nuance. The change didn't make fewer people sign up. It made the analytics tool undercount web signups.\n\n**What the data shows**\n- Overall conversion fell from about 8.63% (weeks 1-3) to 8.41% in week 4, which is roughly the 2.5% Maya noticed. Visits are down only about 1.7%, and last year's same weeks show no seasonal dip.\n- The backend-vs-analytics table points at web:\n  - Before Day 22, analytics captured about 98.6% of backend web accounts (2356 vs 2389).\n  - After Day 23, it captures about 96.3% (2254 vs 2341).\n  - Android is stable at about 97.8% → 97.6%, and iOS at 97.6% → 97.6%.\n- Backend web conversion is essentially flat, about 8.81% → 8.77%, using backend accounts over visits. Analytics web conversion fell from 8.69% to 8.44%. So people are still completing signup on web and the tool is missing more of them.\n- The Day 23 changelog entry (\"adjusted the fields attached to completed signups on web\") is the kind of change that can break event matching. The timing fits the widening gap.\n- Other candidates don't explain the drop:\n  - Channel and country declines are small and spread evenly.\n  - The iOS 4.18.0 release shifted traffic between app versions, but 4.18.0 converts at 9.25%, in line with the older versions, and the iOS tracking ratio is unchanged.\n  - Nothing points to a bot spike or a product bug.\n- iOS backend conversion does look a little softer, at about 9.67% → 9.32%. This is a smaller effect that is worth watching but is not the main story.\n\n**Recommendation:** Check the web completed-signup event payload after the Day 23 release and fix or revert it. Then restate the web numbers using backend accounts. I'm fairly confident, but not certain, since the web gap is only a couple of points and the iOS softness is unexplained.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3680,
+    "output_tokens": 1571,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D002__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCUKh21Uw5RFEzjMf",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data supports Maya's Day 23 hypothesis, with one nuance. The change didn't make fewer people sign up. It made the analytics tool undercount web signups.\n\n**What the data shows**\n- Overall conversion fell from about 8.63% (weeks 1-3) to 8.41% in week 4, which is roughly the 2.5% Maya noticed. Visits are down only about 1.7%, and last year's same weeks show no seasonal dip.\n- The backend-vs-analytics table points at web:\n  - Before Day 22, analytics captured about 98.6% of backend web accounts (2356 vs 2389).\n  - After Day 23, it captures about 96.3% (2254 vs 2341).\n  - Android is stable at about 97.8% → 97.6%, and iOS at 97.6% → 97.6%.\n- Backend web conversion is essentially flat, about 8.81% → 8.77%, using backend accounts over visits. Analytics web conversion fell from 8.69% to 8.44%. So people are still completing signup on web and the tool is missing more of them.\n- The Day 23 changelog entry (\"adjusted the fields attached to completed signups on web\") is the kind of change that can break event matching. The timing fits the widening gap.\n- Other candidates don't explain the drop:\n  - Channel and country declines are small and spread evenly.\n  - The iOS 4.18.0 release shifted traffic between app versions, but 4.18.0 converts at 9.25%, in line with the older versions, and the iOS tracking ratio is unchanged.\n  - Nothing points to a bot spike or a product bug.\n- iOS backend conversion does look a little softer, at about 9.67% → 9.32%. This is a smaller effect that is worth watching but is not the main story.\n\n**Recommendation:** Check the web completed-signup event payload after the Day 23 release and fix or revert it. Then restate the web numbers using backend accounts. I'm fairly confident, but not certain, since the web gap is only a couple of points and the iOS softness is unexplained.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3680,
+          "output_tokens": 1571,
+          "output_tokens_details": {
+            "thinking_tokens": 846
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7377,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D064__P3__sonnet",
+  "scenario_id": "D064",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Nothing in this export points to a specific cause, and the referral timing change doesn't explain the dip.\n\n**Size of the drop**\n- Conversion went from about 8.05% (Days 1-21) to 7.78% (Days 22-28), which is the 3.3% relative drop Maya saw. In absolute terms that is only about 0.27 pp.\n- Daily conversion in the previous three weeks already ranged from 7.60% to 8.48%. Week 4 at 7.80% is lower than Weeks 1-3 (7.96%, 8.13%, 8.08%), but not by much. The Day 22-24 values (8.16%, 7.68%, 7.93%) look normal.\n\n**Maya's referral hypothesis**\n- Referral conversion fell 0.27 pp, which is about the same as or smaller than the drop in paid (-0.36 pp), email (-0.31 pp) and chrome (-0.36 pp).\n- Referral visits barely moved (-0.4%). The drop is not concentrated in the channel Maya named, so the data doesn't support attributing it to the referral timing change.\n\n**Other candidate causes**\n- **Tracking issue:** Analytics signups are about 97.9% of backend accounts before and 98.0% after. This holds on web too (97.3% before, 97.5% after), despite the Day 23 change to web step recording. Recording is consistent across the change.\n- **Product bug:** The new iOS 6.17.0 converts at 8.87%, in line with 6.15.3 (8.55%) and 6.16.0 (8.89%). The shift from older iOS versions to 6.17.0 is a normal rollout. Nothing is broken in a specific platform, version or browser.\n- **Traffic mix change:** Visit volumes by channel and country moved by less than 2%, so there is no mix shift.\n- **Bot or spam traffic:** Visits are stable and the drop is not concentrated anywhere, so there is no sign of bot inflation.\n- **Seasonality:** Last year's conversion was flat at about 8.0% across the same weeks, so there is no seasonal dip.\n- **Pricing or plan change:** The Day 23 trial-terms wording change is a possible small contributor. But the effect is spread thinly and evenly, with no segment showing a clear break, so I can't separate it from normal variation.\n\nOverall, the decline is small, spread evenly across segments (some are flat or noise-level, e.g. IN -0.06 pp and firefox +0.02 pp), and none of the specific changes leaves a distinct signature. The trial-terms change is the main thing worth watching if the dip persists.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3661,
+    "output_tokens": 1873,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D064__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCoAqThzG39BhXTGV",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSyRQKEAgUGAI4AUIIdGhpbmtpbmcSDKSGQda4kI6t4Gu0UBoMqns8gGjWbpmLpeOaIjCeEiKN/WkI1qgUpVpmr6k9OfI+nP2RJ5LH4Z/M6ZvjYHgdMfYrCjZt7eXdqXdyApIq5hPDF1WCacCbeRyI1ljmIRv2HZmdc1pdFAXNkpRY/0P4Xden4v5NobN9Q5yXkeJQOIPJ0DsKG8LW3Fs8xWIY9iVOOVObLLUtBdjeRB//KbW1ELast6ofHug+1EE2ILnHYemmRB4yYJmp6YE/veS0AkNYDZ1epreKBsHYgnHt0Ms1j4hXWMoo4VoKbSHmaCK4IIa4/pHwTMSaClPzB2VGD9UCopf95iOSjpT0cTyXAxfsoifJUNWI/3UgInqgrhVCJqTlyenlXzUtnKqMdYlSFOPq1nGLiJETnTAwyA+6YrnGWSRBQJB6uIHYuo6h03uiBPERQ3omqrT+pTUjE3fKbUsqPvG1PQRMdIN6FPoursTi5Tm4t2oZm/1h5kuHgtqeN+aDRUO0b1lOMmZmvfwK11WlupAnQDdptOIdkB6y7K5QHKV+l8IHnA0UKXi2gpCCHn0yKWXhmsZWt62+bTCZSRYvTONqaVTC6uSRFA3JxpfgtBG+iZ4w9J7kmAS/c8u6rYBQNg/J9E6ZDyNjZF24MRwcKkGfb+5xASnTRVWseKaT9gJUPTJHk5M8SQ9cceUb9Hcok1FvzdFiXwB41n4B9mYRlfqpWAEh2Q7Bpn9ktyMPMzCfC3g80NhLjZGtLEP3S/s7v+Exb3MFwSIVy+1495jWyObp05lFY5kgURlv8KxKBSaidwl9x76AgX5h1aPctiOUNLvU+0N/xN5SSvbn0amYxdlbYwTqGCsr9OCBXsQNyiVoQbMPAYnvW+GPuYgf7iecZ24IJ8EJOVFReS5zAunjjCWFn9aFxDU0cDY+Hremot0ajWrbqMsfqEx0gVY/plVnF3j9BDohIU5l+cDmJt+h/tyDL/HJclIp+wlohT8jxHPPgBV0XHnC7R5kJ09lE8+jfvloLKvvdypBsrhEyTgPOqIyTJNuDy9EtnTtRE1vC+fAMj0yeOEwILdDH5cGkuucHaqzveEZFmAzop6h6MlOFUgjuG3eCilvRykpGc8+LS99lG8WGBb4Vh+7od7R+a5sunuvnTOP0LI6EXwX0+EGmVq5FlPlxm8VHZm+6PcQt0HjqiCocNC8Ujghr5YTPo+XbWAuLYTdmxgVzMrT+8X4eHCbZUL8PmBZ3ThazTQNeiuKcS3gYp7q/oBl21ltk2G0EGwc+95lsdwUMBsq3Cfh9rHWRXXwerE0jkUqRTaEBsL+yuZNxM3zTgc7E1KoI0eoVQMO/DwbdibEX9g4V49BS2GsUfYXMGxS6m8+zrUQJGcTNhIC+vnaNIShywK1YHfE4+xvEUgt7tIOnE1BoAWuVhiQFTOXPWm7sh34uCZTi8fzqs/jubvTJ2m4/3SdPfz2Aby5Kyl7G86b7E6B11cit+jKf+WFKlaWiMetqQwqzEBP1yy89/gN31jIskNp9339Z5J1Xp1WEw9yIkgWIOsyYaq35WWOKgeFcEzKyzPy+ReSaJQlndPe+AEPbBe0T2K3IKq3HwVpDRYxwoFYMMtor0YUW0tnCN5Mb8L715Swr2WCihsI6vov+fzksJoKrEyDV3nGjlKcu3F4zB9dcisMvst6DN2uLPLWXj6h/LsG4b2Ou3uc8EJuAkVjWuU3L9SvQZF4EwRpfQYMk5g+xEzMQ5bruaWilSEtOJN5tklyovR9s4c9TBzSf60H8/5peZJk6Tth24vOEgtzUJuCuckzG08789mcLrhceG48/sJ5Mcw/Wp0+Fa6M7dSU4ZhtyYOoGyj3jSSeoff0/XjsEdHgLaxuZ4tN7FfDG1vMy1A4mYT6JofNIxCFTtZIyahlpyKKeTjUe78JTkfkzHq9x//2S1HxxCRvjxD+SSz8Gyuuv7HzWtcipHn8PblN9agZ5usfFuwus/99oMUXTA7FrgT7Fu8M0areEdIjhTyrdcKMroP3huxnTkC93Er2ob/0cCHwTW2rKJdIYY9ngKuMxHp+gOqDyxInKgnNtcJeSLs90E3GRtPZyLoLi8ES9CLrUCs8ygPHk9KD8ZGLR1oSL2+mT15/IVbtBEKfxvGjqmxHsbEgKVHvrLAvGAghxb2qM7VakxG4o3be2zgT/GAd1XFfTWsD1a61N2aQ+MfuOt6FwxcB6EfSwDLsB5u+EfSMxHGCeG1hcsRDMI8UFC2Mi7lIiyYQI1gNmXdzQd7hkSIwrx4Op2gkrsmDZMprEEjx7XngEM+JyatsHbCipf6PJbJNl7ZNKNw3GCZ7tTmff3G1R6J9XIWvKEToQtCrWyZrfkCIPoTP8UMY8qmK4nYc8DLiiH9/OTjhzIOx31ijeNiH96ni+IIvo6NOEkaYsZw70U3kWZow01lP56c79HjJTc2f93ICs4DQ8UeUOzzL4Pk8Mh466/Ko5bEDqu4Hcx9qcRnBo56ybGmJfeuvYL6RvC4R2tWN5rOCUufNtCRY81mz9Gq7fttmeUyTzGagA5bn4dFR+KESmQrAjLU0SrTSoypHTEKC4mogvkTlqSSiRkF2NXy532OEC13OdL04i3uoWnIO4shRT9nDWJYssBpied+0t1pHeV1e4V2W7ql6q9bGXzB4FSXct4dGbnUQwn7JHHoFmdIA0Iyj5/zFU67z2jMEBDFt3v9N3NVVBha/qGWHBMYydhvlFywHWSWjW2TYMqaPZNrqu9bTemGYx+GphJyeqcbrMgxDwBbP27AiQJ37kYunbEsttSsUAvTOHiVtPmKq3pOT0v35hW1vUJ8Ez4gNawdJQuN4VjVD0jBdtUvUFjpPpRiNcWRzf9ntyz9JWKdv2LFEL/UN8YBCZQcJJKq1Cv8opNZkQEvfR6KZ3AE0HpVV5QO4X8tD/GByGdfGb/IXYRSgpVz3vUlujn9T6rDUAF4YvF2qZgQ0UTkTLoKr+GQ2L8Vpl417RCvLouwZpi5JPBtUeqJqPOpk1x5LwYNtGWtDROxHJZXTlvP8FqKBYVk0puV/XKzqjpYWe5UWMeqBFgwvZGVSkY/dPKCjfZFqR3+2GZLZsUwpvUPvh4GLPNmZmOJf9dlEneMrp+UkrHsrHMDQsJcj/S1JcZ6PblUMwXAhmPEHJsW3wj9j8ZyIZAJVJi+dhp03ol07Eg5Mhiwt0mFBXnSzWdTzscwqIchL/JnnUASCGFcTwNyTf5Xu/nbCy3G7bIKni5z3djQEhPXbcikkJ9Z5F30FZiJ4L1nw+/ehzCqX9/edH01jLnzTG33BRCnL75CJQfgh5R7uyb7BNd/MGfSVHmNU/lnQRsRnWN+kHWfwki7vF42TKfNN72NjkljrP3fBadHvQSz0CXPTEIfUmcXKTE9rfdatN/k2V9ovr9HFAuH3OjT1tBYa2drB1Nw/ZUzocdUzcYS0pH5OcXhHcTcGvgvlIeTYhjKRfAIToy4m202oSAzoKXbSZQLZDJCx5hgB",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Nothing in this export points to a specific cause, and the referral timing change doesn't explain the dip.\n\n**Size of the drop**\n- Conversion went from about 8.05% (Days 1-21) to 7.78% (Days 22-28), which is the 3.3% relative drop Maya saw. In absolute terms that is only about 0.27 pp.\n- Daily conversion in the previous three weeks already ranged from 7.60% to 8.48%. Week 4 at 7.80% is lower than Weeks 1-3 (7.96%, 8.13%, 8.08%), but not by much. The Day 22-24 values (8.16%, 7.68%, 7.93%) look normal.\n\n**Maya's referral hypothesis**\n- Referral conversion fell 0.27 pp, which is about the same as or smaller than the drop in paid (-0.36 pp), email (-0.31 pp) and chrome (-0.36 pp).\n- Referral visits barely moved (-0.4%). The drop is not concentrated in the channel Maya named, so the data doesn't support attributing it to the referral timing change.\n\n**Other candidate causes**\n- **Tracking issue:** Analytics signups are about 97.9% of backend accounts before and 98.0% after. This holds on web too (97.3% before, 97.5% after), despite the Day 23 change to web step recording. Recording is consistent across the change.\n- **Product bug:** The new iOS 6.17.0 converts at 8.87%, in line with 6.15.3 (8.55%) and 6.16.0 (8.89%). The shift from older iOS versions to 6.17.0 is a normal rollout. Nothing is broken in a specific platform, version or browser.\n- **Traffic mix change:** Visit volumes by channel and country moved by less than 2%, so there is no mix shift.\n- **Bot or spam traffic:** Visits are stable and the drop is not concentrated anywhere, so there is no sign of bot inflation.\n- **Seasonality:** Last year's conversion was flat at about 8.0% across the same weeks, so there is no seasonal dip.\n- **Pricing or plan change:** The Day 23 trial-terms wording change is a possible small contributor. But the effect is spread thinly and evenly, with no segment showing a clear break, so I can't separate it from normal variation.\n\nOverall, the decline is small, spread evenly across segments (some are flat or noise-level, e.g. IN -0.06 pp and firefox +0.02 pp), and none of the specific changes leaves a distinct signature. The trial-terms change is the main thing worth watching if the dip persists.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3661,
+          "output_tokens": 1873,
+          "output_tokens_details": {
+            "thinking_tokens": 959
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7369,
+  "collected": "2026-12-14T00:22:34"
+}

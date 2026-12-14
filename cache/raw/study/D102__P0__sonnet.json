@@ -1,0 +1,61 @@
+{
+  "custom_id": "D102__P0__sonnet",
+  "scenario_id": "D102",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 8.04% (Days 1-21 average) to 7.84% this week. That is roughly a 2.5% relative drop, or 0.2 pp. Daily values in the prior three weeks ranged from 7.72% to 8.46%, so this week's range (7.69% to 7.94%) sits mostly within the earlier range, though it is consistently at the low end.\n\nChecking the candidate causes:\n\n- **Tracking issue:** The web event was revised on Day 22, but backend vs analytics accounts are consistent. Web analytics/backend is 2049/2080 (98.5%) before and 2039/2069 (98.6%) after. Android and iOS ratios are also stable. There is no tracking discrepancy.\n- **Product bug:** No segment shows a collapse. The Android 4.4.0 rollout (with reordered fields) has conversion of 7.24%, which is slightly higher than the older versions. The web field reorder on Day 23 shows no web-specific cliff, and web is down only 0.20 pp.\n- **Traffic mix:** Visits grew evenly (+1.6% to +3.5%) across channels, so the mix has not shifted much. Referral targeting changed, but referral conversion is flat (-0.01 pp).\n- **Bots:** There are no spikes in visits or a conversion collapse in any specific segment.\n- **Pricing/plan change:** The trial terms wording changed on Day 1, before the baseline period. There is no step change this week.\n- **Seasonality / year over year:** Last year conversion was 7.96% to 8.03% in these weeks and 7.98% in week 4, so last year had no seasonal dip. This year's week 4 is 7.84%, a small drop.\n- **No real change:** The drop is small (0.2 pp) and spread across nearly every segment slightly, with no segment standing out and no matching mechanism. The daily numbers are within normal noise given the prior variation (e.g., Day 16 at 7.72%, Day 3 at 7.72%). The mild declines in paid and iOS are small enough to be noise. The Android version shift is just a normal app rollout with no harm.\n\nThe most consistent explanation is that normal variation explains the movement, with no real underlying change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3640,
+    "output_tokens": 780,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D102__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCLPFH1Qnj8aLP8Q7",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 8.04% (Days 1-21 average) to 7.84% this week. That is roughly a 2.5% relative drop, or 0.2 pp. Daily values in the prior three weeks ranged from 7.72% to 8.46%, so this week's range (7.69% to 7.94%) sits mostly within the earlier range, though it is consistently at the low end.\n\nChecking the candidate causes:\n\n- **Tracking issue:** The web event was revised on Day 22, but backend vs analytics accounts are consistent. Web analytics/backend is 2049/2080 (98.5%) before and 2039/2069 (98.6%) after. Android and iOS ratios are also stable. There is no tracking discrepancy.\n- **Product bug:** No segment shows a collapse. The Android 4.4.0 rollout (with reordered fields) has conversion of 7.24%, which is slightly higher than the older versions. The web field reorder on Day 23 shows no web-specific cliff, and web is down only 0.20 pp.\n- **Traffic mix:** Visits grew evenly (+1.6% to +3.5%) across channels, so the mix has not shifted much. Referral targeting changed, but referral conversion is flat (-0.01 pp).\n- **Bots:** There are no spikes in visits or a conversion collapse in any specific segment.\n- **Pricing/plan change:** The trial terms wording changed on Day 1, before the baseline period. There is no step change this week.\n- **Seasonality / year over year:** Last year conversion was 7.96% to 8.03% in these weeks and 7.98% in week 4, so last year had no seasonal dip. This year's week 4 is 7.84%, a small drop.\n- **No real change:** The drop is small (0.2 pp) and spread across nearly every segment slightly, with no segment standing out and no matching mechanism. The daily numbers are within normal noise given the prior variation (e.g., Day 16 at 7.72%, Day 3 at 7.72%). The mild declines in paid and iOS are small enough to be noise. The Android version shift is just a normal app rollout with no harm.\n\nThe most consistent explanation is that normal variation explains the movement, with no real underlying change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3640,
+          "output_tokens": 780,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7262,
+  "collected": "2026-12-14T00:22:34"
+}

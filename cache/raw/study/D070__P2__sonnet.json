@@ -1,0 +1,66 @@
+{
+  "custom_id": "D070__P2__sonnet",
+  "scenario_id": "D070",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The iOS 7.16.0 release on Day 23 doesn't explain the drop.\n\n- **iOS 7.16.0 is not the problem.** Its conversion is 5.57%, in line with the older iOS versions (5.48% and 5.38%). iOS had the smallest platform decline (-0.12 pp), and the iOS 7.14.3 and 7.15.1 versions it replaced dropped by about the same.\n- **The analytics event change on Day 24 did not distort tracking.** Analytics signups as a share of backend accounts are the same before and after: 97.6% (2113/2165) in Days 1-21 and 97.4% (2034/2088) in Days 22-28. For iOS it is 98.4% before and 98.1% after. The backend itself shows about a 3.6% drop in accounts per day, so the decline is real and not a tracking artifact.\n- **Nothing is concentrated in one segment.** Visits are essentially flat in every segment. Conversion is down slightly almost everywhere (platforms -0.12 to -0.22 pp, channels -0.14 to -0.30 pp), while AE and Firefox are flat or up. Android, which had no change, fell as much as web, which had the Day 25 button move.\n- **The size of the drop is close to normal variation.** Weekly conversion was 5.16%, 5.15%, 5.17%, then 4.99%, so this week is about 0.17 pp lower. Individual days ran from 4.72% to 5.41% in earlier weeks, and this week's range (4.73% to 5.33%) sits inside that. The prior weeks were unusually tight, so this week looks like a mild dip rather than a break.\n- **Other explanations don't fit.**\n  - There is no channel or country mix shift, because visit volumes are stable.\n  - There is no bot signature: visits are stable and starts-to-signups ratios look normal.\n  - Year over year, the same week last year also dipped slightly (5.09% to 5.07%).\n  - The pricing change was on Day 4 and did not move conversion in the following weeks.\n\nThe most likely explanation is normal fluctuation with a small, diffuse softening. It is worth re-checking web conversion for Days 25-28, after the button move, but the export doesn't show it as a separate problem.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1456,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D070__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCV4sqFbAw4LMzw1Q",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "The iOS 7.16.0 release on Day 23 doesn't explain the drop.\n\n- **iOS 7.16.0 is not the problem.** Its conversion is 5.57%, in line with the older iOS versions (5.48% and 5.38%). iOS had the smallest platform decline (-0.12 pp), and the iOS 7.14.3 and 7.15.1 versions it replaced dropped by about the same.\n- **The analytics event change on Day 24 did not distort tracking.** Analytics signups as a share of backend accounts are the same before and after: 97.6% (2113/2165) in Days 1-21 and 97.4% (2034/2088) in Days 22-28. For iOS it is 98.4% before and 98.1% after. The backend itself shows about a 3.6% drop in accounts per day, so the decline is real and not a tracking artifact.\n- **Nothing is concentrated in one segment.** Visits are essentially flat in every segment. Conversion is down slightly almost everywhere (platforms -0.12 to -0.22 pp, channels -0.14 to -0.30 pp), while AE and Firefox are flat or up. Android, which had no change, fell as much as web, which had the Day 25 button move.\n- **The size of the drop is close to normal variation.** Weekly conversion was 5.16%, 5.15%, 5.17%, then 4.99%, so this week is about 0.17 pp lower. Individual days ran from 4.72% to 5.41% in earlier weeks, and this week's range (4.73% to 5.33%) sits inside that. The prior weeks were unusually tight, so this week looks like a mild dip rather than a break.\n- **Other explanations don't fit.**\n  - There is no channel or country mix shift, because visit volumes are stable.\n  - There is no bot signature: visits are stable and starts-to-signups ratios look normal.\n  - Year over year, the same week last year also dipped slightly (5.09% to 5.07%).\n  - The pricing change was on Day 4 and did not move conversion in the following weeks.\n\nThe most likely explanation is normal fluctuation with a small, diffuse softening. It is worth re-checking web conversion for Days 25-28, after the button move, but the export doesn't show it as a separate problem.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1456,
+          "output_tokens_details": {
+            "thinking_tokens": 666
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7342,
+  "collected": "2026-12-14T00:22:34"
+}

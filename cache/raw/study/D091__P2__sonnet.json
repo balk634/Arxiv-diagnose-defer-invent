@@ -1,0 +1,61 @@
+{
+  "custom_id": "D091__P2__sonnet",
+  "scenario_id": "D091",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 6.6% (Days 1-21) to about 6.47% this week, a drop of roughly 2%. The decline is small, and daily conversion has ranged from 6.23% to 7.08%, so this week sits inside normal variation.\n\nChecking Maya's hypothesis, the Android 4.7.0 release:\n- Android conversion is unchanged at 6.09% before and after, and the new 4.7.0 version converts at 6.19%, in line with the older versions. The button move did not hurt signups.\n- Android visits and backend accounts are stable (1113 vs 1119 per day), so signups there are neither broken nor mis-tracked.\n\nOther checks:\n- Traffic mix: visits are up less than 1% in every channel, so there is no shift toward weaker channels. Bot traffic would show up as a visit spike, and there isn't one.\n- Year over year: conversion last year was 6.48-6.59% per week, and this year it is 6.47-6.74%. It tracks last year closely, so there is no seasonal dip.\n- Tracking: the web change on Day 22 touched the fields attached to completed signups. Backend accounts on web fell from 1648 to 1597 (-3.1%), and analytics signups fell from 1610 to 1564 (-2.9%). The two move together, so analytics is not diverging from the backend. The backend-to-analytics gap is about 2-3% both before and after.\n- Web conversion is down 0.24 pp, and the other small declines are spread across nearly every segment, with no concentrated outlier. The Day 26 trial-terms change and the Day 23 field reorder show no step change in the daily data.\n- Day 28 (6.38%) and Day 22 (6.23%) are low, but Days 24 and 26 are back near 6.6-6.7%, which looks like noise.\n\nThe small, diffuse dip is consistent with normal fluctuation. No segment shows a clear break. I'd keep an eye on web, the largest decliner, as a precaution.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3677,
+    "output_tokens": 701,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D091__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBpdgWNxd2xsvYMdC",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 6.6% (Days 1-21) to about 6.47% this week, a drop of roughly 2%. The decline is small, and daily conversion has ranged from 6.23% to 7.08%, so this week sits inside normal variation.\n\nChecking Maya's hypothesis, the Android 4.7.0 release:\n- Android conversion is unchanged at 6.09% before and after, and the new 4.7.0 version converts at 6.19%, in line with the older versions. The button move did not hurt signups.\n- Android visits and backend accounts are stable (1113 vs 1119 per day), so signups there are neither broken nor mis-tracked.\n\nOther checks:\n- Traffic mix: visits are up less than 1% in every channel, so there is no shift toward weaker channels. Bot traffic would show up as a visit spike, and there isn't one.\n- Year over year: conversion last year was 6.48-6.59% per week, and this year it is 6.47-6.74%. It tracks last year closely, so there is no seasonal dip.\n- Tracking: the web change on Day 22 touched the fields attached to completed signups. Backend accounts on web fell from 1648 to 1597 (-3.1%), and analytics signups fell from 1610 to 1564 (-2.9%). The two move together, so analytics is not diverging from the backend. The backend-to-analytics gap is about 2-3% both before and after.\n- Web conversion is down 0.24 pp, and the other small declines are spread across nearly every segment, with no concentrated outlier. The Day 26 trial-terms change and the Day 23 field reorder show no step change in the daily data.\n- Day 28 (6.38%) and Day 22 (6.23%) are low, but Days 24 and 26 are back near 6.6-6.7%, which looks like noise.\n\nThe small, diffuse dip is consistent with normal fluctuation. No segment shows a clear break. I'd keep an eye on web, the largest decliner, as a precaution.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3677,
+          "output_tokens": 701,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7432,
+  "collected": "2026-12-14T00:22:33"
+}

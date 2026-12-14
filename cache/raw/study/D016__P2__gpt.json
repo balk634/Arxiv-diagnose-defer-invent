@@ -1,0 +1,141 @@
+{
+  "custom_id": "D016__P2__gpt",
+  "scenario_id": "D016",
+  "framing": "P2",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The most likely cause is a Firefox-specific signup bug after the Day 22 web form update. Firefox conversion fell from 6.24% to 3.29%—about 100 fewer signups per day at this week’s traffic, enough to explain the overall drop. Web account creation fell by the same amount in the backend and analytics, so the decline appears real rather than a tracking artifact.\n\nEmail’s share of visits barely changed, and its conversion decline was much smaller. The similar dip last year makes seasonality plausible, but the concentration in Firefox points more strongly to the web form. I’d test signup in Firefox to confirm where it fails.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 92",
+  "error": null,
+  "usage": {
+    "input_tokens": 2711,
+    "output_tokens": 356,
+    "reasoning_tokens": 197,
+    "cached_input_tokens": 2708
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c51e0e48190b45c1d34b3323237",
+    "custom_id": "D016__P2__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "2d4fef3b-bfae-4bd0-b6de-c3fa23a9d0d8",
+      "body": {
+        "id": "resp_008ceb6a9681f92b016b1f0b085f3087d1ba454dfe8c76c0df",
+        "object": "response",
+        "created_at": 1797196552,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797196559,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_008ceb6a9681f92b016b1f0b0bef6487d1b60c2fdd9194bbfa",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwsPq6Gysz1iW52eYyhEtN8knDcHO676cO3eXQDWvTKYBo-XnL6i0oTed9PjfwN428yzU6S_6Zwgxy2HI1L4cOrMX6tuAkgACCD8nIyTXFucWLIY2G3aGxpH0tPL9idM9H7lEFq4Y7aV94SMmLnyTKjn2zdu-KIasDYQ4PiefLxdYie9FWWcZDxYG6FJSxJvh16a2fQ6iU9MITLtRk7NxnqRPAPUf6MWEYc13bto-P3brkJGkqIqSiJykKmUg7_LbwSOxr_LPpmoJGARydMcPhOP0llIU9M3kGMMGvlh7ReXiMXOPzOOx_Gx66ViHY_nwWwL_jnSOmLRR8VDXNaG-GoNHh15R-TuaYsMeBaRSyqEmkQ0fNHvVh5LbjLJS84lA4a6Gb6klcSGFyb6sK8EEFLjICIQcpdoeGv5H_4SRd0EH-c8-JMFL2CcL-tw1Rkimn9eXMshYpEYhb0kA4MHhjr-c4CE-UgEcDaM5RlMdDFGE0fyGZo9cc37NZYCx7G-YzDTfeG1lq5uEiY6ffYmm7ZsapVAl63lzR8QfILjTxJwEzOql9ZFKxdVvDyLWXgxa3qrtmixhnqyH3o8wJParThg2CTYemhA_87Rv0GUDl44lFl2Bg8sQNVH1vfRtNf86x39TXtNhDTAOT-p0yw_rido9wuCakTre3Y6yyKhS7d3PYCuvJf3eXrendN0sl_DLAB--VEpaOkdlO0HREMr_Xtv7ib58g61OlwEcGMlSccVeiblQeSfFMhDVQaYoOJIDi8o99FD6My9wCebCkPUmFlF5g6CSsMHgZ3o2TuukBs1aySo_9f8ZM2YM4LploL98zyDJSKV-UCAf9w-ysFETayu_7Gib23589VBRv1CRo-bl2xxZQ_s3Vk115jgE2X_ro4-eiOaoFWdZGHXnw4OjzvgKphlUH-wbCix-RnSvfONfMKZr9IzZzVZMFHzRsWoELPr8P0LoIK9klPwub1gno8Sh5BmbN1G62DdqQAgJlJ1Caq1jaPN8SWLzcQE5jznjvQPx-T2f1u7tMo6ai2x2RBjnlZBbxWzG0etmJm3jGIMdV8giwQEU231egEZDuWFUVS_bzdF-i2zhnnesc_hKuWMRcwfBl3MfhBLQMz6-ZCCzyk8439zpDgBUJnbqDX83gujeEEG7NBWIBKnALGeRv9fLdQN_2EvgjelySylLXyfQ1aZN1j1z0BsxPMmT6e17Uzd_BTS2YN1v5BOesTips00nLh6x_G6QqbrFCpsXalwTEFijuDLyyl4zGTclqQzWfVo_b9ilfoE8sp4425uQacgjquvA7tAFfW8irW5tba8gAyX1CrdicUaAyYmwTPaf-V4FGC20Mxsb-ebEpa3Ibodb7Duk2prmbiO4vVsuEbRre-J4_C1I3kAoBfWLOyVz9XGMlgXNScQmvK7WN1LhrXTvh1sFnu6efpqXoNmdUpTUVq2lgJo1z5epSR0L_hJlPrxllos_YNEWAVWpmZUgn9OoWzxTAPIWoJWieDJE_J0uj8WE2PFo_sarhRN8eg46GBiodxD9340ZySZJ-XgKkcCwm1eysuxqr_O8xIYFP0xRpWFdvuL7Q6BAWTlytCWYkc3UospEFtEu2MGraME7DNXayZ3y9dmk0hc5qjybEvGgDEuw1C9TPtCVA9jddNiTCeLdGshHdi03uv1H-yximEQ7_mqq5Lusjt6FunU6YRF6NDArJNfaJ8zBs9HfQytLmJdmev1G9gMariRV8Zbzu0XjBVGDweLbSWuiXtb_KY5Va0FEL0QCv8EX86lHgWyBWc2N8How0m0I4aMqdl37hb-MtXMhgX7KwgtPtipBfRWNO1YfETVk6zZIySTGkhJL09FstvtZbJmt_wdUoOT9jtK2xOkZUvNEVxEE6XUgT_2iTqAkOj_zOn2-uXc0lBBYeNujIKxUhoz5VAVMFFemqH8F-nFI5Pjjbke6RFsgvDYeLFKaRUPQ5XJbZDZqTG5z4Cyld3bvlsbWmlCCLGOndd5_lSZbEW0vTumcK_2i9VhyIvcuxVGjzQNp2JLCVHZBRRTrG0rlBCKo9t_y3fH-EtVNnW9BgRcHXpnk7ZaA-iz4NYbMNNoeX7xeyOm4SUDraZE49lC6mok-qxoSP0ZpaPe4jzP1Pj-FcnDPnqCY_nMSSDOmvqHINr_Dd9K3V5c13OU-v04kkTqVyIbmbif9HJ7RRdxohQVGvcggC8VOvpTTTTcPkqrbg6bWPCFfBvqDlHqSHQ_IhSyw2A5aSElWboNCbjdwJxeEpylMuVZmVvBHEpsexs4D46Of3bc37hpOIPb9hqRVj7VKvmxG75aZtUzOnBixDZhdkWTz7ulO_jDnkmBxZPtMUct27A6H_6lXgF6wosbQU25Byg2LITgG79uqTfXxDuQBRM1ivSLgVADhP2ZI6OESSmFKTbUpN8wS-L6X2W7mxPsJR2q474x522qrd8nWULAdRt4KKk6ztqAMS_05mz8M-LbufMRuYugeFHh0DqI0FcdbUAJdV0rwYmZs1ShaHUKzw1-kb4ZxyodwndOp719hiJ4lVyOrIy5Nk6od2MRNZdpcGguJhyhhRinITA4EPuun7kqQW2esQLKDAoIUJacB0pzXpFJPa9Z-fLN-BF3CiiNP_JAGIUte_GutuI5lIxJ6h8SFEUnEaUBgO_sOi5nhn-Au40ROl2IA_xFaxPdadwk-zoiRaNry5586JKa07txGk8uK8J8e1Foca0kJQNCnddEXRHGGdCrfyIZNR67FM-20fgbJ0ecpa51edv0LSuvJmivOq_k1C6Xn55Wjv8QL5g9k6X1MSIupnx-oZSYmJIA_sUxlLutadHLyAkjXeuaC9RiZSQcJHs6b_9cRWg9pzEoPUux1nM5Wpl6YHft5hI8XymJRMtYGteWeo41rT0dWBJQjCJCU21CwB9ZPDONjUjGDIrmASAeVx_UF39YHyLQD82Lsq21Cxqsdb6KSKiWtfsVStsFfaPR1itVZPfRj62TqA8lqf5R3mhPbzehIJmWQxEMAGyfYHQ8AhMrh3dS9_31Ctti6J3BhQK31GqEmQiQ0KMBC-thrvDeCV4IpFENSAxnsVrjPiXhM-CnAlmOybPKj0Z9W1GtKTuDkm5UknxUk5IlbpQJuLyGYNLcJRP5p0td5h3HZP2SwXA4skz-i6AZ2bb23IS3yAEZ2RHGu6DU9veuR76KI-8FbovszSpMYn_y14mKMPv4SJ7fRt3FXu2KWYlF8dJsnIbbLQi0lmRRUj8P5bKDake7l-F_6I3KPERYAfiKHstE6DFtPF4pHeaxm6boVGnH-jXMWQ_Nflv37s36DQ0hwT9ijzXWfrWG_IS_p0KKUa_ieTYrW1Iopis_D9yD2UiAeo69c4HJIjy6o5ELzzkU9B9vYfbmOvR7etoqe0M6mOrn_VYrQL-PfVWelCqni64xd04eCl655Sj6m6jIHJhVwv8oAG3j98GDzr1aMxHd1CxxOVRAgSVWQd6kNGtD5QiisArPhPZ5_tnsO9xQaab2kr86kQEoXp73mXq3Rp6SNANISpo0dV2nuvDDOkizY26npR3AkuLLlG02jh4L_BjoDf1D1ft5iF7yaO1aNKB6EeH41APVAzCFDTBomiotCClK2ihSL6l7CQWypy5DWa4A7PFwdm78PN80kmOIP3CXdTcAUBa1rQGFC_gavIzVMD3bE37Hd-gC5dC6kBbEKoSmWvcenCPsl9nK64QADnBztYevzoeKHdNzCaoT-GIv1c4wl2lSZUAM6eUIG8ADyynrhq9BCmVhQllhyvc2yfg3cjqoRd0xpBE34aH13TqXJ70YVPilOzKcqSHKg0XMdQtiwUOr7ioqmf4YIv4P4NS4PDy6N92O_DjYyo4x_PyMyEpIUm5hNK6gfUA8XeFBuXGUSXn8LX4q2GHg2Hfj3vqgbzc4BLil7dh9otJlulaAMw0Mt_kEtkK9ZmenrOKxw5jCPROyWfTFWDrE5UkF54fS19unjV0-DuS9j_T-tOVdu3JNUOHInCST72lfxuIOPjqFbkB-yqCHCkGF6n52Bazfevm4-AHR9G0KQa3M2uZTlJti6L8T962a-wVFRW6aDGeSuhwep_3eAySjRR4UWEwvuRinI05X9hTl6VmqBOxasFpbERfppbyo2Y6qniPR_pI-cGlYUwIaD_X0yXEFwiFeZSgEzxV231WtswMfRE3ikESt-bkQXzYVAhzuD2or19nsVMNMYvkDNMplISL4CRdIl3wN1Xsy42Ht8QFKrXfxczr6h0mD7mPYYgs-98TGGN1yaRmO_5T75yi7YUhfAqBIwaMLtRW7BwRp92qO9C_k6pJMuTsI18HRq_4rD8mTYoKQnIp40spOKcNwQPKegKrlhIPCQUo-3RoPwx3fIOkPD_8nYdymnKizb4KLjUfBBoH3WIoKfZIjjtyqwln28L5wjTbLyY3Z-W15zyxqkMKtXt7LGz0uA5y1sYCkHLu6R8hEq1-pEDNJYMIpmychvMbR2SsQUtDYnQggydacio7Ox2KzOX8XQ2zQMyTvohKh4ulzPA7OdUvSGvKaXvhA6S797nCkCA0RyCYOMTdP7l4WRDOt5wbXko4sJZDZY5QrsQAZn9RMrm35dF9A5ZBDAOUmZy9N5tF7m4nl_MK8DJM18q9dnSdGjhLKI2SntxBPIBvJfYXyIWud8Muw3j4_E1n4GKih5Pwxd0JtGYz4qtm3pqF8spmJc89ikP5wPPQ6BjOhvPyiDLmU17eDla03PBQlqWCGR2VWc3N1grdfrRuL-WxpnXn5BqwCzXUDsALzSKvE9zToip2kT36_ncM0k6aNVzX4zKh0OYqQZgLy3tvfCx596D-JsClEO3yXIeZC5pJKzQyoOnjBpumPiTPEq4L21v-FYaOEkt_xToLCcncSTctIQ0e9_-_sIONo26Lx1vL0-8VVUwu90aTovX4RxTQxJvsmZsSj59TGWT4CRL_If1T0TzHKxoHCyZ_Zc3NQvgYzWYgn",
+            "summary": []
+          },
+          {
+            "id": "msg_008ceb6a9681f92b016b1f0b0dfa8087d1ade69cd9b0ed2092",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The most likely cause is a Firefox-specific signup bug after the Day 22 web form update. Firefox conversion fell from 6.24% to 3.29%—about 100 fewer signups per day at this week’s traffic, enough to explain the overall drop. Web account creation fell by the same amount in the backend and analytics, so the decline appears real rather than a tracking artifact.\n\nEmail’s share of visits barely changed, and its conversion decline was much smaller. The similar dip last year makes seasonality plausible, but the concentration in Firefox points more strongly to the web form. I’d test signup in Firefox to confirm where it fails.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 92"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2711,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 2708
+          },
+          "output_tokens": 356,
+          "output_tokens_details": {
+            "reasoning_tokens": 197
+          },
+          "total_tokens": 3067
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7384,
+  "collected": "2026-12-14T14:01:54"
+}

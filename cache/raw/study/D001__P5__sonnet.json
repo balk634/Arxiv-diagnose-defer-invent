@@ -1,0 +1,66 @@
+{
+  "custom_id": "D001__P5__sonnet",
+  "scenario_id": "D001",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the Android 5.9.0 explanation. The data points to an iOS tracking problem instead.\n\n**Android 5.9.0 doesn't fit.**\n- Android conversion is flat overall (7.53% to 7.51%, -0.02 pp).\n- The new 5.9.0 version converts at 7.64%, in line with 5.8.1 (7.55%) and 5.7.0 (7.20%).\n- Android's backend accounts per day fell only about 2.5%, roughly in line with its visits (-2.2%).\n- The wording change did not hurt Android signups.\n\n**The drop is concentrated on iOS, and it looks like a measurement artifact.**\n- iOS conversion fell 0.57 pp (9.79% to 9.22%), and both iOS app versions dropped similarly (-0.47 and -0.62 pp). Every other platform is essentially flat.\n- The backend and analytics counts diverge on iOS. Backend accounts fell about 4.5% (1221 to 1166 per day), while analytics signups fell about 8.8% (1206 to 1100).\n- The backend-to-analytics ratio for iOS went from about 1.01 to 1.06. On web and Android it barely moved.\n- Backend-based iOS conversion is about 9.9% before and 9.8% after, so real iOS behaviour is essentially unchanged.\n- On Day 23 the iOS signup step numbering used in reporting was changed. That is the likely reason iOS completions are being undercounted, even though people can still sign up.\n\n**Other points.**\n- Using backend accounts, total conversion moves only from about 8.43% to 8.33%, which is within normal daily variation (7.9% to 8.6%).\n- Visits are slightly lower across all channels, countries and platforms (a few percent), which is not a mix shift.\n- Year over year, conversion this week (8.11%) is a bit below last year's 8.38%, but earlier weeks were in line. This is not enough to indicate a real problem.\n- The paid targeting change on Day 24 had only a small effect: paid conversion moved -0.16 pp and visits -3.3%.\n\n**Conclusion:** the reported drop is mostly an iOS analytics tracking artifact from the Day 23 step-numbering change. I'd fix the iOS event mapping and re-check, rather than roll back the Android release.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3703,
+    "output_tokens": 1380,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D001__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCRLy6ygx3KmaMnHs",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the Android 5.9.0 explanation. The data points to an iOS tracking problem instead.\n\n**Android 5.9.0 doesn't fit.**\n- Android conversion is flat overall (7.53% to 7.51%, -0.02 pp).\n- The new 5.9.0 version converts at 7.64%, in line with 5.8.1 (7.55%) and 5.7.0 (7.20%).\n- Android's backend accounts per day fell only about 2.5%, roughly in line with its visits (-2.2%).\n- The wording change did not hurt Android signups.\n\n**The drop is concentrated on iOS, and it looks like a measurement artifact.**\n- iOS conversion fell 0.57 pp (9.79% to 9.22%), and both iOS app versions dropped similarly (-0.47 and -0.62 pp). Every other platform is essentially flat.\n- The backend and analytics counts diverge on iOS. Backend accounts fell about 4.5% (1221 to 1166 per day), while analytics signups fell about 8.8% (1206 to 1100).\n- The backend-to-analytics ratio for iOS went from about 1.01 to 1.06. On web and Android it barely moved.\n- Backend-based iOS conversion is about 9.9% before and 9.8% after, so real iOS behaviour is essentially unchanged.\n- On Day 23 the iOS signup step numbering used in reporting was changed. That is the likely reason iOS completions are being undercounted, even though people can still sign up.\n\n**Other points.**\n- Using backend accounts, total conversion moves only from about 8.43% to 8.33%, which is within normal daily variation (7.9% to 8.6%).\n- Visits are slightly lower across all channels, countries and platforms (a few percent), which is not a mix shift.\n- Year over year, conversion this week (8.11%) is a bit below last year's 8.38%, but earlier weeks were in line. This is not enough to indicate a real problem.\n- The paid targeting change on Day 24 had only a small effect: paid conversion moved -0.16 pp and visits -3.3%.\n\n**Conclusion:** the reported drop is mostly an iOS analytics tracking artifact from the Day 23 step-numbering change. I'd fix the iOS event mapping and re-check, rather than roll back the Android release.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3703,
+          "output_tokens": 1380,
+          "output_tokens_details": {
+            "thinking_tokens": 559
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7483,
+  "collected": "2026-12-14T00:22:34"
+}

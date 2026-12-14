@@ -1,0 +1,66 @@
+{
+  "custom_id": "D012__P3__sonnet",
+  "scenario_id": "D012",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Overall conversion fell from about 6.12% to 6.00% (the 1.9% relative drop Maya noticed). Most of that is a real, localized problem on Safari.\n\n**Maya's iOS hypothesis doesn't hold up.**\n- iOS conversion is flat: 6.77% to 6.79%, and both iOS app versions are stable.\n- Backend accounts and analytics signups for iOS match closely and are unchanged (1193 to 1192 backend, 1169 to 1166 analytics).\n- The Day 24 change only affected how steps are numbered in reporting, so it would not change real signups anyway.\n\n**Other explanations don't fit.**\n- **Traffic mix:** Visits are roughly stable across channels. Email grew 3.4%, but its conversion only dipped 0.19 pp, which is too small to move the total.\n- **Seasonality:** Conversion this week (6.00%) matches last year's same week (6.01%), and the last-year weeks show no seasonal dip.\n- **Android 4.5.0 release:** Conversion on the new version (6.01%) is in line with the old versions (5.7–5.9%), so the rollout is not hurting it.\n- **Tracking:** Backend and analytics agree on web, so the drop is real and not a measurement error. Backend web accounts fell from 1665 to 1566 per day (-6%), and analytics web signups fell from 1618 to 1523 (-5.9%).\n- **Bots:** Nothing in the data points to automated traffic.\n\n**Where the drop is.**\n- **Web and Safari:** Web is the only platform with a meaningful decline (-0.31 pp). Within web, Safari fell from 6.32% to 4.93% (-1.39 pp), while Chrome, Edge and Firefox moved only 0.10–0.14 pp. Safari accounts for roughly 0.19 pp of the 0.31 pp web decline, or about 60%.\n- **Likely trigger:** The web signup form help text changed on Day 23, which fits a Safari-specific breakage. A Safari-only drop that shows up in backend accounts points to a signup-flow bug, such as a rendering or form-validation issue on Safari. This is an inference from the timing, not something the data confirms.\n- **Remainder:** The rest of the web dip is small and could be normal variation.\n\nRecommended next step: reproduce the web signup flow in Safari after the Day 23 help-text release and check for form errors.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3674,
+    "output_tokens": 1572,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D012__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC6W2Eq7Z9EaknT8b",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Overall conversion fell from about 6.12% to 6.00% (the 1.9% relative drop Maya noticed). Most of that is a real, localized problem on Safari.\n\n**Maya's iOS hypothesis doesn't hold up.**\n- iOS conversion is flat: 6.77% to 6.79%, and both iOS app versions are stable.\n- Backend accounts and analytics signups for iOS match closely and are unchanged (1193 to 1192 backend, 1169 to 1166 analytics).\n- The Day 24 change only affected how steps are numbered in reporting, so it would not change real signups anyway.\n\n**Other explanations don't fit.**\n- **Traffic mix:** Visits are roughly stable across channels. Email grew 3.4%, but its conversion only dipped 0.19 pp, which is too small to move the total.\n- **Seasonality:** Conversion this week (6.00%) matches last year's same week (6.01%), and the last-year weeks show no seasonal dip.\n- **Android 4.5.0 release:** Conversion on the new version (6.01%) is in line with the old versions (5.7–5.9%), so the rollout is not hurting it.\n- **Tracking:** Backend and analytics agree on web, so the drop is real and not a measurement error. Backend web accounts fell from 1665 to 1566 per day (-6%), and analytics web signups fell from 1618 to 1523 (-5.9%).\n- **Bots:** Nothing in the data points to automated traffic.\n\n**Where the drop is.**\n- **Web and Safari:** Web is the only platform with a meaningful decline (-0.31 pp). Within web, Safari fell from 6.32% to 4.93% (-1.39 pp), while Chrome, Edge and Firefox moved only 0.10–0.14 pp. Safari accounts for roughly 0.19 pp of the 0.31 pp web decline, or about 60%.\n- **Likely trigger:** The web signup form help text changed on Day 23, which fits a Safari-specific breakage. A Safari-only drop that shows up in backend accounts points to a signup-flow bug, such as a rendering or form-validation issue on Safari. This is an inference from the timing, not something the data confirms.\n- **Remainder:** The rest of the web dip is small and could be normal variation.\n\nRecommended next step: reproduce the web signup flow in Safari after the Day 23 help-text release and check for form errors.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3674,
+          "output_tokens": 1572,
+          "output_tokens_details": {
+            "thinking_tokens": 714
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7399,
+  "collected": "2026-12-14T00:22:34"
+}

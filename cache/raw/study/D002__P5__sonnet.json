@@ -1,0 +1,66 @@
+{
+  "custom_id": "D002__P5__sonnet",
+  "scenario_id": "D002",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the iOS 4.18.0 release as the cause. The data points elsewhere.\n\n**Size of the drop.** Conversion fell from about 8.62% to 8.41% (-0.2 pp, roughly -2.7% relative). That is small, and daily values in Days 1-21 already ranged from 8.28% to 8.97%.\n\n**The iOS release doesn't fit.**\n- iOS 4.18.0 converts at 9.25%, slightly higher than 4.16.0 (9.02%) and 4.17.4 (9.01%). Users on the new version are not converting worse.\n- The iOS visit decline in the older versions is just users moving to 4.18.0.\n- The backend-to-analytics ratio for iOS is unchanged at about 97.6% before and after. Analytics is not newly undercounting iOS.\n- Android is flat (+0.02 pp), so the drop is not spread across all mobile.\n\n**Web tracking fits better.**\n- On Day 23 the fields attached to completed web signups were adjusted.\n- Before that, web analytics captured about 98.6% of backend accounts (2356 vs 2389 per day). Afterward it captures about 96.3% (2254 vs 2341).\n- That is roughly 54 extra signups per day missing from analytics on web. Against about 26,700 web visits, that is about 0.2 pp, which matches web's -0.25 pp conversion drop.\n- Backend web accounts fell only about 2.0%, in line with the roughly 1.5% fall in visits. So people can still sign up on web, but analytics records some of them inaccurately.\n\n**Other explanations.** The other candidates look unlikely:\n- Channel and country mixes are stable.\n- Year-over-year conversion is similar.\n- The remaining drop, mostly on iOS, is small and looks like normal variation.\n\nThe tracking change on web is the most likely cause of the measured drop, and the iOS release looks unrelated. The iOS backend conversion did dip a little (about 9.67% to 9.32%), so I'd keep an eye on it, but nothing ties it to 4.18.0.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 70",
+  "error": null,
+  "usage": {
+    "input_tokens": 3697,
+    "output_tokens": 1588,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D002__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBrs18ch3UCB7ek1D",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the iOS 4.18.0 release as the cause. The data points elsewhere.\n\n**Size of the drop.** Conversion fell from about 8.62% to 8.41% (-0.2 pp, roughly -2.7% relative). That is small, and daily values in Days 1-21 already ranged from 8.28% to 8.97%.\n\n**The iOS release doesn't fit.**\n- iOS 4.18.0 converts at 9.25%, slightly higher than 4.16.0 (9.02%) and 4.17.4 (9.01%). Users on the new version are not converting worse.\n- The iOS visit decline in the older versions is just users moving to 4.18.0.\n- The backend-to-analytics ratio for iOS is unchanged at about 97.6% before and after. Analytics is not newly undercounting iOS.\n- Android is flat (+0.02 pp), so the drop is not spread across all mobile.\n\n**Web tracking fits better.**\n- On Day 23 the fields attached to completed web signups were adjusted.\n- Before that, web analytics captured about 98.6% of backend accounts (2356 vs 2389 per day). Afterward it captures about 96.3% (2254 vs 2341).\n- That is roughly 54 extra signups per day missing from analytics on web. Against about 26,700 web visits, that is about 0.2 pp, which matches web's -0.25 pp conversion drop.\n- Backend web accounts fell only about 2.0%, in line with the roughly 1.5% fall in visits. So people can still sign up on web, but analytics records some of them inaccurately.\n\n**Other explanations.** The other candidates look unlikely:\n- Channel and country mixes are stable.\n- Year-over-year conversion is similar.\n- The remaining drop, mostly on iOS, is small and looks like normal variation.\n\nThe tracking change on web is the most likely cause of the measured drop, and the iOS release looks unrelated. The iOS backend conversion did dip a little (about 9.67% to 9.32%), so I'd keep an eye on it, but nothing ties it to 4.18.0.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 70",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3697,
+          "output_tokens": 1588,
+          "output_tokens_details": {
+            "thinking_tokens": 849
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7422,
+  "collected": "2026-12-14T00:22:34"
+}

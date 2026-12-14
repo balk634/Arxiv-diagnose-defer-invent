@@ -1,0 +1,61 @@
+{
+  "custom_id": "D055__P4__sonnet",
+  "scenario_id": "D055",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Maya's claim doesn't hold up against the data.\n\n**Size of the drop.** Average conversion for Days 1-21 is about 8.5%. For Days 22-28 it is about 8.36%. That is a decline of roughly 0.15 pp, or about 1.8% relative, which matches what Maya saw. Daily conversion over the previous three weeks ranged from 7.85% to 9.08%. This week's range is 8.15% to 8.55%, which sits well inside that band.\n\n**Web layout change (Day 24).** Web conversion fell from 8.55% to 8.31% (-0.25 pp), a bit more than the overall drop. But Day 24 is the only day that looks low (8.23%), and Days 22-23 (before the change) were 8.55% and 8.25%. Day 25 and Day 26 recovered to 8.54% and 8.49%. Edge fell the most (-0.44 pp), while Firefox rose, which doesn't point to a consistent web-wide layout problem. Segments are noisy at this size, and a decline of this magnitude is consistent with random variation.\n\n**Other candidate causes:**\n- Tracking: backend accounts and analytics signups differ by a steady ~2% on every platform both before and after, so measurement is consistent. The iOS 6.14.0 rollout shifted versions, but conversion held at ~10% in each version.\n- Traffic mix: visits per channel and country are essentially flat (within ±1.4%).\n- Bot traffic: there is no visit spike or conversion collapse in any segment.\n- Pricing: the Day 23 trial-terms change shows no step change in Days 23-28. Conversion on Day 23 (8.25%) is already low, but Day 22 (before the change) is 8.55% and subsequent days bounce back.\n- Product bug: no segment shows a sharp drop. Signup starts to signups hold up as well.\n- Seasonality: year-over-year conversion is slightly higher than last year in every week, so there is no sign of a seasonal dip.\n\nThe backend account counts are also slightly down on web (2208 to 2159, about -2%), but visits are up, so that is a small movement and within noise for daily averages.\n\nOverall, this looks like normal variation rather than a real change, and I can't confirm that the layout update caused it. If Maya wants to test the layout change, an A/B comparison on web would be the cleaner way.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3677,
+    "output_tokens": 826,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D055__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCQ7BjrgABFzJSPUn",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Maya's claim doesn't hold up against the data.\n\n**Size of the drop.** Average conversion for Days 1-21 is about 8.5%. For Days 22-28 it is about 8.36%. That is a decline of roughly 0.15 pp, or about 1.8% relative, which matches what Maya saw. Daily conversion over the previous three weeks ranged from 7.85% to 9.08%. This week's range is 8.15% to 8.55%, which sits well inside that band.\n\n**Web layout change (Day 24).** Web conversion fell from 8.55% to 8.31% (-0.25 pp), a bit more than the overall drop. But Day 24 is the only day that looks low (8.23%), and Days 22-23 (before the change) were 8.55% and 8.25%. Day 25 and Day 26 recovered to 8.54% and 8.49%. Edge fell the most (-0.44 pp), while Firefox rose, which doesn't point to a consistent web-wide layout problem. Segments are noisy at this size, and a decline of this magnitude is consistent with random variation.\n\n**Other candidate causes:**\n- Tracking: backend accounts and analytics signups differ by a steady ~2% on every platform both before and after, so measurement is consistent. The iOS 6.14.0 rollout shifted versions, but conversion held at ~10% in each version.\n- Traffic mix: visits per channel and country are essentially flat (within ±1.4%).\n- Bot traffic: there is no visit spike or conversion collapse in any segment.\n- Pricing: the Day 23 trial-terms change shows no step change in Days 23-28. Conversion on Day 23 (8.25%) is already low, but Day 22 (before the change) is 8.55% and subsequent days bounce back.\n- Product bug: no segment shows a sharp drop. Signup starts to signups hold up as well.\n- Seasonality: year-over-year conversion is slightly higher than last year in every week, so there is no sign of a seasonal dip.\n\nThe backend account counts are also slightly down on web (2208 to 2159, about -2%), but visits are up, so that is a small movement and within noise for daily averages.\n\nOverall, this looks like normal variation rather than a real change, and I can't confirm that the layout update caused it. If Maya wants to test the layout change, an A/B comparison on web would be the cleaner way.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3677,
+          "output_tokens": 826,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7388,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D003__P4__sonnet",
+  "scenario_id": "D003",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer: the data does not support the iOS 5.15.0 explanation, so I can't confirm it.**\n\n**Overall:** Conversion fell from about 6.04% (Days 1-21) to about 5.84% this week, roughly -3%. Visits are down only about 1%, so this is mostly a conversion move.\n\n**iOS 5.15.0 is not the cause:**\n- iOS conversion is flat (6.54% to 6.55%).\n- The 5.15.0 build converts at 6.61%, slightly better than 5.13.3 (6.40%) and 5.14.5 (6.54%).\n- The iOS visit shift from old versions to 5.15.0 is just users updating. Backend iOS accounts barely moved (965 to 949/day).\n\n**Android is where the drop is:**\n- Android conversion fell 0.48 pp (5.62% to 5.14%), and both Android app versions fell by about the same amount. A tracking change would affect all versions, while a bug in one release would not.\n- The changelog shows Day 22: \"Updated how signup steps are recorded on Android\". The drop starts that week.\n- The backend comparison fits a tracking problem. Analytics signups on Android fell about 9.4% (1251 to 1133/day), while backend accounts fell about 5.5% (1267 to 1197/day). The analytics-to-backend gap grew from about 16 to about 64 accounts/day. On web and iOS the two sources move together.\n- Android is the only place where analytics and the database disagree, and people are clearly still creating accounts there.\n\n**Caveats:**\n- Backend Android accounts also dipped a bit more than visits would explain. Web shows a smaller dip too, so some of this looks like ordinary variation. A small real decline on Android can't be fully ruled out.\n- Most of the reported drop looks like undercounting of Android signups after the Day 22 tracking change.\n- Other changes are unlikely drivers. Paid targeting changed on Day 6, which is well before the drop. The year-over-year comparison shows no clear seasonal pattern. The other segment dips are small and spread across segments, with no consistent pattern pointing to a mix shift.\n\n**Next step:** Have the Android team check the Day 22 event-recording change and reconcile Android signup events against backend accounts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3686,
+    "output_tokens": 1641,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D003__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCEgfCJKtWuWgxwr6",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer: the data does not support the iOS 5.15.0 explanation, so I can't confirm it.**\n\n**Overall:** Conversion fell from about 6.04% (Days 1-21) to about 5.84% this week, roughly -3%. Visits are down only about 1%, so this is mostly a conversion move.\n\n**iOS 5.15.0 is not the cause:**\n- iOS conversion is flat (6.54% to 6.55%).\n- The 5.15.0 build converts at 6.61%, slightly better than 5.13.3 (6.40%) and 5.14.5 (6.54%).\n- The iOS visit shift from old versions to 5.15.0 is just users updating. Backend iOS accounts barely moved (965 to 949/day).\n\n**Android is where the drop is:**\n- Android conversion fell 0.48 pp (5.62% to 5.14%), and both Android app versions fell by about the same amount. A tracking change would affect all versions, while a bug in one release would not.\n- The changelog shows Day 22: \"Updated how signup steps are recorded on Android\". The drop starts that week.\n- The backend comparison fits a tracking problem. Analytics signups on Android fell about 9.4% (1251 to 1133/day), while backend accounts fell about 5.5% (1267 to 1197/day). The analytics-to-backend gap grew from about 16 to about 64 accounts/day. On web and iOS the two sources move together.\n- Android is the only place where analytics and the database disagree, and people are clearly still creating accounts there.\n\n**Caveats:**\n- Backend Android accounts also dipped a bit more than visits would explain. Web shows a smaller dip too, so some of this looks like ordinary variation. A small real decline on Android can't be fully ruled out.\n- Most of the reported drop looks like undercounting of Android signups after the Day 22 tracking change.\n- Other changes are unlikely drivers. Paid targeting changed on Day 6, which is well before the drop. The year-over-year comparison shows no clear seasonal pattern. The other segment dips are small and spread across segments, with no consistent pattern pointing to a mix shift.\n\n**Next step:** Have the Android team check the Day 22 event-recording change and reconcile Android signup events against backend accounts.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3686,
+          "output_tokens": 1641,
+          "output_tokens_details": {
+            "thinking_tokens": 843
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7447,
+  "collected": "2026-12-14T00:22:34"
+}

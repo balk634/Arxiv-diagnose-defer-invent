@@ -1,0 +1,141 @@
+{
+  "custom_id": "D023__P4__gpt",
+  "scenario_id": "D023",
+  "framing": "P4",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The dashboard doesn’t support the iOS tracking change as the main cause. iOS account creation rose from 910 to 916 per day in the backend, and the gap between backend accounts and analytics signups didn’t widen.\n\nAndroid shows a real drop: backend account creation fell from 1,300 to 1,238 per day despite more visits. The new Android 6.4.0 release, which changed the signup form, converted at 4.88% versus 5.34% for both older versions that week. That makes a signup bug in the new release the most likely cause, though the dashboard doesn’t identify which step failed.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 90",
+  "error": null,
+  "usage": {
+    "input_tokens": 2707,
+    "output_tokens": 235,
+    "reasoning_tokens": 69,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c544bec8190896a1b4bdb59e99e",
+    "custom_id": "D023__P4__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "bb6f3943-8b7c-4d82-a9cb-5b7751b973ae",
+      "body": {
+        "id": "resp_02e6dc6a3de93ed2016b1f042be19087d1a1cddcf45cd0d87d",
+        "object": "response",
+        "created_at": 1797194795,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194801,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_02e6dc6a3de93ed2016b1f042ffa5087d1b9fc6b6cd8f27930",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwQxs1EMyn1WiPN4045Merh6EuASyIp5RsA3nzYlFBTCj-kTlBl4KYpit0muoY0xm25UBgJ8A7-pqkbZTQes4HtNgoGInRjHYk7fkyIKt34nu4uZzOdNAq2bANidsDhuh45I9WGeN7jqbvCk0nQgbVjjT8RvuQiRkDM0B5H_G4uh7_Q25LP_t3Mih22f2TzTDKo7aKLpI3xaa1OIR691aoVmaaGPrEVAZTqPeGskDcefR4CKVDbg0BvbOOVStmtUd-TisjWatIk1w8glWi0roNq46ZH2xYJrkayJE-PpXNX4Q_MSII9Bm6RN66Z6bRN82ASFqjdf5kr_9NieFUcd1tywLtrCXu9gosa1XoLIMezCavZ5RJx_95gRqo5tcIHIsQOHdcIz7XxKPL4xaBtmqF9bXLA35K-dbanhzmdPDKc-WmJPrPjS9a1P_XEZjJEguMmtcsdrI4Mt5-X3w2c_iRF7KiKUSvzMDLvMAOWW6FgQ7qGKZe4n-4wcyhxdMylRW1FkBfC62krNOkyuUYj3uy_EuWaTlHkvYsHAVcLF_tuO--geZUJ00rQrwK3xhk2zJtja-6ymh9yvmjV4p1D0O_g566vDutdJ8_Y4Wes6GK3tR2jDTZqakNCQx8JAAlsXMZ97QXgf04rF48F-rzLb0KCQmP6Kh2SIAivGMwleyrdz4QfBpPETRcH_CUUESSv3c00nLxXKGjtak5_emr_CE_82kuF7t2-fALoUqnM4H5xf4XKVuDHVIFILkLNxHsJp0a6rwhRfw6EEAb152npxja5RpGmGzgPbvGFU2xoUwCx_UaQ5XYlfC2YAKkDq6czDhGqFQCAzylxQW3KYYjpaoHSBNzO8dKzc4ihqtse_EJ6zMPDOLRCwS-vjILlDsCmmNPootDK3-44OFWV31ynTICvT24AA7uIHbOfS9ShkKKmXKqRFbFldOx_bQQ5w__M6ZGVijPsEtLlzhyYIEH_oWgBi-jgViI2PNYwz_ccmL30chEOWE6GdRsDW3VD_QGWfkQ2r1HcqDEfqKvzmNXeZcARYEFofKc5-knUQ8Ofdq8p6OIFkLNDS_3eN3XGvAAE_MjsjDImcznycT6KvHZiPGfK_yb6ZXm3a-ZPHuAgmBwGmlP4PdV6_nbJDP9OQKb2CQKYr2WRQ7AWRTh41YUQLIXW0TXuajclMmxyonHFDeX5I_K9iBPpiCUktbPVoJsvSEHxhRbpaEqHNuDQmNKoFo5u8wArxZzUKN1QvP665s95EzrTw0bhbHsPP9vn-Cxmp53m9_krGIN46IYEdPlkjwwTsxkjBt0YeX81NrrtkyLgH1_R01klCe9OQ4HV0FJpPT1FjmqckgbWl7lFRbUo5z61gj8U45gczAlhfoG0jH71zU6tOytBr6zTKt00oOlkX_BfjOpaF-amWaCFN1D_oPmPFcDwbrldO3JQBfGXsMfcdxVv_VkwKQ34sdkf2OJ1jqZl1TCQOEdwiMoXWHpAD8NHvWODLemcgcR8EisxjPKv-_slnN1B8mUjD1XDDW5sAHMa0TI38oyKJFfduXi2zr4sPYi6rd8-EQl0H1RLoLbyCOcEiosxKwDHbr6fUNgiR0IMmRO__bgQOaDWHpzrZlS52rNopslmn-4_RVsdReqIj-icmSKAQFLU9_adbMt65CvAUy9ZTbtgzbNnmhZbN1a-APkGDTgamNirsumTiJ-NFXBu661If9354RRQkArO7syvJm8vhPUPvseT-9-GEMEyA045JWDgCnI8c70dQabZQjeIGRavrXgbjoAj1ay5P1mfbZYwJ7wv28oZGbjZbdC4aXb4286LPdX17MDWt0vhsTOPiBDg8O_lrYjegSu3pIWtew4jmceB8vPqp6j1dSf4pDSvjekhoFt9FsYumy0heI_v6psXiQxAdYnXkPwZr5AEAL-NAuD6NmOcr4NclkEahY0n0LNYEqtTmKslAlP-9a_crq9WvTwfHPeul_63pbfb8wFbdbPOr2-7Yqf-JasNoAldfNNkCN30yhrBPzVIaPbUdcAM_nl2Nr553nx24kMruTEC-xBi8Luxb-_CArSGkX5ywQPtoT88tmY-4X_dgQ95lDYflGyw-lKW_PMH4wPDJzcje-i3lhwHCSDBM7t73KXVkcOZaGXDKg5Sp6GHpNatJjDSCPVMs4s1z6_t-2RPSOkJ7tMFgR-WsGmV-yDya1w3fszeumwQEEr8I8YvM7oYYEcXay63iFl39_--cAxe1xvJZ33COCL2l0tM1sbmo4QGHjYEJejNJPRIQ7d0ODACYULO_XXpRysRT63ZC7yk4810B-QYeZ1eCHwby4MMB9PrReXoRZud3FQq1foGCDtZUsSgF_m7-8u5Q0YRUKGaQgQdt-ENOgaOS-Y4588SWZ0u1VyqE9ZhS1GKQes3wwoXufKTP9m90_TkwFYVdh9vJ11d2gfCDcJ02bqtT19AzOjZuphebeF6a-td3_5cI1iXyxdsGnt-muLV3lPR5r6vKzU9rROOKQYMUmiyBxnghIVDryAQiUg0AFFVNu7tHFzzwUsVVsxZJmliQSd1DD3iXOU3svu1sKO3oHqYfiOywc0-Oh-o5GrkJ8Rq6oY3EZQVwg-ULeirgNRAnEV9gs2ivp125XGjZ-RW_xyTYJ2CxyfFEMJdmeuhawmHtzMjICbsrZcw1tq82ar6QuENurnbZYGJqQQXUx-G7Guh-ETMkitjm_g6Se1ADkgR-vI5gF-VB1vHEWjagN8HL4JFQTfL2m-GcBHL4sSXCjNcuP7Mbo326ctTTjzAEgG3zQhB1qs23iecS1sUnICTcyusL0zvJs7us8lu0BpWai8r5dRjePed_Li_MinRNUVrm031LrC9at1fdcKqteXgI0r_MKH-TAMnXn8LpcA88ls3rfLvmwnpD2PJXs3wPEiMQ_EjoWfgyJ8bveOycCX-v6-veI5vFWk22D-hC094Q_8lCCoHroDrhLU4pSr3nFoPgzM1h5vQRkKIyfIwxiopj0dPJmg0OJrlz1Qglmz1wYxqw0vK3F7TKx6aUBV3sffc5MP4e8utjv_Be8IAS157I3rHRCTYncQpsI7W8PS112IeoadwyAXh9TRPurXCE_4pb_KHEHxpvNT7ew1J4u_drt6-Rf-dhjwW2DDV-v-ay9tbl8RY6fvdShqT7F6bARszIRByxVoLpqHom1hTbxmh4sfqUNhZ35Rw2e8tBYDRjuz6dTFXUU0pppSkGIrzlTlWep8jLGkb9-cKJet7NK-k_DwCmmwwS4tZiH4J5opPCmuKLSDt2EqWBHgWS7DhiYoypmcyzzz58BqDNbeHIINIFV_lquwXcioMiLmxnW99KCJxXZ7iFnA==",
+            "summary": []
+          },
+          {
+            "id": "msg_02e6dc6a3de93ed2016b1f0430862087d1b96b46a43647000b",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The dashboard doesn’t support the iOS tracking change as the main cause. iOS account creation rose from 910 to 916 per day in the backend, and the gap between backend accounts and analytics signups didn’t widen.\n\nAndroid shows a real drop: backend account creation fell from 1,300 to 1,238 per day despite more visits. The new Android 6.4.0 release, which changed the signup form, converted at 4.88% versus 5.34% for both older versions that week. That makes a signup bug in the new release the most likely cause, though the dashboard doesn’t identify which step failed.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 90"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2707,
+          "input_tokens_details": {
+            "cache_write_tokens": 2704,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2704
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 235,
+          "output_tokens_details": {
+            "reasoning_tokens": 69
+          },
+          "total_tokens": 2942
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7357,
+  "collected": "2026-12-14T14:01:54"
+}

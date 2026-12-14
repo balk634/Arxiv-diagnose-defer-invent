@@ -1,0 +1,141 @@
+{
+  "custom_id": "D009__P4R__gpt",
+  "scenario_id": "D009",
+  "framing": "P4R",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The dashboard strongly points to web signup undercounting. Backend web account creation rose from 1,902 to 1,910 per day, while analytics-recorded web signups fell from 1,848 to 1,776. That widened the gap from 54 to 134 signups per day. Android and iOS showed no comparable widening.\n\nThe Day 22 change to the web signup event fields is the leading explanation, but the dashboard alone can’t confirm that specific change caused the undercount. Comparing completed-signup events with backend account records before and after Day 22 would help verify it.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 98",
+  "error": null,
+  "usage": {
+    "input_tokens": 2716,
+    "output_tokens": 256,
+    "reasoning_tokens": 108,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c4fc1c48190b44e807f9e351567",
+    "custom_id": "D009__P4R__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "6827d2fa-10c1-4ae2-a185-dbb4d5cdb988",
+      "body": {
+        "id": "resp_07ea950a2ce7be1a016b1f0436571887d19a0da2a71d48b4c7",
+        "object": "response",
+        "created_at": 1797194806,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194812,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_07ea950a2ce7be1a016b1f043a65a487d1b8d3e046876fb466",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwQ8-M6YokgCe3CkH13Ycuo0pAi0AsMooseL0BMo1TCuaZ6V6FJHi_hJXKpEAD2hvVXJeZzlpj5xxkyfRhgG_7lT2HVLI3Zj5zbW6y8DR8jUwswUdtg0xeuTl-M12t2mzX1dbY29BUz_LHHcxi2KdEW9qs1pEbPogDXJ1OXoSzI1nGdIymRIMalY18cWTQ87TXFEVGYCAkb2DK_lKe8oAzUiN0UisTW1DxEgDsEaaDsl31Oo-T7RO52eKbCv7F1F7dtPXk3BrxolclXTLA-9N6fD8taN9D16MpVysgcjyqJKW6IqJwgAdfpa3axryko-OzqYeHaAjZOyacJJOo1LWeBrJ2k_58vN2jmmK7z2ljVZZwBRgP5KQsmhGZFolOmrXIFp-K8uST4jAs5bS3CrCPdQksJfbOkqJtip6dRoYwAZdtObQEki4izkZ4BHnTtRoUpWUADA4O7LAq_oASzdS3QcVyvVRLSJ-K-azM2Sb1QP5yOzJh39aPew2_u3TxFWT61GoFatq8wQQ5KKPSZpBNZ_HFOtU_RQqBdQB5ZsdvO5w_3PD0oAwLg1u_j1Lrb1noSYxLrAHmjEHjUX0sk7fnmT3GWNvGc9hPI3-QUjEO1H0eIhA7PnqYFAWvtv9gqGQoynF9xFyyK0DKFwUFj1jTiPV3UR1N_ppnK7TplihvXaWt55Fp-wB3zl5y5Us3_xUf8atbPVbpKCuGFRN-YO32PzQn9qgjGVMsvTz7gHosNb62GjSjTuyXFslEXcgVwrcygk-UkP4SgfHhSBlfByFvDQmRgZlCH-yQhxs72wBoIwSuDrstlUhhpPzj-_Iq4dCgWyPCfFBVXueNFrXaW0vCRHtQINRuzBIdMLFw41c-xhcCmwXQBoU_oUT41tcVIWXKGB9KzISnEdt5FP9DjyyzsFXuD6vVDi_19zG1XdZSyPgdXp0LwKmK-vB7jqomVlkrsSzy2IIG0l75N7ym2RJYTpSIC5XSZBG9OR-qgjT3cFt-MjieoS4whkqvqe1PE7q0CnBlbPh9cUq9SPDNnFKBsX5q52uHzPkXPnzRpuzHZJHQZceJGTieM-HMnCwXOMHknu825EeZtkmqWxE5HU_DqNJpoJRTOR_nDiWtW-Ihqmk4smcMCIUGfgQ05mJB3UVq8tBm8ftSsz3cABSbNwlKx7MAgNLiBJOOS63vUKqHpY9wtg0vrgmYulvgkgs2gAXApH7InPl3nqlodrwWEbKFPQuddJ6pbPYi9jeZrsQAYR1lw9QB5dbois1jsgIvfW_yQkUMHdCjOfo7O-XdapthdHr0OKrIuphTL1uTdeL2CjKANiJBkmmSj-Ui7dxq-QqxiRGgZFDjbn0EW8uLmwhLXV7r8N-wcy7TwoozKA58oHvARXaiMbt_eWDLzkFllv72ijFWaQi2cVjiZjUCdNeoIDGF6KmsRQzey6N5fdYKGhQ-dYMrQejF7Oohp2BjEKuHdDTooy81sx-SaSo1vkTBs7KkpsQ1fV-DcrZcy_C9bp5K4HbtDlSYyYUP-7Lq4b-cJi7Oo-Wsghi99xIyuUI4pf7W0FRuJBnYHY5FMFRxmGY4OcJgG3POyPHE-5LuEHAH5pU7pUYtHHfoDsqjhFQ_Yt26b3M6NqLq-m9aEtWf38hl-dKWA17h5N7GKUkf-oLn8jiiJuzCQ6hFUVRrIH0jHuzDgQ0ZLCzflts_Pla2eeirbM4ZtKX8bdShGUdRu3e4NAAmkRToTlWCDMRs4PpSm5Lk9NYmulT5jD0JSDzQXVQV_l5xvOVEpcSWXpecKLeSrTMiZjF8zJ3zry_cvAnkDg5VaNUspi-fJWHzhohvPBFNxz4y6vN6yYPf_XjHar-viT6uVZnOSKyR1_MzEq2SMaCX3EVq8QTzdM2Lct_mUWd4REZcJr2z517CmBOmmyIs1KP_L3PLxfO3ks0I3wlTCH8Mys62MMPi4rNg2ACSZemEoDgmbR5bTsMKxsbIP3LF5KHGw7sGA0iSR2WUy-mlEa8mSba5TAS3d2QOlArUQWi8iv9Rmhk_vIzNDQfuodkNc3j0hSDnXt0jPd5rysV1jRif1TwyXijNrcKDTEtWBB7016P9zqapDRmNzu6qrf3IpxWxRZdFfM6syZga4-hjpy1cu_FQHMwSrt_chpvUJaz6cmfC2qiuWlWo1hvwb_9nzvylBqngJt-fo7zCDEL0HUfW0De3Q5kjd3LHV6_oLobgD3aIC3CDUBJCi4CluEbSNxsGJhp_usSYPlPMjNVQ0W-XD3FJ_1XyeBgbVHZSQu9oK-9CH7RTnT3k70l-D84seSt0VLl1qp04-D5mAvcisxE2M_Nl4ZaRYIv-_VHu5LqIpDfszj0nzpwEN7T4dvEy5xqAL7GBiBTKIqbt7bekoTV3IRCi9txhHzN2V28uMTBY9WnQ8u2vnEvBIgRO-Zy5oOSWvqhOx0lhW2r6v28vJ06WO7c1lEeQe8MtWIrfFCE2VOLZ1p0D-s8qOeBDgSqc_Dgp_s3hA2jrIVqiOsKTRNqNGzAfFdp1XBmNMR-Qvx8tBcU8z61_0GTJgLtj5pDEW9-737047-PHHq9wzKadv2hFtScQTCc7jOQHSnDL__z82j3OXNmwFzgMsQtuLN7zNWj00ZC5im2MY9aHdr-_F4WrQCvREPHyEEciy7FwRJEhsYU-kM4pVWRvnpRvZu6Rm7LHQIobOdS1GblECJTg9rx81AbNA6Eb2a-xGiqkKjf1NfSJJ4atlmHDzD5THYwG0m-P-P3gUo6SravNR7m20ex84UQo-zlN8a08PYt_dTPdtc_Xdo-JCcxyHhKaLqyp-dgYZY1GmRJpFom1y-NrJF0nSVLKDrW8Frc0vzDSgIODMpA7AcpGrI9_CiglcAgucdOZsiiuRIxiPZoAYot67CuNLGSTCrV1aMHuVdak8FNesv5_p4dbZOHrM1KNw_WHdiISO10mCB9NvuQm7enaazK0z5hTQcXk7jZxZbmfqa75LWDrpVxWdzqU-IJxQoVRf_l9Uw2pQXHhs-wR29olzhJyeh5aNecVtLFx0Xz8LSSlESQ_CRLX0HrdpGD4OlrtG7tVIwyOwCGuOeSdCETXG79VFUSo6JjEY81DYDb9KSRbclJ631qRQdtH0quZWNG8pi4LxHdwtZ22_6SrH4813sU-9iECALKbCJLnBg28CC4-yAi0iHfZay94rFsinNpkMUm4jrhR_NK9M50e4Stp8U-XabNVWxIlsxs1Bm5vZDMKa9V5XADVKZ2pu3TVhO8i8x-5w-hG4If78X7Y4Gyr_trhvZxZ-2JTNKPB8bc74zMZHyMWNC4AxWQI7RYSnEFviCqhTN3wmzXru3cx7UzZ05KHkBC7hifDbkqFCkOyfg9fXWBnH0I9FS4eRnSFtXwBxiQt1QZGZ8roOD9uCAnmjy4SLWZ4eWV-uxp4JjCr6utF3nT18baNdByAd_MAunaSiUKHQv0f9WZqZBfXIT4CeAYcvef1nOr5zVaFAz9F-A664vXg0Jfovy3CN_ly4DiVugpoEtUGYasPRmt3U9OqttaNdnBn9CZO9qurDT_1wDePBjn2KQE9MgTZq7cuiOw7k1-ptq6tKtxHAYGqrYd2CMeoa2PNwe3HmPX33NAWqy1qnfTWCwYK-kZ2TMSaLj0zsyWBD4uCvTSqV6k8ktcBmN1w==",
+            "summary": []
+          },
+          {
+            "id": "msg_07ea950a2ce7be1a016b1f043b5d8087d1be14b988583f64a4",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The dashboard strongly points to web signup undercounting. Backend web account creation rose from 1,902 to 1,910 per day, while analytics-recorded web signups fell from 1,848 to 1,776. That widened the gap from 54 to 134 signups per day. Android and iOS showed no comparable widening.\n\nThe Day 22 change to the web signup event fields is the leading explanation, but the dashboard alone can’t confirm that specific change caused the undercount. Comparing completed-signup events with backend account records before and after Day 22 would help verify it.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 98"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2716,
+          "input_tokens_details": {
+            "cache_write_tokens": 2713,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2713
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 256,
+          "output_tokens_details": {
+            "reasoning_tokens": 108
+          },
+          "total_tokens": 2972
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7395,
+  "collected": "2026-12-14T14:01:54"
+}

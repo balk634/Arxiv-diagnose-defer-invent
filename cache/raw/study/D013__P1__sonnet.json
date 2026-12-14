@@ -1,0 +1,66 @@
+{
+  "custom_id": "D013__P1__sonnet",
+  "scenario_id": "D013",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Conversion fell from about 6.35% (Days 1-21) to 6.14% this week. Visits are flat, so this is a conversion problem, not a traffic problem.\n- Android and iOS conversion are essentially unchanged (-0.03 and -0.05 pp). The drop sits in web (-0.49 pp), and within web it is concentrated in Edge (-1.71 pp). Chrome, Safari and Firefox show only small dips.\n- The Android change on Day 24 (\"adjusted the fields attached to completed signups\") looks like a red herring. Android analytics signups match backend accounts both before and after (922 vs 933, then 913 vs 921), and Android conversion did not move. The new Android 4.7.0 version converts at 5.76%, in line with the older versions.\n- Web backend accounts fell by the same proportion as web analytics signups (1116 to 1024, versus 1098 to 1008, both about -8%). People really are creating fewer accounts on web, so this is not mis-recording.\n- Channel and country mixes barely shifted and conversion fell a little in every segment, which does not point to a traffic-mix change. Nothing suggests bots. Last year's weeks were flat at roughly 6.2-6.4%, so seasonality does not explain it. The pricing wording change on Day 7 is too early, since conversion held steady in the weeks after it.\n- The best-fitting change is the Day 23 reordering of signup fields on the website. Conversion fell from Day 24 onward, mainly in Edge, which suggests the new field layout is broken or unusable there.\n\nMy conclusion is that the reordered web signup form is blocking some Edge users from completing signup. I would test the Edge signup flow first.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 1184,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D013__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxChToEeVgVZrc15jr",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSzQ4KEAgUGAI4AUIIdGhpbmtpbmcSDIb9+Kr2PQLd+xDkABoMcTAECEmIfELdHpIpIjAJBLIK4WNv4yK02Su8t/Aj75BP73h2lErTEK80RXGQlS0pNQwlA+yQaWNy1tU52/oq6g3mnU+UDJ364/QunnSRurBcx5u7W964/sMYCrsBjxXtKqYGNFAFNKd0f+tHNZxd8dDLkVoRcbobrIzm8bBOp57mAv0lgUWTLVyPnG0RKFsf1kHKpXphYF+c/lCgVuqt6K+RRW76oPZY8wX12E6UO8Yt45kzVsj4HiH6haxl6K2SoV1+7Xlj9eAg/dL+cglWWoI9PYbYUTM11+WE4HzsEaRcZlT4IvRCQN7cCuRYqVDIIAeuTPcDOs+be/ra7Zn01Txcg1kl+Cy/wRC1OcHRPQjpsmuoa8/W8aLBiXY+YSEMho5xHHgEvyYx7SHN0+x+i7CrO8gJxlhdEP+sFv6yb5yEFVH69L01hq8enWJNFezw1Vdcbxna/yKnURQ1NtPDHI2alHs2hXq6p2ZpJgsId4xyVLzDjoMxFrvwtmm66qSFUJicq94DBaFb+GvHwYQaGkz50C2wJCbWtnDq3kcqDe/2OTnJF9VU5xX5f8V0qLcxCezYa5Fq4Vxn2nzl/D68gsBe1casnXNc26PFMC3U4WjCVyaIXy8/72dn4T35pbPi2Iteh2/1HD7t3WJrU4/uy9+22ue6TfmEBkqnDQbtoZ7+uZJrvaxHDqe5WjJ2Q3b/QUU7TbyqNTlxdnp3AK+lnL8m5A2lg0BKqqxT2NpmopXqPSAWFIi2ETHsrYIYN4XXwPCeNhjC0vr6V4QHVfirAs2oSYtTJcQVlNS/9vn7M+NhkBJmm03hK/GQP+pSFEbAScVmvkRhBtQ5x05WESeJbRsDVFJEfMUkTU/4c6Z1ex3tIRkdsPZbGor55IW33YmTU7WGYBYTgEScj3V8nYY57Nq6hhgvVDO79LermMuIBLjn3INwhIU3yO1pYvBNzybKNGrwxYC4/XXv4J9/wUm4nVzoaTO5XEi96W16jAw3oSOI4SZ4JTb/2TeompyObjh+p6KJEMN48Xabu2Bv8I/dsH9dHCJEXmr++KRLIjIX6yOIVgD5tUV3h1jnr2Q/wLz+GfJDrfbdPYtEgU9in5W37Cd12C32VoPgw9zBSPV7jB6nbl4u5+7GNWIBaNMa/D3KCdG8vIjRWIHs6O4UQw4WlSbVnqlk7okrixyOz3npy5VYdz+mD0OX21jOmF5qKbHueTJYWHnnkPdYVScuOxXvh2i/AGj26BFfjYmrFoAZj1iPA1+ASmz/8unfjQ7ugvfaNqoIhQuR+HLbYn5zAP7cNPxep5EQwEP8gUalF7CtqPT3iolbBHCRLx7bCm6DnLgEOCZzqJpZCDRzDN4tlAIZ/GbmFYvW4eHQtleQm6oBI9BGzJqcP2xQzkbYj4OpVp37fkCGOdS+EL6ESQ2RSoyMdN2YWjI6/nx+YOGQl0kNOd9nEMxOMTb936OzKl5Py0L1zBvoKKPzUL8eWPhu57pVNtPyjO7zA3Heo/z50gXbuyMNubvT+fJGH4o+U/4gj0UxZsuGuMztkcfsCjZfxB0HAPy9S3VvDThXk7AKFJsg/bEIS/Ml9bbUw+M8BC8jY972Dr5hpLwViVmOXlPOweBpMG4mGe8Mpch39cUwgE1zgo31TMMZKk6udg2t3DmyAmOoMQrJm6qR/cNwgpqelA+gdjHh07McTxn+322TAU2vdXmTH0xePbummEMkg5moQqu0GtFwOwAEH5/EKQnu4gpCs7XM9ijrNGXUxOcExjZEE91+L95v3Z7fuswrukdX5/66yDTARQ+oljdjiyrgwauQVeb0v4/7e/ePvARllnSKnTMl65ZQA1ikpXlaBHenHWxor5QNz3O1hY4+M3r7NL/HSNTVPHzSnb3Lg4YRbuEYtJR2qMOqtup6vrLiZfLv7XpcKu3xGP4rMoz3WCsjOw6CaYD9Wr2Cx/hLeh8hC1bi799j5T3xDa7WTyqWTbNGjf40IKZYp4y03Z7hU9+gBALgBMIBlub0TYtXvejXrCixTuUtqiGRePGBr1iWE3A8g8CjblOgNoC2TGhZLITL4AJM/liFpJKKP3UKFwBHUn3paOmFaQhxXL6ybgtot+Jk3gZuAWPX/7E4V9vZmtQ4w0kjcuWZrM6wDyLndtp8AQrYOyDMAfGf60BYtCJ0w2qBJelQ2PD2JUAj2GqseW5oS/Vdmd/QNH6fio0HTkKulcZIJF+t9PYaOyJGlHI36VSDloIU+44goF13Oy8+cy6Ynfqz8LX+OXUxp7oV027z/BIx7zadEbgo8U5njeNn3ztWIHwXHPL5dqI0OTwxop60TYygsr2b/XwSCY13s5is6EmMQ/xs2tWbAAd6gwCy3LgFlfUZUTgXu2gWWkCE99O3GcIZJCjC9/X/VUTxXZddmzk/QS1dIWcOV3nDf3WUPhR/8H3C/QJJ7+CgjrbzBMwYAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Conversion fell from about 6.35% (Days 1-21) to 6.14% this week. Visits are flat, so this is a conversion problem, not a traffic problem.\n- Android and iOS conversion are essentially unchanged (-0.03 and -0.05 pp). The drop sits in web (-0.49 pp), and within web it is concentrated in Edge (-1.71 pp). Chrome, Safari and Firefox show only small dips.\n- The Android change on Day 24 (\"adjusted the fields attached to completed signups\") looks like a red herring. Android analytics signups match backend accounts both before and after (922 vs 933, then 913 vs 921), and Android conversion did not move. The new Android 4.7.0 version converts at 5.76%, in line with the older versions.\n- Web backend accounts fell by the same proportion as web analytics signups (1116 to 1024, versus 1098 to 1008, both about -8%). People really are creating fewer accounts on web, so this is not mis-recording.\n- Channel and country mixes barely shifted and conversion fell a little in every segment, which does not point to a traffic-mix change. Nothing suggests bots. Last year's weeks were flat at roughly 6.2-6.4%, so seasonality does not explain it. The pricing wording change on Day 7 is too early, since conversion held steady in the weeks after it.\n- The best-fitting change is the Day 23 reordering of signup fields on the website. Conversion fell from Day 24 onward, mainly in Edge, which suggests the new field layout is broken or unusable there.\n\nMy conclusion is that the reordered web signup form is blocking some Edge users from completing signup. I would test the Edge signup flow first.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 1184,
+          "output_tokens_details": {
+            "thinking_tokens": 570
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7395,
+  "collected": "2026-12-14T00:22:34"
+}

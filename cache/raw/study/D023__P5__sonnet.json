@@ -1,0 +1,66 @@
+{
+  "custom_id": "D023__P5__sonnet",
+  "scenario_id": "D023",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the iOS change as the cause. The data points to Android 6.4.0.\n\n**iOS recording change (Day 22):**\n- iOS conversion is essentially flat, from 6.27% to 6.22%. Both iOS app versions are flat too (7.13.0 at -0.08 pp, 7.14.3 at -0.04 pp).\n- Backend accounts on iOS are 910/day before and 916/day after. Analytics signups are 898 and 905. The two sources agree and both are steady, so the recording change did not distort iOS counts.\n\n**Where the drop is:**\n- Overall conversion fell from about 5.84% to 5.63%, roughly 3.6%. That is in line with the 3.2% you noted, give or take how it's measured.\n- Android has the largest platform drop, at -0.34 pp.\n- Android 6.4.0 was released on Day 23 with a revised signup form layout. It now carries about 10.9k visits/day and converts at 4.88%.\n- The older Android versions (6.2.4 and 6.3.3) still convert at about 5.34%, about the same as before. Same platform, same period, so only the new version is worse.\n- Backend accounts on Android fell from 1300/day to 1238/day while Android visits rose. Analytics fell by the same amount, so this is a real loss of accounts rather than a measurement artifact.\n\n**Other candidates:**\n- Traffic mix: channel visit shares barely moved, and the small drops are spread across channels, so this is not a mix shift.\n- Bots and seasonality: there is no sign of either. Year-over-year conversion was above last year in Weeks 1-3 and is now level with it.\n- Pricing change: the Day 19 price revision did not coincide with a drop, because Week 3 conversion was higher.\n- Referral campaign timing: this change landed on Day 23, but referral volume is flat, and the referral conversion dip of 0.30 pp is small and not concentrated by version.\n- Other segments: the small declines elsewhere are within normal day-to-day noise.\n\nThe most likely cause is that the new Android signup form layout in 6.4.0 is hurting completion. I'd have the team check the 6.4.0 form for broken or confusing steps and compare its step-by-step funnel with 6.3.3. The cause is inferred from the timing and the version split, not from step-level data.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3686,
+    "output_tokens": 1328,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D023__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC8V9ZQuN2YypFvb4",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the iOS change as the cause. The data points to Android 6.4.0.\n\n**iOS recording change (Day 22):**\n- iOS conversion is essentially flat, from 6.27% to 6.22%. Both iOS app versions are flat too (7.13.0 at -0.08 pp, 7.14.3 at -0.04 pp).\n- Backend accounts on iOS are 910/day before and 916/day after. Analytics signups are 898 and 905. The two sources agree and both are steady, so the recording change did not distort iOS counts.\n\n**Where the drop is:**\n- Overall conversion fell from about 5.84% to 5.63%, roughly 3.6%. That is in line with the 3.2% you noted, give or take how it's measured.\n- Android has the largest platform drop, at -0.34 pp.\n- Android 6.4.0 was released on Day 23 with a revised signup form layout. It now carries about 10.9k visits/day and converts at 4.88%.\n- The older Android versions (6.2.4 and 6.3.3) still convert at about 5.34%, about the same as before. Same platform, same period, so only the new version is worse.\n- Backend accounts on Android fell from 1300/day to 1238/day while Android visits rose. Analytics fell by the same amount, so this is a real loss of accounts rather than a measurement artifact.\n\n**Other candidates:**\n- Traffic mix: channel visit shares barely moved, and the small drops are spread across channels, so this is not a mix shift.\n- Bots and seasonality: there is no sign of either. Year-over-year conversion was above last year in Weeks 1-3 and is now level with it.\n- Pricing change: the Day 19 price revision did not coincide with a drop, because Week 3 conversion was higher.\n- Referral campaign timing: this change landed on Day 23, but referral volume is flat, and the referral conversion dip of 0.30 pp is small and not concentrated by version.\n- Other segments: the small declines elsewhere are within normal day-to-day noise.\n\nThe most likely cause is that the new Android signup form layout in 6.4.0 is hurting completion. I'd have the team check the 6.4.0 form for broken or confusing steps and compare its step-by-step funnel with 6.3.3. The cause is inferred from the timing and the version split, not from step-level data.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3686,
+          "output_tokens": 1328,
+          "output_tokens_details": {
+            "thinking_tokens": 503
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7398,
+  "collected": "2026-12-14T00:22:34"
+}

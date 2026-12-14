@@ -1,0 +1,66 @@
+{
+  "custom_id": "D017__P5__sonnet",
+  "scenario_id": "D017",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer: the data doesn't support the iOS tracking change as the cause.**\n\n**Size of the drop.** Overall conversion went from about 7.03% (Days 1-21) to about 6.92% (Days 22-28), a relative drop of roughly 1.5-2%. Daily conversion normally ranges from 6.67% to 7.39%, so the overall movement is small and sits within normal day-to-day noise. Year over year, conversion is also in line with last year (6.92% vs 6.98% in the latest week).\n\n**Why iOS is not the cause.**\n- iOS conversion is flat to slightly up (+0.05 pp), and both iOS app versions are stable.\n- Backend accounts and analytics signups on iOS agree. Backend went from 1121 to 1111 per day and analytics from 1109 to 1099, with the same small gap before and after Day 24. If the Day 24 recording change had distorted iOS tracking, that gap would have shifted.\n- The backend and analytics numbers also agree on the other platforms, so tracking looks sound everywhere.\n\n**Where the real movement is.**\n- Chrome conversion fell 0.79 pp (7.57% to 6.78%). That is about 107 fewer signups per day on roughly 12k visits per day, which is far outside normal noise.\n- Web as a platform fell 0.37 pp, consistent with the Chrome drop being concentrated there. Backend web accounts fell about 6%, so these are real lost signups, not a recording artifact.\n- Safari, Edge and Firefox are flat or up.\n- Android 7.8.0 converts at 6.23%, in line with the older versions, so the moved signup button isn't hurting.\n- Channel and country dips are small and look like spillover from the web/Chrome drop.\n- A pricing or plan change on Day 24 would likely show up across all platforms, which it doesn't.\n- Traffic mix and visit volumes are stable, with visits down only 1-2% everywhere, so this is not a mix shift or bot surge.\n\n**Most likely explanation.** A Chrome-specific problem on the web signup form. The Day 23 change to the form's help text is the best candidate, such as a rendering or validation issue in Chrome. This is an inference from the segment pattern, not something the export proves. I'd test the web signup form in Chrome and compare signup starts to completions for Chrome on web.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3694,
+    "output_tokens": 1667,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D017__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCKPe8AizjJj1ZfYW",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer: the data doesn't support the iOS tracking change as the cause.**\n\n**Size of the drop.** Overall conversion went from about 7.03% (Days 1-21) to about 6.92% (Days 22-28), a relative drop of roughly 1.5-2%. Daily conversion normally ranges from 6.67% to 7.39%, so the overall movement is small and sits within normal day-to-day noise. Year over year, conversion is also in line with last year (6.92% vs 6.98% in the latest week).\n\n**Why iOS is not the cause.**\n- iOS conversion is flat to slightly up (+0.05 pp), and both iOS app versions are stable.\n- Backend accounts and analytics signups on iOS agree. Backend went from 1121 to 1111 per day and analytics from 1109 to 1099, with the same small gap before and after Day 24. If the Day 24 recording change had distorted iOS tracking, that gap would have shifted.\n- The backend and analytics numbers also agree on the other platforms, so tracking looks sound everywhere.\n\n**Where the real movement is.**\n- Chrome conversion fell 0.79 pp (7.57% to 6.78%). That is about 107 fewer signups per day on roughly 12k visits per day, which is far outside normal noise.\n- Web as a platform fell 0.37 pp, consistent with the Chrome drop being concentrated there. Backend web accounts fell about 6%, so these are real lost signups, not a recording artifact.\n- Safari, Edge and Firefox are flat or up.\n- Android 7.8.0 converts at 6.23%, in line with the older versions, so the moved signup button isn't hurting.\n- Channel and country dips are small and look like spillover from the web/Chrome drop.\n- A pricing or plan change on Day 24 would likely show up across all platforms, which it doesn't.\n- Traffic mix and visit volumes are stable, with visits down only 1-2% everywhere, so this is not a mix shift or bot surge.\n\n**Most likely explanation.** A Chrome-specific problem on the web signup form. The Day 23 change to the form's help text is the best candidate, such as a rendering or validation issue in Chrome. This is an inference from the segment pattern, not something the export proves. I'd test the web signup form in Chrome and compare signup starts to completions for Chrome on web.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3694,
+          "output_tokens": 1667,
+          "output_tokens_details": {
+            "thinking_tokens": 840
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7414,
+  "collected": "2026-12-14T00:22:34"
+}

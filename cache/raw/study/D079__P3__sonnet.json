@@ -1,0 +1,66 @@
+{
+  "custom_id": "D079__P3__sonnet",
+  "scenario_id": "D079",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** I don't see a real change this week. The data also doesn't support the iOS 4.17.0 release as the cause.\n\n**Size of the drop**\n- Conversion went from about 5.60% (Days 1-21) to about 5.48% (Days 22-28). That is a drop of roughly 0.12 pp, or about 2.2% relative.\n- Daily conversion in the baseline period already ranged from 5.28% to 5.90%. The Day 22-28 values (5.37% to 5.65%) fall inside that range.\n\n**Why the iOS 4.17.0 release is unlikely to be the cause**\n- iOS 4.17.0 converts at 6.03%. That is in line with 4.16.0 (6.12% this week, 6.37% before) and above 4.15.2 (5.59%).\n- If the revised form layout were broken, the new version should convert clearly worse than the old ones. It doesn't.\n- iOS is a small share of traffic, about 7.7k visits a day out of about 48k.\n- The iOS decline (-0.24 pp) is only modestly larger than on other platforms (web -0.14 pp, Android -0.10 pp).\n- Nearly every segment dipped by a similar small amount, which looks like diffuse drift rather than one broken flow. Android 7.7.2 and AE were essentially flat.\n\n**Other explanations I checked**\n- **Tracking:** Backend accounts and analytics signups track each other closely, at about 97-99% on every platform before and after. The Day 21 Android recording change didn't open a gap there. iOS has a slightly wider gap (98.0% to 97.1%), but it is small.\n- **Traffic mix:** Visits are flat to slightly up in every channel and country (+0.3% to +1.6%), so there is no meaningful mix shift. The referral targeting change had no visible effect.\n- **Bots:** There is no sign of a visit surge or a collapse in conversion in one segment.\n- **Seasonality:** Last year's conversion for the same weeks also eased slightly, from 5.61% to 5.55%.\n- **Pricing:** The plan description update didn't hit any segment in particular.\n\n**Caveat:** Weekly conversion has slid steadily over four weeks (5.67%, 5.62%, 5.57%, 5.48%). That pattern is worth watching. For now it reads as small drift, not a discrete event.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1401,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D079__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCRbCrKMcqvTVLLqz",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** I don't see a real change this week. The data also doesn't support the iOS 4.17.0 release as the cause.\n\n**Size of the drop**\n- Conversion went from about 5.60% (Days 1-21) to about 5.48% (Days 22-28). That is a drop of roughly 0.12 pp, or about 2.2% relative.\n- Daily conversion in the baseline period already ranged from 5.28% to 5.90%. The Day 22-28 values (5.37% to 5.65%) fall inside that range.\n\n**Why the iOS 4.17.0 release is unlikely to be the cause**\n- iOS 4.17.0 converts at 6.03%. That is in line with 4.16.0 (6.12% this week, 6.37% before) and above 4.15.2 (5.59%).\n- If the revised form layout were broken, the new version should convert clearly worse than the old ones. It doesn't.\n- iOS is a small share of traffic, about 7.7k visits a day out of about 48k.\n- The iOS decline (-0.24 pp) is only modestly larger than on other platforms (web -0.14 pp, Android -0.10 pp).\n- Nearly every segment dipped by a similar small amount, which looks like diffuse drift rather than one broken flow. Android 7.7.2 and AE were essentially flat.\n\n**Other explanations I checked**\n- **Tracking:** Backend accounts and analytics signups track each other closely, at about 97-99% on every platform before and after. The Day 21 Android recording change didn't open a gap there. iOS has a slightly wider gap (98.0% to 97.1%), but it is small.\n- **Traffic mix:** Visits are flat to slightly up in every channel and country (+0.3% to +1.6%), so there is no meaningful mix shift. The referral targeting change had no visible effect.\n- **Bots:** There is no sign of a visit surge or a collapse in conversion in one segment.\n- **Seasonality:** Last year's conversion for the same weeks also eased slightly, from 5.61% to 5.55%.\n- **Pricing:** The plan description update didn't hit any segment in particular.\n\n**Caveat:** Weekly conversion has slid steadily over four weeks (5.67%, 5.62%, 5.57%, 5.48%). That pattern is worth watching. For now it reads as small drift, not a discrete event.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1401,
+          "output_tokens_details": {
+            "thinking_tokens": 572
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7380,
+  "collected": "2026-12-14T00:22:34"
+}

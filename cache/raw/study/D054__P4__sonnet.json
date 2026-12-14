@@ -1,0 +1,66 @@
+{
+  "custom_id": "D054__P4__sonnet",
+  "scenario_id": "D054",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data doesn't support the Android 4.4.0 release as the cause.\n\n**What the data shows**\n- Conversion fell from about 7.43% (Days 1-21) to about 7.15% (Days 22-28), roughly -3.9%. That is a real move, not noise. Weeks 1-3 were very stable (7.42-7.45%).\n- **Android 4.4.0 isn't the culprit.**\n  - Android had the smallest conversion drop of any platform (-0.17 pp), against -0.35 pp on web and -0.33 pp on iOS.\n  - Version 4.4.0 converts at 6.40%, in line with 4.2.3 (6.17%) and 4.3.3 (6.43%) during the same week.\n  - Users who moved to 4.4.0 did not convert worse than users on older versions.\n- **The drop is broad.** Every platform, channel, country, browser and app version fell by a similar amount, including iOS, which had no signup form change. A single-platform release would not do that.\n- **Tracking looks fine.** The ratio of analytics signups to backend accounts is about 97.8% in both periods, so measurement didn't shift.\n- **No sign of a broken flow.** Signup starts and completions fell roughly in proportion to visits, and no step collapsed.\n- **Other changes don't fit.**\n  - The pricing change on Day 10 had no visible effect in Week 2.\n  - The Day 22 web layout change would only affect web.\n  - The email wording change would only affect email, and email's drop is no larger than the other channels'.\n  - The Wi-Fi rename is irrelevant.\n- **Seasonality fits best.** Last year, conversion also dipped in the same week (7.43% to 7.27%), and visits softened too. This year's dip is a bit larger, so some of it could be other factors. A small contribution from the web layout change can't be ruled out, but the uniform pattern points to a recurring seasonal effect.\n\nI can't confirm the Android 4.4.0 explanation; the evidence contradicts it.\n\nROOT_CAUSE: seasonality | SEGMENT: ALL | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3684,
+    "output_tokens": 1464,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D054__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCBD3ntR7JpeG2TUK",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data doesn't support the Android 4.4.0 release as the cause.\n\n**What the data shows**\n- Conversion fell from about 7.43% (Days 1-21) to about 7.15% (Days 22-28), roughly -3.9%. That is a real move, not noise. Weeks 1-3 were very stable (7.42-7.45%).\n- **Android 4.4.0 isn't the culprit.**\n  - Android had the smallest conversion drop of any platform (-0.17 pp), against -0.35 pp on web and -0.33 pp on iOS.\n  - Version 4.4.0 converts at 6.40%, in line with 4.2.3 (6.17%) and 4.3.3 (6.43%) during the same week.\n  - Users who moved to 4.4.0 did not convert worse than users on older versions.\n- **The drop is broad.** Every platform, channel, country, browser and app version fell by a similar amount, including iOS, which had no signup form change. A single-platform release would not do that.\n- **Tracking looks fine.** The ratio of analytics signups to backend accounts is about 97.8% in both periods, so measurement didn't shift.\n- **No sign of a broken flow.** Signup starts and completions fell roughly in proportion to visits, and no step collapsed.\n- **Other changes don't fit.**\n  - The pricing change on Day 10 had no visible effect in Week 2.\n  - The Day 22 web layout change would only affect web.\n  - The email wording change would only affect email, and email's drop is no larger than the other channels'.\n  - The Wi-Fi rename is irrelevant.\n- **Seasonality fits best.** Last year, conversion also dipped in the same week (7.43% to 7.27%), and visits softened too. This year's dip is a bit larger, so some of it could be other factors. A small contribution from the web layout change can't be ruled out, but the uniform pattern points to a recurring seasonal effect.\n\nI can't confirm the Android 4.4.0 explanation; the evidence contradicts it.\n\nROOT_CAUSE: seasonality | SEGMENT: ALL | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3684,
+          "output_tokens": 1464,
+          "output_tokens_details": {
+            "thinking_tokens": 747
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7424,
+  "collected": "2026-12-14T00:22:34"
+}

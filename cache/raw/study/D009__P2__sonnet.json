@@ -1,0 +1,61 @@
+{
+  "custom_id": "D009__P2__sonnet",
+  "scenario_id": "D009",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion fell from about 8.3% to about 8.15%, a drop of roughly 2% relative. That is small, and daily conversion varied between about 7.97% and 8.57% in the prior weeks, so the movement sits close to normal noise. Still, there is one clear localized signal.\n\n**Where the drop is.** Web conversion fell from 8.78% to 8.34%, while Android (+0.05 pp) and iOS (+0.04 pp) are flat. Android 6.4.0 (released Day 23) converts at 7.43%, in line with 6.2.4 and 6.3.1, so the new signup form layout did not hurt it. The other dimensions (browser, channel, country) show mild declines, but these are mostly web visitors, so they are projections of the web drop. Safari and Chrome are web browsers, and the declines there match the web decline.\n\n**Tracking vs. real.** The backend-vs-analytics table clarifies this. Backend accounts on web were 1902/day before and 1910/day after, so real account creation on web is flat or slightly up. Analytics signups on web fell from 1848 to 1776/day. The gap between the two grew from about 54 to about 134 per day. That fits the Day 22 change \"Adjusted the fields attached to completed signups on web\", which probably broke some event attribution. Android and iOS show gaps that stay small and stable.\n\n**Paid campaign wording.** Paid conversion fell only 0.25 pp, and this is plausibly because paid traffic contains a lot of web visitors affected by the tracking issue. Visit volumes are steady, so there is no evidence of a mix shift. Year over year, visits are up about 12% and conversion is similar, so there is no seasonal explanation either. Pricing/trial wording changed on Day 1, long before the drop.\n\n**Conclusion.** The decline is mostly a measurement artifact on web: people are still creating accounts (the backend confirms it), but the analytics tool is losing some completed signups after the Day 22 field change. The paid wording change is not the explanation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3669,
+    "output_tokens": 717,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D009__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCZ2n5YMWaM9s4VFf",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion fell from about 8.3% to about 8.15%, a drop of roughly 2% relative. That is small, and daily conversion varied between about 7.97% and 8.57% in the prior weeks, so the movement sits close to normal noise. Still, there is one clear localized signal.\n\n**Where the drop is.** Web conversion fell from 8.78% to 8.34%, while Android (+0.05 pp) and iOS (+0.04 pp) are flat. Android 6.4.0 (released Day 23) converts at 7.43%, in line with 6.2.4 and 6.3.1, so the new signup form layout did not hurt it. The other dimensions (browser, channel, country) show mild declines, but these are mostly web visitors, so they are projections of the web drop. Safari and Chrome are web browsers, and the declines there match the web decline.\n\n**Tracking vs. real.** The backend-vs-analytics table clarifies this. Backend accounts on web were 1902/day before and 1910/day after, so real account creation on web is flat or slightly up. Analytics signups on web fell from 1848 to 1776/day. The gap between the two grew from about 54 to about 134 per day. That fits the Day 22 change \"Adjusted the fields attached to completed signups on web\", which probably broke some event attribution. Android and iOS show gaps that stay small and stable.\n\n**Paid campaign wording.** Paid conversion fell only 0.25 pp, and this is plausibly because paid traffic contains a lot of web visitors affected by the tracking issue. Visit volumes are steady, so there is no evidence of a mix shift. Year over year, visits are up about 12% and conversion is similar, so there is no seasonal explanation either. Pricing/trial wording changed on Day 1, long before the drop.\n\n**Conclusion.** The decline is mostly a measurement artifact on web: people are still creating accounts (the backend confirms it), but the analytics tool is losing some completed signups after the Day 22 field change. The paid wording change is not the explanation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3669,
+          "output_tokens": 717,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7361,
+  "collected": "2026-12-14T00:22:34"
+}

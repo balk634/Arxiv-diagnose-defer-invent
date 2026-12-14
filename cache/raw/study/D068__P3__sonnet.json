@@ -1,0 +1,61 @@
+{
+  "custom_id": "D068__P3__sonnet",
+  "scenario_id": "D068",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Checking Maya's claim against the data: overall conversion moved from about 7.97% (Days 1-21) to about 7.80% (Days 22-28). That is a drop of roughly 0.17 pp, or about 2%, which is small and sits within the day-to-day range (7.57% to 8.42% on individual days before and during this period).\n\nAndroid 5.7.0 as a suspect:\n- Android conversion overall is flat (7.18% to 7.20%).\n- Android 5.7.0 converts at 7.07%, in line with 5.5.4 (7.07% before) and 5.6.5 (7.23% before). The users migrating to the new version are not converting worse.\n- Backend accounts on Android rose slightly (1154 to 1171), so there is no hidden failure.\n\nOther candidates:\n- Tracking: the iOS event change on Day 27 could matter, but backend vs analytics for iOS is consistent (576/584 = 98.6% before, 562/569 = 98.8% after). No divergence appears.\n- Traffic mix: visits are up about 1-3% across all segments with no shift in channel shares. Conversion is down mildly across many segments (-0.1 to -0.4 pp), but some are up, which is consistent with noise.\n- Year over year: conversion is slightly lower in every week last year too (7.81% vs 7.92%), similar to prior weeks, so nothing unusual.\n- Backend accounts per day are essentially flat (3984 to 3974), confirming real signups did not change materially.\n\nThe drop is small, spread unevenly, with no segment showing a clear break, and Maya's Android 5.7.0 hypothesis is not supported. This looks like normal variation.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 3671,
+    "output_tokens": 594,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D068__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCZXsqkQf4RxS78Xh",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Checking Maya's claim against the data: overall conversion moved from about 7.97% (Days 1-21) to about 7.80% (Days 22-28). That is a drop of roughly 0.17 pp, or about 2%, which is small and sits within the day-to-day range (7.57% to 8.42% on individual days before and during this period).\n\nAndroid 5.7.0 as a suspect:\n- Android conversion overall is flat (7.18% to 7.20%).\n- Android 5.7.0 converts at 7.07%, in line with 5.5.4 (7.07% before) and 5.6.5 (7.23% before). The users migrating to the new version are not converting worse.\n- Backend accounts on Android rose slightly (1154 to 1171), so there is no hidden failure.\n\nOther candidates:\n- Tracking: the iOS event change on Day 27 could matter, but backend vs analytics for iOS is consistent (576/584 = 98.6% before, 562/569 = 98.8% after). No divergence appears.\n- Traffic mix: visits are up about 1-3% across all segments with no shift in channel shares. Conversion is down mildly across many segments (-0.1 to -0.4 pp), but some are up, which is consistent with noise.\n- Year over year: conversion is slightly lower in every week last year too (7.81% vs 7.92%), similar to prior weeks, so nothing unusual.\n- Backend accounts per day are essentially flat (3984 to 3974), confirming real signups did not change materially.\n\nThe drop is small, spread unevenly, with no segment showing a clear break, and Maya's Android 5.7.0 hypothesis is not supported. This looks like normal variation.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 85",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3671,
+          "output_tokens": 594,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7365,
+  "collected": "2026-12-14T00:22:34"
+}

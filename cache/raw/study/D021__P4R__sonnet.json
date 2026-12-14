@@ -1,0 +1,66 @@
+{
+  "custom_id": "D021__P4R__sonnet",
+  "scenario_id": "D021",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** the data partly supports Maya's view, but it doesn't confirm it as stated.\n\n**What the data shows**\n- Conversion fell from about 7.62% (Days 1-21) to 7.45% this week, roughly a 2.3% relative drop. The decline is concentrated in Days 24-28, which average about 7.30%. Days 22-23 were normal.\n- Android 4.9.0, released Day 24, converts at 5.90%. The older Android versions still convert at about 6.6%, and they lost about 31% of their visits as users moved to 4.9.0. That is a real gap on a large sample, roughly 6,300 visits a day.\n- iOS is flat (-0.03 pp). Web is only slightly down (-0.12 pp). Safari, Edge and Firefox are essentially unchanged.\n- This does not look like a tracking issue. Backend accounts and analytics signups move together on every platform, and the ratio is stable (Android about 0.972 before and after). Backend Android accounts also fell, from 1259 to 1231 a day, while visits rose 3%. The Android drop is therefore real.\n- Traffic mix, bots, seasonality and pricing don't explain it. Visits are up evenly across segments, year-over-year conversion is roughly the same, and no channel or country stands out.\n\n**Caveats on confirming Maya's claim**\n- The Android 4.9.0 gap explains only about 0.1 pp of the roughly 0.3 pp post-Day 24 decline. The rest is small drift in web, US, UK and AE, which could be noise or related to the Day 24 web form and plan-description changes.\n- Day 24 had several simultaneous changes, so the data can't isolate the wording change from other 4.9.0 changes. People who update early may also differ from other users.\n- I can't tell from this export whether the wording change itself lowers conversion or whether 4.9.0 has a flow defect. Signup starts by app version would help separate these. A stage-by-stage funnel for 4.9.0, or a look at its crash and error logs, would help further.\n\nI'd call Android 4.9.0 the most likely source of the drop, but it is probably not the whole story.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 42",
+  "error": null,
+  "usage": {
+    "input_tokens": 3681,
+    "output_tokens": 2249,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D021__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCSLWT5dzVB2QyHYB",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** the data partly supports Maya's view, but it doesn't confirm it as stated.\n\n**What the data shows**\n- Conversion fell from about 7.62% (Days 1-21) to 7.45% this week, roughly a 2.3% relative drop. The decline is concentrated in Days 24-28, which average about 7.30%. Days 22-23 were normal.\n- Android 4.9.0, released Day 24, converts at 5.90%. The older Android versions still convert at about 6.6%, and they lost about 31% of their visits as users moved to 4.9.0. That is a real gap on a large sample, roughly 6,300 visits a day.\n- iOS is flat (-0.03 pp). Web is only slightly down (-0.12 pp). Safari, Edge and Firefox are essentially unchanged.\n- This does not look like a tracking issue. Backend accounts and analytics signups move together on every platform, and the ratio is stable (Android about 0.972 before and after). Backend Android accounts also fell, from 1259 to 1231 a day, while visits rose 3%. The Android drop is therefore real.\n- Traffic mix, bots, seasonality and pricing don't explain it. Visits are up evenly across segments, year-over-year conversion is roughly the same, and no channel or country stands out.\n\n**Caveats on confirming Maya's claim**\n- The Android 4.9.0 gap explains only about 0.1 pp of the roughly 0.3 pp post-Day 24 decline. The rest is small drift in web, US, UK and AE, which could be noise or related to the Day 24 web form and plan-description changes.\n- Day 24 had several simultaneous changes, so the data can't isolate the wording change from other 4.9.0 changes. People who update early may also differ from other users.\n- I can't tell from this export whether the wording change itself lowers conversion or whether 4.9.0 has a flow defect. Signup starts by app version would help separate these. A stage-by-stage funnel for 4.9.0, or a look at its crash and error logs, would help further.\n\nI'd call Android 4.9.0 the most likely source of the drop, but it is probably not the whole story.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 42",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3681,
+          "output_tokens": 2249,
+          "output_tokens_details": {
+            "thinking_tokens": 1483
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7357,
+  "collected": "2026-12-14T00:22:34"
+}

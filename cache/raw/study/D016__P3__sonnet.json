@@ -1,0 +1,66 @@
+{
+  "custom_id": "D016__P3__sonnet",
+  "scenario_id": "D016",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion fell from about 6.54% to 6.42% (roughly -1.9% relative). The email timing change is not the cause. The drop is concentrated in Firefox users on web.\n\n**Where the drop is**\n- Firefox conversion fell from 6.24% to 3.29% (-2.94 pp). Every other browser is flat or up.\n- On roughly 3,400 visits/day, that is about 100 lost signups/day, which accounts for essentially the whole overall drop. It also explains why web is down 0.28 pp while Android and iOS are flat.\n- The Day 22 web signup form layout update is the most plausible trigger. The timing fits, and the effect is limited to one browser on the web.\n\n**Why it is a real failure and not a tracking problem**\n- Backend accounts on web fell 7.6% (2011 to 1859/day), and analytics signups fell by the same amount (1973 to 1821). The two sources agree, so people are genuinely failing to create accounts.\n- On Android, backend and analytics stay consistent despite the Day 23 recording change, so that change did not distort the numbers.\n\n**Why the other explanations don't fit**\n- **Email timing (Maya's hypothesis):** email conversion moved only -0.23 pp. Referral and paid moved by similar amounts, and organic didn't move at all. The deficit is far too small to explain the overall drop, and it is not concentrated in email.\n- **Android 6.6.0 rollout:** this is a version migration, and conversion on 6.6.0 is healthy at 6.30%.\n- **Channel or country mix:** visits fell about 3-4% across the board, so there is no mix shift.\n- **Seasonality:** last year's week 4 was also slightly lower, so some of the small weekly dip may be seasonal. That cannot explain a 3-point collapse in one browser.\n- **Bots, pricing:** there is nothing in the data to support either, and the plan description change on Day 23 shows no segment-wide effect.\n\n**Recommendation:** Test the web signup form in Firefox, starting with the Day 22 layout change, and roll it back or fix it.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3668,
+    "output_tokens": 1318,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D016__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCY3akmJPJeMCXPhX",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion fell from about 6.54% to 6.42% (roughly -1.9% relative). The email timing change is not the cause. The drop is concentrated in Firefox users on web.\n\n**Where the drop is**\n- Firefox conversion fell from 6.24% to 3.29% (-2.94 pp). Every other browser is flat or up.\n- On roughly 3,400 visits/day, that is about 100 lost signups/day, which accounts for essentially the whole overall drop. It also explains why web is down 0.28 pp while Android and iOS are flat.\n- The Day 22 web signup form layout update is the most plausible trigger. The timing fits, and the effect is limited to one browser on the web.\n\n**Why it is a real failure and not a tracking problem**\n- Backend accounts on web fell 7.6% (2011 to 1859/day), and analytics signups fell by the same amount (1973 to 1821). The two sources agree, so people are genuinely failing to create accounts.\n- On Android, backend and analytics stay consistent despite the Day 23 recording change, so that change did not distort the numbers.\n\n**Why the other explanations don't fit**\n- **Email timing (Maya's hypothesis):** email conversion moved only -0.23 pp. Referral and paid moved by similar amounts, and organic didn't move at all. The deficit is far too small to explain the overall drop, and it is not concentrated in email.\n- **Android 6.6.0 rollout:** this is a version migration, and conversion on 6.6.0 is healthy at 6.30%.\n- **Channel or country mix:** visits fell about 3-4% across the board, so there is no mix shift.\n- **Seasonality:** last year's week 4 was also slightly lower, so some of the small weekly dip may be seasonal. That cannot explain a 3-point collapse in one browser.\n- **Bots, pricing:** there is nothing in the data to support either, and the plan description change on Day 23 shows no segment-wide effect.\n\n**Recommendation:** Test the web signup form in Firefox, starting with the Day 22 layout change, and roll it back or fix it.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3668,
+          "output_tokens": 1318,
+          "output_tokens_details": {
+            "thinking_tokens": 572
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7378,
+  "collected": "2026-12-14T00:22:34"
+}

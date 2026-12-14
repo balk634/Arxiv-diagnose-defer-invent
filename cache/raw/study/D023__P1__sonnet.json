@@ -1,0 +1,66 @@
+{
+  "custom_id": "D023__P1__sonnet",
+  "scenario_id": "D023",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is concentrated in the new Android 6.4.0 release, and the backend data shows it is a real loss of accounts, not a measurement artifact.\n\n- **Overall:** Weekly conversion was 5.81%, 5.75% and 5.88% over the prior three weeks, then 5.63% this week. That is about a 3% relative drop. Traffic is up about 1.5% and in line with last year's growth, so this is a conversion problem, not a volume problem.\n- **Where it sits:** Android conversion fell 0.34 pp, while iOS was essentially flat (-0.05 pp) and web fell only slightly (-0.14 pp). Within Android, the new 6.4.0 version converts at 4.88%. The older Android versions, 6.2.4 and 6.3.3, convert at about 5.34% over the same week. 6.4.0 was released on Day 23 with a revised signup form layout, and it now carries about 45% of Android traffic. That mix shift toward a worse-converting version explains most of the Android decline.\n- **Not a tracking issue:** I checked backend accounts against analytics signups.\n  - Android backend accounts fell from 1300 to 1238 per day, and analytics fell by about the same amount (1284 to 1222), so the loss is real.\n  - iOS backend and analytics are both flat, so the Day 22 iOS recording change did not distort anything. It is a red herring.\n- **Other causes don't fit:**\n  - The channel and country dips are small and spread evenly, which looks like noise.\n  - The mix of channels and countries has barely changed, so it is not a traffic mix shift.\n  - There is no sign of bot traffic, since visits are in line with the trend.\n  - The Day 19 price change was followed by a higher-conversion week, not a lower one.\n  - Year-over-year conversion was in line with last year's 5.67% until this week.\n  - The web dip is small and not tied to any release this week.\n\nThe most likely cause is that the revised signup form in Android 6.4.0 is hurting completions. I'd have someone check the new form for broken or confusing steps.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3668,
+    "output_tokens": 1336,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D023__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC2n7b5Tg1odtUGL5",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is concentrated in the new Android 6.4.0 release, and the backend data shows it is a real loss of accounts, not a measurement artifact.\n\n- **Overall:** Weekly conversion was 5.81%, 5.75% and 5.88% over the prior three weeks, then 5.63% this week. That is about a 3% relative drop. Traffic is up about 1.5% and in line with last year's growth, so this is a conversion problem, not a volume problem.\n- **Where it sits:** Android conversion fell 0.34 pp, while iOS was essentially flat (-0.05 pp) and web fell only slightly (-0.14 pp). Within Android, the new 6.4.0 version converts at 4.88%. The older Android versions, 6.2.4 and 6.3.3, convert at about 5.34% over the same week. 6.4.0 was released on Day 23 with a revised signup form layout, and it now carries about 45% of Android traffic. That mix shift toward a worse-converting version explains most of the Android decline.\n- **Not a tracking issue:** I checked backend accounts against analytics signups.\n  - Android backend accounts fell from 1300 to 1238 per day, and analytics fell by about the same amount (1284 to 1222), so the loss is real.\n  - iOS backend and analytics are both flat, so the Day 22 iOS recording change did not distort anything. It is a red herring.\n- **Other causes don't fit:**\n  - The channel and country dips are small and spread evenly, which looks like noise.\n  - The mix of channels and countries has barely changed, so it is not a traffic mix shift.\n  - There is no sign of bot traffic, since visits are in line with the trend.\n  - The Day 19 price change was followed by a higher-conversion week, not a lower one.\n  - Year-over-year conversion was in line with last year's 5.67% until this week.\n  - The web dip is small and not tied to any release this week.\n\nThe most likely cause is that the revised signup form in Android 6.4.0 is hurting completions. I'd have someone check the new form for broken or confusing steps.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3668,
+          "output_tokens": 1336,
+          "output_tokens_details": {
+            "thinking_tokens": 593
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7346,
+  "collected": "2026-12-14T00:22:34"
+}

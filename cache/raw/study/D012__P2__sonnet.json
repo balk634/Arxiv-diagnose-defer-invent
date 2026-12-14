@@ -1,0 +1,66 @@
+{
+  "custom_id": "D012__P2__sonnet",
+  "scenario_id": "D012",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The iOS step-numbering change does not explain the drop. The decline is concentrated in Safari on web, and it looks like a real signup problem.\n\n**What the data shows**\n- **Overall:** Conversion moved from about 6.12% (Days 1-21) to 6.00% (Days 22-28). That is small, and daily conversion already ranged from 5.78% to 6.44% before this week. Year over year, Week 4 is flat at 6.00% versus 6.01%.\n- **iOS:** Conversion is flat (+0.03 pp), and both iOS app versions are unchanged. The Day 24 step-numbering change only affects reporting, and nothing suggests it changed behaviour.\n- **Android:** Conversion is flat (+0.02 pp). The 4.5.0 release moved traffic off older versions, but 4.5.0 converts at 6.01%, in line with the others.\n- **Web by browser:** Web conversion fell 0.31 pp, from 5.91% to 5.60%. Within web, Safari fell 1.39 pp (6.32% to 4.93%) while Chrome, Edge and Firefox moved only about 0.1 pp. Safari visits are stable, so this is not a traffic-mix effect.\n- **Channel and country:** Moves are small and spread out, with no concentrated pattern. The email visit increase and the UK dip are minor.\n- **Tracking check:** Backend accounts on web fell from 1665 to 1566 per day, about 6%, and analytics fell by a similar amount. Both sources agree, so the drop is not a tracking artifact. Fewer accounts were actually created.\n\n**Interpretation**\nSafari users on web are completing signup less often, and the real account counts confirm it. The timing fits the Day 23 change to the website signup form help text, which could have introduced a Safari-specific rendering or validation problem. That link is plausible but not proven. The overall dip is modest because Safari is a small share of traffic. I'd recommend testing the web signup form in Safari, particularly the help text and any related validation.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3674,
+    "output_tokens": 1339,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D012__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCqeKVd8iqrkpyTd1",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The iOS step-numbering change does not explain the drop. The decline is concentrated in Safari on web, and it looks like a real signup problem.\n\n**What the data shows**\n- **Overall:** Conversion moved from about 6.12% (Days 1-21) to 6.00% (Days 22-28). That is small, and daily conversion already ranged from 5.78% to 6.44% before this week. Year over year, Week 4 is flat at 6.00% versus 6.01%.\n- **iOS:** Conversion is flat (+0.03 pp), and both iOS app versions are unchanged. The Day 24 step-numbering change only affects reporting, and nothing suggests it changed behaviour.\n- **Android:** Conversion is flat (+0.02 pp). The 4.5.0 release moved traffic off older versions, but 4.5.0 converts at 6.01%, in line with the others.\n- **Web by browser:** Web conversion fell 0.31 pp, from 5.91% to 5.60%. Within web, Safari fell 1.39 pp (6.32% to 4.93%) while Chrome, Edge and Firefox moved only about 0.1 pp. Safari visits are stable, so this is not a traffic-mix effect.\n- **Channel and country:** Moves are small and spread out, with no concentrated pattern. The email visit increase and the UK dip are minor.\n- **Tracking check:** Backend accounts on web fell from 1665 to 1566 per day, about 6%, and analytics fell by a similar amount. Both sources agree, so the drop is not a tracking artifact. Fewer accounts were actually created.\n\n**Interpretation**\nSafari users on web are completing signup less often, and the real account counts confirm it. The timing fits the Day 23 change to the website signup form help text, which could have introduced a Safari-specific rendering or validation problem. That link is plausible but not proven. The overall dip is modest because Safari is a small share of traffic. I'd recommend testing the web signup form in Safari, particularly the help text and any related validation.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3674,
+          "output_tokens": 1339,
+          "output_tokens_details": {
+            "thinking_tokens": 615
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7405,
+  "collected": "2026-12-14T00:22:34"
+}

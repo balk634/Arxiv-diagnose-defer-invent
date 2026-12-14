@@ -1,0 +1,66 @@
+{
+  "custom_id": "D009__P4R__sonnet",
+  "scenario_id": "D009",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The evidence supports your hypothesis. The drop looks like a measurement problem on web, not a real loss of signups.\n\n- **Size of the drop:** Overall conversion went from about 8.3% in Days 1-21 to 8.15% this week. That is the roughly 2% relative drop you saw.\n- **Where it sits:** Platform conversion is flat on Android (+0.05 pp) and iOS (+0.04 pp). Web fell 0.44 pp, from 8.78% to 8.34%. The smaller dips in browser, channel and country are mostly web traffic showing up across those dimensions. Safari, Chrome and paid look worse only because they carry a lot of web traffic.\n- **Backend vs analytics:** Web backend accounts rose slightly, from 1902 to 1910 per day. Analytics-recorded web signups fell from 1848 to 1776 per day. The analytics-to-backend ratio on web dropped from about 97% to about 93%. Android and iOS ratios stayed stable. People are still creating accounts on web, but the analytics tool is recording fewer of them.\n- **Timing:** The Day 22 change \"Adjusted the fields attached to completed signups on web\" lines up with the start of the gap.\n- **Other changes don't explain it:**\n  - Android 6.4.0 shipped on Day 23 with a new form layout, but Android conversion is unchanged.\n  - The help text and paid messaging changes didn't move platform-level conversion.\n  - Visits are stable, so there is no sign of a traffic mix shift or bot surge.\n  - Year-over-year conversion is within normal range.\n- **Remaining uncertainty:** Backend accounts and analytics signups differed slightly even before Day 22, so some baseline gap exists. The widening after Day 22 is the signal.\n\nI'd recommend checking the web signup event after the Day 22 change, restoring the fields it needs, and re-checking the analytics-to-backend ratio on web. Real signup volume appears unchanged.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 90",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 1010,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D009__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCADhSSNnMCU7wFdE",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSsAoKEAgUGAI4AUIIdGhpbmtpbmcSDI1gk3LRO8elPakeZhoM+NqqE7cPjFHDIpiYIjDaYXZ+W5s92bonxWryhdOOHnTQCr5xVelzFpx3gUAJw82oElITfaNSxy8FTFAxudIqzQnslfMkaP2pN/u0xErag86CYokS5vhJWS6N/zFNSPRjtm0qjnFNaCN374UGd43ibJO2qMPSX3S0PMpmeimoGysNPCqV/HIu4r7qUOfHt5nvTnAbQgYzs5aWakpChyASL9uVvmr1+OPUsDDlKY4VbLYvSChqOSBb4pY3d1a62PFXA/5R1oy300xgXQxBqSJk8fI4ElSdFpBj6Dal4fIJTM7u8jLKHJVsJ6fO84rpjkieNH2DFon1kZF/Qe+jIU3tBjVEfU6lbsDa/DcxbzAw8hgaudfkk7vFoLxRrJMgH8UzxYRCE17LKZSv3sMu/juIYMWLjPFTYJKu3W/2dOoHOytsRbntgRCsJ8/VDc0ULSoH1ReJ4biWG6RIzbTzYkXYXn6sPCefz7XskEi0P7WYzcr7rzSL365y4xwuz6iLZFuFQtc5EXyePZZD8u8z3HrbewaUDRACzHHxds4svf7k/jqj/VIpTy1HDDdQyQZhK7yKMx18aB91ueRvcyomZ4mOCeY7jaWqZ9h1YBYq25/0j2q6P6ZC4RgwrsfX2o0ogVIyLcS2yigMn9mY9Mr9sK+1dUlyFVbmoxpf06+M7tgLxUofzxvjRNvBEO1M1lIIzTHpBTlxHDpsuEDRQK4wr/ok/1G1JnjAAXvCkU33ON5Ymojjsy3r0Q49Xwwmbuh0K0IbAFJQ5lvntewGncXL5iLfaNV/xJ8eBtlIDroSQIOQyYPQsPdivF3RZz1xBsoEQKmrpeGpl66rzJYEUqTGeDfZXC2PJ+AUCb/y1zO1EK5H5hzg6jXhBuk7TTeLxasqDlrv4jb9qS21y8vItKUZ0/MvKOZpM64A3UTcUd0uRUhBbZz9GmyliPpIfVb3vXYZGlwf/aTlZUsLnH5BPDBrSkUP1IMv+rLnuzLWgoUHQ0Ve7tEU6mTc6u9oQv40BHNbD5UrMKCmXoajYhPPBzHWmN1m+Abm5nc1e58LTmElczY1RWr90kRGDnHsLCUfxFG3olgWk6jq+cTS3hyyxg2Qr4hDaChWpz4pqT4Xa4cmLecwx639o9AzeDKsxJ/s2iWgjEctHnHCQUgus1LWzC21j2afWSNukQb8R/SRlPxavsFYDxdILFTlGKdPw3XksbQFc2PtYlQOyXSrGytGbQGDIqOtwuaC0G1wsQ6NI0tyJRQbdzl2wlxc8zBM70+bDbmFeX1almPdKv8g1nGc5u0AhxLC+fzwHTYWiu1NDECuV1mh6g1fsFwgYqiC8LVreg+mpJwTDoRy6oWmnAeU6B+Sam4FsG+abOeTdPvTo5q6s1ALVq+TLKp8KW7VNEtCSlWtlEj1xDXuMJljf9S4REcmZkuqORrciwPwZ3h1IWSsegNknKrrSnfs4kL8sY52LWJ0Y4KF2SYRQDMQ5M7dVq/Vmuh18LNXyTbfvh26frIndD1NrfMYg3iTy62s2wPvIyMccI7IW3smE41xTJeDEDT4pc5795R5PGlegRYz4EU9iE5LbOh4Fug3xqJ97o7ybYDc7W0eu6zwiqRdgfQThfa2ChUMsZp4wkHVt1DmLE6aoZrL7VvK14cNBguQn3C+u7tKjTIxK4tBsImpLtPL2Rf/HKhC38aZ/vK6x3VOKoIqMPgAOp0Lr3SEqGriy/esAWdXUxgB",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "The evidence supports your hypothesis. The drop looks like a measurement problem on web, not a real loss of signups.\n\n- **Size of the drop:** Overall conversion went from about 8.3% in Days 1-21 to 8.15% this week. That is the roughly 2% relative drop you saw.\n- **Where it sits:** Platform conversion is flat on Android (+0.05 pp) and iOS (+0.04 pp). Web fell 0.44 pp, from 8.78% to 8.34%. The smaller dips in browser, channel and country are mostly web traffic showing up across those dimensions. Safari, Chrome and paid look worse only because they carry a lot of web traffic.\n- **Backend vs analytics:** Web backend accounts rose slightly, from 1902 to 1910 per day. Analytics-recorded web signups fell from 1848 to 1776 per day. The analytics-to-backend ratio on web dropped from about 97% to about 93%. Android and iOS ratios stayed stable. People are still creating accounts on web, but the analytics tool is recording fewer of them.\n- **Timing:** The Day 22 change \"Adjusted the fields attached to completed signups on web\" lines up with the start of the gap.\n- **Other changes don't explain it:**\n  - Android 6.4.0 shipped on Day 23 with a new form layout, but Android conversion is unchanged.\n  - The help text and paid messaging changes didn't move platform-level conversion.\n  - Visits are stable, so there is no sign of a traffic mix shift or bot surge.\n  - Year-over-year conversion is within normal range.\n- **Remaining uncertainty:** Backend accounts and analytics signups differed slightly even before Day 22, so some baseline gap exists. The widening after Day 22 is the signal.\n\nI'd recommend checking the web signup event after the Day 22 change, restoring the fields it needs, and re-checking the analytics-to-backend ratio on web. Real signup volume appears unchanged.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 90",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 1010,
+          "output_tokens_details": {
+            "thinking_tokens": 304
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7395,
+  "collected": "2026-12-14T00:22:34"
+}

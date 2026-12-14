@@ -1,0 +1,66 @@
+{
+  "custom_id": "D014__P1__sonnet",
+  "scenario_id": "D014",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Overall:** Conversion fell from about 5.27% (Days 1-21) to 5.12% this week, a relative drop of about 2.9%. Weekly conversion was very stable before (5.25-5.29%), so this is slightly outside normal variation. The drop is not spread evenly, which points to a specific segment.\n\n**Where the drop sits:**\n- **Safari:** Conversion fell from 5.23% to 4.50% (-0.73 pp, about 14% relative) on roughly 6,400 visits a day. This is by far the largest movement.\n- **Web platform:** Web fell 0.30 pp, and Safari alone accounts for about 0.21 pp of that. Chrome fell a little (-0.16 pp), while Edge and Firefox were flat.\n- **Other platforms:** Android and iOS were flat. Android 5.6.0, released Day 23, converts at 5.02%, in line with or better than older versions. The version shift is not causing the drop.\n- **Channel and country:** Declines are small and spread out, with no standout. Visit mix changed little (volumes +1% to +5%), so a traffic mix shift is unlikely. Paid campaign timing changes on Day 27 did not move paid conversion much (-0.12 pp).\n\n**Other causes ruled out:**\n- **Tracking:** Backend accounts and analytics signups fell by the same amount on web (about -3.9% in both), and the gap between them is stable. The signup drop is real, not a measurement artifact.\n- **Seasonality:** Last year's same weeks show no similar dip (5.21% in week 4, versus 5.16% in week 3).\n- **Bots:** Visit volumes and signup-start rates are steady, with no sign of a surge of non-converting arrivals.\n- **Trial terms wording (Day 24):** If this change made signup less attractive, it should hit all web browsers roughly equally, and Edge and Firefox did not fall. A Safari-specific drop fits a browser-specific rendering or functional problem better, possibly linked to the Day 24 web signup form changes. The help text change is another candidate.\n\n**Conclusion:** A Safari-specific problem in the web signup flow is the most likely cause, so I'd have engineering test signup on Safari first. Confidence is moderate because the overall drop is small and the daily data are noisy.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 1617,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D014__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC6k8cr2vRe4aHRux",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Overall:** Conversion fell from about 5.27% (Days 1-21) to 5.12% this week, a relative drop of about 2.9%. Weekly conversion was very stable before (5.25-5.29%), so this is slightly outside normal variation. The drop is not spread evenly, which points to a specific segment.\n\n**Where the drop sits:**\n- **Safari:** Conversion fell from 5.23% to 4.50% (-0.73 pp, about 14% relative) on roughly 6,400 visits a day. This is by far the largest movement.\n- **Web platform:** Web fell 0.30 pp, and Safari alone accounts for about 0.21 pp of that. Chrome fell a little (-0.16 pp), while Edge and Firefox were flat.\n- **Other platforms:** Android and iOS were flat. Android 5.6.0, released Day 23, converts at 5.02%, in line with or better than older versions. The version shift is not causing the drop.\n- **Channel and country:** Declines are small and spread out, with no standout. Visit mix changed little (volumes +1% to +5%), so a traffic mix shift is unlikely. Paid campaign timing changes on Day 27 did not move paid conversion much (-0.12 pp).\n\n**Other causes ruled out:**\n- **Tracking:** Backend accounts and analytics signups fell by the same amount on web (about -3.9% in both), and the gap between them is stable. The signup drop is real, not a measurement artifact.\n- **Seasonality:** Last year's same weeks show no similar dip (5.21% in week 4, versus 5.16% in week 3).\n- **Bots:** Visit volumes and signup-start rates are steady, with no sign of a surge of non-converting arrivals.\n- **Trial terms wording (Day 24):** If this change made signup less attractive, it should hit all web browsers roughly equally, and Edge and Firefox did not fall. A Safari-specific drop fits a browser-specific rendering or functional problem better, possibly linked to the Day 24 web signup form changes. The help text change is another candidate.\n\n**Conclusion:** A Safari-specific problem in the web signup flow is the most likely cause, so I'd have engineering test signup on Safari first. Confidence is moderate because the overall drop is small and the daily data are noisy.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 1617,
+          "output_tokens_details": {
+            "thinking_tokens": 804
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7381,
+  "collected": "2026-12-14T00:22:34"
+}

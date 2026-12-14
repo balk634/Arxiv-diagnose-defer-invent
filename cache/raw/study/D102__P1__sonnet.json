@@ -1,0 +1,61 @@
+{
+  "custom_id": "D102__P1__sonnet",
+  "scenario_id": "D102",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 8.02% (Days 1-21) to about 7.84% (Days 22-28), roughly a 2-2.5% relative drop. Daily values this week (7.69%-7.94%) sit slightly below the earlier range (7.72%-8.46%), but the gap is small.\n\nChecking each possible cause:\n\n- **Tracking issue:** The web event was revised on Day 22, but backend vs analytics accounts are consistent. Web backend is 2080 → 2069 and analytics is 2049 → 2039, so the gap is stable at about 31 per day. Mobile is also stable. No tracking discrepancy.\n- **Product bug:** The Android 4.4.0 release moved about 10k visits/day to the new version, whose conversion (7.24%) is slightly higher than the old versions. The web field reorder on Day 23 shows no step change on Day 23 or after. Web conversion is down only 0.2 pp, in line with other segments.\n- **Traffic mix:** Visits are up about 2% across the board. Paid is down 0.34 pp and organic 0.17 pp, but the mix barely shifted. Referral targeting changed on Day 22, yet referral conversion is flat (-0.01 pp).\n- **Bots:** There are no anomalous visit spikes and no concentrated segment.\n- **Seasonality / YoY:** Last year's conversion was flat at about 7.96%-8.03% across the same weeks, so there is no seasonal pattern. This year's drop to 7.84% is small.\n- **Pricing:** The trial-terms change was on Day 1, and conversion has been stable since then.\n\nThe decline is small, spread roughly evenly across segments (-0.0 to -0.6 pp, with the small ones being noisy), and none of the changelog items produces a visible discontinuity. Daily conversion in the prior weeks ranged from 7.72% to 8.46%, so this week's values fall within normal variation. The most likely explanation is normal fluctuation. The Day 23 field reorder is the obvious suspect but does not show up in the data.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3680,
+    "output_tokens": 729,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D102__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCWJht67ZLqQmhn91",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 8.02% (Days 1-21) to about 7.84% (Days 22-28), roughly a 2-2.5% relative drop. Daily values this week (7.69%-7.94%) sit slightly below the earlier range (7.72%-8.46%), but the gap is small.\n\nChecking each possible cause:\n\n- **Tracking issue:** The web event was revised on Day 22, but backend vs analytics accounts are consistent. Web backend is 2080 → 2069 and analytics is 2049 → 2039, so the gap is stable at about 31 per day. Mobile is also stable. No tracking discrepancy.\n- **Product bug:** The Android 4.4.0 release moved about 10k visits/day to the new version, whose conversion (7.24%) is slightly higher than the old versions. The web field reorder on Day 23 shows no step change on Day 23 or after. Web conversion is down only 0.2 pp, in line with other segments.\n- **Traffic mix:** Visits are up about 2% across the board. Paid is down 0.34 pp and organic 0.17 pp, but the mix barely shifted. Referral targeting changed on Day 22, yet referral conversion is flat (-0.01 pp).\n- **Bots:** There are no anomalous visit spikes and no concentrated segment.\n- **Seasonality / YoY:** Last year's conversion was flat at about 7.96%-8.03% across the same weeks, so there is no seasonal pattern. This year's drop to 7.84% is small.\n- **Pricing:** The trial-terms change was on Day 1, and conversion has been stable since then.\n\nThe decline is small, spread roughly evenly across segments (-0.0 to -0.6 pp, with the small ones being noisy), and none of the changelog items produces a visible discontinuity. Daily conversion in the prior weeks ranged from 7.72% to 8.46%, so this week's values fall within normal variation. The most likely explanation is normal fluctuation. The Day 23 field reorder is the obvious suspect but does not show up in the data.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3680,
+          "output_tokens": 729,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7389,
+  "collected": "2026-12-14T00:22:34"
+}

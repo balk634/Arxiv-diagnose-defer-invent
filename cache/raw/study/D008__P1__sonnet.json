@@ -1,0 +1,66 @@
+{
+  "custom_id": "D008__P1__sonnet",
+  "scenario_id": "D008",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 7.89% (Days 1-21) to 7.66% (Days 22-28), roughly the 3% Maya noticed. Visits are essentially flat, so this is a conversion change, not a traffic change.\n- The weekly table shows conversion was 8.00%, 7.99%, 7.68%, then 7.66%. Part of the decline therefore began in Week 3, before any of this week's changes. That part is small drift, and last year's conversion was flat (7.83-7.93%), so seasonality does not explain it.\n- The Android analytics signup count is the clear anomaly. Backend accounts on Android barely moved (1977 to 1951 per day, -1.3%). Analytics signups on Android fell from 1920 to 1777 per day (-7.4%). The gap between backend and analytics on Android grew from about 57 to about 174 per day.\n- Web and iOS backend and analytics numbers move together. Their gaps stay about the same (web 37 to 38, iOS 16 to 14).\n- The Android decline shows up across the 6.4.5, 6.5.1 and new 6.6.0 versions alike. It is not tied to the new release, which a signup bug in 6.6.0 would be.\n- The changelog entry \"Adjusted the fields attached to completed signups on Android\" (Day 24) fits this pattern. Android users are still creating accounts, but the analytics tool is recording fewer of them.\n- The Day 24 plan description change does not fit. It would affect all platforms, and web conversion is nearly flat (-0.05 pp). Pricing or plan effects would also show in backend accounts, which barely changed.\n- Product bug, traffic mix, and bot traffic are all unlikely. Visits by channel and country are stable, and backend accounts are nearly flat.\n- The other segments show small declines of about 0.2-0.3 pp. That is mostly the mild drift that started in Week 3 and is within normal variation.\n\nThe main driver of the reported drop is therefore an Android tracking problem, with the plan description change not a meaningful factor.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3670,
+    "output_tokens": 1441,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D008__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCpQdNfvgXwXSzNG4",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 7.89% (Days 1-21) to 7.66% (Days 22-28), roughly the 3% Maya noticed. Visits are essentially flat, so this is a conversion change, not a traffic change.\n- The weekly table shows conversion was 8.00%, 7.99%, 7.68%, then 7.66%. Part of the decline therefore began in Week 3, before any of this week's changes. That part is small drift, and last year's conversion was flat (7.83-7.93%), so seasonality does not explain it.\n- The Android analytics signup count is the clear anomaly. Backend accounts on Android barely moved (1977 to 1951 per day, -1.3%). Analytics signups on Android fell from 1920 to 1777 per day (-7.4%). The gap between backend and analytics on Android grew from about 57 to about 174 per day.\n- Web and iOS backend and analytics numbers move together. Their gaps stay about the same (web 37 to 38, iOS 16 to 14).\n- The Android decline shows up across the 6.4.5, 6.5.1 and new 6.6.0 versions alike. It is not tied to the new release, which a signup bug in 6.6.0 would be.\n- The changelog entry \"Adjusted the fields attached to completed signups on Android\" (Day 24) fits this pattern. Android users are still creating accounts, but the analytics tool is recording fewer of them.\n- The Day 24 plan description change does not fit. It would affect all platforms, and web conversion is nearly flat (-0.05 pp). Pricing or plan effects would also show in backend accounts, which barely changed.\n- Product bug, traffic mix, and bot traffic are all unlikely. Visits by channel and country are stable, and backend accounts are nearly flat.\n- The other segments show small declines of about 0.2-0.3 pp. That is mostly the mild drift that started in Week 3 and is within normal variation.\n\nThe main driver of the reported drop is therefore an Android tracking problem, with the plan description change not a meaningful factor.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3670,
+          "output_tokens": 1441,
+          "output_tokens_details": {
+            "thinking_tokens": 706
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7401,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,61 @@
+{
+  "custom_id": "D108__P2__sonnet",
+  "scenario_id": "D108",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 7.600% to 7.23%. Let me check: Days 1-21 average is about 7.39%, and this week is about 7.22%, a drop of roughly 0.17 pp (about 2.3% relative). That is small relative to normal daily variation. Days 16 (6.99%) and 22 (6.97%) are similar lows, and Day 18 hit 7.61%, so daily swings of ±0.3 pp are normal.\n\nChecking the candidate explanations:\n- Email timing change: email visits fell 2.1% and email conversion moved only -0.16 pp. Email is about 13% of traffic, so its effect on the total is tiny. Channel mix is essentially flat, so this is not a traffic mix shift.\n- Android 7.6.0: the new version converts at 7.25%, higher than the 7.6.0 predecessors (6.75% and 6.96%), so the release did not hurt. The version shift is a rollout, not a drop.\n- Tracking: backend vs analytics gaps are consistent (analytics is about 98.4% of backend in both periods). Backend accounts also fell about 2.5%, so the analytics drop is real, not a measurement artefact.\n- Segments: declines are spread thinly across web, Android, IN, AE, and paid (-0.35 pp), with no segment collapsing. iOS is up slightly.\n- Seasonality: year over year, conversion last year went from 7.29% to 7.40% across these weeks, while this year it went from 7.38% to 7.23%. Visits are up about 15% year over year, so there is no seasonal drop pattern.\n- Bots: visits and starts-to-visits ratios are stable, with no spike.\n- Product bug / pricing: the trial-terms wording change on Day 23 and field reorder on Day 25 produced no visible step change. Day 23-25 conversions are 7.19%, 7.15%, 7.47%, within the usual range.\n\nThe pattern is a small, diffuse dip within the range of normal week-to-week noise. The email timing change doesn't explain it, since email's share is small and its mix is stable.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 737,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D108__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCfyngTihJaZLCUyo",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 7.600% to 7.23%. Let me check: Days 1-21 average is about 7.39%, and this week is about 7.22%, a drop of roughly 0.17 pp (about 2.3% relative). That is small relative to normal daily variation. Days 16 (6.99%) and 22 (6.97%) are similar lows, and Day 18 hit 7.61%, so daily swings of ±0.3 pp are normal.\n\nChecking the candidate explanations:\n- Email timing change: email visits fell 2.1% and email conversion moved only -0.16 pp. Email is about 13% of traffic, so its effect on the total is tiny. Channel mix is essentially flat, so this is not a traffic mix shift.\n- Android 7.6.0: the new version converts at 7.25%, higher than the 7.6.0 predecessors (6.75% and 6.96%), so the release did not hurt. The version shift is a rollout, not a drop.\n- Tracking: backend vs analytics gaps are consistent (analytics is about 98.4% of backend in both periods). Backend accounts also fell about 2.5%, so the analytics drop is real, not a measurement artefact.\n- Segments: declines are spread thinly across web, Android, IN, AE, and paid (-0.35 pp), with no segment collapsing. iOS is up slightly.\n- Seasonality: year over year, conversion last year went from 7.29% to 7.40% across these weeks, while this year it went from 7.38% to 7.23%. Visits are up about 15% year over year, so there is no seasonal drop pattern.\n- Bots: visits and starts-to-visits ratios are stable, with no spike.\n- Product bug / pricing: the trial-terms wording change on Day 23 and field reorder on Day 25 produced no visible step change. Day 23-25 conversions are 7.19%, 7.15%, 7.47%, within the usual range.\n\nThe pattern is a small, diffuse dip within the range of normal week-to-week noise. The email timing change doesn't explain it, since email's share is small and its mix is stable.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 737,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7344,
+  "collected": "2026-12-14T00:22:34"
+}

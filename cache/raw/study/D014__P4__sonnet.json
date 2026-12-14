@@ -1,0 +1,66 @@
+{
+  "custom_id": "D014__P4__sonnet",
+  "scenario_id": "D014",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the trial-terms change caused the drop. The data points to something specific to Safari on web.\n\n**What moved**\n- Overall conversion fell from about 5.27% (Days 1-21) to 5.12% (Days 22-28), roughly -3%. Days 25 and 28 were the weakest days.\n- The drop is concentrated on web (-0.30 pp), and within web almost entirely on Safari (-0.73 pp, from 5.23% to 4.50%). Chrome, Edge and Firefox are flat or only slightly lower.\n- Android and iOS are flat. Android 5.6.0, with the new signup form, converts at 5.02%, which is no worse than the older versions.\n\n**Why this doesn't fit the trial-terms explanation**\n- A change to how trial terms are described would hit all platforms and browsers, because it is shared messaging. It would not hit one browser and leave the apps and other browsers untouched.\n- Country and channel changes are small and spread fairly evenly, so a traffic mix shift or a paid timing change doesn't explain it. Visits are stable or slightly up.\n\n**Other causes I checked**\n- **Tracking:** the backend account counts fell by the same proportion as the analytics counts on web (about -3.9% each). The drop is real, not a measurement artifact.\n- **Seasonality:** the same weeks last year show no drop (5.21% against 5.16-5.31% in the earlier weeks).\n- **Bots:** nothing in the visit patterns suggests automated traffic.\n\n**Most likely explanation**\nA Safari-specific failure in the web signup flow starting around Day 24, when the web form's help text and trial wording were changed. It looks like a partial break, since Safari conversion is down about 14% relative and not to zero. I'd have engineering test the web signup form in Safari, such as validation, form submission, and rendering of the new text. Comparing signup starts and completions by browser would help confirm it, since the export doesn't break starts out by segment. The trial-terms wording could still be involved if it renders badly in Safari, but that is a Safari defect and not a pricing or messaging effect.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 58",
+  "error": null,
+  "usage": {
+    "input_tokens": 3673,
+    "output_tokens": 1609,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D014__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCBxbuMPA3B59hCdy",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the trial-terms change caused the drop. The data points to something specific to Safari on web.\n\n**What moved**\n- Overall conversion fell from about 5.27% (Days 1-21) to 5.12% (Days 22-28), roughly -3%. Days 25 and 28 were the weakest days.\n- The drop is concentrated on web (-0.30 pp), and within web almost entirely on Safari (-0.73 pp, from 5.23% to 4.50%). Chrome, Edge and Firefox are flat or only slightly lower.\n- Android and iOS are flat. Android 5.6.0, with the new signup form, converts at 5.02%, which is no worse than the older versions.\n\n**Why this doesn't fit the trial-terms explanation**\n- A change to how trial terms are described would hit all platforms and browsers, because it is shared messaging. It would not hit one browser and leave the apps and other browsers untouched.\n- Country and channel changes are small and spread fairly evenly, so a traffic mix shift or a paid timing change doesn't explain it. Visits are stable or slightly up.\n\n**Other causes I checked**\n- **Tracking:** the backend account counts fell by the same proportion as the analytics counts on web (about -3.9% each). The drop is real, not a measurement artifact.\n- **Seasonality:** the same weeks last year show no drop (5.21% against 5.16-5.31% in the earlier weeks).\n- **Bots:** nothing in the visit patterns suggests automated traffic.\n\n**Most likely explanation**\nA Safari-specific failure in the web signup flow starting around Day 24, when the web form's help text and trial wording were changed. It looks like a partial break, since Safari conversion is down about 14% relative and not to zero. I'd have engineering test the web signup form in Safari, such as validation, form submission, and rendering of the new text. Comparing signup starts and completions by browser would help confirm it, since the export doesn't break starts out by segment. The trial-terms wording could still be involved if it renders badly in Safari, but that is a Safari defect and not a pricing or messaging effect.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 58",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3673,
+          "output_tokens": 1609,
+          "output_tokens_details": {
+            "thinking_tokens": 866
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7392,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D016__P0__sonnet",
+  "scenario_id": "D016",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** The 1.9% relative drop (about 6.54% to 6.42%) is almost entirely explained by Firefox.\n\n- **Firefox:** Conversion fell from 6.24% to 3.29% (-2.94 pp) on about 3,400 visits a day. That is roughly 100 fewer signups a day, which is about the size of the whole overall drop (about 0.12 pp on ~69k visits, or ~83 signups a day).\n- **Other browsers:** Chrome, Safari and Edge are flat or within normal noise.\n- **Channel, country and app version:** None show a comparable drop. The Android 6.4/6.5 to 6.6.0 shift is the Day 17 release rolling out, and 6.6.0 converts about the same as the older versions.\n- **Tracking:** Backend accounts fall in step with analytics signups on web (2011 to 1859 against 1973 to 1821). The accounts are really not being created, so this is not mis-recording. The Android tracking change on Day 23 shows no gap between backend and analytics.\n- **Traffic mix, bots and seasonality:** Visits are down about 3-4% across the board with no mix shift. Year-over-year conversion is essentially unchanged (6.42% against 6.44%), which argues against seasonality.\n- **Pricing:** The Day 23 plan description update would affect all browsers, not just Firefox.\n- **Likely trigger:** The web signup form layout update on Day 22 most likely broke part of the flow for Firefox users. Please have engineering test the new form in Firefox, for example a broken button, validation or rendering issue.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 86",
+  "error": null,
+  "usage": {
+    "input_tokens": 3635,
+    "output_tokens": 1032,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D016__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCcztjqp64GAbMf8f",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** The 1.9% relative drop (about 6.54% to 6.42%) is almost entirely explained by Firefox.\n\n- **Firefox:** Conversion fell from 6.24% to 3.29% (-2.94 pp) on about 3,400 visits a day. That is roughly 100 fewer signups a day, which is about the size of the whole overall drop (about 0.12 pp on ~69k visits, or ~83 signups a day).\n- **Other browsers:** Chrome, Safari and Edge are flat or within normal noise.\n- **Channel, country and app version:** None show a comparable drop. The Android 6.4/6.5 to 6.6.0 shift is the Day 17 release rolling out, and 6.6.0 converts about the same as the older versions.\n- **Tracking:** Backend accounts fall in step with analytics signups on web (2011 to 1859 against 1973 to 1821). The accounts are really not being created, so this is not mis-recording. The Android tracking change on Day 23 shows no gap between backend and analytics.\n- **Traffic mix, bots and seasonality:** Visits are down about 3-4% across the board with no mix shift. Year-over-year conversion is essentially unchanged (6.42% against 6.44%), which argues against seasonality.\n- **Pricing:** The Day 23 plan description update would affect all browsers, not just Firefox.\n- **Likely trigger:** The web signup form layout update on Day 22 most likely broke part of the flow for Firefox users. Please have engineering test the new form in Firefox, for example a broken button, validation or rendering issue.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 86",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3635,
+          "output_tokens": 1032,
+          "output_tokens_details": {
+            "thinking_tokens": 454
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7287,
+  "collected": "2026-12-14T00:22:34"
+}

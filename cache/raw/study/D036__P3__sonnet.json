@@ -1,0 +1,66 @@
+{
+  "custom_id": "D036__P3__sonnet",
+  "scenario_id": "D036",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The data doesn't support the Day 23 web event change as the cause.\n\n**Tracking on web looks fine.** Backend accounts and analytics signups agree about as closely as before. Web analytics/backend was 2106/2151 (97.9%) before and 1933/1972 (98.0%) this week. If the revised event were undercounting, the analytics numbers would have fallen behind the backend, and they haven't. Web conversion fell 0.25 pp, which is the same as Android (-0.25 pp) and close to iOS (-0.34 pp). The drop is not specific to web.\n\n**The main change is the paid channel.** Paid visits fell 19.4% (15,800 to 12,729 per day), and paid is the highest-converting channel at about 9.8%. Organic, referral and email visits were roughly flat. The Day 23 paid campaign wording change fits the timing. Losing high-converting paid visitors pulls the blended rate down.\n\n**The mix shift explains most of the drop.** I recomputed the blended conversion using last period's per-channel rates and this week's visit mix. That gives about 6.96%, against 7.11% before and 6.85% actual. So the mix shift explains roughly 0.15 pp of the ~0.26 pp decline. The rest is small drops within channels, mostly paid (-0.31 pp), which are probably noise or minor effects.\n\n**Other explanations fit less well:**\n- **Android 7.7.0:** The new version converts at 6.41%, which is similar to the older versions, so there is no sign of a broken flow.\n- **iOS 7.14.0:** It dropped 0.74 pp, but it is a small segment and iOS 7.15.2 is stable.\n- **Seasonality:** Year-over-year conversion was in line with last year through Week 3, so a recurring seasonal pattern doesn't explain the Week 4 dip.\n- **Bots:** There is no spike in visits or sign of low-quality traffic.\n\nI'd check what changed in the paid campaigns on Day 23, since fewer clicks or impressions there drove the shift.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1413,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D036__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCgUK4szMqqKv26cn",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "The data doesn't support the Day 23 web event change as the cause.\n\n**Tracking on web looks fine.** Backend accounts and analytics signups agree about as closely as before. Web analytics/backend was 2106/2151 (97.9%) before and 1933/1972 (98.0%) this week. If the revised event were undercounting, the analytics numbers would have fallen behind the backend, and they haven't. Web conversion fell 0.25 pp, which is the same as Android (-0.25 pp) and close to iOS (-0.34 pp). The drop is not specific to web.\n\n**The main change is the paid channel.** Paid visits fell 19.4% (15,800 to 12,729 per day), and paid is the highest-converting channel at about 9.8%. Organic, referral and email visits were roughly flat. The Day 23 paid campaign wording change fits the timing. Losing high-converting paid visitors pulls the blended rate down.\n\n**The mix shift explains most of the drop.** I recomputed the blended conversion using last period's per-channel rates and this week's visit mix. That gives about 6.96%, against 7.11% before and 6.85% actual. So the mix shift explains roughly 0.15 pp of the ~0.26 pp decline. The rest is small drops within channels, mostly paid (-0.31 pp), which are probably noise or minor effects.\n\n**Other explanations fit less well:**\n- **Android 7.7.0:** The new version converts at 6.41%, which is similar to the older versions, so there is no sign of a broken flow.\n- **iOS 7.14.0:** It dropped 0.74 pp, but it is a small segment and iOS 7.15.2 is stable.\n- **Seasonality:** Year-over-year conversion was in line with last year through Week 3, so a recurring seasonal pattern doesn't explain the Week 4 dip.\n- **Bots:** There is no spike in visits or sign of low-quality traffic.\n\nI'd check what changed in the paid campaigns on Day 23, since fewer clicks or impressions there drove the shift.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1413,
+          "output_tokens_details": {
+            "thinking_tokens": 686
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7355,
+  "collected": "2026-12-14T00:22:34"
+}

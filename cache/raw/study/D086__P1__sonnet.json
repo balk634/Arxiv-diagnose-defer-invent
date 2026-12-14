@@ -1,0 +1,66 @@
+{
+  "custom_id": "D086__P1__sonnet",
+  "scenario_id": "D086",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Overall:** Conversion went from about 6.54% (Days 1-21) to about 6.41% (Days 22-28), a relative drop of roughly 2%. Visits were also down about 2%, so signups fell about 4%. The decline is small and the daily numbers overlap with earlier weeks. Days 23, 26 and 27 were low (6.24-6.27%), but Day 15 was 6.31% and Day 20 was 6.53%, so a few soft days is normal here. Weekly conversion has also drifted down gradually (6.62%, 6.55%, 6.47%, 6.42%), which doesn't look like a step change at a specific date.\n\n**Segments:** Nothing stands out. Every dimension moved by a few tenths of a point at most. Android (-0.23 pp) and AE (-0.32 pp) are the largest, but both are modest and sit alongside near-zero changes elsewhere. The iOS 7.11.0 release shifted traffic between app versions, but iOS conversion was flat (7.14% to 7.13%), so the new signup form layout did not hurt it. Visits are down about 2% across all channels, so there is no channel mix story.\n\n**Android tracking change (Day 23):** The backend and analytics numbers agree. Android backend accounts went from 1658 to 1569 per day (-5.4%), and analytics signups went from 1632 to 1540 (-5.6%). The gap between them is roughly constant (26 before, 29 after). If the recording change had undercounted signups, analytics would have fallen while the backend held steady, and that didn't happen. The same holds for web and iOS. So the change on the list isn't the cause.\n\n**Other candidates:**\n- **Product bug:** None is evident. Signup starts and completions move proportionally with visits, and no step or platform collapses.\n- **Bots:** There is no visit spike or channel anomaly.\n- **Seasonality:** The year-over-year comparison doesn't show a seasonal dip.\n- **Pricing or plan change:** The only plan-related change was on Day 5, and nothing moved at that point.\n\nThe most likely explanation is normal variation in a slowly drifting metric, with no specific cause behind it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 1234,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D086__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBw5MquaDLQ9Y1TTZ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Overall:** Conversion went from about 6.54% (Days 1-21) to about 6.41% (Days 22-28), a relative drop of roughly 2%. Visits were also down about 2%, so signups fell about 4%. The decline is small and the daily numbers overlap with earlier weeks. Days 23, 26 and 27 were low (6.24-6.27%), but Day 15 was 6.31% and Day 20 was 6.53%, so a few soft days is normal here. Weekly conversion has also drifted down gradually (6.62%, 6.55%, 6.47%, 6.42%), which doesn't look like a step change at a specific date.\n\n**Segments:** Nothing stands out. Every dimension moved by a few tenths of a point at most. Android (-0.23 pp) and AE (-0.32 pp) are the largest, but both are modest and sit alongside near-zero changes elsewhere. The iOS 7.11.0 release shifted traffic between app versions, but iOS conversion was flat (7.14% to 7.13%), so the new signup form layout did not hurt it. Visits are down about 2% across all channels, so there is no channel mix story.\n\n**Android tracking change (Day 23):** The backend and analytics numbers agree. Android backend accounts went from 1658 to 1569 per day (-5.4%), and analytics signups went from 1632 to 1540 (-5.6%). The gap between them is roughly constant (26 before, 29 after). If the recording change had undercounted signups, analytics would have fallen while the backend held steady, and that didn't happen. The same holds for web and iOS. So the change on the list isn't the cause.\n\n**Other candidates:**\n- **Product bug:** None is evident. Signup starts and completions move proportionally with visits, and no step or platform collapses.\n- **Bots:** There is no visit spike or channel anomaly.\n- **Seasonality:** The year-over-year comparison doesn't show a seasonal dip.\n- **Pricing or plan change:** The only plan-related change was on Day 5, and nothing moved at that point.\n\nThe most likely explanation is normal variation in a slowly drifting metric, with no specific cause behind it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 1234,
+          "output_tokens_details": {
+            "thinking_tokens": 472
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7391,
+  "collected": "2026-12-14T00:22:34"
+}

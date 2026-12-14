@@ -1,0 +1,66 @@
+{
+  "custom_id": "D024__P0__sonnet",
+  "scenario_id": "D024",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** The overall conversion drop (about 6.86% to 6.66%, roughly -2.8% relative) comes almost entirely from iOS. The effect is tied to the new app version.\n\n- **Platform:** Web (-0.06 pp) and Android (-0.05 pp) are essentially flat. iOS fell from 8.11% to 7.28% (-0.84 pp).\n- **App version:** The new iOS 5.13.0, released on Day 24, converts at 6.09%. The older iOS builds convert at 8.03% (5.12.2) and 7.46% (5.11.2). Traffic moved onto 5.13.0 (about 2,600 visits/day, with the older builds each down about 34%). That shift explains the iOS drop.\n- **Not a tracking issue:** The backend database shows iOS accounts falling from 662 to 585 per day. This matches the analytics drop (654 to 576), so the signups are genuinely not happening. The Android event change on Day 23 did not distort counts either. The Android analytics-to-backend ratio is about 0.97 in both periods.\n- **Not traffic mix, bots, seasonality or pricing:** Visits are stable and channel and country conversion changes are small and spread out. Last year's same weeks show no comparable dip. No pricing or plan change coincides with the drop. The Day 17 plan table change did not move conversion.\n- **Likely cause:** The 5.13.0 release, which updated the signup screen wording, introduced something in the iOS signup flow that stops some people completing signup. I can't see signup starts by app version, so I can't pinpoint the failing step. Confusing wording that deters people is a possible alternative. Checking the funnel step-by-step on 5.13.0 would confirm which.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3634,
+    "output_tokens": 1112,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D024__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBp8WmrHKUhH7kNdq",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** The overall conversion drop (about 6.86% to 6.66%, roughly -2.8% relative) comes almost entirely from iOS. The effect is tied to the new app version.\n\n- **Platform:** Web (-0.06 pp) and Android (-0.05 pp) are essentially flat. iOS fell from 8.11% to 7.28% (-0.84 pp).\n- **App version:** The new iOS 5.13.0, released on Day 24, converts at 6.09%. The older iOS builds convert at 8.03% (5.12.2) and 7.46% (5.11.2). Traffic moved onto 5.13.0 (about 2,600 visits/day, with the older builds each down about 34%). That shift explains the iOS drop.\n- **Not a tracking issue:** The backend database shows iOS accounts falling from 662 to 585 per day. This matches the analytics drop (654 to 576), so the signups are genuinely not happening. The Android event change on Day 23 did not distort counts either. The Android analytics-to-backend ratio is about 0.97 in both periods.\n- **Not traffic mix, bots, seasonality or pricing:** Visits are stable and channel and country conversion changes are small and spread out. Last year's same weeks show no comparable dip. No pricing or plan change coincides with the drop. The Day 17 plan table change did not move conversion.\n- **Likely cause:** The 5.13.0 release, which updated the signup screen wording, introduced something in the iOS signup flow that stops some people completing signup. I can't see signup starts by app version, so I can't pinpoint the failing step. Confusing wording that deters people is a possible alternative. Checking the funnel step-by-step on 5.13.0 would confirm which.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 5.13.0 | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3634,
+          "output_tokens": 1112,
+          "output_tokens_details": {
+            "thinking_tokens": 481
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7271,
+  "collected": "2026-12-14T00:22:33"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D080__P5__sonnet",
+  "scenario_id": "D080",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the iOS 7.18.0 release caused the drop. The data doesn't support it, and the drop looks small and diffuse.\n\n**Size of the drop:** Weekly conversion was 7.78%, 7.75% and 7.80% in Weeks 1-3, then 7.60% this week. That is about -0.18 pp, or -2.3%. Last year's weekly conversion ranged from 7.67% to 7.83%, a 0.16 pp spread, so this week's move is only slightly outside normal week-to-week variation. Daily conversion in Days 1-21 also ranged from 7.36% to 8.05%.\n\n**iOS 7.18.0:**\n- iOS is the least affected platform apart from web, at -0.15 pp, and web is -0.12 pp.\n- The new version converts at 7.86%, in line with the older iOS versions (7.95% for 7.16.4 and 8.58% for 7.17.0). Conversion on 7.17.0 went up.\n- Visits moved from the old versions to 7.18.0 with little change to the overall iOS rate. The backend shows iOS accounts at 976/day before and 960/day after (-1.6%), which is small.\n\n**Tracking:** The Android event change on Day 23 is not the explanation either. The ratio of analytics signups to backend accounts is steady on every platform (Android about 0.99 before and after). The Android backend accounts fell by about the same amount as the analytics signups.\n\n**Other causes:**\n- **Product bug:** No segment collapsed, so there is no sign of a broken step.\n- **Traffic mix:** Visits by channel and country are stable, with only small shifts.\n- **Seasonality:** Last year's same weeks were flat, so there is no seasonal pattern.\n- **Pricing:** The Day 25 price change doesn't show up as a step. Days 23-24 were already lower, and conversion on Days 26-28 is no worse than Day 25.\n\nAndroid (-0.30 pp), India (-0.33 pp) and Firefox (-0.52 pp) dip the most. They are small segments and the declines are modest. The pattern is a slight, spread-out decline that is plausibly noise. I'd keep watching Android, but I'd treat this as no real change for now.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3695,
+    "output_tokens": 2048,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D080__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBo9A48rHSkCg5krX",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the iOS 7.18.0 release caused the drop. The data doesn't support it, and the drop looks small and diffuse.\n\n**Size of the drop:** Weekly conversion was 7.78%, 7.75% and 7.80% in Weeks 1-3, then 7.60% this week. That is about -0.18 pp, or -2.3%. Last year's weekly conversion ranged from 7.67% to 7.83%, a 0.16 pp spread, so this week's move is only slightly outside normal week-to-week variation. Daily conversion in Days 1-21 also ranged from 7.36% to 8.05%.\n\n**iOS 7.18.0:**\n- iOS is the least affected platform apart from web, at -0.15 pp, and web is -0.12 pp.\n- The new version converts at 7.86%, in line with the older iOS versions (7.95% for 7.16.4 and 8.58% for 7.17.0). Conversion on 7.17.0 went up.\n- Visits moved from the old versions to 7.18.0 with little change to the overall iOS rate. The backend shows iOS accounts at 976/day before and 960/day after (-1.6%), which is small.\n\n**Tracking:** The Android event change on Day 23 is not the explanation either. The ratio of analytics signups to backend accounts is steady on every platform (Android about 0.99 before and after). The Android backend accounts fell by about the same amount as the analytics signups.\n\n**Other causes:**\n- **Product bug:** No segment collapsed, so there is no sign of a broken step.\n- **Traffic mix:** Visits by channel and country are stable, with only small shifts.\n- **Seasonality:** Last year's same weeks were flat, so there is no seasonal pattern.\n- **Pricing:** The Day 25 price change doesn't show up as a step. Days 23-24 were already lower, and conversion on Days 26-28 is no worse than Day 25.\n\nAndroid (-0.30 pp), India (-0.33 pp) and Firefox (-0.52 pp) dip the most. They are small segments and the declines are modest. The pattern is a slight, spread-out decline that is plausibly noise. I'd keep watching Android, but I'd treat this as no real change for now.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3695,
+          "output_tokens": 2048,
+          "output_tokens_details": {
+            "thinking_tokens": 1263
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7473,
+  "collected": "2026-12-14T00:22:33"
+}

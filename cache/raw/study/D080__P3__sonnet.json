@@ -1,0 +1,66 @@
+{
+  "custom_id": "D080__P3__sonnet",
+  "scenario_id": "D080",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The data doesn't support the iOS 7.18.0 release as the cause, and the dip is small enough that it may be normal variation.\n\n**Why not the iOS release**\n- The new version, iOS 7.18.0, converts at 7.86%, in line with the older iOS versions (7.95% and 8.58%). Total iOS conversion slipped only 0.15 pp, from 8.30% to 8.15%.\n- The iOS visit shift is just users moving from 7.16.4 and 7.17.0 to 7.18.0. Total iOS visits are flat (+0.3%).\n- iOS is not the most affected platform. Android fell more (-0.30 pp).\n\n**Why not tracking**\n- The Android completion event changed on Day 23, but the backend database tells the same story as analytics. Android backend accounts fell from 1020 to 980 per day, and analytics signups fell from 1008 to 971.\n- The gap between backend and analytics is stable (12 to 9 per day on Android), so recording is consistent and not the source of the decline.\n\n**Why not other causes**\n- The traffic mix doesn't explain it. Paid is the highest-converting channel and grew 2%, while every other channel's visits were flat.\n- There is no sign of bot traffic: visits are stable and the signup-start-to-signup ratio is steady.\n- The year-over-year comparison shows no unusual seasonal pattern. This week's conversion is 7.60% against 7.68% last year.\n- The Day 25 price change could matter, but the effect is small. Conversion on Days 25-28 averaged about 7.5%, against 7.7% on Days 22-24, and the drop is spread thinly across all segments.\n\n**What the data shows**\n- The weekly drop is about 0.18 pp (7.78% to 7.60%).\n- Declines are small and scattered across segments (web -0.12 pp, iOS -0.15 pp, Android -0.30 pp, IN -0.33 pp).\n- Some segments improved (Safari, Edge, and iOS 7.17.0), and no segment shows a collapse.\n- Earlier days in the dataset reached similar lows (Day 8 was 7.36%).\n\nThis looks like a small dip within normal variation. I'd keep watching the Android and India segments and the post-Day 25 pricing effect for a few more days before drawing a firmer conclusion.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 45",
+  "error": null,
+  "usage": {
+    "input_tokens": 3673,
+    "output_tokens": 1825,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D080__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCoAoJDqCspBX4N4H",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The data doesn't support the iOS 7.18.0 release as the cause, and the dip is small enough that it may be normal variation.\n\n**Why not the iOS release**\n- The new version, iOS 7.18.0, converts at 7.86%, in line with the older iOS versions (7.95% and 8.58%). Total iOS conversion slipped only 0.15 pp, from 8.30% to 8.15%.\n- The iOS visit shift is just users moving from 7.16.4 and 7.17.0 to 7.18.0. Total iOS visits are flat (+0.3%).\n- iOS is not the most affected platform. Android fell more (-0.30 pp).\n\n**Why not tracking**\n- The Android completion event changed on Day 23, but the backend database tells the same story as analytics. Android backend accounts fell from 1020 to 980 per day, and analytics signups fell from 1008 to 971.\n- The gap between backend and analytics is stable (12 to 9 per day on Android), so recording is consistent and not the source of the decline.\n\n**Why not other causes**\n- The traffic mix doesn't explain it. Paid is the highest-converting channel and grew 2%, while every other channel's visits were flat.\n- There is no sign of bot traffic: visits are stable and the signup-start-to-signup ratio is steady.\n- The year-over-year comparison shows no unusual seasonal pattern. This week's conversion is 7.60% against 7.68% last year.\n- The Day 25 price change could matter, but the effect is small. Conversion on Days 25-28 averaged about 7.5%, against 7.7% on Days 22-24, and the drop is spread thinly across all segments.\n\n**What the data shows**\n- The weekly drop is about 0.18 pp (7.78% to 7.60%).\n- Declines are small and scattered across segments (web -0.12 pp, iOS -0.15 pp, Android -0.30 pp, IN -0.33 pp).\n- Some segments improved (Safari, Edge, and iOS 7.17.0), and no segment shows a collapse.\n- Earlier days in the dataset reached similar lows (Day 8 was 7.36%).\n\nThis looks like a small dip within normal variation. I'd keep watching the Android and India segments and the post-Day 25 pricing effect for a few more days before drawing a firmer conclusion.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 45",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3673,
+          "output_tokens": 1825,
+          "output_tokens_details": {
+            "thinking_tokens": 1004
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7403,
+  "collected": "2026-12-14T00:22:34"
+}

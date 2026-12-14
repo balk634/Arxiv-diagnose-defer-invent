@@ -1,0 +1,141 @@
+{
+  "custom_id": "D008__P4R__gpt",
+  "scenario_id": "D008",
+  "framing": "P4R",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "Android undercounting appears to be the main driver. Android visits fell just 0.8%, and backend account creation fell from 1,977 to 1,951 per day, while analytics-recorded signups fell from 1,920 to 1,777. The gap widened from 57 to 174 per day, indicating that most of the reported Android decline came from missing analytics records rather than fewer completed signups.\n\nThe Day 24 change is a plausible trigger, but the weekly averages don’t confirm it. To verify, check whether the daily gap between backend accounts and analytics signups widened on Day 24, and whether it did so across Android app versions.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 97",
+  "error": null,
+  "usage": {
+    "input_tokens": 2715,
+    "output_tokens": 275,
+    "reasoning_tokens": 111,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c4f72808190a7db10d4facd7875",
+    "custom_id": "D008__P4R__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "782379ff-61a2-4697-a90f-3b42fed1fdb3",
+      "body": {
+        "id": "resp_01535ca31413403d016b1f047f974087d1963564590f928e91",
+        "object": "response",
+        "created_at": 1797194879,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194886,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_01535ca31413403d016b1f0483885c87d1a06458d9fd93f0fd",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwSGVzO0zZFO4hr5_6H6OW_nZBLloP11XKmSU6FO2FB49jqMgEm9ruebQDxtybu10Agu-w8ZjisR2J96tkSw7StLOaHoHBfASC3aIWztRVUOtfYSEGB5WMWFVfsL10RUYdW_gDNJ6Mik5l2O0YtVAuiV7gxl_JQFZLdq53jkMc2ymuJbcTSNeopP2n5uCv4bKA7oydwbscrL0bli4k6LhDWPLZ47nUwKQeMe1ykJ4QrYZre7P17CZb6cPDu4_SQGOse10QT3u3jLAwndV25Vl1reKTtmuT17RZwy9HDKXKdmdre-rrELu9rVtqVY8FFL5Xv7-gloZxivd96tFFaoLzWqz_o01EYO26ZjscWuZsRM4m2sEeK-ZCINEjOVOnaaMCVltkihObnNwcI7vGimFUMd7pDcklfHQzstieCOPt13bMsjov4Va8Rh11qMuGbDYO_yi46EzRV4XBnmQm5Yat2SPv59ly3RUDIWC5T-aMDpQTYwSJNlV9ID3AMUf62R5uamrw3peiR9KV7Fh14aqjs1HLCqxDE6GNyIX-nb-CV4gSAaT8BXn4KwUSUoKkEzB9ANu3ZPZHWOt65Og8e67wHBNjEy14OkKAZFBVO0jHSf_nmA_VxyIKibEOybtjQxTMOaB9BxESfP_MJywnQ0crENCZ5a0EzgBrAzXkWcM0m7yrSRcyTv1jaXuYL0dr71eiGDF-89DcfpiaUfGXQ__q3QVAeGWRogOc8dr-SyQzK2-lLYBLnWnx867nW8rpiZaKYi9ngHgqBe10K4HiZeZEY1BGJWAXjqBMkjxQ92fjBqwA5vgt7A2NpRzjwR0o6J5fYsmaTOpbGO6-5WqFBhjVKp5QJN6yugBWBWY3S94ojFaK8VcpPxv8vlNF7p4yVM9qG1lWeUOhn_XuBV2Slxobodv5AfZW34As-dxKnSHqQjAzotcuQ5v0BmyHMrFIveBn1msTA7ahnxHw5V3T4-NXsOZzHwe1V461w3hElQkUKSzQsKiHZv8CIX9gKlcKQoCIvVgiQZETzlTvqDd4aHGNsaj78Ltv4t1I4H4cysT5hd-NzcMW1zFPgvBJijc77qNVWCb0pDkcI98J6_UH2eeASbe2HtonwqqwWuUtjcIm8UzEPvqu1FdeRQUHosCB7wo5lXeZjKVchYVRNoOfqApoyCsPWlz11I-iSe54sidO4oxgQf_-d27L7TgRfLrICJa1ZrayAU78EpuZF_HIkqu7nr34S0QyAKITRlXaDLdNCppMQgSHDZBXKLCkIZQgnucmB5x0pfz-S3FeubgQdKY-nQgDt2tuxgHPeA-OXpQ3potzmMPhhbp_ZXfqxBvQwxAmwzdGvCpKBgHhQ9swbvKN-nmnWW3_7IFyep7Erl-iKXUVOSLWhj7Gg0BU4JjJLQ0kn54rIWgWSuytucSZmNmR5QxtO7ncZpe-x2zAOuVJz78j0fJQRFUcc8Ybipj-DeOaVc4Er3XivxVHumf9d7xREbgUWewGSBm6ZO3o1fAKf4-laZA2QFj02KMZZOyjqOXYwKuWa8rIG9JuJ2BRAzqWCAmBWk6xXM7USdRcl2SzkCMq7DgrEHk6NEtEMzoDygRG5Kdyzo9liq6cqrNt67dJNobJhTwP5RH4mez5PnRAf3NYMgUmNGxpSn5s2vTlkFZR0Ledb-osqNy0PHuurQ672sc2YYhZfn_FUyo8Jj_4oGfFqeL4lV00vJ1SxGNkT9KgPHpXwN77f1QH144XV0h-4DXeQK9CKV4Vg7bbC90YQUwY-izMhRf7ORcy94YxVlFVy1ib2nzicGACFQAylDZKQDGMaqJXrUHbl4e_xbp3ECdc92uamTZSBUMBcscc6yB_R4s61TYdM9wZzTQU4AG-NnYBivYaI3KkPuLtLcUL9qAoOTM0qADG-CUe9GLdFw1lvWd4Id_uNVlze9XW6eVpEFFIiP1W19SLWAof0s2w0rnuVaxoIJNtVfUoQzxgycjaY9F5wj5N6_7HwXqA3cpDxD7SUuPaQqEr0SVbR9M37Lr-bb7lJ5J2OT12cJj_F3Ce7l6MIqGiNmatnWlV7GGlhYdagExSNYQSMX5WL2AFhPmxHXBdwnDWJJ3z5_YAx95SGWnwOc7gaDSs32ptng-xtQb4q0ApbXOrK3nyqyN-L1qxHQZbXOMQ9SBQBVkTORiGTpuD4nASRrLATQtdauT0kL4Gs_Ur73lmwOleNQEPRX-oh_aeK7EKoWpKGBjUOM5WhidmyJ0kCPJNGvAAkF26oF8apzGlQx_6mK84sbr7g-SWBqKepni_HLXjOvuCYoBtuk3phZxyqCxGEDxySnNbRcKcZrPB0oFYqB_iEoie9NYUhhvv0P_QVt_ffUj3nGMarrLkIXKswyVgeU1mmqLhtbujPgGCbIcTntORbPFGeOB-NhHMrkgVVmkq7jLLnuxPa1zDRwaESoQm0GQ_zXWgtanHbYbamWcnyAci5LM67ZO0ZDA4lXIe3YNmA5A6cHpntAukEwMyxBrot-NsGE6Fa002imxd40jP432aeNpV3-mPV4KKtYt2Y56cEIgib-bxeBA5syyM_V3vbFZItfUUQ87fXjGLRwkxJWedqh9ES164NQuKoYJefy76kBaD5EEtt-rISWRlORDj0uwVZ2auFQpBJ9MukTKGVULWSwRIF9XtFURR5_cdvsBpAkti81I9sFnKGOkvJ1fcCZ-ksF-EMCo_xiXyzDSkrKVIqWDumlZuPfCpPk_zb_cKHEg4llhuxeq2lCQm5wf_jL4lSH-w9eTYyUyxvkya8qM3tR3uHBoPZfclnFSvQUaDOkWYX1DC9rIQnYg9aMCuWI2PJ3xiWKiOukvGBkhKLt-CKnXNRPKI38C5UNY_nECuyOErBNPxdx4ax5uGHTg4Q9P9VBWzUZu5Xq4lCNp55-u7n5B8JfLhHVB52P38QUkFm8_MawFGtGlZye7Oi28wFj6mH8tqQKEfsV92TSj3D5Zcz08hnAEDO3ln9cgzMhYdznapSWjGwBLr2lf_3ZQPX4ET63J8uDX2o5J8Gz4G0fugy3UZDAihUoWLuGSSaM68FMHwSsT774yySEsNki9XHVP6fzAgduiMDblul7sqx92HC9I-5L5XMvc_6i_eYHBf9K7JZtrOYIMUS-ihUcVuR7b8uIfjaPETUqQbytZqTcQh2wYuCV4U1G2UZ2jNS3mR8nGZ6ZQb9leb9s7v-giIHqv4l2XRLP1Z0-iUu_RjqX2Pr5B5LeP-Dj_-osTUKaW7wnZueMkQkXPzd9C-MQ1Vq-Ntc2ZMmLUJEtUC78npVgtWR_yeeskX6V1pZ9zTCp71IF5C1_Vo_j9XQqfNdUMy9OhhCS0ExJMMLD8GFlgKMLf-X98pWYaUQ93edOZ18YIjGAhf5Ph1OFBinbyl7JbsHU8lpscG_TPBU2IboXDTI8BqVySuLE0Hj4uKWTsJRfcuyfDa10EkqqMWvT5FM2wlJ4DXeY2wi0oImahi1zzjX-Pch-JzghBxlwXB0Q2aqpKahaRrjBupbzJf9XrklyiyndERiMgfs2yXXtyfoaBJPECOJubX9fKYFaBAJhpXfsd8jDT1p0JXc13yU5N8xYNhNXX0YyRnmH8O-wMUXpaMVn-T3eCuTH_B-8m6tleZGuVABnXK3SThmUlPFSBnCL1frQqKA4-cOAjPJknoZffz5NQP0Sx1EhlZEWpqoczrvjX8QfysmBnxM6Gn3ofmuT3wgVNeWvzpBqaTLFc6IUxJcui5CP00jZiRtVzrcLKG_Swq_Go7r_20kPzPyKXetc3yccpwjp4sEXSYOZLo9yJ7FERCfvHcgoRAHaMskrMirRg-ytkND1mbmw7luxCvgKZk1EFBSFmDsiKZ6WLWm2Kyr4exdvtXIrKec=",
+            "summary": []
+          },
+          {
+            "id": "msg_01535ca31413403d016b1f0484b45887d18ca8f2d75bb452e4",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "Android undercounting appears to be the main driver. Android visits fell just 0.8%, and backend account creation fell from 1,977 to 1,951 per day, while analytics-recorded signups fell from 1,920 to 1,777. The gap widened from 57 to 174 per day, indicating that most of the reported Android decline came from missing analytics records rather than fewer completed signups.\n\nThe Day 24 change is a plausible trigger, but the weekly averages don’t confirm it. To verify, check whether the daily gap between backend accounts and analytics signups widened on Day 24, and whether it did so across Android app versions.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 97"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2715,
+          "input_tokens_details": {
+            "cache_write_tokens": 2712,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2712
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 275,
+          "output_tokens_details": {
+            "reasoning_tokens": 111
+          },
+          "total_tokens": 2990
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7423,
+  "collected": "2026-12-14T14:01:54"
+}

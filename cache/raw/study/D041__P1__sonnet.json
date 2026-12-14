@@ -1,0 +1,66 @@
+{
+  "custom_id": "D041__P1__sonnet",
+  "scenario_id": "D041",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Overall conversion fell from about 5.76% (Days 1-21) to 5.58% (Days 22-28), roughly -3%. The drop comes from a surge of low-converting referral visitors, not from a broken flow or tracking.\n\n**What the data shows**\n- **Referral is the outlier.** Referral visits rose 18.8% (about +1,235/day), and referral conversion fell from 5.28% to 4.47%. Referral signups per day stayed flat at about 347, so the extra visitors almost never signed up.\n- **The extra visitors landed on web.** Web visits rose about +1,190/day, and web conversion fell 0.45 pp. Chrome and Edge show the matching drops. Android and iOS are essentially flat.\n- **Timing fits a campaign change.** Day 23 changed the audience targeting for referral campaigns. That points to a different mix of visitors, not a change in the product.\n- **The Android 5.5.0 release is not the cause.** Its conversion is 5.25%, the same as 5.3.3 (5.22%) and 5.4.1 (5.18%). Users simply moved between versions.\n- **Tracking looks fine.**\n  - The backend-to-analytics gap is stable on every platform, including iOS after the Day 23 field change.\n  - Web backend accounts fell about 3%, in line with web analytics, so the web drop is real.\n- **Seasonality and pricing don't fit.** Year-over-year conversion was flat in Weeks 1-3 and only slipped in Week 4. The plan description change on Day 14 produced no shift in conversion afterwards.\n- **A product bug is unlikely.** It would hit a platform or version broadly, and no app version shows a drop.\n- **Bot traffic is the main alternative.** The extra referral visits convert at close to 0%. But the signup start rate only dipped slightly, and nothing in the data points to automation specifically.\n\n**Conclusion:** The referral targeting change on Day 23 brought in more visitors who rarely sign up, which diluted overall conversion.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:referral | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 1782,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D041__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCKe1wXatYoSbX96d",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Overall conversion fell from about 5.76% (Days 1-21) to 5.58% (Days 22-28), roughly -3%. The drop comes from a surge of low-converting referral visitors, not from a broken flow or tracking.\n\n**What the data shows**\n- **Referral is the outlier.** Referral visits rose 18.8% (about +1,235/day), and referral conversion fell from 5.28% to 4.47%. Referral signups per day stayed flat at about 347, so the extra visitors almost never signed up.\n- **The extra visitors landed on web.** Web visits rose about +1,190/day, and web conversion fell 0.45 pp. Chrome and Edge show the matching drops. Android and iOS are essentially flat.\n- **Timing fits a campaign change.** Day 23 changed the audience targeting for referral campaigns. That points to a different mix of visitors, not a change in the product.\n- **The Android 5.5.0 release is not the cause.** Its conversion is 5.25%, the same as 5.3.3 (5.22%) and 5.4.1 (5.18%). Users simply moved between versions.\n- **Tracking looks fine.**\n  - The backend-to-analytics gap is stable on every platform, including iOS after the Day 23 field change.\n  - Web backend accounts fell about 3%, in line with web analytics, so the web drop is real.\n- **Seasonality and pricing don't fit.** Year-over-year conversion was flat in Weeks 1-3 and only slipped in Week 4. The plan description change on Day 14 produced no shift in conversion afterwards.\n- **A product bug is unlikely.** It would hit a platform or version broadly, and no app version shows a drop.\n- **Bot traffic is the main alternative.** The extra referral visits convert at close to 0%. But the signup start rate only dipped slightly, and nothing in the data points to automation specifically.\n\n**Conclusion:** The referral targeting change on Day 23 brought in more visitors who rarely sign up, which diluted overall conversion.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:referral | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 1782,
+          "output_tokens_details": {
+            "thinking_tokens": 1054
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7434,
+  "collected": "2026-12-14T00:22:34"
+}

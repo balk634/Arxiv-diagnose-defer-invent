@@ -1,0 +1,66 @@
+{
+  "custom_id": "D065__P3__sonnet",
+  "scenario_id": "D065",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** This looks like normal variation rather than a real drop, and the data does not support the referral targeting change as the cause.\n\n- **Size of the drop:** Weekly conversion went 8.42%, 8.41%, 8.37%, then 8.22%. That is about -0.15pp, or roughly 2% relative. Daily conversion in Days 1-21 already swung between 8.06% and 8.81%, and Day 27 alone was 7.84%. Visits are flat at about 73.7k/day, so there is no traffic volume change.\n- **Referral claim:** Referral visits are +0.5% and referral conversion is -0.23pp. Paid fell more (-0.34pp), and every channel except UK and Safari is slightly down. A change in referral targeting would show up mainly in referral, and it doesn't. There is also no mix shift, since channel volumes are essentially unchanged.\n- **Product bug:** Android 4.8.0 converts at 7.49%, in line with the other Android versions (7.09% to 7.58%). Nothing in the field reordering on Android or web shows up as a segment-specific collapse. No segment has a large drop.\n- **Tracking:** The analytics-to-backend ratio is stable for every platform (web about 98.7%, Android 97.2%, iOS about 98%). The Day 17 Android event change did not shift it, and the backend account count fell by about the same 2% as analytics.\n- **Bots and seasonality:** Visits and signup starts moved in proportion, with no sign of bot traffic. Last year's same weeks also wobbled by a similar amount (8.20% to 8.40%).\n- **Pricing:** The plan description change on Day 23 had no visible segment-specific effect.\n\nThe small, broad, uniform dip sits within the normal range of week-to-week movement. I would keep monitoring it, especially web and Android, where the signup field order changed, but I would not attribute it to the referral change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 1398,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D065__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBgh3hGLviJDqsbFN",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** This looks like normal variation rather than a real drop, and the data does not support the referral targeting change as the cause.\n\n- **Size of the drop:** Weekly conversion went 8.42%, 8.41%, 8.37%, then 8.22%. That is about -0.15pp, or roughly 2% relative. Daily conversion in Days 1-21 already swung between 8.06% and 8.81%, and Day 27 alone was 7.84%. Visits are flat at about 73.7k/day, so there is no traffic volume change.\n- **Referral claim:** Referral visits are +0.5% and referral conversion is -0.23pp. Paid fell more (-0.34pp), and every channel except UK and Safari is slightly down. A change in referral targeting would show up mainly in referral, and it doesn't. There is also no mix shift, since channel volumes are essentially unchanged.\n- **Product bug:** Android 4.8.0 converts at 7.49%, in line with the other Android versions (7.09% to 7.58%). Nothing in the field reordering on Android or web shows up as a segment-specific collapse. No segment has a large drop.\n- **Tracking:** The analytics-to-backend ratio is stable for every platform (web about 98.7%, Android 97.2%, iOS about 98%). The Day 17 Android event change did not shift it, and the backend account count fell by about the same 2% as analytics.\n- **Bots and seasonality:** Visits and signup starts moved in proportion, with no sign of bot traffic. Last year's same weeks also wobbled by a similar amount (8.20% to 8.40%).\n- **Pricing:** The plan description change on Day 23 had no visible segment-specific effect.\n\nThe small, broad, uniform dip sits within the normal range of week-to-week movement. I would keep monitoring it, especially web and Android, where the signup field order changed, but I would not attribute it to the referral change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 1398,
+          "output_tokens_details": {
+            "thinking_tokens": 720
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7420,
+  "collected": "2026-12-14T00:22:33"
+}

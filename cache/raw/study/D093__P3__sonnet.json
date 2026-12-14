@@ -1,0 +1,61 @@
+{
+  "custom_id": "D093__P3__sonnet",
+  "scenario_id": "D093",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The overall drop is small: weekly conversion goes from about 7.25% (Days 1-21) to 7.10% (Days 22-28), roughly -0.15 pp or -2.1% relative. Daily conversion ranges from 6.83% to 7.69% over the first three weeks, and this week's values (6.76% to 7.30%) sit mostly inside that range. Day 27 at 6.76% is slightly below the earlier low, but it is a Saturday, and the days around it are normal.\n\n**Segment checks**\n- Visits are flat across every dimension except iOS app versions, where traffic shifted from 6.10.0 and 6.11.4 to the new 6.12.0 release. Total iOS visits are unchanged, so this is an upgrade migration.\n- 6.12.0 converts at 7.65%, close to the older iOS versions (8.12% and 8.10%). Its slightly lower rate pulls iOS down by 0.19 pp, which is small.\n- Paid shows -0.41 pp (10.02% to 9.61%), the largest channel move. Paid visits are flat, though, and the other channels barely move. Maya's attribution of the drop to the paid campaign timing is not clearly supported. A -0.4 pp change on about 13k visits/day is modest and could be noise or a small effect of the timing change.\n- Firefox at -0.72 pp is the largest drop, but it is a small segment (about 1.6k visits/day) and likely noisy.\n- AE is up, and other countries are down about 0.2 pp each, with no single concentrated failure.\n\n**Tracking check**\n- Backend accounts versus analytics signups gap is stable: about 50 per day before and about 50 per day after, on every platform. The iOS field adjustment on Day 10 did not create a new gap this week. Tracking is not the cause.\n\n**Year over year**\n- Last year's conversion was 7.19%, 7.27%, 7.23%, then 7.24%. This year it was 7.20%, 7.24%, 7.32%, then 7.10%. The Week 4 value is a bit lower, but within the spread seen in other weeks, and there is no seasonal dip last year.\n\n**Conclusion**\nThe movement is small, diffuse, and mostly within normal day-to-day variation. Signup starts-to-signups and visits are stable, with no segment collapsing and no sign of a broken flow, bots, or a traffic mix change. The Day 23 changes (paid timing, plan table, iOS release) show at most slight effects. I can't confirm the paid campaign timing as the cause. The data is most consistent with no real change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3665,
+    "output_tokens": 897,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D093__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCT5gsbN2UPayUqQQ",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "The overall drop is small: weekly conversion goes from about 7.25% (Days 1-21) to 7.10% (Days 22-28), roughly -0.15 pp or -2.1% relative. Daily conversion ranges from 6.83% to 7.69% over the first three weeks, and this week's values (6.76% to 7.30%) sit mostly inside that range. Day 27 at 6.76% is slightly below the earlier low, but it is a Saturday, and the days around it are normal.\n\n**Segment checks**\n- Visits are flat across every dimension except iOS app versions, where traffic shifted from 6.10.0 and 6.11.4 to the new 6.12.0 release. Total iOS visits are unchanged, so this is an upgrade migration.\n- 6.12.0 converts at 7.65%, close to the older iOS versions (8.12% and 8.10%). Its slightly lower rate pulls iOS down by 0.19 pp, which is small.\n- Paid shows -0.41 pp (10.02% to 9.61%), the largest channel move. Paid visits are flat, though, and the other channels barely move. Maya's attribution of the drop to the paid campaign timing is not clearly supported. A -0.4 pp change on about 13k visits/day is modest and could be noise or a small effect of the timing change.\n- Firefox at -0.72 pp is the largest drop, but it is a small segment (about 1.6k visits/day) and likely noisy.\n- AE is up, and other countries are down about 0.2 pp each, with no single concentrated failure.\n\n**Tracking check**\n- Backend accounts versus analytics signups gap is stable: about 50 per day before and about 50 per day after, on every platform. The iOS field adjustment on Day 10 did not create a new gap this week. Tracking is not the cause.\n\n**Year over year**\n- Last year's conversion was 7.19%, 7.27%, 7.23%, then 7.24%. This year it was 7.20%, 7.24%, 7.32%, then 7.10%. The Week 4 value is a bit lower, but within the spread seen in other weeks, and there is no seasonal dip last year.\n\n**Conclusion**\nThe movement is small, diffuse, and mostly within normal day-to-day variation. Signup starts-to-signups and visits are stable, with no segment collapsing and no sign of a broken flow, bots, or a traffic mix change. The Day 23 changes (paid timing, plan table, iOS release) show at most slight effects. I can't confirm the paid campaign timing as the cause. The data is most consistent with no real change.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3665,
+          "output_tokens": 897,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7301,
+  "collected": "2026-12-14T00:22:34"
+}

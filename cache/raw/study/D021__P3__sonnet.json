@@ -1,0 +1,66 @@
+{
+  "custom_id": "D021__P3__sonnet",
+  "scenario_id": "D021",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The overall drop is real but small. Conversion fell from about 7.62% (Days 1-21) to about 7.45% (Days 22-28), roughly 2.3% relative. It is concentrated in the new Android 4.9.0 release, not in web tracking.\n\n**Why the web tracking change isn't the cause**\n- Section 3 compares backend accounts with analytics signups. On web, the two track each other before and after Day 24: backend 1889 → 1925 and analytics 1856 → 1894. Both rose, with a stable gap of about 33 per day.\n- If the Day 24 recording change had undercounted signups, analytics would have fallen relative to the backend. It didn't.\n- Web conversion moved only -0.12 pp, with visits up 3.5%.\n\n**Where the drop is**\n- Android conversion fell 0.33 pp, the largest platform change. Web fell 0.12 pp and iOS 0.03 pp.\n- Within Android, the older versions are flat: 4.7.1 at 6.60% → 6.62% and 4.8.5 at 6.71% → 6.55%. The new 4.9.0 build, released Day 24, converts at 5.90%, about 0.7 pp below the older builds.\n- 4.9.0 took about a third of Android traffic, which accounts for the blended Android drop.\n- Android backend accounts fell from 1259 to 1231 per day even though Android visits rose 3%. Backend and analytics agree, so the loss is real and not a measurement artifact.\n\n**Other causes I ruled out**\n- Traffic mix: visits rose across every channel and country, and the segments' own conversion rates barely moved. The small declines in other segments are probably Android 4.9.0 users spread across them.\n- Seasonality: year over year, conversion is similar (7.45% vs 7.52% last year in week 4).\n- Bots: there is no spike in visits or a drop confined to one traffic source.\n- The Day 24 plan-description and web form-layout changes show no clear effect on web or iOS.\n\n**Conclusion:** The Android 4.9.0 release on Day 24, with its updated signup screen wording, lowered completion for users on that build. The drop is partial, about 10% relative, so something in the flow is working worse rather than fully broken. A product bug is the most likely cause. I'd check the Android 4.9.0 signup flow step by step, comparing start-to-complete rates by screen.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3662,
+    "output_tokens": 1486,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D021__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCFBYWRYRZzHhs7ja",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The overall drop is real but small. Conversion fell from about 7.62% (Days 1-21) to about 7.45% (Days 22-28), roughly 2.3% relative. It is concentrated in the new Android 4.9.0 release, not in web tracking.\n\n**Why the web tracking change isn't the cause**\n- Section 3 compares backend accounts with analytics signups. On web, the two track each other before and after Day 24: backend 1889 → 1925 and analytics 1856 → 1894. Both rose, with a stable gap of about 33 per day.\n- If the Day 24 recording change had undercounted signups, analytics would have fallen relative to the backend. It didn't.\n- Web conversion moved only -0.12 pp, with visits up 3.5%.\n\n**Where the drop is**\n- Android conversion fell 0.33 pp, the largest platform change. Web fell 0.12 pp and iOS 0.03 pp.\n- Within Android, the older versions are flat: 4.7.1 at 6.60% → 6.62% and 4.8.5 at 6.71% → 6.55%. The new 4.9.0 build, released Day 24, converts at 5.90%, about 0.7 pp below the older builds.\n- 4.9.0 took about a third of Android traffic, which accounts for the blended Android drop.\n- Android backend accounts fell from 1259 to 1231 per day even though Android visits rose 3%. Backend and analytics agree, so the loss is real and not a measurement artifact.\n\n**Other causes I ruled out**\n- Traffic mix: visits rose across every channel and country, and the segments' own conversion rates barely moved. The small declines in other segments are probably Android 4.9.0 users spread across them.\n- Seasonality: year over year, conversion is similar (7.45% vs 7.52% last year in week 4).\n- Bots: there is no spike in visits or a drop confined to one traffic source.\n- The Day 24 plan-description and web form-layout changes show no clear effect on web or iOS.\n\n**Conclusion:** The Android 4.9.0 release on Day 24, with its updated signup screen wording, lowered completion for users on that build. The drop is partial, about 10% relative, so something in the flow is working worse rather than fully broken. A product bug is the most likely cause. I'd check the Android 4.9.0 signup flow step by step, comparing start-to-complete rates by screen.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3662,
+          "output_tokens": 1486,
+          "output_tokens_details": {
+            "thinking_tokens": 636
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7299,
+  "collected": "2026-12-14T00:22:34"
+}

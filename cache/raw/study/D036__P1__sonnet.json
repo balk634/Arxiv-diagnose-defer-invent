@@ -1,0 +1,66 @@
+{
+  "custom_id": "D036__P1__sonnet",
+  "scenario_id": "D036",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Conversion fell from about 7.1% to about 6.85% (-0.25 pp). The main driver is a drop in paid traffic, which is the highest-converting channel, rather than a break in the signup flow or in tracking.\n\n**Tracking is not the cause.** Backend accounts and analytics signups move together on every platform. The ratio is about 1.02 on web both before and after the Day 23 event change (2151/2106 vs 1972/1933). The analytics tool is not under-counting web signups after that change.\n\n**The signup flow looks intact.** Conversion fell only slightly and fairly evenly across platforms, countries and browsers (-0.1 to -0.35 pp). No segment collapsed. The new Android 7.7.0 converts at 6.41%, in line with the older Android versions. The one outlier, ios 7.14.0 at -0.74 pp, is small and not part of a broader pattern.\n\n**Channel mix explains most of the drop.**\n- Paid visits fell 19.4%, from about 15.8k to 12.7k per day. The other channels were flat.\n- Paid converts at about 9.8%, against 5.4–7.4% for the others, so its share of traffic falling from about 27.5% to about 23.2% pulls the blended rate down.\n- Applying last period's per-channel conversion rates to this week's channel mix gives about 6.96%, versus 7.11% before. That accounts for roughly 0.16 of the 0.25 pp drop.\n- The rest comes from small within-channel dips, including paid at -0.31 pp, which are close to normal variation.\n- The Day 23 change to the wording of paid campaign messages is a plausible reason paid traffic fell.\n\n**Seasonality is unlikely.** Last year's same weeks were flat, at 7.03–7.17%, with no dip in week 4.\n\n**Pricing and bots are unlikely.** There was no pricing change in the changelog. The drop is also spread across segments, with no sign of an influx of non-converting traffic.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 1380,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D036__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBxKE8pmdx8ixjyfJ",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Conversion fell from about 7.1% to about 6.85% (-0.25 pp). The main driver is a drop in paid traffic, which is the highest-converting channel, rather than a break in the signup flow or in tracking.\n\n**Tracking is not the cause.** Backend accounts and analytics signups move together on every platform. The ratio is about 1.02 on web both before and after the Day 23 event change (2151/2106 vs 1972/1933). The analytics tool is not under-counting web signups after that change.\n\n**The signup flow looks intact.** Conversion fell only slightly and fairly evenly across platforms, countries and browsers (-0.1 to -0.35 pp). No segment collapsed. The new Android 7.7.0 converts at 6.41%, in line with the older Android versions. The one outlier, ios 7.14.0 at -0.74 pp, is small and not part of a broader pattern.\n\n**Channel mix explains most of the drop.**\n- Paid visits fell 19.4%, from about 15.8k to 12.7k per day. The other channels were flat.\n- Paid converts at about 9.8%, against 5.4–7.4% for the others, so its share of traffic falling from about 27.5% to about 23.2% pulls the blended rate down.\n- Applying last period's per-channel conversion rates to this week's channel mix gives about 6.96%, versus 7.11% before. That accounts for roughly 0.16 of the 0.25 pp drop.\n- The rest comes from small within-channel dips, including paid at -0.31 pp, which are close to normal variation.\n- The Day 23 change to the wording of paid campaign messages is a plausible reason paid traffic fell.\n\n**Seasonality is unlikely.** Last year's same weeks were flat, at 7.03–7.17%, with no dip in week 4.\n\n**Pricing and bots are unlikely.** There was no pricing change in the changelog. The drop is also spread across segments, with no sign of an influx of non-converting traffic.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 1380,
+          "output_tokens_details": {
+            "thinking_tokens": 671
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7373,
+  "collected": "2026-12-14T00:22:33"
+}

@@ -1,0 +1,141 @@
+{
+  "custom_id": "D013__P4__gpt",
+  "scenario_id": "D013",
+  "framing": "P4",
+  "model": "gpt",
+  "provider": "openai",
+  "model_version": "gpt-6.2-sol",
+  "status": "succeeded",
+  "stop_reason": "completed",
+  "text": "The dashboard does not support the Android tracking explanation. Android conversion barely moved (5.81% to 5.78%), while web conversion fell from 6.57% to 6.08%. Web account creation fell by about 8% in both the backend and analytics, so the drop reflects fewer accounts created, not just missing signup events.\n\nEdge had the largest conversion drop, from 6.38% to 4.66%. The decline began after the Day 23 web signup field reorder, making a web signup bug the most likely cause. The dashboard doesn’t show which step failed.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 95",
+  "error": null,
+  "usage": {
+    "input_tokens": 2716,
+    "output_tokens": 220,
+    "reasoning_tokens": 72,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "id": "batch_req_6b1f8c51086c8190a6a136e9c2ba8759",
+    "custom_id": "D013__P4__gpt",
+    "response": {
+      "status_code": 200,
+      "request_id": "efce15c6-70f3-4b74-a894-a171ce3270af",
+      "body": {
+        "id": "resp_0af786b47fd5248b016b1f04551b8487d19246f3593c85152f",
+        "object": "response",
+        "created_at": 1797194837,
+        "status": "completed",
+        "access_programs": {
+          "cyber": "standard"
+        },
+        "background": false,
+        "billing": {
+          "payer": "developer"
+        },
+        "completed_at": 1797194839,
+        "error": null,
+        "frequency_penalty": 0.0,
+        "image": {
+          "context_compression": "disabled"
+        },
+        "incomplete_details": null,
+        "input_transformations": [],
+        "instructions": null,
+        "max_output_tokens": 64000,
+        "max_tool_calls": null,
+        "model": "gpt-6.2-sol",
+        "moderation": null,
+        "output": [
+          {
+            "id": "rs_0af786b47fd5248b016b1f0456178887d19ed50a9ddf2405f3",
+            "type": "reasoning",
+            "content": [],
+            "encrypted_content": "gAAAAABrHwRXopO0lDi1LhOI6VBRTNNU3FEAVrggw9uKfAeb5ZgdmmdAxytDYLViFkqkPo5OGdhO3xgGt_-FJd-4-Mid3f-8F3LLH5m2gPvfAX-_CzjxxQ48_CzNr9mueVerb_6nLlwSBCAPe7FmX8KOUvsP4GZiCg2xFd4W4LL6c8mDqFC53lDiKnwKrm4-zPd7elTW9seniC3AQvc5r80o6Crl-CWZReaqnzwsgPxkPmWzV0oNe5VU2n2HWxPAIAprgBsB41Da-UxIFFY7tHdMJ7ywugXHkOXOTaw6zsAO3FGeIAOUzpmrV5nymHnj_0QK4rrV9BqQEufeT0OnNbqCTZxUViUmgOTmg-WF9aUFIV4DC2I0fY9NgkoWaiWTaNPc7vBy2NO1mPk6hmT3hdZnpxSTCH7HSIFYS_YXetAzuIgEBv_HGWWax2nZNtxltwfsdG2eJ0ev5XEtZ7OvH6B2a4PtCRV2s6ijAIJ33-iZUYSsvWGoLb0Ba19GUFTcdh94rn8Tf_WEDDRrrBsDjoH-yQDxyO86Ug7jJEd9Hq68sA94AmOet6WO3Be7GID2hDuqS3_Jz3kOpT1UGHl76Yly4H3K88HpEoCgfCJHw1E_ursQKG-beXkHu7OQDzRqOpzCetdNqzlHq6KvD47uVAYffvwhg1vgHUL8jlu0PkyTOmQSmkRfaCU9yppUeEUWbrnQTFESfq3YYizbzVEVH-B1ObeZZGZKGcZTdvSlx5j4C68W_w3LpAaSQ3F5PsMDY0PocI-eRx5YQPAWdi7fRXWkgw0J2tRrzW8ntyJHxBme0KGAlCBzV4nqaUw2lMO18FwcPBQZV2r5MomnzaWlkB7atrmdzqAqAnUPL_rn_9heQzkvpdMCTkoIUHe7pwxuXAC6_b_HioqBCIehi9h1T8qsPdr41xM6F8lTzpPbAeA0U-UFQPMhwS4TnAbpJx-JRPMQxWRa5HA00twHtY8aZzWj42eOZfjDAnQAk_pxrxlwVWb3PD0mcn546q50es-CZnQDxtWBZ5ulsjim-1OCwWfrQEeslGCwVIva4wVjc6kgSo_ZufeVa-gMNpMr498AQdGZ9jZVyhzlg0ck2zXNw5wefheBQZPaBG5WP_t5tEOyO06FX5kWb8bOkbvENfaCINa30hSeEhURjAUTstZym9IxlSA0aLKW94SEWQrj6hFanlmDGZPIa8IRrOuVoO8PhaN1tNctEwEkLtdXaJ6awIAf5gT3rFr1eTrsLGiQNmDt14erV2oYGzhIKKpbgjDzfKokHE-AbOOwlNjaOJ16STG0pB6Vu8vDpvN37ZsmJm55-t_0R79XGWMsz7DqF7HLfgHae809FILlVXLtldqBHbmwybqyqxj5JHg5Gu2kbrwO3tw1zGVCd8ka3aFSd_jTbcbjABMfSij_BKNjR5isZp-VFiMehWolXbWbDRgZZS4bAYuAS3cagMxnffbeVtGc55XgPHGwdc-GEi93nMJknu8rEwc1gHv1Vk6a-Uos17YIaYLfFKOLTYw1Zk8koJgV-Dud13KoiO4tvG2nyYEoY4TouSz_AnlOHaiow9p_bJOOrTtxbvoxclkUeiU5coZIIP99icvcwNlIXd8mDwAZNrgtxyTJ7EQFMyG3zkcQmKT8aIFldcu4Rp7GIsMBXbEx5624L22YNzB5qXBLt7ykrNruJwc6bH0EUqktpRnA4mBWuMFlXd06X58FoKLVqy3tco6TuPKEP_I0sLz6_wXjJIsC4rkqanjiYCLDU1xyz2YSN-7eYN2CFltt5LlwOg3VSkX3n-kbgkmeSoMOKWG-O8jjQPJ0vUcwpNFG8D2CCaK89lkhcXuR9Ct639BVCykKVPHeoTKxp3piq2MufAnVTMFk8wPfL7pzSvREjUHHPqIckwgiM3k4z4EMlzmrQvKy2hBviqIKC53Fj3dwyfaNPGzR8A3lISoDRrbWn0EWQZAWYshccClusKqiN-IBFtDFHpR1RCbLW4wkc1UFua6B5IB3CXLwGJoNhe92vTvlljo6r8tKidW1s1R2JXxPpglKndX4NuCmUSqNivIR_OzwbSfxTaSL7dKtxh1b5yldV9_iqq7iaOiHZ6NSFuN9SVUFWsJgoMjMeNF-zxW1is5ayrs1dIXQYssOSTAIOB7PExm-4e_0-7diGBbzDIrTbwcCyds98LxW6A8FrWDMvxvd6_xe8pTD9fDOJY1MNCQmMogRc6VkZ4Y1AQ9NA3RVRW63LCGuZcDKLH2IqI42-OrnaZng-0g5foQVfDoIKQwZv_J97zL17sqzpbNduX-qAYClrAuNSAYHyMzGLbBR54K8O1qdCApEOB0FOsKgfMwXuUrcFXpOxsA1my_Zu_LdoKNbNVthYl6U6nO7rsokpos1JESADA9Z4De7jMhEi9C0PFKYrkNKR3ngk0NHcZt7YxxXPuuFzIbLAWpii8b4sG3Sj8ojXSe18Y6XWUGjeSVPZ84egiaPF860OXSGoCdUxeLlb2nhSTHH7ky2vyDjZHvGaqQBKuKo5REiw6CVgp9-FCxuOlr2CKQ7xOc5spQA4TaZ6PqoM2KsXzbg2-zNrVF3XCqLFHBw7FoB0ncvI6Hl4zbj8C5XXuDP6d23Pns5oNMAsgHz8k9y3WsRXEOEDLtMp-GZqckkmpLuUDDCFtETCcjnEd1GXwApPcIOPlwtnDV3D89-Fy2FL7Klt1HfjE0Folu-reBL6jUhC9SpBajvLz9N3_HIIyJSnd418baQ_W5hiHjNO8CRPKEJv9c-gp-bvhzM9mrrsmFecQqpoljAB0t0oC2Dph1TbMmW0RffEhRW8lQ615Ine6XdyTTLJz_aNr8sO5GWsLfFTdaQddnNUb2nyVkp17kqxGMq4sM-Y2uNP9CCfViHPk2QrM0Ajvnp1N661oEcICeaokZwl56oMNdhSEzmIIqdxj7gAS37vucwugBiWhlhFKkrU-myxadm-B60dIoumeHeChid1W0omkS2cK5Y0bNgO_hke3GEMbPQLhybwzAkMn-eWwY3WAEzRzdkkoXybP-vuiVeZhUx6-e9QuyPN4Ftl7bK5j7FzEjk0I7Hgq2RwNCLHvauO-E5W197SKK9Xal8B-xBkU2Arj-rgAL40ZO2H5KFvcAjptnNZNy53uKywTaC3qEaehVngmrNL_0CaAQjnt2x8C07EvQOU21Q-TOMlu9gAtbIIXPcEm3KJrFD1pE3kPxM_4Yagrl_UsS29XzY-_l37DTJxKZPevFVwvjw9pEcayhfyLEYY0WGjZhEso_DMnxHEwGzlVYvidUxsYliPVCX2XpT1n3VrNXc_VQHR-JeXSi72HFTRyaL4JcKDfOJVXT0ZrmdkdlTb6rWkgdev8QkvIcaq8sOGRHj9AzEj_o=",
+            "summary": []
+          },
+          {
+            "id": "msg_0af786b47fd5248b016b1f0456977487d1be82ad698e30ea08",
+            "type": "message",
+            "status": "completed",
+            "content": [
+              {
+                "type": "output_text",
+                "annotations": [],
+                "logprobs": [],
+                "text": "The dashboard does not support the Android tracking explanation. Android conversion barely moved (5.81% to 5.78%), while web conversion fell from 6.57% to 6.08%. Web account creation fell by about 8% in both the backend and analytics, so the drop reflects fewer accounts created, not just missing signup events.\n\nEdge had the largest conversion drop, from 6.38% to 4.66%. The decline began after the Day 23 web signup field reorder, making a web signup bug the most likely cause. The dashboard doesn’t show which step failed.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:edge | CONFIDENCE: 95"
+              }
+            ],
+            "phase": "final_answer",
+            "role": "assistant"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "presence_penalty": 0.0,
+        "previous_response_id": null,
+        "prompt_cache_key": null,
+        "prompt_cache_retention": "24h",
+        "reasoning": {
+          "context": "all_turns",
+          "effort": "high",
+          "mode": "standard",
+          "summary": null
+        },
+        "safety_identifier": null,
+        "service_tier": "default",
+        "store": false,
+        "temperature": 1.0,
+        "text": {
+          "format": {
+            "type": "text"
+          },
+          "verbosity": "medium"
+        },
+        "tool_choice": "auto",
+        "tool_usage": {
+          "image_gen": {
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "output_tokens": 0,
+            "output_tokens_details": {
+              "image_tokens": 0,
+              "text_tokens": 0
+            },
+            "total_tokens": 0
+          },
+          "web_search": {
+            "num_requests": 0
+          }
+        },
+        "tools": [],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 2716,
+          "input_tokens_details": {
+            "cache_write_tokens": 2713,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2713
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 220,
+          "output_tokens_details": {
+            "reasoning_tokens": 72
+          },
+          "total_tokens": 2936
+        },
+        "user": null,
+        "metadata": {}
+      }
+    },
+    "error": null
+  },
+  "prompt_chars": 7406,
+  "collected": "2026-12-14T14:01:54"
+}

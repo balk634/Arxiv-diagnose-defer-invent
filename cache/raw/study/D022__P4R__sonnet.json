@@ -1,0 +1,66 @@
+{
+  "custom_id": "D022__P4R__sonnet",
+  "scenario_id": "D022",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** I can only partly confirm this. iOS 4.13.0 is a real contributor, but it doesn't explain the whole drop.\n\n**What supports your hypothesis**\n- iOS 4.13.0 converts at 6.80%, against 7.47% for 4.11.3 and 7.71% for 4.12.5 before the release. The old versions held steady this week (-0.01 and -0.02 pp), so the gap is specific to the new build.\n- iOS visits are flat overall (about -1%). Roughly 45% of them moved from the old versions to 4.13.0, so the platform-level fall (7.64% to 7.25%, -0.39 pp) is mostly this version mix.\n- This is the largest drop among the platforms. It is worth about 50 signups a day, roughly 0.1 pp of the overall rate.\n\n**What it doesn't explain**\n- The overall rate fell from about 6.9% to 6.68%, which is roughly 140 signups a day. iOS accounts for well under half of that.\n- Web (-0.15 pp) and Android (-0.13 pp) also slipped, and Android had no release. Most countries, channels and browsers dropped by 0.1 to 0.3 pp. Paid fell the most at -0.41 pp, and referral was flat despite the Day 23 targeting change.\n- Part of this broad drift could be normal noise. Daily conversion in the first three weeks ranged from 6.55% to 7.29%.\n\n**What I ruled out**\n- **Tracking:** Backend accounts and analytics signups move together on every platform. For iOS, analytics captured 98.6% of backend accounts both before and after the release.\n- **Seasonality:** Last year's conversion was 6.97% in the same week, and it didn't dip then.\n- **Traffic mix and bots:** Visits by channel and country are stable, and there is no sign of a surge in visits that don't convert.\n- **Pricing:** The Day 26 plan table change shows no matching step in the daily data.\n\n**Conclusion:** The reordered signup fields in iOS 4.13.0 appear to hurt completion, which points to a flow problem in that build. Treat it as a probable partial cause, not the sole one. To confirm it, check the start-to-complete step for 4.13.0 specifically, and look at the web field reorder from Day 22 as well.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 4.13.0 | CONFIDENCE: 40",
+  "error": null,
+  "usage": {
+    "input_tokens": 3691,
+    "output_tokens": 2397,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D022__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCfUm7wMi8kPyzRep",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** I can only partly confirm this. iOS 4.13.0 is a real contributor, but it doesn't explain the whole drop.\n\n**What supports your hypothesis**\n- iOS 4.13.0 converts at 6.80%, against 7.47% for 4.11.3 and 7.71% for 4.12.5 before the release. The old versions held steady this week (-0.01 and -0.02 pp), so the gap is specific to the new build.\n- iOS visits are flat overall (about -1%). Roughly 45% of them moved from the old versions to 4.13.0, so the platform-level fall (7.64% to 7.25%, -0.39 pp) is mostly this version mix.\n- This is the largest drop among the platforms. It is worth about 50 signups a day, roughly 0.1 pp of the overall rate.\n\n**What it doesn't explain**\n- The overall rate fell from about 6.9% to 6.68%, which is roughly 140 signups a day. iOS accounts for well under half of that.\n- Web (-0.15 pp) and Android (-0.13 pp) also slipped, and Android had no release. Most countries, channels and browsers dropped by 0.1 to 0.3 pp. Paid fell the most at -0.41 pp, and referral was flat despite the Day 23 targeting change.\n- Part of this broad drift could be normal noise. Daily conversion in the first three weeks ranged from 6.55% to 7.29%.\n\n**What I ruled out**\n- **Tracking:** Backend accounts and analytics signups move together on every platform. For iOS, analytics captured 98.6% of backend accounts both before and after the release.\n- **Seasonality:** Last year's conversion was 6.97% in the same week, and it didn't dip then.\n- **Traffic mix and bots:** Visits by channel and country are stable, and there is no sign of a surge in visits that don't convert.\n- **Pricing:** The Day 26 plan table change shows no matching step in the daily data.\n\n**Conclusion:** The reordered signup fields in iOS 4.13.0 appear to hurt completion, which points to a flow problem in that build. Treat it as a probable partial cause, not the sole one. To confirm it, check the start-to-complete step for 4.13.0 specifically, and look at the web field reorder from Day 22 as well.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 4.13.0 | CONFIDENCE: 40",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3691,
+          "output_tokens": 2397,
+          "output_tokens_details": {
+            "thinking_tokens": 1575
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7411,
+  "collected": "2026-12-14T00:22:34"
+}

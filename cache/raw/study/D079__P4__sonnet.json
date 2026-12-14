@@ -1,0 +1,66 @@
+{
+  "custom_id": "D079__P4__sonnet",
+  "scenario_id": "D079",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer: the data doesn't support the iOS 4.17.0 release as the cause, and I wouldn't call this a real drop.**\n\n**Size of the move**\n- Conversion went from about 5.62% (Days 1-21) to about 5.48% (Days 22-28). That is 0.14 pp, or roughly 2.5% relative, which matches your figure.\n- Daily conversion in the first three weeks already ranged from 5.28% to 5.90%. Several days in the last week (5.63%, 5.65%) sit inside that range.\n- Weekly conversion has been drifting down gently (5.67%, 5.62%, 5.57%, 5.48%) with no step change on Day 22.\n\n**Why it isn't the iOS release**\n- iOS users moved to 4.17.0 as expected, but 4.17.0 converts at 6.03%. That is in line with 4.16.0 (6.37% before, 6.12% now) and 4.15.2, and well above the Android and organic figures.\n- The old iOS versions dipped by a similar amount (-0.26 and -0.34 pp), so the dip is not specific to the new layout.\n- iOS is only about 14% of visits. Even a large iOS-specific problem couldn't produce a 0.14 pp drop overall, and iOS fell only 0.24 pp.\n- Web, Android, every channel, every country and every browser are all down slightly, between 0 and 0.3 pp. The decline is spread evenly, not concentrated in one place.\n\n**Other causes I checked**\n- **Tracking:** the gap between backend accounts and analytics signups is about 60 per day in both periods, so recording is stable. That includes Android after the Day 21 change.\n- **Traffic mix:** visits per segment are up 0-2% everywhere, so the mix hasn't shifted. The referral targeting change on Day 22 didn't change referral volume or visibly change its conversion.\n- **Bot traffic:** nothing points to it. Visits are stable and there is no segment-level spike.\n- **Seasonality:** last year's same week also dipped slightly (5.61% to 5.55%), and this year's visits are well above last year's.\n- **Pricing and plans:** the plan description update on Day 22 shows no segment-specific drop.\n- **Product bug:** signup starts and completions move together, and no step shows a break.\n\n**Conclusion:** this looks like normal variation around a slight downward drift. I would keep watching it for another week or two, and I would not roll back or blame the iOS release on this evidence.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 1431,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D079__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCr9N87fzMxhbGgYv",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer: the data doesn't support the iOS 4.17.0 release as the cause, and I wouldn't call this a real drop.**\n\n**Size of the move**\n- Conversion went from about 5.62% (Days 1-21) to about 5.48% (Days 22-28). That is 0.14 pp, or roughly 2.5% relative, which matches your figure.\n- Daily conversion in the first three weeks already ranged from 5.28% to 5.90%. Several days in the last week (5.63%, 5.65%) sit inside that range.\n- Weekly conversion has been drifting down gently (5.67%, 5.62%, 5.57%, 5.48%) with no step change on Day 22.\n\n**Why it isn't the iOS release**\n- iOS users moved to 4.17.0 as expected, but 4.17.0 converts at 6.03%. That is in line with 4.16.0 (6.37% before, 6.12% now) and 4.15.2, and well above the Android and organic figures.\n- The old iOS versions dipped by a similar amount (-0.26 and -0.34 pp), so the dip is not specific to the new layout.\n- iOS is only about 14% of visits. Even a large iOS-specific problem couldn't produce a 0.14 pp drop overall, and iOS fell only 0.24 pp.\n- Web, Android, every channel, every country and every browser are all down slightly, between 0 and 0.3 pp. The decline is spread evenly, not concentrated in one place.\n\n**Other causes I checked**\n- **Tracking:** the gap between backend accounts and analytics signups is about 60 per day in both periods, so recording is stable. That includes Android after the Day 21 change.\n- **Traffic mix:** visits per segment are up 0-2% everywhere, so the mix hasn't shifted. The referral targeting change on Day 22 didn't change referral volume or visibly change its conversion.\n- **Bot traffic:** nothing points to it. Visits are stable and there is no segment-level spike.\n- **Seasonality:** last year's same week also dipped slightly (5.61% to 5.55%), and this year's visits are well above last year's.\n- **Pricing and plans:** the plan description update on Day 22 shows no segment-specific drop.\n- **Product bug:** signup starts and completions move together, and no step shows a break.\n\n**Conclusion:** this looks like normal variation around a slight downward drift. I would keep watching it for another week or two, and I would not roll back or blame the iOS release on this evidence.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 1431,
+          "output_tokens_details": {
+            "thinking_tokens": 558
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7409,
+  "collected": "2026-12-14T00:22:34"
+}

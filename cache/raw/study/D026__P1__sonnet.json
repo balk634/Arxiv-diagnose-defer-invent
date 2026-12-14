@@ -1,0 +1,66 @@
+{
+  "custom_id": "D026__P1__sonnet",
+  "scenario_id": "D026",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 7.45% (Days 1-21) to 7.22% (Days 22-28), which is the roughly 3.1% relative drop Maya noticed. Visits are flat, so this is a conversion problem and not a traffic problem.\n- Android is the only segment with a clear drop: -0.47 pp, from 6.84% to 6.37%. Web, iOS, and all countries and channels moved little (-0.4 pp or less, and AE slightly up).\n- Channel and country mix barely changed. Email visits are up 3.6% and US visits up 2.8%, which is too small to explain the drop. Year-over-year conversion is also about 0.3 pp lower in Week 4, so seasonality doesn't explain it.\n- The app_version table points to the cause. Android 4.4.0 was released on Day 22 with reordered signup fields. It now carries about 8,500 visits/day, and its conversion is 6.01%. Older Android versions in the same week are at 6.51% (4.2.0) and 7.02% (4.3.1), so the new version is clearly worse.\n- The backend check rules out a tracking problem. Backend Android accounts fell from 1012 to 949 per day (-6.2%), and analytics signups fell by about the same amount, from 998 to 935. Real accounts are being lost, not just mis-recorded.\n- The Day 22 web change (\"Adjusted the fields attached to completed signups on web\") does not explain this. Web backend accounts (1545 to 1530) and web analytics signups (1526 to 1511) still agree closely, and web conversion is nearly flat. Tracking on web looks fine.\n- The Day 15 web field reorder shows no visible effect, and the Day 23 paid wording and plan description changes show no matching segment drop. The Wi-Fi rename is irrelevant.\n\n**Conclusion:** The most likely cause is a problem in the signup flow of Android app version 4.4.0 introduced by the reordered fields. It is probably a bug or a usability regression that stops some users from completing signup. I'd recommend QA on the 4.4.0 signup form, such as field validation, keyboard handling, and required-field order, and checking the 4.4.0 funnel step by step to see where users drop off. The cause is not certain: it could be a genuine bug or a design change that creates friction without breaking the flow.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3671,
+    "output_tokens": 1335,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D026__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC9EFgHbemSEw7GfY",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 7.45% (Days 1-21) to 7.22% (Days 22-28), which is the roughly 3.1% relative drop Maya noticed. Visits are flat, so this is a conversion problem and not a traffic problem.\n- Android is the only segment with a clear drop: -0.47 pp, from 6.84% to 6.37%. Web, iOS, and all countries and channels moved little (-0.4 pp or less, and AE slightly up).\n- Channel and country mix barely changed. Email visits are up 3.6% and US visits up 2.8%, which is too small to explain the drop. Year-over-year conversion is also about 0.3 pp lower in Week 4, so seasonality doesn't explain it.\n- The app_version table points to the cause. Android 4.4.0 was released on Day 22 with reordered signup fields. It now carries about 8,500 visits/day, and its conversion is 6.01%. Older Android versions in the same week are at 6.51% (4.2.0) and 7.02% (4.3.1), so the new version is clearly worse.\n- The backend check rules out a tracking problem. Backend Android accounts fell from 1012 to 949 per day (-6.2%), and analytics signups fell by about the same amount, from 998 to 935. Real accounts are being lost, not just mis-recorded.\n- The Day 22 web change (\"Adjusted the fields attached to completed signups on web\") does not explain this. Web backend accounts (1545 to 1530) and web analytics signups (1526 to 1511) still agree closely, and web conversion is nearly flat. Tracking on web looks fine.\n- The Day 15 web field reorder shows no visible effect, and the Day 23 paid wording and plan description changes show no matching segment drop. The Wi-Fi rename is irrelevant.\n\n**Conclusion:** The most likely cause is a problem in the signup flow of Android app version 4.4.0 introduced by the reordered fields. It is probably a bug or a usability regression that stops some users from completing signup. I'd recommend QA on the 4.4.0 signup form, such as field validation, keyboard handling, and required-field order, and checking the 4.4.0 funnel step by step to see where users drop off. The cause is not certain: it could be a genuine bug or a design change that creates friction without breaking the flow.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3671,
+          "output_tokens": 1335,
+          "output_tokens_details": {
+            "thinking_tokens": 500
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7375,
+  "collected": "2026-12-14T00:22:34"
+}

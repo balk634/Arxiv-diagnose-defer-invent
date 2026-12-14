@@ -1,0 +1,61 @@
+{
+  "custom_id": "D001__P1__sonnet",
+  "scenario_id": "D001",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 8.31% (Days 1-21) to 8.11% (Days 22-28), a drop of about 0.2 pp. Daily values on Days 22-28 (7.86% to 8.50%) sit inside the earlier range (7.94% to 8.57%), so the overall movement is small.\n\nSegment view:\n- Most segments show tiny declines of 0.0 to 0.2 pp, which is consistent with noise.\n- The one standout is iOS: -0.57 pp, affecting both iOS versions (-0.47 and -0.62 pp).\n- Android 5.9.0 converts at 7.64%, in line with the older Android versions, so the release with new wording did not hurt conversion. It is a red herring.\n- The paid targeting change on Day 24 didn't produce a notable shift in paid (-0.16 pp) or in channel mix.\n\nBackend vs analytics check:\n- Web: backend 1714 → 1649 (-3.8%), analytics 1678 → 1619 (-3.5%). They move together.\n- Android: backend 1703 → 1661 (-2.5%), analytics 1677 → 1636 (-2.4%). They move together.\n- iOS: backend 1221 → 1166 (-4.5%), analytics 1206 → 1100 (-8.8%). Analytics fell about twice as much as the backend, so the analytics tool is undercounting iOS signups.\n- The gap (backend minus analytics) for iOS was 15/day before and is 66/day now, while the web and Android gaps stayed roughly constant.\n\nThe timing matches the Day 23 changelog entry, \"Changed the signup step numbering used in reporting for iOS\", which plausibly broke event recording for completed signups on iOS. Real iOS accounts only fell in line with general traffic decline (about -4.5%, partly a visits decline of 3.1%), so users can still sign up on iOS. The iOS conversion drop is a measurement artifact, and it accounts for most of the overall dip.\n\nThe year-over-year view shows conversion in line with last year, so no seasonal story is needed.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 90",
+  "error": null,
+  "usage": {
+    "input_tokens": 3685,
+    "output_tokens": 736,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D001__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBhgfjCyJaqYbVC6D",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 8.31% (Days 1-21) to 8.11% (Days 22-28), a drop of about 0.2 pp. Daily values on Days 22-28 (7.86% to 8.50%) sit inside the earlier range (7.94% to 8.57%), so the overall movement is small.\n\nSegment view:\n- Most segments show tiny declines of 0.0 to 0.2 pp, which is consistent with noise.\n- The one standout is iOS: -0.57 pp, affecting both iOS versions (-0.47 and -0.62 pp).\n- Android 5.9.0 converts at 7.64%, in line with the older Android versions, so the release with new wording did not hurt conversion. It is a red herring.\n- The paid targeting change on Day 24 didn't produce a notable shift in paid (-0.16 pp) or in channel mix.\n\nBackend vs analytics check:\n- Web: backend 1714 → 1649 (-3.8%), analytics 1678 → 1619 (-3.5%). They move together.\n- Android: backend 1703 → 1661 (-2.5%), analytics 1677 → 1636 (-2.4%). They move together.\n- iOS: backend 1221 → 1166 (-4.5%), analytics 1206 → 1100 (-8.8%). Analytics fell about twice as much as the backend, so the analytics tool is undercounting iOS signups.\n- The gap (backend minus analytics) for iOS was 15/day before and is 66/day now, while the web and Android gaps stayed roughly constant.\n\nThe timing matches the Day 23 changelog entry, \"Changed the signup step numbering used in reporting for iOS\", which plausibly broke event recording for completed signups on iOS. Real iOS accounts only fell in line with general traffic decline (about -4.5%, partly a visits decline of 3.1%), so users can still sign up on iOS. The iOS conversion drop is a measurement artifact, and it accounts for most of the overall dip.\n\nThe year-over-year view shows conversion in line with last year, so no seasonal story is needed.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 90",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3685,
+          "output_tokens": 736,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7431,
+  "collected": "2026-12-14T00:22:33"
+}

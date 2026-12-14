@@ -1,0 +1,61 @@
+{
+  "custom_id": "D108__P1__sonnet",
+  "scenario_id": "D108",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 7.633% to 7.23%... let me compute properly. Days 1-21 average is about 7.38%, and Days 22-28 is 7.23% (31069/429926). That is a drop of about 2.1% relative, or 0.15 pp.\n\nChecking for a real cause:\n\n- **Segments:** Drops are small and spread across nearly all segments (-0.1 to -0.3 pp), with no segment standing out. Paid is -0.35 pp and edge is -0.36 pp, but both are small segments with noisy data. iOS and firefox are up.\n- **Android release:** Version 7.6.0 converts at 7.25%, higher than 7.4.2 (6.75%) and 7.5.5 (6.96%) in the same week. The new form layout is not hurting.\n- **Tracking:** Backend vs analytics gap is stable (about 1.6% in both periods; web 2022 vs 1979, then 1957 vs 1916, roughly 2%). Backend accounts also fell by about 2.5%, so the drop is reflected in the real data and is not a tracking artifact.\n- **Traffic mix:** Visits by channel and country are essentially flat, so no mix shift. Email visits fell 2.1%, but that is too small to explain anything.\n- **Bots:** There is no visit spike or odd segment.\n- **Seasonality:** Year over year, conversion last year also was around 7.3-7.4% with no seasonal dip.\n- **Daily noise:** Days 1-21 conversion ranged from 6.99% to 7.61%. Week 4 daily values (6.97% to 7.47%) sit within that range. Day 16 was 6.99% in the earlier period, similar to Day 22's 6.97%.\n- **Changelog:** The trial terms wording change (Day 23) and field reordering (Day 25) have no visible step change after them. Day 24 and Day 25 conversions were 7.15% and 7.47%. The email timing change did not shift email visits or conversion meaningfully (-0.16 pp).\n\nThe movement is small, diffuse, and within normal day-to-day variation. No single segment or change explains it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 754,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D108__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxChTqFF9igirXvP7v",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 7.633% to 7.23%... let me compute properly. Days 1-21 average is about 7.38%, and Days 22-28 is 7.23% (31069/429926). That is a drop of about 2.1% relative, or 0.15 pp.\n\nChecking for a real cause:\n\n- **Segments:** Drops are small and spread across nearly all segments (-0.1 to -0.3 pp), with no segment standing out. Paid is -0.35 pp and edge is -0.36 pp, but both are small segments with noisy data. iOS and firefox are up.\n- **Android release:** Version 7.6.0 converts at 7.25%, higher than 7.4.2 (6.75%) and 7.5.5 (6.96%) in the same week. The new form layout is not hurting.\n- **Tracking:** Backend vs analytics gap is stable (about 1.6% in both periods; web 2022 vs 1979, then 1957 vs 1916, roughly 2%). Backend accounts also fell by about 2.5%, so the drop is reflected in the real data and is not a tracking artifact.\n- **Traffic mix:** Visits by channel and country are essentially flat, so no mix shift. Email visits fell 2.1%, but that is too small to explain anything.\n- **Bots:** There is no visit spike or odd segment.\n- **Seasonality:** Year over year, conversion last year also was around 7.3-7.4% with no seasonal dip.\n- **Daily noise:** Days 1-21 conversion ranged from 6.99% to 7.61%. Week 4 daily values (6.97% to 7.47%) sit within that range. Day 16 was 6.99% in the earlier period, similar to Day 22's 6.97%.\n- **Changelog:** The trial terms wording change (Day 23) and field reordering (Day 25) have no visible step change after them. Day 24 and Day 25 conversions were 7.15% and 7.47%. The email timing change did not shift email visits or conversion meaningfully (-0.16 pp).\n\nThe movement is small, diffuse, and within normal day-to-day variation. No single segment or change explains it.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 754,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7356,
+  "collected": "2026-12-14T00:22:34"
+}

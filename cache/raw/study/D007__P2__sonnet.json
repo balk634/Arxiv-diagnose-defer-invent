@@ -1,0 +1,66 @@
+{
+  "custom_id": "D007__P2__sonnet",
+  "scenario_id": "D007",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The drop looks like a tracking problem on Android, not a real fall in signups, and the 6.6.0 button move doesn't explain it.\n\n- **Where the drop is:** Overall conversion fell from about 7.15% to 6.94%. The only platform with a meaningful decline is Android, at 6.41% to 5.85%. Web (-0.08 pp) and iOS (+0.01 pp) are essentially flat. The small dips in other channels and countries are what you'd expect from Android being spread across them.\n- **Backend vs analytics:** Android backend accounts rose from 1301/day to 1353/day (+4%), in line with the roughly 3.7% increase in Android visits. Analytics Android signups fell from 1271/day to 1203/day. The gap between backend and analytics grew from about 2% to about 11%, while web and iOS stayed aligned. Real account creation on Android held up, but the analytics tool is missing completions.\n- **Timing:** The drop starts on Day 24, not Day 23. Day 23 conversion was 7.10%, normal. Day 24 is when the Android signup step numbering used in reporting changed, which fits a tracking problem.\n- **Why not the 6.6.0 release:** If the new button position had broken signup, backend accounts would have fallen too, and they didn't. Older Android versions (6.4.5 and 6.5.3) also show drops of 0.38 and 0.46 pp. These versions didn't get the new button, so the release can't be the whole story. A reporting change that hit all Android versions fits better. 6.6.0 is slightly lower at 5.71%, but that is consistent with the same undercounting.\n- **Other causes:**\n  - Seasonality: year-over-year conversion was steady in weeks 1-3 and only diverges in week 4.\n  - Traffic mix: visits rose evenly across segments.\n  - Bots: nothing points to automated traffic.\n  - Plan table update: it would affect all platforms, not just Android.\n\nI'd have someone check how the Android signup-complete event is mapped after the step renumbering.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 1100,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D007__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBwKwPHQtBqnVbKyK",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSuQsKEAgUGAI4AUIIdGhpbmtpbmcSDBHgEFOx2a9fcO+HXBoMx2a1jKTyzmjXt6IiIjBWgZyTGXtsAa+uEMM9TU46vln0aukVq60xvLgJmGgzdxeh2Du6dWzbkFGwblgCimkq1goDuuJGIKSzjU/ELoOVjR207DH+0cx5EgHzD9xL3l4qgFdatRa3uFr4h65Nk9d1FkPXeCvJiwYEAzkAHIyy+WeVSPTIIzpJFRpOwAdeRrMloXgz5kLpQCIYu58dXO3Q2W1E5oIZiXtzSKzfUiYNj8M57CpDMYH7uA7DVFC4Pi8xy5/xmREWn9tgMFTwI/VGI/DTbPHJWDmvUnxAYQuxPRerzxsZlQhZRul0m7alpBAwQqFkrF+CmEB6bWLpFaU7C5JZY4urrehC8gma+pgWss/TtsB6ugU01ARqoTI2yrLRi2iTrJLEbDA3lEsfAHYX2inEYplSzpIrBjn3h/zRrV7QuWF3vxjNdpl8XK2IuyxCyLl4m/riAnfogaxfMMWqHjvuFP6rEdDKzQLRCHpgWhtXfmo60zcX6J3H0dpG+CEze0cR/aUMP3fCLiQatOb4llyaiK6+A64ddCgf9oGgvoTc5cIhCXtv/3/xpAYx7kOx1QzQ310sNdn2Cg6qbrFnO6TwI0INglNAvxCvrfIjQbg36fBZxbrnbGGQqu3gVJHKacf6Y0S09k5ZbDOQc7qoTbvUKm02m7d3KeXD+XUQBqj9L02+bDB3mvAQbvKf9vPPGNQIgFmlV7T9P+jwvVrujx+OEzaQIIVDkap8i/QGl98FBuY2oFe1uMWdlxGkDC+jg2S2XJWfbpKLsovjWP9wW8zd4sOdNC3e0mVg7sRq/3ur5ZPeaVK5xk83EzQ5N6A6BtVZbDUjRt3pjNHeaa9VL+r7u553+45/PKX96uHqQc3lkWiMVC8Do9yrV41OJRHPolH/ozYQ3rqd6y/XgvcDs6sSSspX6/VG/Dyup5B5JxgtkpQFAmYV9VDNM+9YuK890MTemSFGN9M6qHqUrqN1bmoEQH/K/j9YTbwKMOl15mQFc8zavn4DEwA0xdjLm5b32Auu6Mz7dtlZjhxl/3+P8yFtZfs1QOh+VEuJZy5xGr/AnUht+QTNV+808jHzNkPbjf/K7uN6e25t8N4yslhNwRx0pNqeS7wl3g+AJQcCGKYx5EgP558Cfh9bYVWMEGtHpw0ww12WBLd7eSR881T3ai/TC9NLTFaadDRyNrPO4CILJy2pmmU34b16PF4RR3yMiMPNAVpCTCc9KrGBCZLSNERB/TE2TekhEh7Fi2V/bq32E58Ol9PdQWb92sh3AETwZsMdKSxRwOpl5//Ssu+RDH6zVASkBoqpBOgW8MfIzidOrAWs2Gq38to9CeLEJm8qjvCpWJkEwB4i02PafJgEuy81I64EMS29V6w5V/3Viu4iJgc2ZHfM9GgyYdL7/ru9xuNd8Kwrt0R/ZDK3RV1nea8IZAn6kC+hrbcPu7+WpUre57jUR3kcyIF0BMrIOlIOs+b+es3C6TnoY79KwkQeTq9QIuAmMqLdg3vb17QGjKslBMk1P3B6xfBu8NaeV9/SrVcOOPHHsnP28mNcDwozVijZSx/1Fq/YVEAMYYsZ8/z5/jQcfNywQMIOdxyeDX84aXmUlWLjuCRE8fLaOFpSCuAfUW4/8aATdWXEL+J+hj9CNqHit4XhfP1bNqoH987Tts5gn7z7iK3d0g02RKP+hT65W6VtKNqjO1sShPkOXxbCqn5EOmVxGH+Klll+RahyoWq7cnHkw4a2yQniTvpTaadtNnCgr0stJzu/AB55lwcfXLQU6rxN0GHnC5bmbNeIm3hzPJ68BGHXnI5aRDATAyKENHT1mbAhh8Yx46OVSuDcO0Q9Qw2IO5PuRKGIf24fiUxZiFhyEb2RtePW/GAc/q7Eyu8YWyB83XOaM77E2X5OryQNzdnpGAE=",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "The drop looks like a tracking problem on Android, not a real fall in signups, and the 6.6.0 button move doesn't explain it.\n\n- **Where the drop is:** Overall conversion fell from about 7.15% to 6.94%. The only platform with a meaningful decline is Android, at 6.41% to 5.85%. Web (-0.08 pp) and iOS (+0.01 pp) are essentially flat. The small dips in other channels and countries are what you'd expect from Android being spread across them.\n- **Backend vs analytics:** Android backend accounts rose from 1301/day to 1353/day (+4%), in line with the roughly 3.7% increase in Android visits. Analytics Android signups fell from 1271/day to 1203/day. The gap between backend and analytics grew from about 2% to about 11%, while web and iOS stayed aligned. Real account creation on Android held up, but the analytics tool is missing completions.\n- **Timing:** The drop starts on Day 24, not Day 23. Day 23 conversion was 7.10%, normal. Day 24 is when the Android signup step numbering used in reporting changed, which fits a tracking problem.\n- **Why not the 6.6.0 release:** If the new button position had broken signup, backend accounts would have fallen too, and they didn't. Older Android versions (6.4.5 and 6.5.3) also show drops of 0.38 and 0.46 pp. These versions didn't get the new button, so the release can't be the whole story. A reporting change that hit all Android versions fits better. 6.6.0 is slightly lower at 5.71%, but that is consistent with the same undercounting.\n- **Other causes:**\n  - Seasonality: year-over-year conversion was steady in weeks 1-3 and only diverges in week 4.\n  - Traffic mix: visits rose evenly across segments.\n  - Bots: nothing points to automated traffic.\n  - Plan table update: it would affect all platforms, not just Android.\n\nI'd have someone check how the Android signup-complete event is mapped after the step renumbering.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 1100,
+          "output_tokens_details": {
+            "thinking_tokens": 374
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7441,
+  "collected": "2026-12-14T00:22:34"
+}

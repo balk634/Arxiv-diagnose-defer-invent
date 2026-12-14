@@ -1,0 +1,66 @@
+{
+  "custom_id": "D022__P3__sonnet",
+  "scenario_id": "D022",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- **Size of the drop:** Conversion went from about 6.90% (Days 1-21) to 6.68% (Days 22-28), a fall of roughly 0.2 pp, or about 3% relative. Visits are flat, so this is a conversion issue and not a traffic-volume issue.\n- **Referral targeting (Maya's hypothesis):** The data doesn't support it. Referral conversion barely moved (7.37% to 7.34%, -0.03 pp), which is the smallest change of any channel. Referral visits fell 2.9%, but that doesn't explain a conversion drop. Paid and email dropped more, and the channel mix is essentially stable.\n- **Tracking:** Backend accounts fell about 3.6% (4131 to 3983), roughly the same as analytics signups (4063 to 3920). The analytics-to-backend ratio is steady at about 98.4% on every platform, so the drop is real and not a measurement artifact.\n- **Seasonality:** Last year's conversion rose in the same week (6.75% to 6.97%), whereas this year's fell. This year's visits are also well above last year's. A seasonal pattern doesn't fit.\n- **Bots, pricing and country:** No segment shows a visit spike with collapsing conversion, so bots are unlikely. The plan table change on Day 26 doesn't line up with a sharp step, and no country stands out.\n- **iOS 4.13.0:** This is the one distinctive signal.\n  - Version 4.13.0 shipped on Day 23 with reordered signup fields, and it took about 45% of iOS traffic from the older versions.\n  - The older versions' conversion is unchanged (4.11.3 at 7.46%, 4.12.5 at 7.69%).\n  - Version 4.13.0 converts at only 6.80%, about 0.9 pp lower. That is the main reason iOS fell 0.39 pp and explains roughly half of the overall decline.\n- **Other segments:** The remaining small declines on web and Android are spread thinly and could partly be noise. The web field reorder on Day 22 coincides with only a -0.15 pp change.\n\n**Conclusion:** The best-supported explanation is that the reordered signup fields in iOS app 4.13.0 are hurting completion. This is a moderate, not severe, effect, and the other segments' small declines add some uncertainty. Referral targeting is not the cause.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 4.13.0 | CONFIDENCE: 40",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 2826,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D022__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCKeKWR4LYNjb2Fdn",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- **Size of the drop:** Conversion went from about 6.90% (Days 1-21) to 6.68% (Days 22-28), a fall of roughly 0.2 pp, or about 3% relative. Visits are flat, so this is a conversion issue and not a traffic-volume issue.\n- **Referral targeting (Maya's hypothesis):** The data doesn't support it. Referral conversion barely moved (7.37% to 7.34%, -0.03 pp), which is the smallest change of any channel. Referral visits fell 2.9%, but that doesn't explain a conversion drop. Paid and email dropped more, and the channel mix is essentially stable.\n- **Tracking:** Backend accounts fell about 3.6% (4131 to 3983), roughly the same as analytics signups (4063 to 3920). The analytics-to-backend ratio is steady at about 98.4% on every platform, so the drop is real and not a measurement artifact.\n- **Seasonality:** Last year's conversion rose in the same week (6.75% to 6.97%), whereas this year's fell. This year's visits are also well above last year's. A seasonal pattern doesn't fit.\n- **Bots, pricing and country:** No segment shows a visit spike with collapsing conversion, so bots are unlikely. The plan table change on Day 26 doesn't line up with a sharp step, and no country stands out.\n- **iOS 4.13.0:** This is the one distinctive signal.\n  - Version 4.13.0 shipped on Day 23 with reordered signup fields, and it took about 45% of iOS traffic from the older versions.\n  - The older versions' conversion is unchanged (4.11.3 at 7.46%, 4.12.5 at 7.69%).\n  - Version 4.13.0 converts at only 6.80%, about 0.9 pp lower. That is the main reason iOS fell 0.39 pp and explains roughly half of the overall decline.\n- **Other segments:** The remaining small declines on web and Android are spread thinly and could partly be noise. The web field reorder on Day 22 coincides with only a -0.15 pp change.\n\n**Conclusion:** The best-supported explanation is that the reordered signup fields in iOS app 4.13.0 are hurting completion. This is a moderate, not severe, effect, and the other segments' small declines add some uncertainty. Referral targeting is not the cause.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:ios 4.13.0 | CONFIDENCE: 40",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 2826,
+          "output_tokens_details": {
+            "thinking_tokens": 1974
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7375,
+  "collected": "2026-12-14T00:22:34"
+}

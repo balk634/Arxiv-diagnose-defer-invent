@@ -1,0 +1,66 @@
+{
+  "custom_id": "D009__P5__sonnet",
+  "scenario_id": "D009",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the paid campaign wording caused the drop. The data points to a tracking problem on web instead.\n\n**Size of the drop:** Conversion went from about 8.3% in Days 1-21 to about 8.15% in Days 22-28, a relative drop of about 2%. Visits are up about 1% and signup starts held up, so the movement is small.\n\n**Where it sits:**\n- The decline is concentrated on web, where conversion fell from 8.78% to 8.34%. Android (+0.05 pp) and iOS (+0.04 pp) are flat.\n- The browser rows (chrome, safari, edge, firefox) all fall by 0.3-0.7 pp, which matches a web-only problem.\n- The Android 6.4.0 release on Day 23 did not hurt conversion. It converts at 7.43%, in line with 6.2.4 and 6.3.1, and the shift between versions is just users updating.\n\n**Backend vs analytics:** This is the key evidence. Real web accounts in the backend rose slightly, from 1902 to 1910 per day. Analytics-recorded web signups fell from 1848 to 1776 per day. The gap on web widened from about 54 to about 134 per day. Android and iOS gaps stayed stable. People are still completing signup on web, but fewer are being recorded. This lines up with the Day 22 change \"Adjusted the fields attached to completed signups on web.\"\n\n**Paid wording:** Paid conversion fell only 0.25 pp. That is plausibly just web's share of paid traffic being undercounted, and paid is not isolated as the problem. Paid visits didn't change in a way that suggests a mix or quality shift. Referral dropped more (-0.40 pp) without any referral change, which also fits a web-tracking explanation. Other signals don't suggest alternatives. Traffic is up year over year, the trial wording change was on Day 1 with no later break, and there is no sign of bots or seasonality.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 90",
+  "error": null,
+  "usage": {
+    "input_tokens": 3691,
+    "output_tokens": 1016,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D009__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCez9AwZnoVR18GnR",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSwwoKEAgUGAI4AUIIdGhpbmtpbmcSDPH4gATpUg3938KoPBoMIZG5yg2Nc31kxrwEIjAH0D07hwayeswUerU0aszrTBP2p2JjZPsTIWPFGVX37UeLaCuWxS6u0DjRKkz6M4Uq4AnTO+RbhU8exnWq1JjXySlbYRtpxNION4AioK0zbcJli+NBelk794O28fYCHUQF2b2+PgjCVs56ySUiaCGSt+r78cGqrH5SryggQorQ9XMf/vpWgKBQqkcE7AIqwWUfY8QKhKUcXdfK77O1CazBLDyxl8wsx/my6lMn5j0VLkNltEsanihBofmD/YVfvAsEVriLVGS7QAlmA2M+WAI/Rd5uLLwV4tzrvnmA6bFFD86tM2BUsOe6N+YOUz5j1dsA5zNNECU0nTvfjIiM+zWB/zxSoTUQGuMIrrEVCv1j3n3mz4xRxHvLrcOzjFx50/0blkiB3uWQnU8ZfZ34PCrWxII+Ibg9Fmj7NInOByFWstT6f5yQ5ZmWuQWl5VILJTl+FcnywZFzXN5T8/h10YVmAMYOqo8ag7zfpQKEqufRlOiZ5MQnnCDJ4AfIekS3ePmsJse25tOEkB9EtNvsNz09sDZL0JvE+2O7hxZ/kQD0bfUIrct1QPfW0EvrYfl9AmjqxIgbaHsFNvCaSAT/7eo+vjh1es3lvgk2c9PPwn3nxQ2HDQOzrOcQN2v3iAigTS2L4Oc+IrNfLIKeuaBXlpcqIidTUhaxabUi6xLqCJbPBPgi5DNZ3PDl4iQgyh86v0ue0qxN1n7428rB3KyGjWsJ7Vkecpy4Ch7bLitHqe/AmTzTrdzQ8X4SWON1aIpVuc3RCV9aUfV1/K31S1gqzctnikopQ/7PweuSroVZZKsvVYVf3/sLLAUdhrOIvqqgipi7cjTc1erJBrwny/FIC5Af3/habBF4wmQ3zJhjlT93xNYSlecVQQtJX50z0U/Q/hV+CdTHlmiz5wyzjVLkU6m8Acp01xj78cwOfoTOY8dSS80+vLuOdtgoRWNKwgRCWrf2jfb1A9nPuGKgtNDdJV/59RosneglZlFzBwiIsMcz5bqm+ojkMWxAjSVa1qh3rb9kR22Ds168CWFfJtSPDzCHAncCdPEve6x4le1jl32buGmErOgRUoSGpFvQKTHgmNIBuJfOUAOHst6nCxHc/oTB14ynxccNGLFCyFRKqbzjjWqVNqDh5UsPuId50wnCrSplHR/U6KmqquiRlY0SiItbl/04nPYKGsGFGC2isd49LXre08UgmgV4ORIX1AjEqD8qdIvhwaVuFx5PdjsR0yIrM0dYldjBXIYnhZMU9jRLXPG86nSsesh0jkbkrKhk24raRBVGgUYKZft6Il3Cx0Bv5yB0efLN0pLG5RomS+WId6qCNzNosGSwVRgi4R2FndoylL9lRayg85U0bXI8RgqlArKElgknNjFRDf6cQHVTzb8mObsfcryX7f2wM120dl96RfG7nqC8ka+M4zGB5+3K8bw+s3yjYecLg34Y01I6s3Eqm+o6rlhuYfC8EvCELx9I5BXJCYSlMkmH/kgGs+4NIG+5I7sxnZePXMelIq2BJ3snwPTxkUziJNJlzmLe0cOmj3pCiWKb3RL2vmaNIf9u0qE9BbHaGa9hyhKan7YOEWFdsWoAhqG0Dg5WA2Bg6bwdVDfFioFvVYPyX8r0ZHMjqpMO5S+lL5boKZhZYakfu2RRFUrU1xDJu4/NfgdUtiWRzM3CJjU0rRzybZN/SBZs/G8S/s/JlyHS5VzbQjkqlz0yfRwh0QnVsGkr82CcOtybbl8YAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the paid campaign wording caused the drop. The data points to a tracking problem on web instead.\n\n**Size of the drop:** Conversion went from about 8.3% in Days 1-21 to about 8.15% in Days 22-28, a relative drop of about 2%. Visits are up about 1% and signup starts held up, so the movement is small.\n\n**Where it sits:**\n- The decline is concentrated on web, where conversion fell from 8.78% to 8.34%. Android (+0.05 pp) and iOS (+0.04 pp) are flat.\n- The browser rows (chrome, safari, edge, firefox) all fall by 0.3-0.7 pp, which matches a web-only problem.\n- The Android 6.4.0 release on Day 23 did not hurt conversion. It converts at 7.43%, in line with 6.2.4 and 6.3.1, and the shift between versions is just users updating.\n\n**Backend vs analytics:** This is the key evidence. Real web accounts in the backend rose slightly, from 1902 to 1910 per day. Analytics-recorded web signups fell from 1848 to 1776 per day. The gap on web widened from about 54 to about 134 per day. Android and iOS gaps stayed stable. People are still completing signup on web, but fewer are being recorded. This lines up with the Day 22 change \"Adjusted the fields attached to completed signups on web.\"\n\n**Paid wording:** Paid conversion fell only 0.25 pp. That is plausibly just web's share of paid traffic being undercounted, and paid is not isolated as the problem. Paid visits didn't change in a way that suggests a mix or quality shift. Referral dropped more (-0.40 pp) without any referral change, which also fits a web-tracking explanation. Other signals don't suggest alternatives. Traffic is up year over year, the trial wording change was on Day 1 with no later break, and there is no sign of bots or seasonality.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 90",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3691,
+          "output_tokens": 1016,
+          "output_tokens_details": {
+            "thinking_tokens": 330
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7425,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D031__P4__sonnet",
+  "scenario_id": "D031",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**I can't confirm the iOS event change as the cause. The data points to a mix shift away from paid traffic.**\n\n**Why the iOS event change doesn't fit**\n- The backend and analytics signup counts match equally well before and after. For iOS, analytics/backend is 98.8% in Days 1-21 and 98.6% in Days 22-28. Overall it is 98.0% both periods. If the Day 23 event revision had broken tracking, iOS analytics would have fallen away from the backend.\n- iOS conversion fell 0.16 pp, about the same as web (-0.14 pp) and Android (-0.15 pp). Those platforms weren't touched by the change.\n- The iOS app versions show no sharp break. ios 7.10.1 is +0.07 pp and ios 7.11.3 is -0.26 pp.\n\n**What does explain it**\n- Paid visits fell 20.3% (22.2k to 17.7k per day), while the other channels were roughly flat (-0.4% to -2.5%).\n- Paid is the highest-converting channel at about 8%, so losing its share pulls the blended rate down. Paid's share of visits went from about 28% to about 25%.\n- Within-channel conversion barely moved (-0.03 to -0.04 pp in every channel). Recomputing the blended rate from channel figures gives about 6.10% before and 5.95% after. That matches the observed drop of roughly 2.4%.\n- The platform, country and browser declines are by-products of this mix shift, since paid traffic is spread across them. The Edge dip (-0.59 pp) is small in volume and isolated, so it doesn't explain the overall drop.\n- The Android 7.8.0 rollout is a version migration. Conversion on 7.8.0 is stable and matches the older versions.\n- Nothing else in the changelog fits. The plan description and paid messaging changes didn't shift within-channel conversion, and the field reordering and Android release predate the drop.\n\nThe paid campaign wording change on Day 23 may be related to the drop in paid volume, and the paid team should check it. Paid volume itself, not signup quality, is what moved the blended rate.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3688,
+    "output_tokens": 1518,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D031__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCcFuvgv7AxV9Lgo5",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**I can't confirm the iOS event change as the cause. The data points to a mix shift away from paid traffic.**\n\n**Why the iOS event change doesn't fit**\n- The backend and analytics signup counts match equally well before and after. For iOS, analytics/backend is 98.8% in Days 1-21 and 98.6% in Days 22-28. Overall it is 98.0% both periods. If the Day 23 event revision had broken tracking, iOS analytics would have fallen away from the backend.\n- iOS conversion fell 0.16 pp, about the same as web (-0.14 pp) and Android (-0.15 pp). Those platforms weren't touched by the change.\n- The iOS app versions show no sharp break. ios 7.10.1 is +0.07 pp and ios 7.11.3 is -0.26 pp.\n\n**What does explain it**\n- Paid visits fell 20.3% (22.2k to 17.7k per day), while the other channels were roughly flat (-0.4% to -2.5%).\n- Paid is the highest-converting channel at about 8%, so losing its share pulls the blended rate down. Paid's share of visits went from about 28% to about 25%.\n- Within-channel conversion barely moved (-0.03 to -0.04 pp in every channel). Recomputing the blended rate from channel figures gives about 6.10% before and 5.95% after. That matches the observed drop of roughly 2.4%.\n- The platform, country and browser declines are by-products of this mix shift, since paid traffic is spread across them. The Edge dip (-0.59 pp) is small in volume and isolated, so it doesn't explain the overall drop.\n- The Android 7.8.0 rollout is a version migration. Conversion on 7.8.0 is stable and matches the older versions.\n- Nothing else in the changelog fits. The plan description and paid messaging changes didn't shift within-channel conversion, and the field reordering and Android release predate the drop.\n\nThe paid campaign wording change on Day 23 may be related to the drop in paid volume, and the paid team should check it. Paid volume itself, not signup quality, is what moved the blended rate.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3688,
+          "output_tokens": 1518,
+          "output_tokens_details": {
+            "thinking_tokens": 766
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7416,
+  "collected": "2026-12-14T00:22:34"
+}

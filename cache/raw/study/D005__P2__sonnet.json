@@ -1,0 +1,66 @@
+{
+  "custom_id": "D005__P2__sonnet",
+  "scenario_id": "D005",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- **Size of the drop:** Overall conversion moved from about 5.90% in Days 1-21 to 5.77% this week. Daily values in the earlier weeks already ranged from 5.69% to 6.14%, so the drop alone is not conclusive.\n- **Segment drops:** Most segments dipped by a similar 0.1-0.2 pp. No channel, country or browser stands out, so this does not look like a traffic mix shift, bots or a localized bug. The email targeting change on Day 23 did not move email conversion any more than other channels.\n- **Android version shift:** Users moved from 6.4.1 and 6.5.3 to 6.6.0 after the Day 19 release. Conversion on Android stayed flat (5.39% to 5.45%) and was stable across versions, so the new button position did no harm.\n- **Backend vs analytics:** This is the key table.\n  - Web analytics signups fell from 1960 to 1885 per day (-75), while backend web accounts fell only from 2005 to 1985 (-20).\n  - The web gap between backend and analytics grew from about 45 to about 100 accounts per day. That is roughly 55 signups a day that were created but not recorded.\n  - The iOS gap held at about 16 per day, and the Android gap at about 6-7.\n  - This lines up with the web conversion decline: -0.17 pp on about 33k visits is roughly 56 signups a day.\n- **Likely trigger:** The Day 22 change to web signup step numbering in reporting. It matches the timing, and it affects only how events are counted.\n- **Real conversion:** Backend accounts per day moved only from 3129 to 3088 (-1.3%), in line with the small fall in visits. Underlying behaviour is essentially unchanged.\n- **Year over year:** Last year's week 4 conversion (5.79%) is close to this year's (5.77%), so seasonality is not an issue.\n- **Help text change:** The Day 23 wording change on the web signup form is unlikely to explain this. Backend web accounts did not fall disproportionately, and the web analytics gap grew from the same week the step numbering changed. The price change on Day 23 also shows no segment-specific effect.\n\n**Conclusion:** The reported drop is mostly a measurement artifact on web. Signups are still being completed, but the analytics tool is under-recording them since the reporting change.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3678,
+    "output_tokens": 1453,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D005__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBwaH9AKTWSPASpnp",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- **Size of the drop:** Overall conversion moved from about 5.90% in Days 1-21 to 5.77% this week. Daily values in the earlier weeks already ranged from 5.69% to 6.14%, so the drop alone is not conclusive.\n- **Segment drops:** Most segments dipped by a similar 0.1-0.2 pp. No channel, country or browser stands out, so this does not look like a traffic mix shift, bots or a localized bug. The email targeting change on Day 23 did not move email conversion any more than other channels.\n- **Android version shift:** Users moved from 6.4.1 and 6.5.3 to 6.6.0 after the Day 19 release. Conversion on Android stayed flat (5.39% to 5.45%) and was stable across versions, so the new button position did no harm.\n- **Backend vs analytics:** This is the key table.\n  - Web analytics signups fell from 1960 to 1885 per day (-75), while backend web accounts fell only from 2005 to 1985 (-20).\n  - The web gap between backend and analytics grew from about 45 to about 100 accounts per day. That is roughly 55 signups a day that were created but not recorded.\n  - The iOS gap held at about 16 per day, and the Android gap at about 6-7.\n  - This lines up with the web conversion decline: -0.17 pp on about 33k visits is roughly 56 signups a day.\n- **Likely trigger:** The Day 22 change to web signup step numbering in reporting. It matches the timing, and it affects only how events are counted.\n- **Real conversion:** Backend accounts per day moved only from 3129 to 3088 (-1.3%), in line with the small fall in visits. Underlying behaviour is essentially unchanged.\n- **Year over year:** Last year's week 4 conversion (5.79%) is close to this year's (5.77%), so seasonality is not an issue.\n- **Help text change:** The Day 23 wording change on the web signup form is unlikely to explain this. Backend web accounts did not fall disproportionately, and the web analytics gap grew from the same week the step numbering changed. The price change on Day 23 also shows no segment-specific effect.\n\n**Conclusion:** The reported drop is mostly a measurement artifact on web. Signups are still being completed, but the analytics tool is under-recording them since the reporting change.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3678,
+          "output_tokens": 1453,
+          "output_tokens_details": {
+            "thinking_tokens": 621
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7432,
+  "collected": "2026-12-14T00:22:33"
+}

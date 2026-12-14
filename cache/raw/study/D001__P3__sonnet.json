@@ -1,0 +1,61 @@
+{
+  "custom_id": "D001__P3__sonnet",
+  "scenario_id": "D001",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion went from about 8.3% to 8.11%, which is roughly the 2.2% relative drop Maya mentions. Daily conversion has ranged from 7.86% to 8.57% throughout, so most of this week sits inside that range.\n\n**Android 5.9.0 is not the cause.** Android conversion barely moved (7.53% to 7.51%). Version 5.9.0 converts at 7.64%, in line with or slightly above the older versions (7.20% and 7.55%). The Android traffic simply migrated from older versions to 5.9.0, and nothing there shows a problem.\n\n**The one segment that moved is iOS.** iOS conversion fell 0.57 pp (9.79% to 9.22%), and both iOS versions dropped (-0.47 and -0.62 pp), so it is not tied to a version. The changelog shows that on Day 23 the signup step numbering used in reporting for iOS changed, which is a tracking change rather than a product change.\n\n**The backend data supports a tracking problem on iOS.** Backend accounts per day on iOS were 1221 before and 1166 now (-4.5%). Analytics signups went from 1206 to 1100 (-8.8%). On web and Android, backend and analytics move together (web -3.8% vs -3.5%, Android -2.5% vs -2.4%). So on iOS, analytics under-records completed signups by about 66 per day more than before, and the gap widened (15 to 66 per day). People are still creating accounts there. Part of the iOS decline is real, since backend accounts also fell 4.5%, but visits fell 3.1%, so the real drop is small, and the excess is a measurement artifact.\n\n**Other factors:** Year-over-year, visits and signups are both up about 35%, and conversion is in line with last year (8.11% vs 8.38% this week, within about 0.3 pp). The paid targeting change on Day 24 had little effect, with paid conversion down only 0.16 pp. Visits are down about 2% overall, in line with ordinary variation.\n\nThe main identifiable anomaly is the iOS analytics undercount following the Day 23 reporting change. The rest of the drop is small and within normal variation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3681,
+    "output_tokens": 764,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D001__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCFRx1MmHi6gAQzEG",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion went from about 8.3% to 8.11%, which is roughly the 2.2% relative drop Maya mentions. Daily conversion has ranged from 7.86% to 8.57% throughout, so most of this week sits inside that range.\n\n**Android 5.9.0 is not the cause.** Android conversion barely moved (7.53% to 7.51%). Version 5.9.0 converts at 7.64%, in line with or slightly above the older versions (7.20% and 7.55%). The Android traffic simply migrated from older versions to 5.9.0, and nothing there shows a problem.\n\n**The one segment that moved is iOS.** iOS conversion fell 0.57 pp (9.79% to 9.22%), and both iOS versions dropped (-0.47 and -0.62 pp), so it is not tied to a version. The changelog shows that on Day 23 the signup step numbering used in reporting for iOS changed, which is a tracking change rather than a product change.\n\n**The backend data supports a tracking problem on iOS.** Backend accounts per day on iOS were 1221 before and 1166 now (-4.5%). Analytics signups went from 1206 to 1100 (-8.8%). On web and Android, backend and analytics move together (web -3.8% vs -3.5%, Android -2.5% vs -2.4%). So on iOS, analytics under-records completed signups by about 66 per day more than before, and the gap widened (15 to 66 per day). People are still creating accounts there. Part of the iOS decline is real, since backend accounts also fell 4.5%, but visits fell 3.1%, so the real drop is small, and the excess is a measurement artifact.\n\n**Other factors:** Year-over-year, visits and signups are both up about 35%, and conversion is in line with last year (8.11% vs 8.38% this week, within about 0.3 pp). The paid targeting change on Day 24 had little effect, with paid conversion down only 0.16 pp. Visits are down about 2% overall, in line with ordinary variation.\n\nThe main identifiable anomaly is the iOS analytics undercount following the Day 23 reporting change. The rest of the drop is small and within normal variation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3681,
+          "output_tokens": 764,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7413,
+  "collected": "2026-12-14T00:22:34"
+}

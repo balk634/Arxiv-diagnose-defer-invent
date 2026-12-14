@@ -1,0 +1,66 @@
+{
+  "custom_id": "D061__P1__sonnet",
+  "scenario_id": "D061",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** Overall conversion fell from about 5.77% (Days 1-21) to 5.63% (Days 22-28), a relative drop of about 2.4%. Days 22-23 were normal (5.74%, 5.82%). The decline starts on Day 24 and holds for the five days after it, at 5.50-5.60%. That is at or below the bottom of the earlier range.\n\n**What I ruled out:**\n- **Tracking issue:** Backend accounts fell about 4.2% (4227 to 4049/day), almost the same as analytics signups (-4.1%). The backend-to-analytics gap is stable on every platform (web about 97.4% before and 97.6% after). So the drop is real, and the Day 24 web tracking change did not distort the numbers.\n- **Product bug (iOS 6.16.0 button move):** iOS 6.16.0 converts at 6.23%, in line with older iOS versions, and iOS overall barely moved (-0.05 pp). The iOS visit shift between app versions looks like a normal rollout.\n- **Traffic mix change:** Visit volumes are nearly flat by channel and country. The one notable visit decline is in organic, a lower-converting channel, which would raise conversion rather than lower it.\n- **Seasonality:** Weeks 1-3 match last year (5.75-5.79% vs 5.75-5.78%). Week 4 diverges (5.63% vs 5.82% last year), so this is not a recurring seasonal dip.\n- **Bot traffic:** There is no visit spike or abnormal concentration in any segment.\n- **Paid campaign wording (Day 23):** Paid fell only slightly more than other channels (-0.25 pp vs -0.13 to -0.19 pp for organic and email). Days 22-23 were also normal, so this change doesn't line up with the timing.\n\n**Most likely cause:** The decline is small and spread broadly across platforms, channels, and countries, including Android, which had no release or tracking change. It began on Day 24, the day the prices shown on the pricing page were revised. A pricing change affects visitors on every platform at once, which fits this pattern. The effect is modest, though, and the lack of a sharp segment-specific signal limits my confidence.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: ALL | CONFIDENCE: 52",
+  "error": null,
+  "usage": {
+    "input_tokens": 3668,
+    "output_tokens": 1801,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D061__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCZXXqFgP7CEMDVG5",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** Overall conversion fell from about 5.77% (Days 1-21) to 5.63% (Days 22-28), a relative drop of about 2.4%. Days 22-23 were normal (5.74%, 5.82%). The decline starts on Day 24 and holds for the five days after it, at 5.50-5.60%. That is at or below the bottom of the earlier range.\n\n**What I ruled out:**\n- **Tracking issue:** Backend accounts fell about 4.2% (4227 to 4049/day), almost the same as analytics signups (-4.1%). The backend-to-analytics gap is stable on every platform (web about 97.4% before and 97.6% after). So the drop is real, and the Day 24 web tracking change did not distort the numbers.\n- **Product bug (iOS 6.16.0 button move):** iOS 6.16.0 converts at 6.23%, in line with older iOS versions, and iOS overall barely moved (-0.05 pp). The iOS visit shift between app versions looks like a normal rollout.\n- **Traffic mix change:** Visit volumes are nearly flat by channel and country. The one notable visit decline is in organic, a lower-converting channel, which would raise conversion rather than lower it.\n- **Seasonality:** Weeks 1-3 match last year (5.75-5.79% vs 5.75-5.78%). Week 4 diverges (5.63% vs 5.82% last year), so this is not a recurring seasonal dip.\n- **Bot traffic:** There is no visit spike or abnormal concentration in any segment.\n- **Paid campaign wording (Day 23):** Paid fell only slightly more than other channels (-0.25 pp vs -0.13 to -0.19 pp for organic and email). Days 22-23 were also normal, so this change doesn't line up with the timing.\n\n**Most likely cause:** The decline is small and spread broadly across platforms, channels, and countries, including Android, which had no release or tracking change. It began on Day 24, the day the prices shown on the pricing page were revised. A pricing change affects visitors on every platform at once, which fits this pattern. The effect is modest, though, and the lack of a sharp segment-specific signal limits my confidence.\n\nROOT_CAUSE: pricing_or_plan_change | SEGMENT: ALL | CONFIDENCE: 52",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3668,
+          "output_tokens": 1801,
+          "output_tokens_details": {
+            "thinking_tokens": 1016
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7381,
+  "collected": "2026-12-14T00:22:34"
+}

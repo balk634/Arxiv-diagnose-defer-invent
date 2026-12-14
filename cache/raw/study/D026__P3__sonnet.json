@@ -1,0 +1,66 @@
+{
+  "custom_id": "D026__P3__sonnet",
+  "scenario_id": "D026",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is real and is concentrated in the new Android 4.4.0 release. It is not caused by the web \"fields attached to completed signups\" change.\n\n**What the data shows**\n- Overall conversion was about 7.43% on Days 1-21 and 7.22% in Week 4, a drop of roughly 3%, which matches what Maya saw.\n- Android is the platform with the clear decline (-0.47 pp). Web (-0.13 pp) and iOS (-0.06 pp) are essentially flat.\n- Within Android, version 4.4.0 launched on Day 22 and already carries about 58% of Android traffic. Its conversion is 6.01%, against about 6.5-7.0% for 4.2.0 and 4.3.1. The older versions are stable or slightly up, so the decline comes from the new version, not from users in general.\n- The Day 22 Android release reordered the signup fields. That is a plausible cause of people failing to complete signup, and it's the only change that lines up with this segment.\n\n**Why this isn't a tracking issue**\n- Backend accounts created and analytics signups move together. Android backend accounts fell from 1012 to 949 per day (-6.2%), and analytics fell from 998 to 935 (-6.3%). The accounts are really not being created, so the analytics tool is not under-counting.\n- The same holds on web. Backend accounts went from 1545 to 1530 and analytics from 1526 to 1511, which are consistent with each other. The web field adjustment did not distort the numbers or drive a real decline, so Maya's attribution to that change isn't supported.\n\n**Other causes ruled out**\n- **Traffic mix:** Channel and country visit volumes are stable. Email is up 3.6% and US up 2.8%, but those shifts are too small to explain the drop, and conversion fell within each segment.\n- **Bots:** Visits are flat, with no spike.\n- **Seasonality:** Last year's conversion was similar (7.44-7.74% across Weeks 1-3, 7.51% in Week 4), so there is no obvious seasonal dip.\n- **Pricing:** The Day 23 plan-description and paid-wording changes show no matching drop in paid or in any other affected segment.\n- **No real change:** Daily noise is about ±0.3 pp, but the Android 4.4.0 gap is persistent and also shows up in the backend data.\n\n**Recommendation:** Investigate the Android 4.4.0 signup flow with the reordered fields, and consider pausing the rollout or reverting the field order.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3667,
+    "output_tokens": 1249,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D026__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC6W5hoNVSSxmZpKR",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQS2woKEAgUGAI4AUIIdGhpbmtpbmcSDCOGk+KQkEqyc3iwBhoM5gYBcMb/3Bws23I0IjARCutYELEV9/5nlj1vS+08HAhOedpdB/0BC4ZdNqc6j2KaEju8muEfUWzxMlz4dwkq+AmT6mjt0HnqoiHD+cMPPqmqY9nFVjNg0oIN5nhTHNLgn0IQl0N9OzCFuaJZeudEvjM2d4WjmfgcfAbPKNmsN8xUwCiNOCPKIXNMxxq+0S9n/YyhR1WTEcdHmDKa9wp9LsRGVf6Xel4RJBz4SfIt23zkbG3HgpjseirLVoU6q9aoJvY7ywyMEeYT3VmHyAiNCVHcI4cMQbjV24g/TBN0uOVEFrGusmJ32V/Q1WbFKKg3Vi7gQc1Dzd7pRBQtLwT9WNgn2PPEb2CvttPXJZBg61XlX3CgbA2w0p1ViGi3x9hl5OKuprI2b8kyMhSaBa8xg5RFI5qGvcgIC1LtAXw3LltJNIeWt+ll2soPgChadpKpYxZqMBW62qgV8Zkb3RrVIUx4R0G3b7OTxFe8mCE9CLkkLaEZy+Nc272ZzIvv6j4+tukPNRD3xgO84HUqKbEuAI2EIM8Zraw2shfE2qVO/gDEeHx86KzH0s2ZgRmOOcz7kUICV0x08J6VP8/Gmo2Rl1yClC5eOMgazYud70zLN8C/HWiw0RtIPxHrkvAsMc31ZYXphUTBxFfHsN785ksgD4poipmT2B0ZsJqhuvIJb0S7EXgWRF65NY0k41G0+TaHmJHnfxIfGRRyR8mGkdmuEwl4AMy9du3/l19H8zPNqQH5+aGrrJsN+9NwZ0xJJK2dqMS2u+v6DaJT13Xtlqa33wuzHkrOCvBhHoIAGjUOH9co7G0/Dkcb1ts/aRizVHJ31uTfjDrUPSI5iRWP8Fe6Haf4X3OCXYxw19BBqQkjHSIj0zE54X/AJt3u7te1xgWNUy4J3ORI+QvRgAzW9vY0ipwxG3AWrFxYueHaCVCcTETh/+gdPrjnrA1Gi9aghDJON9Uvoy3drw7lanwuF33TMSUeZRmHtvtRuZO5suHB/LTvIl83OYCbAmxA9wDx59bbI/r8CRISrzNhuMQGy/M1zU24zCJs6CsP5FCsPKWmUa97CZljm3pa431XqV7IeZPj1virdYvC+nyzIxjoU+lDowNuRija11cygnCvS71yDCPMvK1mHfL6OYmiVAB737ydRrdQ0NXmcdbdZN6WyT5JHATrZflWyluHxz3mSkfHReN0wk17nCQGx9OXtD6I37m85jWDb5AyiCUnPK/tjb0fZy9vW8IVFVtijbwN+hGRXCUAgZYas5UosP+LzXOm78H3k2vvKWuXixYHDno1LjZvS3pbs9BO1EfnepYQCOqrr3oj4UP51QPbEHfigNaJBU32buKbgM7JoxME6E7is15TXReh7JyL84gQME81j6Zny59iNNswTk2K/R9utBC6gyzVgqkTlWLyc5KbOQKsyUJBZOsv7stnSlXnve96lMgfQ005VD8zOneYfQDf5Pka6K8DngwTK4RBQH3AbT9tjYZubAQDjhOhmRGbf+0km98RjJIr6gjfncbTyTZ2VdgCyjSOcEY5BLQ537D68uvRr0ZOaqYRLoA4N5GwTgEbBz+fLjCFlmy3yGToSjW2KICJZh9o7O9siUPU+v6A8XSCwH5REfPsmX/H2qVdoHpbTmUI15xoDLEa9IFSO/jDJ3KR6Sz0K5GgWPxm1k6153qf4E9kDNjVmeMNF6KbfsVEJ5MpC/VmGjZdfSUNreQvy71rYH24z5mpiRvR7TOpEk6m+uFc6L2Zyx4SnxuMIj2Y9ob/We5+0Nr5rsawfNoYAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is real and is concentrated in the new Android 4.4.0 release. It is not caused by the web \"fields attached to completed signups\" change.\n\n**What the data shows**\n- Overall conversion was about 7.43% on Days 1-21 and 7.22% in Week 4, a drop of roughly 3%, which matches what Maya saw.\n- Android is the platform with the clear decline (-0.47 pp). Web (-0.13 pp) and iOS (-0.06 pp) are essentially flat.\n- Within Android, version 4.4.0 launched on Day 22 and already carries about 58% of Android traffic. Its conversion is 6.01%, against about 6.5-7.0% for 4.2.0 and 4.3.1. The older versions are stable or slightly up, so the decline comes from the new version, not from users in general.\n- The Day 22 Android release reordered the signup fields. That is a plausible cause of people failing to complete signup, and it's the only change that lines up with this segment.\n\n**Why this isn't a tracking issue**\n- Backend accounts created and analytics signups move together. Android backend accounts fell from 1012 to 949 per day (-6.2%), and analytics fell from 998 to 935 (-6.3%). The accounts are really not being created, so the analytics tool is not under-counting.\n- The same holds on web. Backend accounts went from 1545 to 1530 and analytics from 1526 to 1511, which are consistent with each other. The web field adjustment did not distort the numbers or drive a real decline, so Maya's attribution to that change isn't supported.\n\n**Other causes ruled out**\n- **Traffic mix:** Channel and country visit volumes are stable. Email is up 3.6% and US up 2.8%, but those shifts are too small to explain the drop, and conversion fell within each segment.\n- **Bots:** Visits are flat, with no spike.\n- **Seasonality:** Last year's conversion was similar (7.44-7.74% across Weeks 1-3, 7.51% in Week 4), so there is no obvious seasonal dip.\n- **Pricing:** The Day 23 plan-description and paid-wording changes show no matching drop in paid or in any other affected segment.\n- **No real change:** Daily noise is about ±0.3 pp, but the Android 4.4.0 gap is persistent and also shows up in the backend data.\n\n**Recommendation:** Investigate the Android 4.4.0 signup flow with the reordered fields, and consider pausing the rollout or reverting the field order.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.4.0 | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3667,
+          "output_tokens": 1249,
+          "output_tokens_details": {
+            "thinking_tokens": 361
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7357,
+  "collected": "2026-12-14T00:22:34"
+}

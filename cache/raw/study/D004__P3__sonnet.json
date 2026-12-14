@@ -1,0 +1,66 @@
+{
+  "custom_id": "D004__P3__sonnet",
+  "scenario_id": "D004",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is mostly an Android tracking artifact, not a real change in signups, and the Day 22 trial-terms change is not supported as the cause.\n\n**Evidence**\n- Overall conversion went from about 8.86% (Days 1-21) to 8.63% this week. The decline is concentrated in Android (-0.46 pp), while web (-0.12 pp) and iOS (-0.08 pp) are roughly flat.\n- The backend database (section 3) shows Android accounts per day nearly unchanged, 1339 to 1328 (-0.8%). Analytics Android signups fell from 1322 to 1237 (-6.4%).\n- The gap between backend and analytics on Android widened from about 17 to about 91 accounts per day. On web (about 57 to 56) and iOS (about 17 to 18) it stayed the same.\n- Using backend accounts per visit, Android conversion is steady: 8.62% before, 8.65% now. People can still sign up on Android. The analytics tool is just missing some of them.\n- The timing fits the Day 23 changelog entry, \"Adjusted the fields attached to completed signups on Android\", which probably broke the signup event.\n- Paid and referral also show -0.46 to -0.48 pp. This is likely because Android carries a large share of their traffic, so they are not independent causes.\n- The Android version split (7.7.0 and 7.8.4 down about 75%, 7.9.0 up 110%) reflects users updating to the new release. The drop in every Android version points to the platform-wide tracking change rather than one version.\n\n**Other explanations**\n- **Trial terms change (Day 22):** If it hurt signup appeal, web and iOS would show a visible drop, and the backend counts would fall too. Neither happens, so I don't think it caused this.\n- **Seasonality:** Last year's conversion in the same week was flat (8.91% vs 8.88% earlier), so there is no seasonal dip.\n- **Traffic mix and bots:** Visits are steady across channels, so neither fits.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1283,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D004__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCFRczHTf6DPgEq9y",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQShQ4KEAgUGAI4AUIIdGhpbmtpbmcSDN/+K0P3sfnBL/fB3BoMd60PKAuqTyfqw8s6IjBL1J6JdTNupOspJf/bGFIAX5vZAR92OeZIVsCMNnIRmpI1R2Ah5Zc4QgKO8IKaJN4qog0nPaqiv/PmopeL7jecJHfD8iIHYGkv5a3rLjtNoA2S5RLgd5kcXxzhTbILn0iYcZsuQDsbE3Se4GWNt6VohxcO9RHcoxbE4ZCxZpVZG72vbFe/GiIZCXCXZUJcnhN8ECK3HKpJliFPY+/9tSt4D8ob4K9MZGkRfG8avsjHZRiEzR+txTP3uLm+B0LKO8aROPpvlUDSnmaGwwRXeY3q7n2EVyBVEARK5QmLgY2zHVdt5nnKUzjlKf3HmGpHpWXmdFKMnwafjEIWjggVOnxEiDg1iKuXhUldU7AEGloheWk4Tx/JjS6NpprJRi6Zvvdyhkb+8XJSWpmuRunJNevDapcVjWAV5jnla7YyEOovCMkpqRwpHyh5A7NrlDDORXrcd4G3YlD+cln1DpZeKIzdsDzsZxaIwHE62IVAmdrdvIdanXkt2PyvbjQU4N6M0ftqQph6r5lRAA75sy3diLaqdRw4iCL0Fjt2XyE+z6EKYez9SBY/sKhkPGE5oWFPxqkzVxkHBOJ6IT7MeZqrAcVFgUbC+W+x7hGS00EqkK2yKeoK2OlUn3XFet1ertF2echUFNa/YwCPW6uhepTmU7WCwZb8peOQlIsAbq9wp1VCyfxgkVtTXiel2Mxb4TLxTxFlUCv5i2BP0iRXAgMKifSpjzFD/6mYOp/yQZheQQ/EeUvOKDOkq/U8IF8REiFtM6HpfkQrwj48FfROIbom5ydIksu/ShX9LOJ9IqfDsYJy85hHymPa65pvnq6K7dNcRIavAd62sm0mx+7vFdiJF4BzpLeaWIsxKeLDDBblHxDdEP1CRQq2T4bIn0qC5bmZyHp7/ySGLf/DIooDH8oev8zIjgZ8tyzIxfwJdJR6wW3PEYGGsGLHynDd+z+LsTqrBBEnSllEwyOHLVVV3zsqiGj7o0G9MoxSsy4jhSNWWW0IAK955d9Q38BjyWLlNP1/yAu0G58XtgOFuRAJvEPbzBm9lgN/AsGPJxtBFoaeav71jcaqgPF63puv20ka7YXSo9z9bZj3qRTgQqYjxf24ABS8yVrtF8hdYRFPpVSgHbDX5UwRx4knSi6QQTXsdFrLuOqrc6hi1ctEDYUvbFiXBi9KxKxl2mHu/SkBkUoSxwA5r6DILWJxcOmqy1qZqa41gSxuhUmoanSaBgk1Zz/lcREADtZ5SXhOoeCi9sfYfo2sXQvTMfO/uWNcFqMTp7ezmoaGqAh40Mhb0xCUSsYkz9okg7pkJNuvJ0ggYz8wxBz3VODM9poR3mMNVMFcmYkBMshGD7md6pnMUlcOcs1axw0bevFXZLozxrv6bIxfJtAMokHxySF6kFP/SMgvIqimMGAS6fwoZJrgvh0Sch30YUWdg5s1CH9YUyQRRPpoDotc80PkxAhq6a7JXgMu/++jau004fLdOObBWhuYG4LHnVz6zSoDlDT85lQc82n9bHUGInU28fw8pAhKlI1U7Id2ME/kvXPJ1ASM/YYUJwH6JVkrIhaS+8z1cpG2Ordc/bYsb1QyG/AjG5U48gjA+kNw5GL4h72fPEahDag3cFwEvO0m6W8Q/X119WjfW7QPFNdsIgLABTkzt/LKQKVK1zNEbx6kuvznNU5h8N5ajMQyv6/ztHyMEJxRQS4Pi+q7uxqw70UNStxHel9/R01/xsfDTX/c94QeRywvyLsIdBSghGK071eZJk3AbGjGGs1YqPfJJ/Tts61FNGB1c8CEQtXi/MzLUsvwg8s5auMtiXcerzRKz65fmIuCrD7zQkslF74vgXqcHbp/oDukCuJrpo7cSeRvuJZ84iZ4w4lzzQRLoezfP+Wv1DXwSCjNfT6Z9zO7P/pqtc34YyDPuRumkpFR8DnIzfIRoFhmZkX0s3AGwdgIqvTU1s3bB8wLJIaBBt81L6heV7SyocpCh00AiiCwWQjs8t0gKZTqogBpOz3z17fS/IrWHgA+ICs5vGusnaiw+H3DP69nNS/uusINQzaYaC1qbTU3Vp22Bzen1klWHuFLHjSyEsydJEEo1d+M7Ckm6Ru/qHKJ3L9FsQwG4qW1B8HPfpYJ4KgVq8IsPaJhrkyqihvrToPz2KbgRFx25vpEx1dbAVb5iZbpkEhFptMxSRYe53qpCWMaTiJl+A0GqG3zjHDFSaqPvAZef4w2c+zrk7NII+NdooR8T1aJdkD0cyM//itnIFNHdyN7bemMmP8ZD9oQFEuacamW2xJ2OmEuMB0uctabC3Ljwu6sWa4x0/OOzE0E0sXciM2sLyeSDddapCld54kYAQ==",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is mostly an Android tracking artifact, not a real change in signups, and the Day 22 trial-terms change is not supported as the cause.\n\n**Evidence**\n- Overall conversion went from about 8.86% (Days 1-21) to 8.63% this week. The decline is concentrated in Android (-0.46 pp), while web (-0.12 pp) and iOS (-0.08 pp) are roughly flat.\n- The backend database (section 3) shows Android accounts per day nearly unchanged, 1339 to 1328 (-0.8%). Analytics Android signups fell from 1322 to 1237 (-6.4%).\n- The gap between backend and analytics on Android widened from about 17 to about 91 accounts per day. On web (about 57 to 56) and iOS (about 17 to 18) it stayed the same.\n- Using backend accounts per visit, Android conversion is steady: 8.62% before, 8.65% now. People can still sign up on Android. The analytics tool is just missing some of them.\n- The timing fits the Day 23 changelog entry, \"Adjusted the fields attached to completed signups on Android\", which probably broke the signup event.\n- Paid and referral also show -0.46 to -0.48 pp. This is likely because Android carries a large share of their traffic, so they are not independent causes.\n- The Android version split (7.7.0 and 7.8.4 down about 75%, 7.9.0 up 110%) reflects users updating to the new release. The drop in every Android version points to the platform-wide tracking change rather than one version.\n\n**Other explanations**\n- **Trial terms change (Day 22):** If it hurt signup appeal, web and iOS would show a visible drop, and the backend counts would fall too. Neither happens, so I don't think it caused this.\n- **Seasonality:** Last year's conversion in the same week was flat (8.91% vs 8.88% earlier), so there is no seasonal dip.\n- **Traffic mix and bots:** Visits are steady across channels, so neither fits.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1283,
+          "output_tokens_details": {
+            "thinking_tokens": 567
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7345,
+  "collected": "2026-12-14T00:22:34"
+}

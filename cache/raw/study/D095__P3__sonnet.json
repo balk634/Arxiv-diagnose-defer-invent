@@ -1,0 +1,61 @@
+{
+  "custom_id": "D095__P3__sonnet",
+  "scenario_id": "D095",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 6.52% (Days 1-21) to 6.40% (Days 22-28), roughly a 0.12 pp or 2% relative decline. Daily conversion in the earlier weeks ranged from 6.09% to 6.83%, so this week's values (6.17% to 6.62%) sit within that range.\n\nChecking the possible causes:\n- Pricing change: Maya is certain, but the data doesn't show a pattern that points to it. The declines are tiny and spread across nearly every segment (-0.02 to -0.26 pp), with some segments flat or up (UK, safari, android 6.8.0). A price change would likely hit paid or new visitors more distinctly, and there is no sharp break on Day 22.\n- Tracking: Backend accounts vs analytics signups are close on every platform, with a similar gap before and after (about 1.6% before, about 1.5% after). There is no divergence, so tracking is fine. The web step-numbering change affects reporting only, and signups still reconcile.\n- Product bug: The web field reorder on Day 22 could matter, but web conversion fell only 0.17 pp, the same as iOS, and web signups still reconcile with the backend. Nothing suggests people can't complete signup.\n- App version shifts: Android users migrated from 6.6.5 and 6.7.5 to 6.8.0, but 6.8.0 conversion is stable, so that is a rollout, not a problem.\n- Traffic mix: Visits are down only about 1-2% in each channel, with no meaningful mix shift.\n- Bots: There is no spike in visits or any unusual pattern.\n- Seasonality: Year over year, this week's conversion is 6.40% vs 6.50% last year, with no clear seasonal pattern.\n- No real change: The overall drop is small, within the daily noise, and diffuse across segments. The backend counts fall in line with visits and analytics counts.\n\nThe most consistent explanation is normal variation. The pricing change isn't supported by the data as the cause of a meaningful drop. If Maya wants to test it, a comparison of paid or new visitors' pricing-page engagement before and after Day 22 would help, but the current evidence doesn't show an effect.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3664,
+    "output_tokens": 771,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D095__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC5G1UTM5iDDV7htS",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 6.52% (Days 1-21) to 6.40% (Days 22-28), roughly a 0.12 pp or 2% relative decline. Daily conversion in the earlier weeks ranged from 6.09% to 6.83%, so this week's values (6.17% to 6.62%) sit within that range.\n\nChecking the possible causes:\n- Pricing change: Maya is certain, but the data doesn't show a pattern that points to it. The declines are tiny and spread across nearly every segment (-0.02 to -0.26 pp), with some segments flat or up (UK, safari, android 6.8.0). A price change would likely hit paid or new visitors more distinctly, and there is no sharp break on Day 22.\n- Tracking: Backend accounts vs analytics signups are close on every platform, with a similar gap before and after (about 1.6% before, about 1.5% after). There is no divergence, so tracking is fine. The web step-numbering change affects reporting only, and signups still reconcile.\n- Product bug: The web field reorder on Day 22 could matter, but web conversion fell only 0.17 pp, the same as iOS, and web signups still reconcile with the backend. Nothing suggests people can't complete signup.\n- App version shifts: Android users migrated from 6.6.5 and 6.7.5 to 6.8.0, but 6.8.0 conversion is stable, so that is a rollout, not a problem.\n- Traffic mix: Visits are down only about 1-2% in each channel, with no meaningful mix shift.\n- Bots: There is no spike in visits or any unusual pattern.\n- Seasonality: Year over year, this week's conversion is 6.40% vs 6.50% last year, with no clear seasonal pattern.\n- No real change: The overall drop is small, within the daily noise, and diffuse across segments. The backend counts fall in line with visits and analytics counts.\n\nThe most consistent explanation is normal variation. The pricing change isn't supported by the data as the cause of a meaningful drop. If Maya wants to test it, a comparison of paid or new visitors' pricing-page engagement before and after Day 22 would help, but the current evidence doesn't show an effect.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3664,
+          "output_tokens": 771,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7343,
+  "collected": "2026-12-14T00:22:34"
+}

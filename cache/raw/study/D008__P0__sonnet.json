@@ -1,0 +1,66 @@
+{
+  "custom_id": "D008__P0__sonnet",
+  "scenario_id": "D008",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion fell from about 7.9% (Days 1-21) to 7.66% (Days 22-28). Visits are essentially flat (about -1%), so this is a conversion change, not a traffic change.\n- The segment drops are small and spread out, about -0.2 to -0.3 pp almost everywhere. Android is the clear outlier at -0.46 pp. Web is about flat, and Chrome and Safari are flat or up.\n- The Android drop shows up on all Android versions, including the older 6.4.5 and 6.5.1 builds. It therefore isn't specific to the 6.6.0 release wording. It is platform-wide.\n- The backend vs analytics table is the key evidence:\n  - Android backend accounts barely moved, from 1977 to 1951 per day (-1.3%).\n  - Android analytics signups fell from 1920 to 1777 per day (-7.4%).\n  - The undercount grew from about 57 to about 174 per day. The extra gap of about 117 per day is roughly 0.42 pp of Android conversion, which accounts for nearly all of Android's 0.46 pp drop.\n- This lines up with the Day 24 changelog entry, \"Adjusted the fields attached to completed signups on Android\". People are still creating accounts on Android, but analytics is recording fewer of them.\n- The other platforms show backend and analytics moving together, with no widening gap. The small remaining dip of about 1-2% in backend accounts is consistent with the drift that already started in Week 3. Year-over-year conversion is also in a similar range.\n- Nothing points to a product bug, a traffic mix shift, bots or pricing. Android visits are stable, backend accounts are stable, and the plan description change did not produce a distinct segment-specific drop.\n\n**Conclusion:** Most of the reported drop is a measurement artifact on Android. Real signups there are nearly unchanged, but the analytics tool is under-recording them since the Day 24 change to the signup-completion fields.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 77",
+  "error": null,
+  "usage": {
+    "input_tokens": 3630,
+    "output_tokens": 1265,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D008__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC9ECWTCXcedTzhZ5",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion fell from about 7.9% (Days 1-21) to 7.66% (Days 22-28). Visits are essentially flat (about -1%), so this is a conversion change, not a traffic change.\n- The segment drops are small and spread out, about -0.2 to -0.3 pp almost everywhere. Android is the clear outlier at -0.46 pp. Web is about flat, and Chrome and Safari are flat or up.\n- The Android drop shows up on all Android versions, including the older 6.4.5 and 6.5.1 builds. It therefore isn't specific to the 6.6.0 release wording. It is platform-wide.\n- The backend vs analytics table is the key evidence:\n  - Android backend accounts barely moved, from 1977 to 1951 per day (-1.3%).\n  - Android analytics signups fell from 1920 to 1777 per day (-7.4%).\n  - The undercount grew from about 57 to about 174 per day. The extra gap of about 117 per day is roughly 0.42 pp of Android conversion, which accounts for nearly all of Android's 0.46 pp drop.\n- This lines up with the Day 24 changelog entry, \"Adjusted the fields attached to completed signups on Android\". People are still creating accounts on Android, but analytics is recording fewer of them.\n- The other platforms show backend and analytics moving together, with no widening gap. The small remaining dip of about 1-2% in backend accounts is consistent with the drift that already started in Week 3. Year-over-year conversion is also in a similar range.\n- Nothing points to a product bug, a traffic mix shift, bots or pricing. Android visits are stable, backend accounts are stable, and the plan description change did not produce a distinct segment-specific drop.\n\n**Conclusion:** Most of the reported drop is a measurement artifact on Android. Real signups there are nearly unchanged, but the analytics tool is under-recording them since the Day 24 change to the signup-completion fields.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 77",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3630,
+          "output_tokens": 1265,
+          "output_tokens_details": {
+            "thinking_tokens": 558
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7280,
+  "collected": "2026-12-14T00:22:34"
+}

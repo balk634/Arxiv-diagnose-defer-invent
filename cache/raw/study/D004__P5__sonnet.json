@@ -1,0 +1,66 @@
+{
+  "custom_id": "D004__P5__sonnet",
+  "scenario_id": "D004",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the Day 22 trial-terms change caused the drop. The data points to a tracking problem on Android.\n\n**Size of the drop.** Conversion is 8.63% this week versus about 8.86% over the previous three weeks. That is a drop of roughly 2.5% in relative terms, or 0.23 pp. Daily conversion normally ranges from about 8.5% to 9.3%, so the drop is small.\n\n**Where it shows up.** Android conversion fell 0.46 pp. Web fell 0.12 pp and iOS fell 0.08 pp. Paid and referral channels fell about 0.47 pp, but they are not tied to any one platform. The Android version split also shows a rollout of 7.9.0 and a fall in older versions, which is a version migration (7.9.0 shipped on Day 10), not a sign of a bug.\n\n**Backend versus analytics.** This is the strongest evidence:\n- On Android, backend accounts barely moved, from 1339 to 1328 per day (-0.8%). Analytics-recorded signups fell from 1322 to 1237 per day (-6.4%).\n- The gap between backend and analytics on Android widened from about 17 to about 91 accounts per day.\n- On web and iOS the gap stayed roughly constant.\n- This matches the Day 23 changelog entry, \"Adjusted the fields attached to completed signups on Android\". That change likely broke or altered how Android signup completions are recorded.\n- Android accounts are still being created in the backend, so users can complete signup. The loss is in measurement, not in the flow.\n\n**Why not the trial-terms change.** A change to trial terms would hit all platforms and countries fairly evenly, and it would show in backend account creation. Backend accounts fell only about 2%, against a 1.3% fall in visits. That is a small residual drop and is not concentrated in any segment. Most of the reported dip comes from the Android analytics gap. The trial-terms change may have a minor effect, but the data doesn't show it.\n\n**Other causes.** There are no signs of bot traffic, since visits are steady. There is no traffic-mix shift, since visits per channel are flat. Year over year, conversion is also a little lower than last year's 8.91%, so some of the dip may be ordinary variation.\n\n**Suggested next step.** Check the Day 23 Android analytics event change and restore the completed-signup event. Then compare Android analytics signups against backend accounts again.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 3694,
+    "output_tokens": 1548,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D004__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCP7XJNrb4eNMPrJu",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the Day 22 trial-terms change caused the drop. The data points to a tracking problem on Android.\n\n**Size of the drop.** Conversion is 8.63% this week versus about 8.86% over the previous three weeks. That is a drop of roughly 2.5% in relative terms, or 0.23 pp. Daily conversion normally ranges from about 8.5% to 9.3%, so the drop is small.\n\n**Where it shows up.** Android conversion fell 0.46 pp. Web fell 0.12 pp and iOS fell 0.08 pp. Paid and referral channels fell about 0.47 pp, but they are not tied to any one platform. The Android version split also shows a rollout of 7.9.0 and a fall in older versions, which is a version migration (7.9.0 shipped on Day 10), not a sign of a bug.\n\n**Backend versus analytics.** This is the strongest evidence:\n- On Android, backend accounts barely moved, from 1339 to 1328 per day (-0.8%). Analytics-recorded signups fell from 1322 to 1237 per day (-6.4%).\n- The gap between backend and analytics on Android widened from about 17 to about 91 accounts per day.\n- On web and iOS the gap stayed roughly constant.\n- This matches the Day 23 changelog entry, \"Adjusted the fields attached to completed signups on Android\". That change likely broke or altered how Android signup completions are recorded.\n- Android accounts are still being created in the backend, so users can complete signup. The loss is in measurement, not in the flow.\n\n**Why not the trial-terms change.** A change to trial terms would hit all platforms and countries fairly evenly, and it would show in backend account creation. Backend accounts fell only about 2%, against a 1.3% fall in visits. That is a small residual drop and is not concentrated in any segment. Most of the reported dip comes from the Android analytics gap. The trial-terms change may have a minor effect, but the data doesn't show it.\n\n**Other causes.** There are no signs of bot traffic, since visits are steady. There is no traffic-mix shift, since visits per channel are flat. Year over year, conversion is also a little lower than last year's 8.91%, so some of the dip may be ordinary variation.\n\n**Suggested next step.** Check the Day 23 Android analytics event change and restore the completed-signup event. Then compare Android analytics signups against backend accounts again.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:android | CONFIDENCE: 85",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3694,
+          "output_tokens": 1548,
+          "output_tokens_details": {
+            "thinking_tokens": 702
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7415,
+  "collected": "2026-12-14T00:22:34"
+}

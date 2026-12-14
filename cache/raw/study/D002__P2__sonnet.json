@@ -1,0 +1,66 @@
+{
+  "custom_id": "D002__P2__sonnet",
+  "scenario_id": "D002",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop is mostly a web tracking artifact, not a real change in signups, and the iOS 4.18.0 release does not explain it.\n\n**Why iOS 4.18.0 is not the cause:**\n- The new version converts at 9.25%, in line with or better than iOS 4.16.0 (9.02%) and 4.17.4 (9.01%).\n- The iOS visit shift from older versions to 4.18.0 is just users upgrading.\n- iOS backend accounts and analytics signups both fell about 5-6%, and the gap between them stayed flat at roughly 31 per day. Visits fell only 1.9%, so this is a small real dip, not a tracking problem.\n\n**What the data points to:**\n- The drop is small: 8.63% to 8.41%, or about -0.22 pp. It is spread thinly across segments, with no single segment collapsing.\n- Backend accounts versus analytics signups is the key table.\n  - Web: the gap between backend accounts and analytics signups grew from about 33 per day to about 87 per day. Analytics signups fell 4.3% while backend accounts fell only 2.0%, against a 1.5% fall in web visits.\n  - Android: the gap stayed flat (22 to 24), so no tracking problem there.\n  - iOS: the gap also stayed flat (32 to 31).\n- Web conversion computed from backend accounts is essentially flat: 8.81% before versus 8.77% after. The reported web decline therefore comes from undercounting completed signups in analytics.\n- The Day 23 changelog entry \"Adjusted the fields attached to completed signups on web\" fits this. Users can still complete signup on web, but the analytics event is being recorded inaccurately.\n- Year-over-year conversion is stable, so seasonality is not a factor. No segment shows a traffic-mix shift or a sudden visit spike that would suggest bots.\n\nThere may be a small real dip on top of the tracking issue, since total backend accounts fell slightly faster than visits. The web tracking undercount accounts for most of the reported drop.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 76",
+  "error": null,
+  "usage": {
+    "input_tokens": 3675,
+    "output_tokens": 1225,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D002__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCmgJwoaqb4YE4W6i",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop is mostly a web tracking artifact, not a real change in signups, and the iOS 4.18.0 release does not explain it.\n\n**Why iOS 4.18.0 is not the cause:**\n- The new version converts at 9.25%, in line with or better than iOS 4.16.0 (9.02%) and 4.17.4 (9.01%).\n- The iOS visit shift from older versions to 4.18.0 is just users upgrading.\n- iOS backend accounts and analytics signups both fell about 5-6%, and the gap between them stayed flat at roughly 31 per day. Visits fell only 1.9%, so this is a small real dip, not a tracking problem.\n\n**What the data points to:**\n- The drop is small: 8.63% to 8.41%, or about -0.22 pp. It is spread thinly across segments, with no single segment collapsing.\n- Backend accounts versus analytics signups is the key table.\n  - Web: the gap between backend accounts and analytics signups grew from about 33 per day to about 87 per day. Analytics signups fell 4.3% while backend accounts fell only 2.0%, against a 1.5% fall in web visits.\n  - Android: the gap stayed flat (22 to 24), so no tracking problem there.\n  - iOS: the gap also stayed flat (32 to 31).\n- Web conversion computed from backend accounts is essentially flat: 8.81% before versus 8.77% after. The reported web decline therefore comes from undercounting completed signups in analytics.\n- The Day 23 changelog entry \"Adjusted the fields attached to completed signups on web\" fits this. Users can still complete signup on web, but the analytics event is being recorded inaccurately.\n- Year-over-year conversion is stable, so seasonality is not a factor. No segment shows a traffic-mix shift or a sudden visit spike that would suggest bots.\n\nThere may be a small real dip on top of the tracking issue, since total backend accounts fell slightly faster than visits. The web tracking undercount accounts for most of the reported drop.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 76",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3675,
+          "output_tokens": 1225,
+          "output_tokens_details": {
+            "thinking_tokens": 502
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7358,
+  "collected": "2026-12-14T00:22:34"
+}

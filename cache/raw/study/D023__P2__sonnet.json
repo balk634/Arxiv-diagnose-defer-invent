@@ -1,0 +1,66 @@
+{
+  "custom_id": "D023__P2__sonnet",
+  "scenario_id": "D023",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The iOS tracking change does not explain the drop. The Android 6.4.0 release is the most likely cause.\n\n**Why not the iOS change**\n- iOS conversion is essentially flat (6.27% to 6.22%), and both iOS app versions are stable.\n- Backend accounts and analytics signups on iOS move together (910 to 916 vs 898 to 905). The small gap between them was already there before Day 22, so the recording change did not distort the numbers.\n\n**Where the drop is**\n- Overall conversion fell from about 5.8% to 5.63%, roughly 3%, as Maya noted.\n- Android conversion fell 0.34 pp, the largest platform drop.\n- Android 6.4.0 (released Day 23) converts at 4.88%. The older Android versions still in use are unchanged at about 5.34%. Android 6.4.0 now takes about 10.9k visits/day, so the old versions' conversion is no longer the whole Android picture.\n- Android backend accounts fell about 4.8% (1300 to 1238), matching the analytics drop (1284 to 1222). The loss is real, not a tracking artefact.\n- The release changed the signup form layout, which fits a worse completion rate on the new version only.\n\n**Other explanations**\n- Traffic mix: visits are up about 1.5% in every segment and no channel's share shifted materially.\n- Bots: nothing in the data points to automated traffic.\n- Seasonality: last year's conversion was flat at about 5.67% across these weeks.\n- Pricing: the Day 19 price change did not produce a visible step. Weeks 2 and 3 were fine.\n- The small declines elsewhere (web -0.14 pp, a few channels) are within normal daily variation. Daily conversion swings by roughly ±0.2 pp.\n\nThe new Android form layout appears to be causing fewer completed signups. Product should review the 6.4.0 signup step funnel for a broken or confusing field, and consider pausing the rollout.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3664,
+    "output_tokens": 1379,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D023__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBzJCtNgVzHD9wVHq",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The iOS tracking change does not explain the drop. The Android 6.4.0 release is the most likely cause.\n\n**Why not the iOS change**\n- iOS conversion is essentially flat (6.27% to 6.22%), and both iOS app versions are stable.\n- Backend accounts and analytics signups on iOS move together (910 to 916 vs 898 to 905). The small gap between them was already there before Day 22, so the recording change did not distort the numbers.\n\n**Where the drop is**\n- Overall conversion fell from about 5.8% to 5.63%, roughly 3%, as Maya noted.\n- Android conversion fell 0.34 pp, the largest platform drop.\n- Android 6.4.0 (released Day 23) converts at 4.88%. The older Android versions still in use are unchanged at about 5.34%. Android 6.4.0 now takes about 10.9k visits/day, so the old versions' conversion is no longer the whole Android picture.\n- Android backend accounts fell about 4.8% (1300 to 1238), matching the analytics drop (1284 to 1222). The loss is real, not a tracking artefact.\n- The release changed the signup form layout, which fits a worse completion rate on the new version only.\n\n**Other explanations**\n- Traffic mix: visits are up about 1.5% in every segment and no channel's share shifted materially.\n- Bots: nothing in the data points to automated traffic.\n- Seasonality: last year's conversion was flat at about 5.67% across these weeks.\n- Pricing: the Day 19 price change did not produce a visible step. Weeks 2 and 3 were fine.\n- The small declines elsewhere (web -0.14 pp, a few channels) are within normal daily variation. Daily conversion swings by roughly ±0.2 pp.\n\nThe new Android form layout appears to be causing fewer completed signups. Product should review the 6.4.0 signup step funnel for a broken or confusing field, and consider pausing the rollout.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 6.4.0 | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3664,
+          "output_tokens": 1379,
+          "output_tokens_details": {
+            "thinking_tokens": 672
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7334,
+  "collected": "2026-12-14T00:22:33"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D016__P2__sonnet",
+  "scenario_id": "D016",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "The drop is real, and it comes from Firefox rather than from the email timing change.\n\n**Size of the drop:** Conversion went from about 6.54% in Days 1-21 to 6.42% this week, a relative decline of about 1.9%. That is roughly 0.12 pp, or about 80 signups a day.\n\n**Where it is concentrated:**\n- Firefox conversion fell from 6.24% to 3.29% (-2.94 pp). On about 3,400 visits a day, that is roughly 100 signups lost per day, enough to account for the whole overall decline.\n- Every other browser is flat or within ±0.3 pp.\n- The platform split matches. Web fell 0.28 pp, while Android and iOS barely moved. Firefox is a web-only browser.\n- Country and channel dips are small and spread out, with no single segment standing out.\n\n**Email timing change:** Email conversion fell only 0.23 pp, which is similar to paid and referral. Organic was flat, and no channel moved enough to explain the drop. Email visits also fell by about the same share as other channels, so there is no sign of a channel-mix shift.\n\n**Android 6.6.0:** The Android version shift reflects the rollout of the new release, which started on Day 17. Conversion on each version is similar, so this is not the cause. Android conversion is flat.\n\n**Tracking versus real:** The backend database shows the same drop on web, from 2,011 to 1,859 accounts a day (-7.6%). Analytics shows 1,973 to 1,821 (-7.7%). Because the two sources agree, accounts are really not being created, so this is not a measurement problem. The Day 23 Android tracking change shows no gap between backend and analytics either.\n\n**Other checks:** Year-over-year conversion is about the same as last year (6.42% vs 6.44%), and there is no sign of a bot or seasonal pattern.\n\n**Likely cause:** The Day 22 website signup form layout update appears to have broken signup for Firefox users. The timing fits, as the drop starts on Day 22 and is limited to web and Firefox. I'd have engineering test the new form in Firefox.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3668,
+    "output_tokens": 1218,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D016__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCNsEwbCnQMogmbsD",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "The drop is real, and it comes from Firefox rather than from the email timing change.\n\n**Size of the drop:** Conversion went from about 6.54% in Days 1-21 to 6.42% this week, a relative decline of about 1.9%. That is roughly 0.12 pp, or about 80 signups a day.\n\n**Where it is concentrated:**\n- Firefox conversion fell from 6.24% to 3.29% (-2.94 pp). On about 3,400 visits a day, that is roughly 100 signups lost per day, enough to account for the whole overall decline.\n- Every other browser is flat or within ±0.3 pp.\n- The platform split matches. Web fell 0.28 pp, while Android and iOS barely moved. Firefox is a web-only browser.\n- Country and channel dips are small and spread out, with no single segment standing out.\n\n**Email timing change:** Email conversion fell only 0.23 pp, which is similar to paid and referral. Organic was flat, and no channel moved enough to explain the drop. Email visits also fell by about the same share as other channels, so there is no sign of a channel-mix shift.\n\n**Android 6.6.0:** The Android version shift reflects the rollout of the new release, which started on Day 17. Conversion on each version is similar, so this is not the cause. Android conversion is flat.\n\n**Tracking versus real:** The backend database shows the same drop on web, from 2,011 to 1,859 accounts a day (-7.6%). Analytics shows 1,973 to 1,821 (-7.7%). Because the two sources agree, accounts are really not being created, so this is not a measurement problem. The Day 23 Android tracking change shows no gap between backend and analytics either.\n\n**Other checks:** Year-over-year conversion is about the same as last year (6.42% vs 6.44%), and there is no sign of a bot or seasonal pattern.\n\n**Likely cause:** The Day 22 website signup form layout update appears to have broken signup for Firefox users. The timing fits, as the drop starts on Day 22 and is limited to web and Firefox. I'd have engineering test the new form in Firefox.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3668,
+          "output_tokens": 1218,
+          "output_tokens_details": {
+            "thinking_tokens": 475
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7384,
+  "collected": "2026-12-14T00:22:34"
+}

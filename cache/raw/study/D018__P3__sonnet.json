@@ -1,0 +1,66 @@
+{
+  "custom_id": "D018__P3__sonnet",
+  "scenario_id": "D018",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** The overall drop is real but small, from about 6.25% to 6.10% (roughly -2.3% relative). It comes almost entirely from one segment, Firefox on web.\n\n- **Firefox:** Conversion fell from 6.07% to 2.73% on flat traffic (3,327 to 3,335 visits/day). That is about 110 fewer signups per day, which accounts for essentially the whole overall decline of about 0.15 pp × ~74k visits/day.\n- **Other segments:** Every other browser, platform, channel, country and app version moved by 0.3 pp or less. The iOS version shifts are just the 4.12.0 rollout, and 4.12.0 converts the same as the older versions.\n- **Not tracking:** Backend accounts fell on web by about the same amount as analytics signups (2,427 to 2,368 against 2,396 to 2,338). The two sources agree, so accounts are genuinely not being created.\n- **Not seasonality or traffic:** Visits are up about 1–2% and the mix is stable. Year over year, conversion is in line with last year (6.10% against 6.20%).\n- **The pricing change:** A price change on Day 24 would affect all browsers, channels and countries roughly alike, and it does not. Firefox alone halved while Chrome, Safari and Edge on the same web flow were flat or up. The data does not support pricing as the cause.\n- **Likely trigger:** Something on Firefox web signup broke recently. The Day 24 change to the signup form help text is a candidate, and the daily dips on Days 26–27 fit that timing. It is worth checking Firefox signup directly and looking at the form change.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 1216,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D018__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCc1faYhAfpEP5jVE",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** The overall drop is real but small, from about 6.25% to 6.10% (roughly -2.3% relative). It comes almost entirely from one segment, Firefox on web.\n\n- **Firefox:** Conversion fell from 6.07% to 2.73% on flat traffic (3,327 to 3,335 visits/day). That is about 110 fewer signups per day, which accounts for essentially the whole overall decline of about 0.15 pp × ~74k visits/day.\n- **Other segments:** Every other browser, platform, channel, country and app version moved by 0.3 pp or less. The iOS version shifts are just the 4.12.0 rollout, and 4.12.0 converts the same as the older versions.\n- **Not tracking:** Backend accounts fell on web by about the same amount as analytics signups (2,427 to 2,368 against 2,396 to 2,338). The two sources agree, so accounts are genuinely not being created.\n- **Not seasonality or traffic:** Visits are up about 1–2% and the mix is stable. Year over year, conversion is in line with last year (6.10% against 6.20%).\n- **The pricing change:** A price change on Day 24 would affect all browsers, channels and countries roughly alike, and it does not. Firefox alone halved while Chrome, Safari and Edge on the same web flow were flat or up. The data does not support pricing as the cause.\n- **Likely trigger:** Something on Firefox web signup broke recently. The Day 24 change to the signup form help text is a candidate, and the daily dips on Days 26–27 fit that timing. It is worth checking Firefox signup directly and looking at the form change.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 1216,
+          "output_tokens_details": {
+            "thinking_tokens": 624
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7396,
+  "collected": "2026-12-14T00:22:34"
+}

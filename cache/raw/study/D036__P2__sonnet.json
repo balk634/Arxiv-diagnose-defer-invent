@@ -1,0 +1,66 @@
+{
+  "custom_id": "D036__P2__sonnet",
+  "scenario_id": "D036",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** The drop is small (about 7.11% to 6.85%) and is mostly explained by fewer visits from paid ads, which is our highest-converting channel. The Day 23 web event change does not explain it.\n\n**Why not the tracking change**\n- Section 3 compares backend accounts with analytics signups. Web analytics/backend was about 97.9% before (2106 vs 2151) and 98.0% after (1933 vs 1972). If the revised event were under-counting, that ratio would have fallen.\n- Web conversion fell by 0.25 pp, the same as Android (-0.25 pp), which had no tracking change. iOS fell slightly more (-0.34 pp). The decline is not specific to web.\n\n**Why not a product bug**\n- The Android 7.7.0 release converts at 6.41%, in line with the older Android versions (6.25% and 6.60%).\n- iOS 7.14.0 fell 0.74 pp, but it is a small segment and iOS 7.15.2 is nearly flat, so I read that as noise.\n- Signup starts and completions fall roughly together, with no funnel step collapsing.\n\n**What does fit: a shift in channel mix**\n- Paid visits fell 19.4% (15,800 to 12,729 per day), while organic, referral and email were roughly flat.\n- Paid converts at about 9.5–9.8%, well above the roughly 6–7% of the other channels. Its share of visits fell from about 27.5% to 23.2%.\n- Shifting about 4 points of share away from a channel that converts about 3 pp higher lowers overall conversion by about 0.14 pp. That is more than half of the 0.25 pp drop.\n- The remainder is small slippage within channels, mostly paid (-0.31 pp), which is consistent with the Day 23 change to paid campaign wording, though it is not conclusive.\n- Visits are well above last year, so there is no sign of a broader seasonal slump. Year-over-year conversion was 7.12% last year vs 6.85% now, which is a modest gap.\n\nThe paid traffic reduction is the main driver. I'd check what changed in paid spend or targeting around Day 23.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1439,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D036__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCXnsStqpQQYdiFVp",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** The drop is small (about 7.11% to 6.85%) and is mostly explained by fewer visits from paid ads, which is our highest-converting channel. The Day 23 web event change does not explain it.\n\n**Why not the tracking change**\n- Section 3 compares backend accounts with analytics signups. Web analytics/backend was about 97.9% before (2106 vs 2151) and 98.0% after (1933 vs 1972). If the revised event were under-counting, that ratio would have fallen.\n- Web conversion fell by 0.25 pp, the same as Android (-0.25 pp), which had no tracking change. iOS fell slightly more (-0.34 pp). The decline is not specific to web.\n\n**Why not a product bug**\n- The Android 7.7.0 release converts at 6.41%, in line with the older Android versions (6.25% and 6.60%).\n- iOS 7.14.0 fell 0.74 pp, but it is a small segment and iOS 7.15.2 is nearly flat, so I read that as noise.\n- Signup starts and completions fall roughly together, with no funnel step collapsing.\n\n**What does fit: a shift in channel mix**\n- Paid visits fell 19.4% (15,800 to 12,729 per day), while organic, referral and email were roughly flat.\n- Paid converts at about 9.5–9.8%, well above the roughly 6–7% of the other channels. Its share of visits fell from about 27.5% to 23.2%.\n- Shifting about 4 points of share away from a channel that converts about 3 pp higher lowers overall conversion by about 0.14 pp. That is more than half of the 0.25 pp drop.\n- The remainder is small slippage within channels, mostly paid (-0.31 pp), which is consistent with the Day 23 change to paid campaign wording, though it is not conclusive.\n- Visits are well above last year, so there is no sign of a broader seasonal slump. Year-over-year conversion was 7.12% last year vs 6.85% now, which is a modest gap.\n\nThe paid traffic reduction is the main driver. I'd check what changed in paid spend or targeting around Day 23.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1439,
+          "output_tokens_details": {
+            "thinking_tokens": 680
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7361,
+  "collected": "2026-12-14T00:22:34"
+}

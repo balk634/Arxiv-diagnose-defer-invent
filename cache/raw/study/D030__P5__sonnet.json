@@ -1,0 +1,66 @@
+{
+  "custom_id": "D030__P5__sonnet",
+  "scenario_id": "D030",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the Day 22 web change caused the drop. The data points elsewhere.\n\n**Size of the drop.** Conversion went from about 7.14% (Days 1-21) to 6.97% this week, a decline of about 2.3% in relative terms, or roughly 0.17 pp. That is small in absolute terms.\n\n**Day 22 web field change (tracking).**\n- The Day 22 change would show up as a gap between backend accounts and analytics signups on web.\n- Web analytics captured 1252 of 1280 accounts (97.8%) before, and 1127 of 1152 (97.8%) after. The ratio did not move.\n- Android and iOS show the same stable ratios.\n- Web conversion fell only 0.18 pp, which is similar to Android's drop. iOS rose slightly.\n- Nothing here points to the web change.\n\n**Product bug.** Signup starts as a share of visits are steady at about 18-20%. Android 5.8.0 converts at 6.21%, in line with the older Android versions (5.97% and 6.33%). The Day 10 form change did not cause a visible break either.\n\n**Traffic mix.**\n- Paid visits fell 14.5%, against 4-5% for the other channels, after the Day 23 audience targeting change.\n- Paid is the highest-converting channel, at about 9.5%, against about 5.9% for the rest.\n- Paid's share of visits fell from about 32.9% to 30.6%. That shift alone accounts for roughly 0.08-0.1 pp of the 0.17 pp drop.\n- Within-channel conversion barely changed, apart from a small dip in paid.\n\n**Other causes.**\n- Seasonality does not fit. Last year's conversion was flat at about 7.2%, and visits are up year over year.\n- Bot traffic does not fit. Visits fell and there is no unusual segment.\n- The plan description change on Day 23 does not show up as a drop in any specific segment.\n\nThe most likely explanation is that the paid targeting change shifted the mix of visitors toward lower-converting channels. A small remainder is probably normal noise.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3690,
+    "output_tokens": 1847,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D030__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCNcw9RQbS9UzQJoy",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the Day 22 web change caused the drop. The data points elsewhere.\n\n**Size of the drop.** Conversion went from about 7.14% (Days 1-21) to 6.97% this week, a decline of about 2.3% in relative terms, or roughly 0.17 pp. That is small in absolute terms.\n\n**Day 22 web field change (tracking).**\n- The Day 22 change would show up as a gap between backend accounts and analytics signups on web.\n- Web analytics captured 1252 of 1280 accounts (97.8%) before, and 1127 of 1152 (97.8%) after. The ratio did not move.\n- Android and iOS show the same stable ratios.\n- Web conversion fell only 0.18 pp, which is similar to Android's drop. iOS rose slightly.\n- Nothing here points to the web change.\n\n**Product bug.** Signup starts as a share of visits are steady at about 18-20%. Android 5.8.0 converts at 6.21%, in line with the older Android versions (5.97% and 6.33%). The Day 10 form change did not cause a visible break either.\n\n**Traffic mix.**\n- Paid visits fell 14.5%, against 4-5% for the other channels, after the Day 23 audience targeting change.\n- Paid is the highest-converting channel, at about 9.5%, against about 5.9% for the rest.\n- Paid's share of visits fell from about 32.9% to 30.6%. That shift alone accounts for roughly 0.08-0.1 pp of the 0.17 pp drop.\n- Within-channel conversion barely changed, apart from a small dip in paid.\n\n**Other causes.**\n- Seasonality does not fit. Last year's conversion was flat at about 7.2%, and visits are up year over year.\n- Bot traffic does not fit. Visits fell and there is no unusual segment.\n- The plan description change on Day 23 does not show up as a drop in any specific segment.\n\nThe most likely explanation is that the paid targeting change shifted the mix of visitors toward lower-converting channels. A small remainder is probably normal noise.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3690,
+          "output_tokens": 1847,
+          "output_tokens_details": {
+            "thinking_tokens": 1110
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7449,
+  "collected": "2026-12-14T00:22:34"
+}

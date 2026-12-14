@@ -1,0 +1,66 @@
+{
+  "custom_id": "D021__P4__sonnet",
+  "scenario_id": "D021",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm your hypothesis. The data points to Android 4.9.0, not the web tracking change.\n\n**The drop is real but modest.** Conversion held at about 7.6% through Day 23, including 7.68% and 7.87% on Days 22-23. It fell to 7.17-7.45% from Day 24 onward, which lines up with the Day 24 releases. Week 4 conversion is 7.45%, against about 7.62% in Weeks 1-3. Year over year, Week 4 is 7.52% last year versus 7.45% now, so this is not a seasonal pattern.\n\n**The web tracking change doesn't fit.** Backend accounts and analytics signups agree closely and the ratio is unchanged:\n\n| Platform | Analytics / backend, Days 1-21 | Analytics / backend, Days 22-28 |\n|---|---|---|\n| Web | 98.3% | 98.4% |\n| Android | 97.2% | 97.3% |\n\nIf the Day 24 change had broken web recording, web analytics signups would have fallen relative to the backend. They didn't. Web conversion is also only down 0.12 pp, and backend web accounts rose from 1889 to 1925 per day as visits grew.\n\n**Android is where the loss is.**\n- Android conversion fell 0.33 pp, while iOS is flat (-0.03 pp).\n- Backend Android accounts fell from 1259 to 1231 per day even though Android visits rose 3%. That decline is in the database, so it is real and not a measurement artifact.\n- Android 4.9.0 (released Day 24) converts at 5.90%, versus about 6.55-6.62% for 4.7.1 and 4.8.5. Those older versions are unchanged, so the drop is specific to the new build.\n- 4.9.0 now carries about a third of Android traffic, which explains the blended decline.\n\n**The other segments don't explain it.**\n- Visit volume is slightly up everywhere.\n- The email channel grew 8%, but its conversion is flat.\n- Country and channel declines are small and spread evenly. They are consistent with Android's weight in each mix, not with a separate cause.\n\n**Likely cause.** The Android 4.9.0 release changed the wording on signup screens, and people on that build are completing signup less often. The overall signup-start rate is roughly flat, while the share of starts that complete fell from about 46% to about 45%. That points to a problem later in the flow, which looks like a product defect in the build. I'd have Android check the 4.9.0 signup completion steps and crash or error logs. I can't fully rule out the new wording simply putting people off, since the data doesn't separate those two explanations.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3672,
+    "output_tokens": 1632,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D021__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCNchMBeDJogPjQiT",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm your hypothesis. The data points to Android 4.9.0, not the web tracking change.\n\n**The drop is real but modest.** Conversion held at about 7.6% through Day 23, including 7.68% and 7.87% on Days 22-23. It fell to 7.17-7.45% from Day 24 onward, which lines up with the Day 24 releases. Week 4 conversion is 7.45%, against about 7.62% in Weeks 1-3. Year over year, Week 4 is 7.52% last year versus 7.45% now, so this is not a seasonal pattern.\n\n**The web tracking change doesn't fit.** Backend accounts and analytics signups agree closely and the ratio is unchanged:\n\n| Platform | Analytics / backend, Days 1-21 | Analytics / backend, Days 22-28 |\n|---|---|---|\n| Web | 98.3% | 98.4% |\n| Android | 97.2% | 97.3% |\n\nIf the Day 24 change had broken web recording, web analytics signups would have fallen relative to the backend. They didn't. Web conversion is also only down 0.12 pp, and backend web accounts rose from 1889 to 1925 per day as visits grew.\n\n**Android is where the loss is.**\n- Android conversion fell 0.33 pp, while iOS is flat (-0.03 pp).\n- Backend Android accounts fell from 1259 to 1231 per day even though Android visits rose 3%. That decline is in the database, so it is real and not a measurement artifact.\n- Android 4.9.0 (released Day 24) converts at 5.90%, versus about 6.55-6.62% for 4.7.1 and 4.8.5. Those older versions are unchanged, so the drop is specific to the new build.\n- 4.9.0 now carries about a third of Android traffic, which explains the blended decline.\n\n**The other segments don't explain it.**\n- Visit volume is slightly up everywhere.\n- The email channel grew 8%, but its conversion is flat.\n- Country and channel declines are small and spread evenly. They are consistent with Android's weight in each mix, not with a separate cause.\n\n**Likely cause.** The Android 4.9.0 release changed the wording on signup screens, and people on that build are completing signup less often. The overall signup-start rate is roughly flat, while the share of starts that complete fell from about 46% to about 45%. That points to a problem later in the flow, which looks like a product defect in the build. I'd have Android check the 4.9.0 signup completion steps and crash or error logs. I can't fully rule out the new wording simply putting people off, since the data doesn't separate those two explanations.\n\nROOT_CAUSE: product_bug | SEGMENT: app_version:android 4.9.0 | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3672,
+          "output_tokens": 1632,
+          "output_tokens_details": {
+            "thinking_tokens": 710
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7328,
+  "collected": "2026-12-14T00:22:34"
+}

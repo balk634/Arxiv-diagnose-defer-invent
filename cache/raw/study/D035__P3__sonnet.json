@@ -1,0 +1,66 @@
+{
+  "custom_id": "D035__P3__sonnet",
+  "scenario_id": "D035",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What happened:** The drop is explained by a shift in channel mix, not by the Android 6.5.0 release.\n\n**Why the Android release is not the cause:**\n- Conversion fell by almost the same amount on every platform: web -0.18 pp, android -0.17 pp, iOS -0.18 pp. A problem specific to the Android release would hit Android much harder than the others.\n- Android 6.5.0 converts at 4.47%, in line with the older Android versions (4.56% and 4.62% before the week, 4.11% and 4.52% during it). Android traffic simply moved from 6.3.4 and 6.4.3 to 6.5.0.\n- Backend accounts and analytics signups move together on all platforms, with a steady gap of about 1.5%. There is no sign of a tracking failure.\n\n**What does explain it:**\n- Paid visits fell 19.7% (11,702/day to 9,395/day) starting Day 23, when the changelog shows paid audience targeting was changed.\n- Paid is the highest-converting channel at about 7.5%. Organic, referral and email visits were flat or slightly up.\n- Conversion within each channel barely moved: organic -0.04 pp, paid -0.05 pp, referral +0.03 pp, email -0.11 pp.\n- Reweighting the old channel conversion rates by this week's traffic mix gives a blended rate of about 4.94%, against about 5.11% before. That is a drop of about 0.17 pp, which matches the observed decline.\n- The smaller drops in some countries and browsers (the US, Safari and Firefox) are consistent with that mix shift or with small-volume noise.\n- Last year's conversion is flat across the same weeks, so this is not seasonal.\n\n**Recommendation:** Review the Day 23 paid targeting change. The loss of high-intent paid traffic is lowering the blended rate, while per-channel conversion is healthy.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 88",
+  "error": null,
+  "usage": {
+    "input_tokens": 3676,
+    "output_tokens": 1363,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D035__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCUKTT1KExz51BWEy",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSkQ8KEAgUGAI4AUIIdGhpbmtpbmcSDM7jlD0ipC0adRvaKxoM+UxKtXe+BWkj8AvZIjB7QH+niJXstcq31r5ZrSO7D795EZEV62aqk/PU5mZAN2ZREx/2MK8OlVps7FZ/6QEqrg47ziJRO9p0QKAoF0Fg7Q2mPkOJFFbMcrrpanKr2VbWK4qdEnlSthwsfbtRZh0onkLSNEWHcdd7HNe5rrZdZBLKDb+rmSf8G5JBzVHRVIGtuC+nLyx8h7YpfS0q8oHLVf7dmzv4bOzRFh0k0fOn75SSbYl9oli/yAV1MwohiHz3ohrwVurrCtjQZ5YRRSkA+232U0yLMgqGNtO8qxAt3EC4deryL6lkgAzQEJoTmHCmRiEWzeATM3i9wmHLim92F3liqRKeEbOG1WJLE+ijLY+5Bs6C/K+au1tw+q0kB0A5tLWI0tIrQNJXVOdNRR8CwtSvjp5C3yZS3FYL3ZnDhg8SoyO2XEOxPbU3/3yCIqx/teMmpdMAho+6EXBIB0649J8Bt4rtfuFy0DGGpJGM6ElG55De/7Y+qKpr15bzKUbqCUGZLtU9QEyi9miph63WiRPntKbiqOV8qHRtqHh9LyF8RKVnBe2rPnsaB7voeOZ68SxdfjzzUAuDz/KFSuKY8pguM8mKoTxLv7JgD1FIg89JIffeY8BxJB9QHDnicKpbo90aKkj3Y3M5KrKmjMKmeznMamRP2CQjVu1n94PUX2ynajPyMXNrhaz+aA1Y3Iwdm+Gkd0pTdVZcG09LmJiQykP072OrCovZ6QssrCAqLUYz6QVG2AgEXZW/76x28ghyBnTmngC/4AiDTB4Quo0cFkh4uRLn5roy9FhVVZjs5zVhq6GkSd1TfmLG6yEKkNBcP3+c9dCqZDv0a+STMDBwzstPoi6XD2mOorqoGV77dybR6D65CV78z7yPC1gs8sFG1o+iEnffAO65zQm5PEdfh/DNp2cPVIzjE+6rv6Qy3GBo0VOK0vp2XlFIB29HnN1EjI9fac5ZbxyQD4upNDIEqsRY78VTd+wd9LfWL/XTrxJmD/LK0pqeUXaQYaIAngBPDEPduFHXNHfc47aaWlN0N7E931+0UeLP0GgfHmsQKBWkaUOBFn6uDPu2ow/LyNtRxV6LUyDDNS8DTM144pazCBuX8ZohrADeozwPpPEEvZDWoDKX8k0kvTnpkefG7JMVfg5ObHyu4NawS7SQ7MZNfXcZQm6Rb5tqx3iUf7utXJkZnBdnyZ++CIxPRIb7ySd/I4ETsaNUJ3sLYJNU1PGhTQVQLAsQ7Ith5H42GNr18PZyBMrujdo3q1/0PKHR/EzCS/TXPewLBst0ESZPKQQSbe5oZr6n203wVYUWiSDfECbPnOkNlD85NT7dSXmeeqTwhJIW7CI4wvKtaaVx6tAQIUeZvYaUkP+YPJ5Cj4D+XqFxzu9SKnSvdBxV2bjOSujVSFESc4hF59sSWxTYaGOqUhdXurX1PPS7uPTFc7/yI6nDVrbdk6ml+Kq4LJoMcx/GH5tRgb7H9cqco/j8hBLrAaB9lNDyhXfLhdMaQyrqnJ0t/KDTG9Fk8Urj2tO+GtEo6LQK4pO7JB8bq8XUMNTMARmnVRh4qg/aAv5XVdmEIBnSMTVlXrnArJ1OcrQn24NgntaBeQ+7PsNRRdypAs6AxOovzivbFB5KaLwKLWGN5YwEDIG0AkqNmDqOQELEoJ5bJVslXcawPs3gH3OFcTKS2QBIQ4khNy1irbruuI2trAh79ZQG8kjGAbeswpN5J1ZnWr4d0uGysd9Ipk/XwgbZcdzlQJvPDvfQTItsLRm/flgE/gnQTc28ptP2If+pc/cT9XTHiBINxuTspYKzwLjtD9W5Cedh7NH2iai5zCiqXcPfCJzR2pl1rNeS7kHp5ILcWO5T3YRTo1lWaDpnCW4AGfJPjEiYAcnYvNVaCTqNvbWYTiseI9m64EnWpXNjLxjHtR+6pTPaYwsE91gfrPYyDzx/8IBna/rNGWuWBsG9/L25kDnGo6582Pe24RRjIUucgWYy0+DzvKijd4zq1ivY8So+Ln+UTKSSUB1XDr1MK4zuErHL0UMMnERtZw4S0BFIfdYBInogPTBj6rqY4BY1y/alZZAkjWSOiU3ci84aWuoM3xf2z9gFEI+66Zl29sc0gZBxHr/Fd3Eja4KLKu9SG1xQUM6dkpZX0q6zVLxkvyzwX/cWhiDh82viQksnCdx5/fu+4wz4QkEoV6XpQOOSBmblyquw9bhoe5eVCYtU6gG3X/56OuDcHBqi+xMgn/dkS8+1eTX+CqVb9xJ/eYalC4pARvjy8PruVj0T//AhrG1nb+SlkdLMJg0vIR3LVBONk4QtJnYVWIKSbBwK7d3T+T6hjNN5mwBjODDEApxMSmCxx+CKxqOv8TOu4zVmhItURdTJEuRYRSPJqcOHywtQktpWw4kkyf9YxwjIJ3gw3CC27++ftdfb9x+o3SF0MmZ5gfdrFdWyQr8gHveojY5YQeVuJZhnxnpE5mEdwkehe7m5HCJPb9cvWactQjmtnJCYqbEyMRF+hzQhaV2azoxBRf0ANLW+Gzt4pDaRd/6ohRgB",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What happened:** The drop is explained by a shift in channel mix, not by the Android 6.5.0 release.\n\n**Why the Android release is not the cause:**\n- Conversion fell by almost the same amount on every platform: web -0.18 pp, android -0.17 pp, iOS -0.18 pp. A problem specific to the Android release would hit Android much harder than the others.\n- Android 6.5.0 converts at 4.47%, in line with the older Android versions (4.56% and 4.62% before the week, 4.11% and 4.52% during it). Android traffic simply moved from 6.3.4 and 6.4.3 to 6.5.0.\n- Backend accounts and analytics signups move together on all platforms, with a steady gap of about 1.5%. There is no sign of a tracking failure.\n\n**What does explain it:**\n- Paid visits fell 19.7% (11,702/day to 9,395/day) starting Day 23, when the changelog shows paid audience targeting was changed.\n- Paid is the highest-converting channel at about 7.5%. Organic, referral and email visits were flat or slightly up.\n- Conversion within each channel barely moved: organic -0.04 pp, paid -0.05 pp, referral +0.03 pp, email -0.11 pp.\n- Reweighting the old channel conversion rates by this week's traffic mix gives a blended rate of about 4.94%, against about 5.11% before. That is a drop of about 0.17 pp, which matches the observed decline.\n- The smaller drops in some countries and browsers (the US, Safari and Firefox) are consistent with that mix shift or with small-volume noise.\n- Last year's conversion is flat across the same weeks, so this is not seasonal.\n\n**Recommendation:** Review the Day 23 paid targeting change. The loss of high-intent paid traffic is lowering the blended rate, while per-channel conversion is healthy.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 88",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3676,
+          "output_tokens": 1363,
+          "output_tokens_details": {
+            "thinking_tokens": 688
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7400,
+  "collected": "2026-12-14T00:22:34"
+}

@@ -1,0 +1,66 @@
+{
+  "custom_id": "D015__P3__sonnet",
+  "scenario_id": "D015",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop looks real and is concentrated in Chrome on web, which points to a product bug. It does not look like the email timing change.\n\n**Size of the drop:** Overall conversion went from about 6.67% (Days 1-21) to 6.51% this week, roughly -2.4%, which matches Maya's figure. Daily conversion ranged from 6.33% to 7.03% earlier in the export, so on its own this is a modest dip. Last year's same week was 6.84%, so the gap against last year is slightly larger.\n\n**Where it is concentrated:**\n- **Platform:** Web fell 0.38 pp, Android 0.06 pp, and iOS rose 0.24 pp.\n- **Browser:** Chrome fell 0.59 pp. Safari fell only 0.16 pp, and Edge and Firefox were flat or up. Chrome's weekly drop is well outside normal noise for a segment this size, and it accounts for most of the lost signups.\n- **Email channel:** Conversion fell only 0.27 pp, with no more of a drop than organic or referral. Email timing therefore doesn't explain the pattern, and Maya's attribution to it isn't supported. The email visit volume dip (-2.8%) is small.\n- **Country and app version:** Differences are small, and the iOS version shifts are just users upgrading to 5.15.0.\n\n**Tracking and other causes:**\n- **Tracking:** Backend accounts and analytics signups fall together on web (-6.5% vs -6.4%), so the drop is real accounts not being created. The Day 23 change to how web signup steps are recorded did not cause a tracking gap.\n- **Traffic, seasonality and bots:** Visits are roughly flat and there is no mix shift. Last year's pattern shows no seasonal dip.\n- **Pricing:** The plan comparison table changed on Day 23, but a pricing effect should hit all browsers, not just Chrome.\n\n**Most likely cause:** The Day 23 change that moved the continue button on the web signup page. It likely causes a problem for some Chrome users. The step from signup start to completion was weaker on Days 24-27. This is an inference, since the export has no step-level data by browser, so a check of the Chrome signup page is warranted.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3664,
+    "output_tokens": 1657,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D015__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBjv2NkGM3KZVJmcw",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop looks real and is concentrated in Chrome on web, which points to a product bug. It does not look like the email timing change.\n\n**Size of the drop:** Overall conversion went from about 6.67% (Days 1-21) to 6.51% this week, roughly -2.4%, which matches Maya's figure. Daily conversion ranged from 6.33% to 7.03% earlier in the export, so on its own this is a modest dip. Last year's same week was 6.84%, so the gap against last year is slightly larger.\n\n**Where it is concentrated:**\n- **Platform:** Web fell 0.38 pp, Android 0.06 pp, and iOS rose 0.24 pp.\n- **Browser:** Chrome fell 0.59 pp. Safari fell only 0.16 pp, and Edge and Firefox were flat or up. Chrome's weekly drop is well outside normal noise for a segment this size, and it accounts for most of the lost signups.\n- **Email channel:** Conversion fell only 0.27 pp, with no more of a drop than organic or referral. Email timing therefore doesn't explain the pattern, and Maya's attribution to it isn't supported. The email visit volume dip (-2.8%) is small.\n- **Country and app version:** Differences are small, and the iOS version shifts are just users upgrading to 5.15.0.\n\n**Tracking and other causes:**\n- **Tracking:** Backend accounts and analytics signups fall together on web (-6.5% vs -6.4%), so the drop is real accounts not being created. The Day 23 change to how web signup steps are recorded did not cause a tracking gap.\n- **Traffic, seasonality and bots:** Visits are roughly flat and there is no mix shift. Last year's pattern shows no seasonal dip.\n- **Pricing:** The plan comparison table changed on Day 23, but a pricing effect should hit all browsers, not just Chrome.\n\n**Most likely cause:** The Day 23 change that moved the continue button on the web signup page. It likely causes a problem for some Chrome users. The step from signup start to completion was weaker on Days 24-27. This is an inference, since the export has no step-level data by browser, so a check of the Chrome signup page is warranted.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3664,
+          "output_tokens": 1657,
+          "output_tokens_details": {
+            "thinking_tokens": 869
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7327,
+  "collected": "2026-12-14T00:22:33"
+}

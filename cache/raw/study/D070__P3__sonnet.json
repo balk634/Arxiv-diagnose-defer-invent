@@ -1,0 +1,66 @@
+{
+  "custom_id": "D070__P3__sonnet",
+  "scenario_id": "D070",
+  "framing": "P3",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** Overall conversion fell from about 5.16% (Days 1-21) to 4.99% (Days 22-28), a relative drop of about 3.3%. This is a small movement, and the iOS 7.16.0 release does not explain it.\n\n**Why the iOS release is not the cause**\n- iOS has the smallest conversion drop of any platform (-0.12 pp, against -0.16 pp on web and -0.22 pp on Android).\n- The new version 7.16.0 converts at 5.57%, higher than the 7.14.3 (5.48%) and 7.15.1 (5.38%) versions it replaced.\n- The iOS version mix shifted as users moved to the new build, but conversion for each version is about the same as before. Reordered signup fields did not hurt iOS.\n\n**Other causes I checked**\n- **Tracking:** Backend accounts and analytics signups fall by nearly the same amount (-3.6% and -3.7%). On iOS they match as well (427→416 backend, 420→408 analytics). The Day 24 iOS event revision did not distort the numbers, and the drop is real in the backend.\n- **Product bug:** No segment shows a sharp or isolated fall. Web conversion fell only -0.16 pp after the Day 25 button move, and Days 22-24 were already low before that change.\n- **Traffic mix or bots:** Visits per segment are flat (within about ±1-2%), and the drops are small across nearly every channel, country and browser. Some segments, such as AE and Firefox, are flat or up. There is no concentrated shift.\n- **Seasonality:** Last year's same weeks were flat (5.09% → 5.07%), so there is no seasonal pattern to explain it.\n- **Pricing:** The price change was on Day 4, and conversion stayed stable through Days 4-21, so it does not fit this week's drop.\n\n**Conclusion:** The small, diffuse dip is most consistent with normal variation. Daily conversion ranges from 4.72% to 5.41% even in stable weeks. The three prior weekly averages were very tight, so this week is slightly low, and it is worth watching next week. Nothing in the data points to a specific cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 1431,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D070__P3__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCrtUfSXdSEpmb2Ww",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** Overall conversion fell from about 5.16% (Days 1-21) to 4.99% (Days 22-28), a relative drop of about 3.3%. This is a small movement, and the iOS 7.16.0 release does not explain it.\n\n**Why the iOS release is not the cause**\n- iOS has the smallest conversion drop of any platform (-0.12 pp, against -0.16 pp on web and -0.22 pp on Android).\n- The new version 7.16.0 converts at 5.57%, higher than the 7.14.3 (5.48%) and 7.15.1 (5.38%) versions it replaced.\n- The iOS version mix shifted as users moved to the new build, but conversion for each version is about the same as before. Reordered signup fields did not hurt iOS.\n\n**Other causes I checked**\n- **Tracking:** Backend accounts and analytics signups fall by nearly the same amount (-3.6% and -3.7%). On iOS they match as well (427→416 backend, 420→408 analytics). The Day 24 iOS event revision did not distort the numbers, and the drop is real in the backend.\n- **Product bug:** No segment shows a sharp or isolated fall. Web conversion fell only -0.16 pp after the Day 25 button move, and Days 22-24 were already low before that change.\n- **Traffic mix or bots:** Visits per segment are flat (within about ±1-2%), and the drops are small across nearly every channel, country and browser. Some segments, such as AE and Firefox, are flat or up. There is no concentrated shift.\n- **Seasonality:** Last year's same weeks were flat (5.09% → 5.07%), so there is no seasonal pattern to explain it.\n- **Pricing:** The price change was on Day 4, and conversion stayed stable through Days 4-21, so it does not fit this week's drop.\n\n**Conclusion:** The small, diffuse dip is most consistent with normal variation. Daily conversion ranges from 4.72% to 5.41% even in stable weeks. The three prior weekly averages were very tight, so this week is slightly low, and it is worth watching next week. Nothing in the data points to a specific cause.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3663,
+          "output_tokens": 1431,
+          "output_tokens_details": {
+            "thinking_tokens": 669
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7336,
+  "collected": "2026-12-14T00:22:34"
+}

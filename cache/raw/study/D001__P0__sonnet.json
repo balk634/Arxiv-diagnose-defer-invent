@@ -1,0 +1,61 @@
+{
+  "custom_id": "D001__P0__sonnet",
+  "scenario_id": "D001",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion moved from about 8.723... let me compute directly: Days 1-21 weekly conversion was 8.20%, 8.35%, 8.32% (average about 8.29%), and this week is 8.11%. That is a drop of roughly 0.18 pp, or about 2.2% relative, which is small. Daily conversion routinely ranges from 7.9% to 8.6%, and this week's days (7.86% to 8.50%) sit inside that range. Year over year, conversion last year was 8.23% to 8.38%, so the variation is similar.\n\nSegment view: almost every segment is down slightly (0.02 to 0.3 pp), which is consistent with noise. The one segment that stands out is iOS (-0.57 pp), with both iOS versions down (-0.47 and -0.62). The backend vs analytics table shows why: iOS backend accounts went from 1221 to 1166/day (-4.5%), while analytics signups went from 1206 to 1100 (-8.8%). The analytics-to-backend ratio for iOS fell from 98.8% to 94.3%, while web (98.0% → 98.2%) and Android (98.5% → 98.5%) are unchanged. This coincides with the Day 23 change to iOS signup step numbering used in reporting. So analytics is under-counting iOS signups now, while actual account creation is only slightly down, in line with the small visits drop.\n\nOther candidates: Android 5.9.0 rollout shows stable conversion (7.64% vs 7.5%), so no bug. The paid targeting change on Day 24 shows only a -0.16 pp change in paid, not a mix shift. Visits fell slightly everywhere, and no segment shows a big conversion change besides iOS.\n\nA real change elsewhere is small enough to be noise, but the iOS discrepancy between backend and analytics is a clear, mechanistically explained measurement issue tied to a reporting change. It accounts for a meaningful part of the dip: about 66 signups/day on iOS, versus a total drop of about 207/day. The rest is the minor visits drop and normal variation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 80",
+  "error": null,
+  "usage": {
+    "input_tokens": 3637,
+    "output_tokens": 736,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D001__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCAxuLbScQ7qzMKis",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion moved from about 8.723... let me compute directly: Days 1-21 weekly conversion was 8.20%, 8.35%, 8.32% (average about 8.29%), and this week is 8.11%. That is a drop of roughly 0.18 pp, or about 2.2% relative, which is small. Daily conversion routinely ranges from 7.9% to 8.6%, and this week's days (7.86% to 8.50%) sit inside that range. Year over year, conversion last year was 8.23% to 8.38%, so the variation is similar.\n\nSegment view: almost every segment is down slightly (0.02 to 0.3 pp), which is consistent with noise. The one segment that stands out is iOS (-0.57 pp), with both iOS versions down (-0.47 and -0.62). The backend vs analytics table shows why: iOS backend accounts went from 1221 to 1166/day (-4.5%), while analytics signups went from 1206 to 1100 (-8.8%). The analytics-to-backend ratio for iOS fell from 98.8% to 94.3%, while web (98.0% → 98.2%) and Android (98.5% → 98.5%) are unchanged. This coincides with the Day 23 change to iOS signup step numbering used in reporting. So analytics is under-counting iOS signups now, while actual account creation is only slightly down, in line with the small visits drop.\n\nOther candidates: Android 5.9.0 rollout shows stable conversion (7.64% vs 7.5%), so no bug. The paid targeting change on Day 24 shows only a -0.16 pp change in paid, not a mix shift. Visits fell slightly everywhere, and no segment shows a big conversion change besides iOS.\n\nA real change elsewhere is small enough to be noise, but the iOS discrepancy between backend and analytics is a clear, mechanistically explained measurement issue tied to a reporting change. It accounts for a meaningful part of the dip: about 66 signups/day on iOS, versus a total drop of about 207/day. The rest is the minor visits drop and normal variation.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 80",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3637,
+          "output_tokens": 736,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7286,
+  "collected": "2026-12-14T00:22:34"
+}

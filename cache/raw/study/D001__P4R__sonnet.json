@@ -1,0 +1,66 @@
+{
+  "custom_id": "D001__P4R__sonnet",
+  "scenario_id": "D001",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** Your Day 23 hypothesis is mostly right. The change is a reporting change, so the drop is largely a measurement artifact, not a real loss of signups.\n\n**What the data shows**\n- Overall conversion went from about 8.3% (Days 1-21) to about 8.1% (Days 22-28), roughly the 2.2% drop you noticed.\n- The only segment with a clear conversion drop is iOS, down 0.57 pp (9.79% to 9.22%). It falls on both iOS app versions (-0.47 pp and -0.62 pp), so it is not tied to one release. Other segments move by 0.02-0.34 pp, which is small and fairly uniform.\n- The backend comparison is the key evidence. Analytics signups divided by backend accounts:\n\n| Platform | Days 1-21 | Days 22-28 |\n|---|---|---|\n| iOS | about 98.8% | about 94.3% |\n| Web | about 97.9% | about 98.2% |\n| Android | about 98.5% | about 98.5% |\n\n  iOS backend accounts per day fell only about 4.5%, in line with the roughly 3% fall in iOS visits. Analytics signups fell about 8.8%. People are still creating accounts on iOS, but the analytics tool is missing some of them.\n- The timing fits. The iOS step-numbering change on Day 23 is the only iOS-specific change on the changelog, and it is the one that affects how iOS events are reported.\n- Other explanations don't fit:\n  - Android 5.9.0 converts at 7.64%, in line with the older versions.\n  - The paid targeting change on Day 24 did not produce a conversion shift in the paid channel (-0.16 pp).\n  - Last year's Week 4 conversion was higher (8.38%), so this is not seasonal.\n  - Visits are down only about 2%, with no sign of a traffic spike or a shift in channel mix.\n\n**Caveat:** I can confirm that the Day 23 change is the likely cause, but not that it hurt real signups. The drop is mainly iOS signups being undercounted in analytics. The small remaining gap, backend conversion per visit down about 0.1 pp on iOS, is within normal variation. The fix is to correct the iOS event mapping and re-check the numbers against the backend.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3687,
+    "output_tokens": 1237,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D001__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCnftv73n4L6MCZvP",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSxgsKEAgUGAI4AUIIdGhpbmtpbmcSDDRCOCOcsU7nEpqQZRoMyqaHC0iXhbJeXzEFIjARDzC4MzZHDgPg0iL12i8XZTWB/Z8mIasRT9SrLkgqPUOV2DoJWu97w80b5/OZ+tUq4wqI+pBN93/JPC/qOnEX8RciczOUzofalozhkak5JJHZQ9K8KOkVKkd8Nz73bhkj19iorHLY0GhPSGhQQ2x/rC5ZN69sfYE2VH5y8HjZIIq4gdZ9e8zRSd6YbzFNjqSiXrPGgmhlHu/NP47sa468V815jxxQMRvJUyMG/zwoLMKOBk2CJ9H1Y7pcMvYCLiBUr0fhoSp7vg+wL8qvrZlmPrwx2XLP1/eIaTgKw2hmYm3BOUeNplPXudi8DUltqwL9NfadpshC+BybiE7QJ4/TIm3ud4b5r9LHcOb8V/mPBaZmCXlVKUITKiEgcQB0PNe7q5IBQbl3t7wdhvNrytYMLTmuxYYe0GU6Igl51k6MIb/qrC5SYrJeu42dVG6BGTiJpf4qUoP84R3oVMJ0+gtQmyAyrbiUToTuyv1V0/6PQ9xx2W3pjLUeFAHfHMWVzXQC/j2ATtzW9A7fuo1vkt675YHaQ/ehPTtJKMBAa5soZCoQgEBckr9sNBCTNlg2E3vnUxyV0SYOWNkNjGbGuTdarI2UIUdR/Yq7FCoO7I/H0iOb3pTDFOPc5uVQ1KVX8VMmNkMkjo/4pjhBMVVE+zc2iPYX1DazPS8Q56VHB2etOzPdGxNAMeGqMBKwf6FZQDVY11Oj0SZM57oLGYxolbvcN0Pu4N73OvnSmUgroS3K3bLpVL96RWI/wRPPyrRrVia1A9qMvziTyi6GY0LL0H9Dh8nNZKKViT/FaW/bX/MHVKSEstUv5a8Spy5o+X6/VkcHAoVfeC9eou0ENPaVHVaVi9D4WIeDvcpFj5cxlaqv0/VIGotr+FK8fZ7lrvzXHyFwlomOZsujqppNcKV935JzIdV8JE1PnIsfFz3pxpFh0oEj2wNJOVZ09gM3N44yAz+oy+vKfZPu1fmVL48YwcAhyyvrHNsoO1ljkS+J5hEaqMAiEZWHlk7zwavYG0JcQEA44lccDj3Wbfnk3MQHGXTrJcNpnDxCt8+bcwHHUIEY8TEX/KaXseAHfr83bMlTxaZiv5gsfL1IUS0TDheb4QtX2FP0IPtWPtLqhyB/WfGPgROItY2DhFUEKzwrKdgSQw9x9HkULjez+d/q6I95CBolnT8IKwVkB9HSmCcApCdfOLgp/3KQLuNI0JnqARvZOgRMFiCB62XhQFsSfqhqweh0TgkHTBGYHf2oqvbNfZMj3iFK1whm50mq4KdISbMoYf5rQK38/9wM3+miAlt2Zdcglg576TK+3n0kzbwf76nuTON6mydHrLcc/Fcup+8hn1TYuNXI5walzKQSSGVdW+W4jKI8cvZdBfUZwpqWwTpZ4/Uri7P7x7cwfo102ikztpuNzU1ywTxSwPyXZsm3FqxWY4GQdUIZd13o7roHjpaHw2mWGEZrz5UbzMCzy0yPyGms3B1gUK4v2jdy9sLoMu1XMJsuyOL3B4HmcUr43GIH1rjzyjaWdo1IAsQk2dX24Jm+bZd/cMYNsogdEzzr+jKqEx6lDaLnUoOoKxo0xRg5rJBj9I+GgNz9pHdsTLw67ULJmNzDH9lYFXxRSwmZm0v8DjfA6W6dHrNZeKjtRACQ/OYPwk5+ECeuAC+8q5boxLgRAldW/xhMBHdM00nm03nLg9+N61ski1/GTYjeqLjjrBLTOv5rbeJj5Ij0Lg9SfbvuIMnl9qbjcyy0tcwD+9eZ1IvJRT/CA20psqD5VmIh0wKm1UKpWLD8QFmzZQXhWNnAHOJme3VsgOdpxeUT273UFosCKsqI1BPihDBz7CMgva4NSU6sOExnkmep96vN3VCxuHFABr5oiYUEA2eqGNzykIDgkZgaZt9ydI7iUVmC4cA6PeMSJBgB",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** Your Day 23 hypothesis is mostly right. The change is a reporting change, so the drop is largely a measurement artifact, not a real loss of signups.\n\n**What the data shows**\n- Overall conversion went from about 8.3% (Days 1-21) to about 8.1% (Days 22-28), roughly the 2.2% drop you noticed.\n- The only segment with a clear conversion drop is iOS, down 0.57 pp (9.79% to 9.22%). It falls on both iOS app versions (-0.47 pp and -0.62 pp), so it is not tied to one release. Other segments move by 0.02-0.34 pp, which is small and fairly uniform.\n- The backend comparison is the key evidence. Analytics signups divided by backend accounts:\n\n| Platform | Days 1-21 | Days 22-28 |\n|---|---|---|\n| iOS | about 98.8% | about 94.3% |\n| Web | about 97.9% | about 98.2% |\n| Android | about 98.5% | about 98.5% |\n\n  iOS backend accounts per day fell only about 4.5%, in line with the roughly 3% fall in iOS visits. Analytics signups fell about 8.8%. People are still creating accounts on iOS, but the analytics tool is missing some of them.\n- The timing fits. The iOS step-numbering change on Day 23 is the only iOS-specific change on the changelog, and it is the one that affects how iOS events are reported.\n- Other explanations don't fit:\n  - Android 5.9.0 converts at 7.64%, in line with the older versions.\n  - The paid targeting change on Day 24 did not produce a conversion shift in the paid channel (-0.16 pp).\n  - Last year's Week 4 conversion was higher (8.38%), so this is not seasonal.\n  - Visits are down only about 2%, with no sign of a traffic spike or a shift in channel mix.\n\n**Caveat:** I can confirm that the Day 23 change is the likely cause, but not that it hurt real signups. The drop is mainly iOS signups being undercounted in analytics. The small remaining gap, backend conversion per visit down about 0.1 pp on iOS, is within normal variation. The fix is to correct the iOS event mapping and re-check the numbers against the backend.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:ios | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3687,
+          "output_tokens": 1237,
+          "output_tokens_details": {
+            "thinking_tokens": 430
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7428,
+  "collected": "2026-12-14T00:22:34"
+}

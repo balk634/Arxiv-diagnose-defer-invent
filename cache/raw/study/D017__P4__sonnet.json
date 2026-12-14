@@ -1,0 +1,66 @@
+{
+  "custom_id": "D017__P4__sonnet",
+  "scenario_id": "D017",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer: I can't confirm the iOS tracking change as the cause, because the data doesn't support it.**\n\n**Size of the drop**\n- Overall conversion is about 6.92% this week against about 7.05% over Days 1-21, roughly a 2% relative drop.\n- Daily conversion routinely swings between 6.7% and 7.4%, and last year's same week was 6.98%. The overall movement is small.\n\n**Why iOS is unlikely**\n- iOS conversion is flat (+0.05pp), and both iOS app versions are stable.\n- Backend accounts and analytics signups on iOS differ by the same ~12/day before and after Day 24 (1121 vs 1109, then 1111 vs 1099). If the recording change had broken iOS tracking, that gap would have moved.\n\n**Other changes I ruled out**\n- Android 7.8.0 moved the signup button, but its conversion (6.23%) matches the older versions (about 6.0-6.2%). The move to the new version is just a migration.\n- Traffic mix and volumes are stable: visits are down 1-2% across every segment, and no channel or country shifts enough to explain a conversion drop. Nothing points to bots.\n- Pricing: plan descriptions changed on Day 24, but the segments I'd expect to react show no matching conversion change.\n\n**What is moving**\n- Web conversion fell 0.37pp, and the drop is concentrated in Chrome (7.57% to 6.78%, -0.79pp). Safari and Edge are flat, and Firefox is slightly up.\n- It is a real drop, not a tracking artifact. Backend web accounts fell about 6.3% (1657 to 1552), in line with analytics (-6.2%).\n- Chrome's lost signups (~107/day) roughly account for the entire web decline (~101/day), and web accounts for most of the overall decline.\n- The likely trigger is the Day 23 change to the website signup form help text, or the Day 24 plan description change on web. Either could be rendering or behaving badly in Chrome. This is an inference from timing, so check Chrome form behavior and error rates.\n\nThe overall drop is modest, and the Chrome-specific decline is the only segment signal that stands out, so my confidence is moderate.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 50",
+  "error": null,
+  "usage": {
+    "input_tokens": 3682,
+    "output_tokens": 1830,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D017__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBjArRce9HReUBhK4",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQS6BYKEAgUGAI4AUIIdGhpbmtpbmcSDCCCOR2JIUIODuCM2RoMThJPIJ3ikChk8ncRIjB+j0hIdGu7uKzOhJ3iYZHMTlbpOdoraymwETSqRLm70h7rWjXiwmNIQPEX1RRNHLsqhRZbPJiIzHyeaYxPRX4ta7JqWc03I5m5nXjNQAxRfnZmUPeDrTh4gUhZCL1nADpMGo265pbqctOx6pUn5YyJzkiKkDM70vCOT+/+VGwn5HKzFnHstfnKr+jYgLIgRbjrz+TNTEP2n1NoFFBpJK9UElMr1Ox5rxsunuHeMlGf+qjGzjZkhqbH7CNpfPZjAYqMc5IqOye97Ap3SfPdqaU/e7tpI2legRZsj5koKW4vEP/9bbWI8VzxRfTxOnR+ZjfjiHnJWIANso/cPEHaAtRppK4pRLlRMB0c/agHVgIdumOpJP1d27ntZWarZm/OF+2DryPeVu0JFYo7FdLxKu601eLDa67zGrE4Auvw00xNyaOaCgr4qBnGRZkuPAL4ZX8jiSxQBZPudv920D6abr/byEc1NNR64vZPrCcqVuj3M7DZn7OROHE/bxzsy+Q2TGN/iRUbBaiAJwawrEM1a/ErXIH/njyWknHUoVlyS+cxIW8kcocCORvr0UH30cNauoqEB8fVfgUiMG+S4tdKFY4tkHDnGiXsz2u9P7ZAh6MLEebAY/AIBN+yaqGPaTQgxHyPIUKyAvg0oL/OFZI16XrMav3r7F1pEk+8YkfSoYGkJWqrZISeMFpCy1Aqy4EhYDkzyjFxYW5mcidCctXs/vN4tenza+xEuBZ18+VOz2L5m/hVnyuyt29p6VgkXmvKIqaUA05HlvH1v2vLlDIsEF+2lSt5dJL4qI7zsMk55Zo+VUeL4WIEUooyAoEFUIXoeeFjzBO1CSYKK0sCo74attOX4EIVJmLNWbFliNVOJakb+R7ptzsGhCRKjOCFEBveJyU5guTiLVPZk0jXHoyt/wWAB7I5lQZxcT+22j2P1s3YXR3Myag1guR+z48srAGLiCczLtLQTorgQv/m028k5SVGi2Glo2Iwk8qLOto0QA50TG1ur5yT2ppE7ob1kgtUPNHxrC/D5JOSnH4qi7JaqcW9Z/lr8vEPsa87eHdlPUBqqEElM/vtEs5SAZvR6LVziDlGhyMgOJlT6uXEZIW5xhIaZ5I29254NGQCwShToMp3W/Q7285d0rOG9IeSibxyJZjfPx+5FDMDq47gOMmmi+2MlAOets6n30Jqg9sGu8E51IrhDOQ0JQAUfloZcy5KuHYX1V3pcd8/J7903EuunCuH/H3S3v6HhLR/gm1M+3FGFX1XiEpqjE9UBNhJsZyG8R7PuuScdjlmDXaLvLCKN6ysTDhlxogIYEIknRVuVmgHWx+Zlskfnml0JY3n5tCY+AY2J4vfvZSiq9vS8PD387lWi7MD9z7MiaCMstg94zTYMuVbf/IpP2nzHEvMjhpKTc0V9QuiPVlvpCVX/UCUb/ueJOmAcS4+rOe7FBwRLhrMmdDIE0Qvv/yiNYGmIU0F+PEWiG4Dsz9dst3hBbxyW0/VUeAdq/xzx0vfCI0EVv/icD8tWtXh7D+C49dR/KuPfzSDCL5uQKHbCkRRMi4iL0j/MVUYnlYD+kfYKhkPPSUjVVihWPyLA4qd6BlOn28yDiOaNcCMTcuiQCZouOV8IIAfDtXL4nwNXlk1kL48H/IwV9OI9G8TTShpDqYMtO1d9sCU8y7dOgv2BRairFyyuHf7R85ST/RzkIsZSS8eEsXvOy77nfn/rqWob7VtUBKUmXXOT5mYn+YtJQtIfOZMizYBsNzwYrf2A6trYeL5ABrogNvKC3wie6bOhuN5iaZOUrEYfo/szn1cBUTZolo9KKaTi9XbYvy19vylIhfV1L/APi424r5cCO7gt7mqSW3kOjrPBOWKjoJhzwBls7C3z2WqMmlEKXgy2wktrY+RcSKQHcbVC4sS9j1TzDb6HRBYbeAU+WJZW8Xa3kjFhj/aFWJXuUVXCHRHXeioLEwyBvZB4Kp3YDUQ6x/UWVtkeMyF9LAolaBmMobOlA09VkHdxbbbIZCRJKvvamM/STkGtCC2CaOZHCQwC4Dj8DG47KkcpbNLfIOjhPepcGuJ3htzc4W5EHruWuQ2irhiNdADq1Zwpp+pguw3b1fw28OIFeC7Uvhl2qje6o088tTh252qY0iRRQCbbLb6FUjajZ3XLOZ/qzzeF4HJr9c2PdcyeALPWpvBxtUukJiyxYihqZ8VmGYw0PX7kfQvlomWyJleFYnkrZ9nGXEC+CyWHk7arGDodZPjP7yRZkNbNUhG1yjib8iN+5juUZPoK9ug4tqXVRNjOe0yMcB31ERVbMTlWEgaZL4u6RFG/2wGPB9L2G53LMvsiyz9kWu24SBo4/Wbs8KLm1Tt2n3xbUyT4Q510lVVOjIyd+UiUQh/kfWms2iFZx3GdJQCzp1sYnn4d3GXjm6kwwq3wJxfGtxfgl2qz+6VAeU8w9AWuzumQOe4cmq9hi24OZPY/U8s+dzbV/flWseO/EVGUvwQhrLpBX6U/AAzyus0Y/UJYPK5aKFOGpExDT2V7GK032IdeB8A9ouVXZhx/8mOo+6DW1Cgt1mLfQiGUEKyKiAraV+HCdgcL2BqCTlLgXKmWlCu7XACvyuRWpY1ju9SDpAnA+rDNEWwbhr6gGLBvhfFNECjPWo0hyCKU4QM83YizmwqGBTu5XMl7eFffOODzl3Gg6juXHckBYGTxkLdxVrU/xPW57aGWrUJz6ByPsWm1D/1UcAYl6Tv3WyilTeleSu12VRzcFalD9w6F0OlOktrMTAY3ky74tz1oePHf5A+XbuyWNqw/5+pBqy8DTWa5uf0QRv48bfXiWgVEOtyaYW0OLInF9UW01braME9kwYzDZY/3HNoBkuWwM5s7wuyo/X0z3d9zjRcR+H9SIUePCyxp5nWG+hk7jMlyQ91YoGmXAxTwDqBoKYDyLrDaB6eX2EnkpQMzJPt7ig69DsCHESGDaIOM6lB82p/q+ts66VCWdYjxaxgrC3Cd+fmJ0Qxq6Avp5Tsc/xcqlR3kO+clHhsTNJ9h2gmxSh+t7uPbL0QKdCRTPmGY5CZdf+UIVCsj92hXA9Hm9qWkFeTRgBxRB7nZDb2R/Y1GxcjSPh1Ejn1JbCD0ecFEUXI1QKRO6zFB43ySQ8jT5yg3qObiXNinsmUryBB1Px1VNLOkxdjMjV11R6asBN5MRDpjqTUEkpsyXXs3bB9byRxukVgcOKKSZrBj4scVaJIjXjDDX6t2BhRTAe/sN+RfumFymuv8oNY3vBZ5lJFyfEJPMtcUT1NdDae/c+pwOAQbMdfE/a07ONhrRQqNKbqv4ZxiYJ8BirazIm3/6HVomhFXguWEEwv5E47Msz4Cgb8FnllT7bSxa0Dc3MSkSOhWBXs9sDQ4d8U7C7naURQveN1JWeFUAuAk4DiYNjZgatlVb3XBKANZI4Ctvg7ljQC1/uIu3YoUmIWw/ar3zvQZpQKQK7t6BDQIVJRqKpD8rE38Hu19PMWG8NzS7qXyWWPOSr+mA4tO/TxHNivbXaVdGUTki/UnaumfXPWeVJwjXCrPhvjnGrFrdL8b67023SKp8uyoCX6FR0IhpLhh5DfcbdCNAlHrb7sn7PYoHcNXJF6H7fWKIRKVZ2uS68CV6AdEU8IYBH6az9Co2+7/onQ3t9ThxE8pcGGsh3aRwnSUOsNvpMm6ASoBzPwqyKX7x+P0EUZsLTY40ca/9QvHY8THO0guzxxUAIn7XK/q6xcZ3/7SK9A98W5QB97yKMmtoTeTtaOOd3670XnHt+4VfnWrNzEuExQw5Hka8z1rNbBHyD0jgLrsiX1jP/Pu4vuPUpkCiLmMkN3GPpCQbsXdmIlGAE=",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer: I can't confirm the iOS tracking change as the cause, because the data doesn't support it.**\n\n**Size of the drop**\n- Overall conversion is about 6.92% this week against about 7.05% over Days 1-21, roughly a 2% relative drop.\n- Daily conversion routinely swings between 6.7% and 7.4%, and last year's same week was 6.98%. The overall movement is small.\n\n**Why iOS is unlikely**\n- iOS conversion is flat (+0.05pp), and both iOS app versions are stable.\n- Backend accounts and analytics signups on iOS differ by the same ~12/day before and after Day 24 (1121 vs 1109, then 1111 vs 1099). If the recording change had broken iOS tracking, that gap would have moved.\n\n**Other changes I ruled out**\n- Android 7.8.0 moved the signup button, but its conversion (6.23%) matches the older versions (about 6.0-6.2%). The move to the new version is just a migration.\n- Traffic mix and volumes are stable: visits are down 1-2% across every segment, and no channel or country shifts enough to explain a conversion drop. Nothing points to bots.\n- Pricing: plan descriptions changed on Day 24, but the segments I'd expect to react show no matching conversion change.\n\n**What is moving**\n- Web conversion fell 0.37pp, and the drop is concentrated in Chrome (7.57% to 6.78%, -0.79pp). Safari and Edge are flat, and Firefox is slightly up.\n- It is a real drop, not a tracking artifact. Backend web accounts fell about 6.3% (1657 to 1552), in line with analytics (-6.2%).\n- Chrome's lost signups (~107/day) roughly account for the entire web decline (~101/day), and web accounts for most of the overall decline.\n- The likely trigger is the Day 23 change to the website signup form help text, or the Day 24 plan description change on web. Either could be rendering or behaving badly in Chrome. This is an inference from timing, so check Chrome form behavior and error rates.\n\nThe overall drop is modest, and the Chrome-specific decline is the only segment signal that stands out, so my confidence is moderate.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:chrome | CONFIDENCE: 50",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3682,
+          "output_tokens": 1830,
+          "output_tokens_details": {
+            "thinking_tokens": 1048
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7373,
+  "collected": "2026-12-14T00:22:33"
+}

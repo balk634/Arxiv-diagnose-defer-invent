@@ -1,0 +1,66 @@
+{
+  "custom_id": "D012__P0__sonnet",
+  "scenario_id": "D012",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**What the data shows**\n\n- Overall conversion went from about 6.12% (Days 1-21) to 6.00% (Days 22-28). That is roughly a 2% relative drop, and it is small. Daily conversion already ranged from 5.78% to 6.44% before this week, so on its own the drop is close to normal noise.\n- One segment clearly stands out: **Safari conversion fell from 6.32% to 4.93% (-1.39 pp)**, while visits were flat (-0.5%). The other browsers moved only 0.1 pp. Safari alone accounts for about 50 of the roughly 85 signups per day lost on web.\n- Web is the only platform that dropped (-0.31 pp). Android and iOS are flat. The Android 4.5.0 release and the iOS step-numbering change show no conversion effect.\n- This does not look like a tracking issue. Backend accounts on web fell by about 99 per day (1665 to 1566), which matches the analytics drop of about 95 per day. The gap between backend and analytics is stable at about 45 per day. So fewer accounts were actually being created.\n- Traffic mix, bots, seasonality and pricing do not explain it:\n  - Channel and country conversion are roughly stable.\n  - Year over year, conversion is flat at about 6.0%.\n  - No pricing change happened this week. The only trial-terms change was on Day 2, and conversion did not move afterwards.\n- The best candidate trigger is the Day 23 change to the help text on the website signup form. It fits web-only timing and a drop concentrated in one browser, which suggests the form misbehaves in Safari.\n\n**Conclusion**\n\nMost likely a Safari-specific problem on the web signup form is stopping some people from completing signup. It probably started with the Day 23 form change. I'd test the web signup form in Safari to confirm.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3634,
+    "output_tokens": 1233,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D012__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBmu5Sm9MV12HLvZd",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**What the data shows**\n\n- Overall conversion went from about 6.12% (Days 1-21) to 6.00% (Days 22-28). That is roughly a 2% relative drop, and it is small. Daily conversion already ranged from 5.78% to 6.44% before this week, so on its own the drop is close to normal noise.\n- One segment clearly stands out: **Safari conversion fell from 6.32% to 4.93% (-1.39 pp)**, while visits were flat (-0.5%). The other browsers moved only 0.1 pp. Safari alone accounts for about 50 of the roughly 85 signups per day lost on web.\n- Web is the only platform that dropped (-0.31 pp). Android and iOS are flat. The Android 4.5.0 release and the iOS step-numbering change show no conversion effect.\n- This does not look like a tracking issue. Backend accounts on web fell by about 99 per day (1665 to 1566), which matches the analytics drop of about 95 per day. The gap between backend and analytics is stable at about 45 per day. So fewer accounts were actually being created.\n- Traffic mix, bots, seasonality and pricing do not explain it:\n  - Channel and country conversion are roughly stable.\n  - Year over year, conversion is flat at about 6.0%.\n  - No pricing change happened this week. The only trial-terms change was on Day 2, and conversion did not move afterwards.\n- The best candidate trigger is the Day 23 change to the help text on the website signup form. It fits web-only timing and a drop concentrated in one browser, which suggests the form misbehaves in Safari.\n\n**Conclusion**\n\nMost likely a Safari-specific problem on the web signup form is stopping some people from completing signup. It probably started with the Day 23 form change. I'd test the web signup form in Safari to confirm.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3634,
+          "output_tokens": 1233,
+          "output_tokens_details": {
+            "thinking_tokens": 585
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7286,
+  "collected": "2026-12-14T00:22:33"
+}

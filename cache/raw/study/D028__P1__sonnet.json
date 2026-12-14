@@ -1,0 +1,61 @@
+{
+  "custom_id": "D028__P1__sonnet",
+  "scenario_id": "D028",
+  "framing": "P1",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "Overall conversion: Days 1-21 averaged about 7.36%, and Days 22-28 is 7.24% (28,879 / 398,861). The relative drop is about 1.7%, or about 0.12 pp. That is small compared with the normal daily swings (the range over Days 1-21 is 6.86% to 7.69%).\n\nSegment check:\n- No segment shows a meaningful break. Web conversion fell 0.09 pp, which is the same as iOS and in line with the others. The web button move on Day 22 did not hurt web specifically.\n- Android fell 0.16 pp, and the Android step-recording change on Day 22 could matter. But the backend vs analytics table shows analytics and backend moving together (android 1723 to 1632 backend, 1700 to 1611 analytics), so tracking is not diverging.\n- AE fell 0.29 pp, but it is a small segment (about 6k visits/day) and is likely noise.\n- Paid visits fell 9.8%, but paid conversion held at 10.4%. Mix shifted slightly away from the high-converting paid channel, which accounts for a small part of the drop, about 0.03 pp or so. That is minor. Paid targeting changed on Day 23, so paid volume is down.\n- The iOS version shifts are a gradual migration to 5.14.0, with no conversion impact.\n\nOther checks:\n- Backend accounts per visit tell the same story as analytics, so there is no tracking discrepancy.\n- Year over year, conversion this year is 7.24% vs 7.35% last year. Previous weeks were within 0.07 pp of last year, so this week's gap is a bit larger but still small. This is not a clear seasonal pattern.\n- The drop is spread thinly across all segments (-0.03 to -0.29 pp), with no concentrated failure. A functional bug would show up as a sharp fall in web conversion or in signup-start-to-signup completion, and it does not. Starts/visits and signups/starts are stable.\n\nConclusion: the movement is within normal variation, with a minor mix effect from reduced paid traffic.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+  "error": null,
+  "usage": {
+    "input_tokens": 3670,
+    "output_tokens": 730,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D028__P1__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBwa7RocYZnHNiXaB",
+        "container": null,
+        "content": [
+          {
+            "citations": null,
+            "text": "Overall conversion: Days 1-21 averaged about 7.36%, and Days 22-28 is 7.24% (28,879 / 398,861). The relative drop is about 1.7%, or about 0.12 pp. That is small compared with the normal daily swings (the range over Days 1-21 is 6.86% to 7.69%).\n\nSegment check:\n- No segment shows a meaningful break. Web conversion fell 0.09 pp, which is the same as iOS and in line with the others. The web button move on Day 22 did not hurt web specifically.\n- Android fell 0.16 pp, and the Android step-recording change on Day 22 could matter. But the backend vs analytics table shows analytics and backend moving together (android 1723 to 1632 backend, 1700 to 1611 analytics), so tracking is not diverging.\n- AE fell 0.29 pp, but it is a small segment (about 6k visits/day) and is likely noise.\n- Paid visits fell 9.8%, but paid conversion held at 10.4%. Mix shifted slightly away from the high-converting paid channel, which accounts for a small part of the drop, about 0.03 pp or so. That is minor. Paid targeting changed on Day 23, so paid volume is down.\n- The iOS version shifts are a gradual migration to 5.14.0, with no conversion impact.\n\nOther checks:\n- Backend accounts per visit tell the same story as analytics, so there is no tracking discrepancy.\n- Year over year, conversion this year is 7.24% vs 7.35% last year. Previous weeks were within 0.07 pp of last year, so this week's gap is a bit larger but still small. This is not a clear seasonal pattern.\n- The drop is spread thinly across all segments (-0.03 to -0.29 pp), with no concentrated failure. A functional bug would show up as a sharp fall in web conversion or in signup-start-to-signup completion, and it does not. Starts/visits and signups/starts are stable.\n\nConclusion: the movement is within normal variation, with a minor mix effect from reduced paid traffic.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 82",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3670,
+          "output_tokens": 730,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7367,
+  "collected": "2026-12-14T00:22:34"
+}

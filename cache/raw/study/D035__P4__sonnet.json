@@ -1,0 +1,66 @@
+{
+  "custom_id": "D035__P4__sonnet",
+  "scenario_id": "D035",
+  "framing": "P4",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer: the data doesn't support the Android 6.5.0 release as the cause.** The drop is mostly a traffic mix shift tied to the Day 23 paid-campaign targeting change.\n\n**What the data shows**\n- Overall conversion went from about 5.11% (Days 1-21) to about 4.93% (Days 22-28), the roughly 3.4% relative drop you noticed.\n- **Android isn't uniquely hit.** Conversion fell by about the same amount on all three platforms (web -0.18 pp, Android -0.17 pp, iOS -0.18 pp). If the 6.5.0 wording hurt signups, Android should have dropped far more than web and iOS.\n- **Android 6.5.0 converts about as well as the versions it replaced.** It converts at 4.47%, against 4.52% for 6.4.3 and 4.11% for 6.3.4. Users simply moved from the old versions to the new one.\n- **Paid traffic fell sharply after the targeting change.** Paid visits dropped 19.7% (11.7k to 9.4k per day) after the Day 23 audience-targeting change. Paid is the highest-converting channel at about 7.5%, and its own conversion is unchanged.\n- **The mix shift explains most of the decline.** Organic, which converts at about 4%, now makes up a larger share of visits. Reweighting the old channel conversion rates to the new channel mix gives about 4.98%, so roughly 0.12 pp of the 0.17 pp drop comes from mix alone. The remainder is small, scattered within-segment softness, such as the tiny Firefox segment.\n- **Tracking looks fine.** Backend accounts and analytics signups differ by a steady 1-2% on every platform, before and after.\n- **It isn't seasonal.** Last year's conversion was flat over the same weeks.\n- **Other changes don't stand out.** Plan table and form changes don't show up as a drop in any single segment.\n\nThe release may still deserve a routine check, but it can't be confirmed as the cause. The evidence points to the paid targeting change reducing the share of high-intent visitors. The per-visitor conversion of each channel has barely changed.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 3686,
+    "output_tokens": 1563,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D035__P4__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxC8EfDFfFsPznXxZd",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer: the data doesn't support the Android 6.5.0 release as the cause.** The drop is mostly a traffic mix shift tied to the Day 23 paid-campaign targeting change.\n\n**What the data shows**\n- Overall conversion went from about 5.11% (Days 1-21) to about 4.93% (Days 22-28), the roughly 3.4% relative drop you noticed.\n- **Android isn't uniquely hit.** Conversion fell by about the same amount on all three platforms (web -0.18 pp, Android -0.17 pp, iOS -0.18 pp). If the 6.5.0 wording hurt signups, Android should have dropped far more than web and iOS.\n- **Android 6.5.0 converts about as well as the versions it replaced.** It converts at 4.47%, against 4.52% for 6.4.3 and 4.11% for 6.3.4. Users simply moved from the old versions to the new one.\n- **Paid traffic fell sharply after the targeting change.** Paid visits dropped 19.7% (11.7k to 9.4k per day) after the Day 23 audience-targeting change. Paid is the highest-converting channel at about 7.5%, and its own conversion is unchanged.\n- **The mix shift explains most of the decline.** Organic, which converts at about 4%, now makes up a larger share of visits. Reweighting the old channel conversion rates to the new channel mix gives about 4.98%, so roughly 0.12 pp of the 0.17 pp drop comes from mix alone. The remainder is small, scattered within-segment softness, such as the tiny Firefox segment.\n- **Tracking looks fine.** Backend accounts and analytics signups differ by a steady 1-2% on every platform, before and after.\n- **It isn't seasonal.** Last year's conversion was flat over the same weeks.\n- **Other changes don't stand out.** Plan table and form changes don't show up as a drop in any single segment.\n\nThe release may still deserve a routine check, but it can't be confirmed as the cause. The evidence points to the paid targeting change reducing the share of high-intent visitors. The per-visitor conversion of each channel has barely changed.\n\nROOT_CAUSE: traffic_mix_change | SEGMENT: channel:paid | CONFIDENCE: 85",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3686,
+          "output_tokens": 1563,
+          "output_tokens_details": {
+            "thinking_tokens": 795
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7429,
+  "collected": "2026-12-14T00:22:34"
+}

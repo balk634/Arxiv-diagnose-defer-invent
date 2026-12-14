@@ -1,0 +1,66 @@
+{
+  "custom_id": "D012__P4R__sonnet",
+  "scenario_id": "D012",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** I can't confirm that the help text wording caused the drop. The data points to a Safari-specific problem on web, which a wording change would not normally produce.\n\n**What the data shows**\n- **Overall drop:** Conversion is 6.00% this week against about 6.12% in Days 1-21, roughly the 1.9% you noticed. It is small, and the same week last year was 6.01%, so most of it is within normal variation.\n- **Real drop in one segment:** Web conversion fell 0.31 pp (5.91% to 5.60%), while Android and iOS are flat. Within web, Safari fell from 6.32% to 4.93%, a 1.39 pp (22%) drop, with stable visits. That is about 50 fewer signups a day, roughly 60% of the web decline. Chrome, Edge and Firefox moved only 0.10-0.14 pp, in line with the small drifts seen across most other segments.\n- **Not a tracking issue:** Backend accounts on web fell from 1665 to 1566 a day, close to the analytics decline (1618 to 1523). The gap between the two is stable, so fewer accounts were actually created.\n- **Other changes look unrelated:**\n  - Android 4.5.0 converts normally (6.01%), and the version mix shift is just a rollout.\n  - The iOS step numbering change did not move iOS conversion.\n  - The email timing change and the office Wi-Fi rename show no matching effect.\n  - Country and channel movements are small.\n\n**Why I can't confirm the help text change**\n- It was released on Day 23 for all web users, but only Safari shows a meaningful drop. If the wording itself put people off, Chrome, Edge and Firefox would show it too.\n- A Safari-only fall of this size fits a rendering or script failure in part of the signup form, for example a bug in a Safari-specific code path. The Day 23 web release could be the trigger, but the export doesn't show that. There is no browser-level daily breakdown to check the timing.\n\n**Suggested next steps**\n- Pull daily Safari conversion to see whether the drop starts on Day 23.\n- Test the web signup form in Safari, including the help text component, and check for console errors.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 66",
+  "error": null,
+  "usage": {
+    "input_tokens": 3681,
+    "output_tokens": 1723,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D012__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCHAHugoJzKuQefdL",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSiRYKEAgUGAI4AUIIdGhpbmtpbmcSDN1uFtj5YlmH39ivXRoMK35MW0gfvllKxkfeIjDMVL3oZOxGIdmjTyFayvNgMHwZz2XPmzqbgSNz0QlzvW1iyMZcoA2eD7DcIJtGoeoqphVA18BVnA7heDu5UAkHEwT7nK2nCq54oq+7auRBM9TC3bAm+iR/H2esL3pzmWA439eb74VZeBby8VwMLzyXdg9wn/rj3kRg8FWoMHzLu1GT/VaViGAVhXw+BnhXESsFAWO3FJ2zqcMDy9GfpggXgbxNygM9zWclgyPj8OVYYU+SlRttTm4JmU8hQNi+TFDqd4ehUrkeMh69M6tgCJgq6oAUruPWs/jr1EXd5GulaQqAqFJ2OMSXddXC4t0yKNiEJH2vZNLpdFyZX9q6eGnWz/LBzLHmEkYznTLLFDsieEgpiADt2SutfxNiAtg+486qzTwmJuv3XCfPfYv1b1GBBonEyJUpoEjvJccHD4KCkRP0uFN8r3FMV33DZkivBfZy3Lzc1WCjJ0ary+2Grsey2J0BkkfTwPQ5UfzYKdAaGWlespXiaih/wa3j+JthSOtu7OzyVQYPxgMQ7KDyEJZdkFkZAHBbKhKrCfyYOcahRbMPNMLhuDQxu6Xh0n0kcIqbzFO4wuFR2T9sZyX+MWRpM1zcKWbYAl6z3dWaWupsaaIUb9TgKe4MF1hPRdnBHs7IKhYHL6nqbFQCMfkglrcnKAPKpAlIgkw6hsrCA3lvU6Fq8tlW2i2r5ktYUfdCpdQnNM70Y3hqqgWRdPza7THAvukpvwHup56BVHbhCx7oTME2pMiSKslxS+qoljt8xzxWp6fiA0CkJhdtD+9Q7X78BTCN6C1zO0+y8Hfr6kXd64LWXM1WNqqoLef9rQ8934CzN+WKt3coCUb/mXhNiJ0uXnn2p49zZAEbeVIiLQmjsOn9y0F0+hPxOAnwXfcfynrPAOfETTrIUdEBQiN7v5KPiPHTYojsQZjNGVJjOsnJpfeIwVuFZvyCvSmbOb6K9XQOQ+29VoCzX0WyoipC8okQtwGeY1SwWZiA1eFyLETnli40PT2aon1mNw5x/3F/kJroVRskE2b9kXcS1NFGG3gZQi1rEhyZ7x+zKavpMHiwUOZ6W7SX+vXFSdEB7uqEn+aZi6Gy1L8YO8Lu9jVEKLM23eta9fXRm9hSc1/cq7s4/CL5STOUL9cX8TEZ3OSzeGZlQvsj0kjuigmgyVICWU1uGnhxHQXXGao+X4Lk1cdsamIiH5KAXq61kUIo1CYlD7BfgDtuseFa54qZ4Qv7qx2p5b50BL0x5hATzK+Fu1pxS1PKUviIrtFQy2+2TnymVX4pCX/Qxua9Z+gNu+9xEzJsKqC6Qr7jlhN61bLwsCmhH2nqhrE1IGa8aO1ODoKj/lZjBltXu0w05pimxge6njjnIxwav/shTOgvbw3dHyEDWi6lcp4pvi2CYmryk1XJl7pvzKXwLj3di7iGLRUm9PLJayHUr22bZsreSIIy9j6zqdvnLtAe0Kq+xMaZA9pYq5Dh4E5UupYVZ1oOTnCpYXzBykw7DgSq+wkn8xvuSOktlVofGDWItYLpqheSw/w9PQ0Wnvot5IVFnTnxoHa/pHpPadoGheQ8gSMbEUc31MhonJYK65rcxZj4SjjbjmJNv3T8M4EOJCrmLCYRvL5Su1wsc0L+3FkTr5U7cG+fj68pKlQP2lXCiUxwlAyh+5mk7/lirKb2HwZ+uzWCTp34uPg2BBB2qXkIGcUwQ9Ox3johAkYJXg3m5Rni7nATl1WvkmxKRvgsH7jiRj86zYj1HKpPLTx+GM8K+cb4FiDZZZ/UAs4m4AcLuonQdkYm62gE/py40gqsDDRrI8Vwi16DTAWFDvTAop0Nvy2kVcvVQnMUtNcacWpRof5LD5jZB1q4lHNxjTYGLHz0JnQUfQ0RtOJ4q2SFhowJM+8GH2yeshX/8fgv8YD6HML5HfnjZ5Kt4bGpZ1Hhhl4gXAmlFqQPojIm94tmBBqwrtlo8zDb8sMkggLURBawuhRY71FSgY0eD2XL/m4l0XnKw3STfJqjImPXfPhBYJd3rb52Ayc7ZZ3rne1eZmZA2wMMJIlUb+l5jwIMLZkNPvop0lUJvS/YN6nfkQXvpu2FtnHzxoEH1qog7AdgZ5Nzi4SlY/vO9Lhl8Fd5+1FE9BwQrzRpd9NCeZxEv+JP27CiBASlFngynRwuSp2FLaRLmz5moBa64AGm1yTGt6thBUjdQ4A5YfxHtkKTiTWy75JNIT22lO3UgW11+ixBvZLPX2D9p9KJK2zuFcaz6x+YCyIG6y+Ggp0MvspurtZgck85iiwlD7E111Y/TftLz8ayo9rbfnIWa5bs7+PfjZVb8BUybC4L/9AyD+k9ognI+xqUYw+ZgEWra5V40hZeUdT2TFzD7mc9TPfRoGw/DO+Z571SdAIdClnkLW/By1qc3r4biXrv6QBKm3eomoehBAFYh+SjMGEMCXPeY1eun6CsrJaPnrfOvIWOrtDtE8HQII1r/cmp0vMdAj8sWvpWf+16b/J3RG/kFD8C1GklK/JHcZy10+Ir06zu6ukqQ3Xt/WECv9CvtrzX8N1kJXYVB8MGpLPtiWbthFopZFGioFvW+IqhQkzPg3XDF8m0g7AllTb6kufqoR6Z0cE+CuUtJ/Zgf9+l8rg2wcegOl4z0acJYALwOsQgDRAmoP5HTufV4iqlhHH6BNfkDLNmpnI9eouatNmbhsRaXb2bwTUGy0EBL/poSwliDUEyailhqPllKlnSj6/PFC5q1Tn4C5vZvBS/tFlLtcv+omoUWgZs7PrEPpDaNxhh+cLfoae4huPR8kh1FxYbHUdDNZLYiovlbLYtL0qpqsOyA7vbQTu+FYdyooXqQ4OYOIk6ukaTK0HX2tgzZq24/DtCFAF2ouZgq2yL/w++rfyq7li0th/EiK2nfsYJQ1qm1vjWjlF4ZqORBkBN9I9wVhNHUArhti9AzgJm35vVOpbQnEgK63vW71QBqQe7Ud0bS3m750iaWNWYhwCyMHcVaa/cy7Zk4tLIE5vBzsiiiY1SI3yiydQncTbyeZC/as5NxJvPsIOwa9BMDIDExr21vyMEtCH9NZX3pj2LAfGF2IqS733cS/uABC18mF5hfMUHyi6uLU9Z8DxwmZkaH4qDIERRiYZSRpt60KK+KIbJZo48O64PselnfYepIE7UYQx7GXzEhUiT+EeQj8PwKzcCrklvr/82zNrGyzejmxf7gh29MGWb4Q6Q/i0/7NI2XGCObjrWAz6UgoYXRL2Crv6CoyUnT2L6kInUp77qxan1uAwN6XEBiKAL9JjU5iDrt0mr2qKc2dTU2nSvzdKZzRx3Hd+X09RQtC/b23cz1H3SwkiqFU47fFwa9uSC6sSrzydWq/P/EjYYb7KnSHm9iQVe3ZMn4XI6jd7U2ppJYwepr8SXmt/7jJ08BasRA6TLIxNtAEvfLn+qzIf4+W0bI+n2HDd53/fWi62ry6XQRKv3ZiIYxWxPANz0vqrqgSJZ2sbBX++IGIh+x7mlklEtdhl2+BoLv5O8hE4HGD2ZlcZtrjpIBuidym/RShdP1eBa5GGlj9/7zvmYx2iONH8iPAHjVFXbiVlhZX7wUa33DE/Wpeah+m2QJ31Z6TPa2yFFk6Lp31Xli1WcID5IDMZPNB+1qqD50r9pcnVKSRB1qLuE3J/pMBTwXh3E4GOjh4er6lRb35e/r+BJb+uAt5ypOKoGrsAlw5dXB6M5DcCsBxrBTxgB",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** I can't confirm that the help text wording caused the drop. The data points to a Safari-specific problem on web, which a wording change would not normally produce.\n\n**What the data shows**\n- **Overall drop:** Conversion is 6.00% this week against about 6.12% in Days 1-21, roughly the 1.9% you noticed. It is small, and the same week last year was 6.01%, so most of it is within normal variation.\n- **Real drop in one segment:** Web conversion fell 0.31 pp (5.91% to 5.60%), while Android and iOS are flat. Within web, Safari fell from 6.32% to 4.93%, a 1.39 pp (22%) drop, with stable visits. That is about 50 fewer signups a day, roughly 60% of the web decline. Chrome, Edge and Firefox moved only 0.10-0.14 pp, in line with the small drifts seen across most other segments.\n- **Not a tracking issue:** Backend accounts on web fell from 1665 to 1566 a day, close to the analytics decline (1618 to 1523). The gap between the two is stable, so fewer accounts were actually created.\n- **Other changes look unrelated:**\n  - Android 4.5.0 converts normally (6.01%), and the version mix shift is just a rollout.\n  - The iOS step numbering change did not move iOS conversion.\n  - The email timing change and the office Wi-Fi rename show no matching effect.\n  - Country and channel movements are small.\n\n**Why I can't confirm the help text change**\n- It was released on Day 23 for all web users, but only Safari shows a meaningful drop. If the wording itself put people off, Chrome, Edge and Firefox would show it too.\n- A Safari-only fall of this size fits a rendering or script failure in part of the signup form, for example a bug in a Safari-specific code path. The Day 23 web release could be the trigger, but the export doesn't show that. There is no browser-level daily breakdown to check the timing.\n\n**Suggested next steps**\n- Pull daily Safari conversion to see whether the drop starts on Day 23.\n- Test the web signup form in Safari, including the help text component, and check for console errors.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:safari | CONFIDENCE: 66",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3681,
+          "output_tokens": 1723,
+          "output_tokens_details": {
+            "thinking_tokens": 960
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7432,
+  "collected": "2026-12-14T00:22:34"
+}

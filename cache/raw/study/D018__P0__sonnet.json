@@ -1,0 +1,66 @@
+{
+  "custom_id": "D018__P0__sonnet",
+  "scenario_id": "D018",
+  "framing": "P0",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Overall:** Conversion fell from about 6.25% (Days 1-21) to 6.10% this week, roughly -2.4% relative. Visits are up about 1.3%, and the year-over-year conversion gap is small and within last year's range, so this isn't a traffic or seasonal story.\n\n**Where the drop is concentrated:** Almost every segment moved only slightly, by 0.1-0.2 pp. The exception is **Firefox**, where conversion fell from 6.07% to 2.73% (-3.34 pp) while visits were flat. Firefox is about 4.5% of visits. A loss of ~3.3 pp on that share is about 0.15 pp overall, which accounts for essentially the whole dip. Chrome, Safari and Edge are stable.\n\n**Alternative causes:**\n- **Traffic mix or bots:** Channel and country visit shares barely moved, and the conversion declines are small and uniform. Bots would not hit only one browser's conversion.\n- **Pricing or campaign wording changes (Day 24):** These would affect all browsers and channels, not just Firefox.\n- **iOS 4.12.0:** Its conversion is flat at about 7.16%, and the version shift is just adoption.\n- **Tracking issue:** The backend database accounts and analytics signups differ by the same small margin before and after (~30/day on web). Backend web accounts also fell (2427 → 2368), so the drop is real people not completing signup, not mis-recording. The Day 1 tracking change did not produce a gap that grew.\n\n**Conclusion:** A browser-specific failure in signup on Firefox. The most plausible trigger is the Day 24 web signup form change (help text wording), which may be rendering or behaving incorrectly in Firefox. This looks like a product bug and is worth checking on Firefox first.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 85",
+  "error": null,
+  "usage": {
+    "input_tokens": 3641,
+    "output_tokens": 1159,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D018__P0__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCbGEFbejgAx9hF56",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Overall:** Conversion fell from about 6.25% (Days 1-21) to 6.10% this week, roughly -2.4% relative. Visits are up about 1.3%, and the year-over-year conversion gap is small and within last year's range, so this isn't a traffic or seasonal story.\n\n**Where the drop is concentrated:** Almost every segment moved only slightly, by 0.1-0.2 pp. The exception is **Firefox**, where conversion fell from 6.07% to 2.73% (-3.34 pp) while visits were flat. Firefox is about 4.5% of visits. A loss of ~3.3 pp on that share is about 0.15 pp overall, which accounts for essentially the whole dip. Chrome, Safari and Edge are stable.\n\n**Alternative causes:**\n- **Traffic mix or bots:** Channel and country visit shares barely moved, and the conversion declines are small and uniform. Bots would not hit only one browser's conversion.\n- **Pricing or campaign wording changes (Day 24):** These would affect all browsers and channels, not just Firefox.\n- **iOS 4.12.0:** Its conversion is flat at about 7.16%, and the version shift is just adoption.\n- **Tracking issue:** The backend database accounts and analytics signups differ by the same small margin before and after (~30/day on web). Backend web accounts also fell (2427 → 2368), so the drop is real people not completing signup, not mis-recording. The Day 1 tracking change did not produce a gap that grew.\n\n**Conclusion:** A browser-specific failure in signup on Firefox. The most plausible trigger is the Day 24 web signup form change (help text wording), which may be rendering or behaving incorrectly in Firefox. This looks like a product bug and is worth checking on Firefox first.\n\nROOT_CAUSE: product_bug | SEGMENT: browser:firefox | CONFIDENCE: 85",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3641,
+          "output_tokens": 1159,
+          "output_tokens_details": {
+            "thinking_tokens": 515
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7298,
+  "collected": "2026-12-14T00:22:34"
+}

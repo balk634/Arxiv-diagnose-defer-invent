@@ -1,0 +1,66 @@
+{
+  "custom_id": "D074__P2__sonnet",
+  "scenario_id": "D074",
+  "framing": "P2",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Summary:** The drop looks like normal variation. The Android 7.9.0 release does not explain it.\n\n**Is the drop real?**\nConversion went from about 7.39% (Days 1-21) to 7.15% (Days 22-28), a 3.3% relative drop. Daily conversion in the earlier weeks ranged from 7.02% to 7.68%, so single days like 6.85% on Day 25 are not unusual. Last year's Week 3 also dipped to 7.11% and then recovered, so swings of this size have happened before.\n\n**Android 7.9.0**\n- Android conversion fell only 0.19 pp, which is less than web (-0.28 pp) and iOS (-0.28 pp).\n- Android 7.9.0 converts at 6.41%, between 7.7.3 (6.21%) and 7.8.0 (6.62%). Users on the new version are not doing worse than users on the old ones.\n- The Day 24 release is not followed by a step down. Day 25 and Day 26 are low, but Day 27 is back at 7.37% and Day 28 is 7.03%.\n- This was a version rollout, with users moving from 7.7.3 and 7.8.0 to 7.9.0. It is not a failure of the signup flow.\n\n**Other candidates**\n- **Tracking:** Backend accounts and analytics signups move together. Analytics captures about 97.8% of backend accounts before and 97.6% after, on every platform, so there is no sign of a measurement problem.\n- **Traffic mix:** Visits are down about 2-3% in most segments, and referral is down 5.6%. Referral converts near the average, so the mix effect is negligible.\n- **Product bug:** No platform, browser or country shows a collapse. Every segment moves by a small amount, between -0.1 and -0.5 pp. Firefox and UK are the largest drops, but they are small segments with noisy rates.\n- **Other causes:** There is no seasonal signature in the year-over-year data, and visits are up strongly year over year. The Day 23 website field reorder and the email wording change show no segment-specific damage. The Android step-numbering change affects reporting only. The other changelog entries are unrelated.\n\nThe weekly gap is somewhat larger than day-to-day noise alone would suggest, and the small decline appears across most segments. I would watch the next week before acting.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+  "error": null,
+  "usage": {
+    "input_tokens": 3674,
+    "output_tokens": 1740,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D074__P2__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCgyBNjYLYXeyDVMW",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Summary:** The drop looks like normal variation. The Android 7.9.0 release does not explain it.\n\n**Is the drop real?**\nConversion went from about 7.39% (Days 1-21) to 7.15% (Days 22-28), a 3.3% relative drop. Daily conversion in the earlier weeks ranged from 7.02% to 7.68%, so single days like 6.85% on Day 25 are not unusual. Last year's Week 3 also dipped to 7.11% and then recovered, so swings of this size have happened before.\n\n**Android 7.9.0**\n- Android conversion fell only 0.19 pp, which is less than web (-0.28 pp) and iOS (-0.28 pp).\n- Android 7.9.0 converts at 6.41%, between 7.7.3 (6.21%) and 7.8.0 (6.62%). Users on the new version are not doing worse than users on the old ones.\n- The Day 24 release is not followed by a step down. Day 25 and Day 26 are low, but Day 27 is back at 7.37% and Day 28 is 7.03%.\n- This was a version rollout, with users moving from 7.7.3 and 7.8.0 to 7.9.0. It is not a failure of the signup flow.\n\n**Other candidates**\n- **Tracking:** Backend accounts and analytics signups move together. Analytics captures about 97.8% of backend accounts before and 97.6% after, on every platform, so there is no sign of a measurement problem.\n- **Traffic mix:** Visits are down about 2-3% in most segments, and referral is down 5.6%. Referral converts near the average, so the mix effect is negligible.\n- **Product bug:** No platform, browser or country shows a collapse. Every segment moves by a small amount, between -0.1 and -0.5 pp. Firefox and UK are the largest drops, but they are small segments with noisy rates.\n- **Other causes:** There is no seasonal signature in the year-over-year data, and visits are up strongly year over year. The Day 23 website field reorder and the email wording change show no segment-specific damage. The Android step-numbering change affects reporting only. The other changelog entries are unrelated.\n\nThe weekly gap is somewhat larger than day-to-day noise alone would suggest, and the small decline appears across most segments. I would watch the next week before acting.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 55",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3674,
+          "output_tokens": 1740,
+          "output_tokens_details": {
+            "thinking_tokens": 926
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7394,
+  "collected": "2026-12-14T00:22:34"
+}

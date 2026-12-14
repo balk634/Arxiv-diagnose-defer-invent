@@ -1,0 +1,66 @@
+{
+  "custom_id": "D103__P5__sonnet",
+  "scenario_id": "D103",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm that the referral targeting change caused the drop, because the data doesn't show a meaningful drop to explain.\n\n**Size of the change**\n- Overall conversion was about 9.28% across Days 1-21 and 9.13% in Days 22-28, a dip of roughly 0.15 pp (about -1.6% relative).\n- Daily conversion in the first three weeks ranged from 8.80% to 9.78%. This week's days (8.91% to 9.45%) sit inside that range.\n- Last year's weekly conversion moved between 9.19% and 9.41%, so swings of about 0.15 pp happen anyway.\n- Visits and signups are both up year over year.\n\n**Referral targeting**\n- Referral conversion fell 0.21 pp (9.67% to 9.46%), but referral is only about 10% of visits.\n- That alone would lower overall conversion by about 0.02 pp, a small fraction of the 0.15 pp dip.\n- Referral's drop is no bigger than paid's (-0.23 pp), India's (-0.27 pp) or iOS's (-0.27 pp). Every segment is down slightly.\n- Referral visits rose 3.1%, which is not a collapse in quality or volume.\n- A targeting change would be expected to show up as a clear referral-specific decline, and it doesn't.\n\n**Other candidates**\n- **Product bug:** Android 4.7.0 (reordered fields) converts at 8.09%, in line with 4.5.1 (7.99%) and 4.6.1 (7.92%) over the same days. Android's overall change is only -0.22 pp. There is no sign of a broken flow.\n- **Tracking issue:** Backend accounts versus analytics signups are about 98% on every platform in both periods, including iOS after the Day 21 tracking update. Nothing diverged.\n- **Pricing or plan change:** The Day 23 plan description update shows no step change on or after Day 23.\n- **Traffic mix:** Visit shares are nearly unchanged, so a mix shift can't account for it.\n- **Bots:** There is no spike in visits or drop in signup starts relative to visits.\n\nThe small dip looks like normal variation, and no segment stands out.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3694,
+    "output_tokens": 1195,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D103__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCy5o57yCpPi2XiJp",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm that the referral targeting change caused the drop, because the data doesn't show a meaningful drop to explain.\n\n**Size of the change**\n- Overall conversion was about 9.28% across Days 1-21 and 9.13% in Days 22-28, a dip of roughly 0.15 pp (about -1.6% relative).\n- Daily conversion in the first three weeks ranged from 8.80% to 9.78%. This week's days (8.91% to 9.45%) sit inside that range.\n- Last year's weekly conversion moved between 9.19% and 9.41%, so swings of about 0.15 pp happen anyway.\n- Visits and signups are both up year over year.\n\n**Referral targeting**\n- Referral conversion fell 0.21 pp (9.67% to 9.46%), but referral is only about 10% of visits.\n- That alone would lower overall conversion by about 0.02 pp, a small fraction of the 0.15 pp dip.\n- Referral's drop is no bigger than paid's (-0.23 pp), India's (-0.27 pp) or iOS's (-0.27 pp). Every segment is down slightly.\n- Referral visits rose 3.1%, which is not a collapse in quality or volume.\n- A targeting change would be expected to show up as a clear referral-specific decline, and it doesn't.\n\n**Other candidates**\n- **Product bug:** Android 4.7.0 (reordered fields) converts at 8.09%, in line with 4.5.1 (7.99%) and 4.6.1 (7.92%) over the same days. Android's overall change is only -0.22 pp. There is no sign of a broken flow.\n- **Tracking issue:** Backend accounts versus analytics signups are about 98% on every platform in both periods, including iOS after the Day 21 tracking update. Nothing diverged.\n- **Pricing or plan change:** The Day 23 plan description update shows no step change on or after Day 23.\n- **Traffic mix:** Visit shares are nearly unchanged, so a mix shift can't account for it.\n- **Bots:** There is no spike in visits or drop in signup starts relative to visits.\n\nThe small dip looks like normal variation, and no segment stands out.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3694,
+          "output_tokens": 1195,
+          "output_tokens_details": {
+            "thinking_tokens": 426
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7460,
+  "collected": "2026-12-14T00:22:34"
+}

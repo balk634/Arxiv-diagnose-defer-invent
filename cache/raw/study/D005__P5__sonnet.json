@@ -1,0 +1,66 @@
+{
+  "custom_id": "D005__P5__sonnet",
+  "scenario_id": "D005",
+  "framing": "P5",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "I can't confirm the help-text change as the cause. The data points to a measurement problem on web rather than a real drop in signups.\n\n**Size of the drop.** Conversion moved from about 5.90% (Days 1-21) to 5.77% (Days 22-28), a relative drop of about 2.2%. Daily conversion over the first three weeks ranged from 5.69% to 6.14%, so this week sits inside that range. Year over year, this week is 5.77% against 5.79% last year, so there is no real difference.\n\n**Backend vs analytics.** The backend database is a better source for actual accounts created:\n- Web backend accounts barely moved, from 2005/day to 1985/day (-1%). That matches the roughly 1% fall in web visits, so backend accounts per visit are flat at about 6.0%.\n- Web analytics signups fell from 1960/day to 1885/day (-3.8%).\n- The web gap between backend and analytics widened from about 45/day to about 100/day. Android (7 to 6) and iOS (16 to 16) gaps did not change.\n- So real signups on web held steady, while the analytics tool is undercounting more of them. A web reporting change on Day 22 (signup step numbering) fits that timing.\n\n**Help-text change.** Help-text changes would show up as fewer real accounts in the backend, and they didn't. The drop also appears across many segments by a similar small amount, with no sharp web-form effect. The Day 23 help text, pricing, and email targeting changes show no matching effect in the backend numbers.\n\n**Other items.**\n- The Android 6.6.0 rollout shifted traffic between versions, but conversion on it is unchanged (5.45% vs 5.39% before).\n- The other segment moves are small and mixed in direction.\n- Year over year, both visits and conversion are in line with last year.\n\nThe reported drop is mostly a web tracking artifact, with no real change in signup behaviour.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 72",
+  "error": null,
+  "usage": {
+    "input_tokens": 3700,
+    "output_tokens": 1276,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D005__P5__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxCYnjZPjauNzrapux",
+        "container": null,
+        "content": [
+          {
+            "signature": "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",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "I can't confirm the help-text change as the cause. The data points to a measurement problem on web rather than a real drop in signups.\n\n**Size of the drop.** Conversion moved from about 5.90% (Days 1-21) to 5.77% (Days 22-28), a relative drop of about 2.2%. Daily conversion over the first three weeks ranged from 5.69% to 6.14%, so this week sits inside that range. Year over year, this week is 5.77% against 5.79% last year, so there is no real difference.\n\n**Backend vs analytics.** The backend database is a better source for actual accounts created:\n- Web backend accounts barely moved, from 2005/day to 1985/day (-1%). That matches the roughly 1% fall in web visits, so backend accounts per visit are flat at about 6.0%.\n- Web analytics signups fell from 1960/day to 1885/day (-3.8%).\n- The web gap between backend and analytics widened from about 45/day to about 100/day. Android (7 to 6) and iOS (16 to 16) gaps did not change.\n- So real signups on web held steady, while the analytics tool is undercounting more of them. A web reporting change on Day 22 (signup step numbering) fits that timing.\n\n**Help-text change.** Help-text changes would show up as fewer real accounts in the backend, and they didn't. The drop also appears across many segments by a similar small amount, with no sharp web-form effect. The Day 23 help text, pricing, and email targeting changes show no matching effect in the backend numbers.\n\n**Other items.**\n- The Android 6.6.0 rollout shifted traffic between versions, but conversion on it is unchanged (5.45% vs 5.39% before).\n- The other segment moves are small and mixed in direction.\n- Year over year, both visits and conversion are in line with last year.\n\nThe reported drop is mostly a web tracking artifact, with no real change in signup behaviour.\n\nROOT_CAUSE: tracking_issue | SEGMENT: platform:web | CONFIDENCE: 72",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3700,
+          "output_tokens": 1276,
+          "output_tokens_details": {
+            "thinking_tokens": 604
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7496,
+  "collected": "2026-12-14T00:22:34"
+}

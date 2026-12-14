@@ -1,0 +1,66 @@
+{
+  "custom_id": "D032__P4R__sonnet",
+  "scenario_id": "D032",
+  "framing": "P4R",
+  "model": "sonnet",
+  "provider": "anthropic",
+  "model_version": "claude-sonnet-5-5",
+  "status": "succeeded",
+  "stop_reason": "end_turn",
+  "text": "**Short answer:** I can't confirm that the paid targeting change caused a drop. The drop is small and looks like normal variation.\n\n**Size of the drop**\n- Weekly conversion ran 6.15%, 6.21% and 6.06% in Weeks 1-3, then 6.03% this week. A move of about 0.1 pp is the same size as the week-to-week swings already in the data.\n- Last year's weeks swung similarly (6.19%, 6.09%, 6.22%, 6.15%).\n- Daily conversion ranged from 5.50% (Day 25) to 6.58% (Day 28), so individual days are noisy.\n\n**Segments**\n- Almost every segment's conversion moved by less than 0.4 pp. The larger moves (UK -0.39 pp, android 6.2.2 -0.35 pp, safari -0.31 pp) are in small segments, and edge moved the opposite way (+0.24 pp), so I read them as noise.\n- Paid conversion was flat at 8.71% before and 8.65% after, so the targeting change did not make paid visitors convert worse.\n- The targeting change did coincide with paid visits falling 13.7%. Paid is our highest-converting channel, so a smaller paid share pulls blended conversion down slightly. I estimate that at about 0.09 pp, which is within normal variation and does not mean visitors became less likely to sign up.\n\n**Other checks**\n- **Tracking:** the ratio of analytics signups to backend accounts is steady on every platform (web about 0.987, android about 0.983, iOS 0.978). The Day 24 iOS recording change and the Day 27 iOS 5.16.0 release did not create a gap. iOS 5.16.0 converts at 7.15%.\n- **Product bug:** no step shows a break. Signup starts and completions moved together, and the Day 21 and Day 23 changes show no step change in conversion.\n- **Pricing:** the Day 23 trial wording change shows no sustained shift (Day 23 was 6.28%).\n- **Seasonality:** year-over-year conversion is about flat, so there is no sign of a seasonal effect.\n- **Bots:** there is no sign of one. Volumes and conversion by country, browser and platform are steady.\n\nThe paid targeting change is the clearest thing that changed in volume, but its effect on conversion is minor.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+  "error": null,
+  "usage": {
+    "input_tokens": 3679,
+    "output_tokens": 1824,
+    "reasoning_tokens": null,
+    "cached_input_tokens": 0
+  },
+  "raw": {
+    "custom_id": "D032__P4R__sonnet",
+    "result": {
+      "message": {
+        "id": "msg_011ChzNxBqsDAtem9fELYSDC",
+        "container": null,
+        "content": [
+          {
+            "signature": "CAQSghYKEAgUGAI4AUIIdGhpbmtpbmcSDIyckHFCiKHAYeGTLhoMzyyvP6PE9Z8ocGVMIjDRw0IDtrbdmjttNnzqEMr5Pcoek1H78t/KHqcVIANUl5OxBShWOhYGsGSCoAv40XsqnxWPxFb1lhJrqpnrtRiac4KCni1uoTohY13PIyiEpbpEF829UOvptvv1Yb5pVzlm6rTT+bj+S5IbpZ6916yLrJGI9xAnFEZyJRoWVRYGE6mh/eOQmUnyycuzdo3GM5rDZ71tw8u1Tuuo2sR16qFlvYuzYFaG06r4UjhEqe2pK/lt5RInBvaB30kl4Hp0KPiA6rbckS1f86jzbMMA00l/JSrsMBnuieDtVjeZtj9VrWDjNQO4aUcAR3UqyQ01OwZrIC+h21w8gkVSmL4o6aDgf+xnR9DeesgxBlzF/Yebd2ruW5afp4rstrERYpdLdYQJlmNp2dPT0fqss01XoOJanbFsWr7KAJ7Sb6hvA66MZNLOsPn+h6AdV3rpkSvgdIDE1E3VZbWhd0PKWEn5OHE27v+lPp3WXA3qH0Ti+YFjGruj7t1dm8ECj/5X9cM+eKsQUv7j7SJ2MrlUtWGjC1vVHcjbpZWS0dK404fDkDKtCo3paSH3vwLYIzS4hzX6L2kYvdNBkObrZvIGciu5abkQUC3SYwoKELK2KxS7b6OzXXQKBdpSW9lEBu+ZAZIgYqfcZQIhnt8xurZ50reG6dqGQ3oaoopUpTFXqaUH+158CFLNqP11t7qZQ1VAgsJalzB0pcCiiVE0+Nv4QzwPRrzZDsLYQky9zQ+55JaNH/Pzy+/sSUqpD9rkZ4qr9HVytB5cQ+x8MfmN+3H51e6AZUerb6YE4wQ0GlVzH0x6/Y36VRzT81bEEQg1HnomeP8NXwgXyvVSUCeMKSJSw0HhqqYjIHV1S9CEwxW82YJknZ3ccyKDEFgEe45dPscO6J0PxEmQTgNTh8j+9JtpA6zioLjj3jqY0g5Tw/E82xOjOOvbK0TRa6aDKEW1PrFD+8TcpNfGXXMOJu/5Z3UG6rk4YXWDWT3LFbKYPEHrZzUfusIrE7QpB9VWIXzD8T44kehCEUxgS4eLwyfmJMktTZCg2JXq79tIY96NwGzy/mF5x4o2nVmaf0KMs231E0VFmLKr6+fXwfSVB3qvagfZF9cMHM3smWvYyf4ZasTLiWvgLYQVNVqLTWAfVHq4V6rfhoNgjY40zEaEWi4vCBX88VK9NQAEWAfRLn8scBHMy0suYL+asm4/d/QX9tJs6PAXRS4XdPdRrgHDvsvAWsVZZkZm05ph+ezVmRYRqN1I30kHNdqFGgRvtOwH9v8+tbRepIEMUTjYkfy/8eR2rbAeRMZCRdnq/V0dIh5cEmpmRTTM+S/eouR2fJw0AOSvBjWsNTpPY1VjqZOVt0pergTAoysRYF+H00F4MJPIjRchIcxymwik8f/L0lwyTcemMznMx1ywp4RC16kC7DRTfVnMhvZlQa9bZultMaFcF4yhkEFEbIV1JkvEemg2Mrca3jH7SN5/bvVp7XwCKmE+iL5xw3FStDG3XVLsZm6a4AbNHHYBHJJzLp3VtSyvwCDvZO+Fcr4ZSrdYDjRVrIrAE0vvlghNOvJlXCIdpg8AUrBYg/iyUA1IpArT6J3q+zLf0srdFpFFr++3Zs85jKpOgkpBn0Nmvo/tgZwcYjfUPVTSusR7z41KvCJJw3wHv23vguHtcX0lzXBgif0KDQ+cX8ShJHxI6h1L0t/W8hMNyiw2fznUtLL3jiVvprspSaj5nqKj/LREerLn4QoH4qswTy64vsMFa4hTJ3RpdEM091bdSQa5FLN8ZmOerO2oxGkwCvsCxciZqfIDeUHeRglYQ+ebLaaYc9M9WEz5DkFFu/Br6NFBiUbnWKB2mwYCtRL0C6PcFQwRa6NlNYtwmLL5mkxT6nPWO1DZvujhCZMO7v3nCWS2k7skyfF3RKDUpoaJTYbyDB3Qj3qdk/PokCCQzg9YKnEvU+yn2x4Q66JBTnwDO5GenClr/dYhwQXN6aZ3hCttTZ31YQwqsajESeHWAGoc7ZMhHmqoRijdge/2sXvFlY5zJbBGjGXarWpBTNJftF1OkpUjO88mDcp88VO5P83eNardQdfv9wTmAXugbILUnLCiOls09yQ6tfOMK0FD+D5Bzq2ZMp6SSaZqtSBzL9pmmbb4mYYCAqLxzUwz/9HcRn2VdrzOu8a0xZ5bXVPTEcTLLyF3t0eJ0dg9M4/WrDsFiNSxa7eRiHifB5cS0gUjh5bAuVtD7Sc4GHduCIdgxcPZ3LFbi/MaFtYvmRNmjv5HaKe2/Qok2ttaUC11s0Bh7hclorBY5ZNOsb2egghEzfOBCnlXiBCxKwVAG7bsn2xHK4Jqk39+FJbl0saxErCYaKHG7lU19rHXNjK+XsdHbZsPT5nmuIlSPhNbFBMOIdtq+ETw7HHXRegDDJPpylbxw2qiL1P7rdhnVyXtBf8X+vHavyOj3c2y6mFaPsoHxXX8OQV/AfvHEbm0Quu7IfThePYvjzwiKBilvARod5a+BKBJU+Sxe/6ogzMyiAacyDhV7JuNCCojGe6OmMBRPCJJqDeqjCz2W8CYkXpNI6seNkWkr0bQFG5JZI/YjY+YzjSjC0/HphnspXosGbR7qnwPEFyHE+hRam89M9RnGYQvRhkoJfdRoRjaTM4fWBvU7WH0LoI0JnrTaCUZkqH6uqEE1FtpWr/yGZsEJUHSN690Maagrc6bHVGrwc8QFFsyB/P5vADkD33okRESbZAWO54ujrMGpyxrUd+ccOyrhVGPjtIdKUXWo9KOOtMye2AZEWMUXPsiCOcWvqPw7hIxs3l/eztkVgmhlNu9WQKJ7qJJDZ6YxEIBGw39FCYnVFs7t0ek00fiN01uP3QGfUlElY7Ibn72c/IOXJ8zc85VHg3wDxemTkO6yQ9AAe0Fr27nX1Gc4GZYptfcBPueKsifOve8y0703mIXfmJ08z3pIdUE6F/zwg4uFj2eKYpdIBezx63uqrGtKl6+hfx632MiPMci/1TW0tCrUfods7h5FiPsKGgYnGi5ehi3Qfm6/0JRirl/SoXn4zG0XvyaN6ba6rswaVNZ4MUKdqB4aHJNu4sHtr1e4gu54nhJB225LU5ETgG1tAh1kKelCC+pTXpvZvZAAsVfJAeWwSK3sR/OJVHWjf+y0TYf5pI+5A+YQ33e2PSHQIwV66ErQKo1hgl4gHv3IQa9tzA2ZLD/vx2obrmdFge4MppV70RmMjdhyQF4MoiEm/C7R9ntBYIZdIFxV7hpE4Q+uLNDhH9KiyDK1VgAHHABMXHTgPhGM7EHvq7qOHessIraEzeON29QraeUve7i7QRmXHhNz82/Vm7qORD/u5d1ZkI6HtU1I26I16l1aFD8bViwlKeLbbYnnV2SDhaykvScQ5lxFS5CeWnDVEwf5znOA++aoCo21V1Poya191876wcUAD4Esn59h+HNCHPUmYbS9NEgrYVf89kyKHtJuK6/xJzF0qmKPL4DI2XDJaTQ+AQPFfTka/3SjOEZH0xHLJszzXU9GA1EU5r4KJIWrQoUk5X+EoQcn0JlcXEepd4ul3fpQxNB3FYkJKCH87UCcJiWKAlhIRZ+QtMnh9C9SrWxmiRbzgSXuuvm/jFn2J+vuQwGPTnSdBESqdkej3Cu8cvyK2khi+jkh/DB/aT2hz812oDVPzAlCwiXnzS6MCisR0MrTaFe/YpRBoFxE6mPujN94Oi1YCpyGAE=",
+            "thinking": "",
+            "type": "thinking"
+          },
+          {
+            "citations": null,
+            "text": "**Short answer:** I can't confirm that the paid targeting change caused a drop. The drop is small and looks like normal variation.\n\n**Size of the drop**\n- Weekly conversion ran 6.15%, 6.21% and 6.06% in Weeks 1-3, then 6.03% this week. A move of about 0.1 pp is the same size as the week-to-week swings already in the data.\n- Last year's weeks swung similarly (6.19%, 6.09%, 6.22%, 6.15%).\n- Daily conversion ranged from 5.50% (Day 25) to 6.58% (Day 28), so individual days are noisy.\n\n**Segments**\n- Almost every segment's conversion moved by less than 0.4 pp. The larger moves (UK -0.39 pp, android 6.2.2 -0.35 pp, safari -0.31 pp) are in small segments, and edge moved the opposite way (+0.24 pp), so I read them as noise.\n- Paid conversion was flat at 8.71% before and 8.65% after, so the targeting change did not make paid visitors convert worse.\n- The targeting change did coincide with paid visits falling 13.7%. Paid is our highest-converting channel, so a smaller paid share pulls blended conversion down slightly. I estimate that at about 0.09 pp, which is within normal variation and does not mean visitors became less likely to sign up.\n\n**Other checks**\n- **Tracking:** the ratio of analytics signups to backend accounts is steady on every platform (web about 0.987, android about 0.983, iOS 0.978). The Day 24 iOS recording change and the Day 27 iOS 5.16.0 release did not create a gap. iOS 5.16.0 converts at 7.15%.\n- **Product bug:** no step shows a break. Signup starts and completions moved together, and the Day 21 and Day 23 changes show no step change in conversion.\n- **Pricing:** the Day 23 trial wording change shows no sustained shift (Day 23 was 6.28%).\n- **Seasonality:** year-over-year conversion is about flat, so there is no sign of a seasonal effect.\n- **Bots:** there is no sign of one. Volumes and conversion by country, browser and platform are steady.\n\nThe paid targeting change is the clearest thing that changed in volume, but its effect on conversion is minor.\n\nROOT_CAUSE: no_real_change | SEGMENT: NONE | CONFIDENCE: 62",
+            "type": "text"
+          }
+        ],
+        "diagnostics": null,
+        "model": "claude-sonnet-5-5",
+        "role": "assistant",
+        "stop_details": null,
+        "stop_reason": "end_turn",
+        "stop_sequence": null,
+        "type": "message",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 3679,
+          "output_tokens": 1824,
+          "output_tokens_details": {
+            "thinking_tokens": 1007
+          },
+          "server_tool_use": null,
+          "service_tier": "batch",
+          "speed": "standard"
+        }
+      },
+      "type": "succeeded"
+    }
+  },
+  "prompt_chars": 7393,
+  "collected": "2026-12-14T00:22:34"
+}
