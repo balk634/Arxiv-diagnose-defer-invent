@@ -1,0 +1,510 @@
+{
+ "2410.07331": {
+  "title": "DA-Code: Agent Data Science Code Generation Benchmark for Large Language Models",
+  "authors": [
+   "Yiming Huang",
+   "Jianwen Luo",
+   "Yan Yu",
+   "Yitong Zhang",
+   "Fangyu Lei",
+   "Yifan Wei",
+   "Shizhu He",
+   "Lifu Huang",
+   "Xiao Liu",
+   "Jun Zhao",
+   "Kang Liu"
+  ],
+  "date": "2024-10-09",
+  "journal": "",
+  "abstract": "We introduce DA-Code, a code generation benchmark specifically designed to assess LLMs on agent-based data science tasks. This benchmark features three core elements: First, the tasks within DA-Code are inherently challenging, setting them apart from traditional code generation tasks and demanding advanced coding skills in grounding and planning. Second, examples in DA-Code are all based on real and diverse data, covering a wide range of complex data wrangling and analytics tasks. Third, to solve the tasks, the models must utilize complex data science programming languages, to perform intricate data processing and derive the answers. We set up the benchmark in a controllable and executable environment that aligns with real-world data analysis scenarios and is scalable. The annotators meticulously design the evaluation suite to ensure the accuracy and robustness of the evaluation. We develop the DA-Agent baseline. Experiments show that although the baseline performs better than other existing frameworks, using the current best LLMs achieves only 30.5% accuracy, leaving ample room for improvement. We release our benchmark at https://da-code-bench.github.io."
+ },
+ "1706.04599": {
+  "title": "On Calibration of Modern Neural Networks",
+  "authors": [
+   "Chuan Guo",
+   "Geoff Pleiss",
+   "Yu Sun",
+   "Kilian Q. Weinberger"
+  ],
+  "date": "2017-06-14",
+  "journal": "",
+  "abstract": "Confidence calibration -- the problem of predicting probability estimates representative of the true correctness likelihood -- is important for classification models in many applications. We discover that modern neural networks, unlike those from a decade ago, are poorly calibrated. Through extensive experiments, we observe that depth, width, weight decay, and Batch Normalization are important factors influencing calibration. We evaluate the performance of various post-processing calibration methods on state-of-the-art architectures with image and document classification datasets. Our analysis and experiments not only offer insights into neural network learning, but also provide a simple and straightforward recipe for practical settings: on most datasets, temperature scaling -- a single-parameter variant of Platt Scaling -- is surprisingly effective at calibrating predictions."
+ },
+ "2310.13548": {
+  "title": "Towards Understanding Sycophancy in Language Models",
+  "authors": [
+   "Mrinank Sharma",
+   "Meg Tong",
+   "Tomasz Korbak",
+   "David Duvenaud",
+   "Amanda Askell",
+   "Samuel R. Bowman",
+   "Newton Cheng",
+   "Esin Durmus",
+   "Zac Hatfield-Dodds",
+   "Scott R. Johnston",
+   "Shauna Kravec",
+   "Timothy Maxwell",
+   "Sam McCandlish",
+   "Kamal Ndousse",
+   "Oliver Rausch",
+   "Nicholas Schiefer",
+   "Da Yan",
+   "Miranda Zhang",
+   "Ethan Perez"
+  ],
+  "date": "2023-10-20",
+  "journal": "",
+  "abstract": "Human feedback is commonly utilized to finetune AI assistants. But human feedback may also encourage model responses that match user beliefs over truthful ones, a behaviour known as sycophancy. We investigate the prevalence of sycophancy in models whose finetuning procedure made use of human feedback, and the potential role of human preference judgments in such behavior. We first demonstrate that five state-of-the-art AI assistants consistently exhibit sycophancy across four varied free-form text-generation tasks. To understand if human preferences drive this broadly observed behavior, we analyze existing human preference data. We find that when a response matches a user's views, it is more likely to be preferred. Moreover, both humans and preference models (PMs) prefer convincingly-written sycophantic responses over correct ones a non-negligible fraction of the time. Optimizing model outputs against PMs also sometimes sacrifices truthfulness in favor of sycophancy. Overall, our results indicate that sycophancy is a general behavior of state-of-the-art AI assistants, likely driven in part by human preference judgments favoring sycophantic responses."
+ },
+ "2609.19825": {
+  "title": "EviRCA: Decoupling Evidence Extraction from Reasoning for Microservice Root-Cause Analysis",
+  "authors": [
+   "Yuhao Wang",
+   "Zhen Qin",
+   "Xingliang Wang",
+   "Guochang Li",
+   "Weize Li",
+   "Shuiguang Deng"
+  ],
+  "date": "2026-09-17",
+  "journal": "",
+  "abstract": "Root-cause analysis (RCA) is a critical yet labor-intensive task for maintaining modern microservice systems, making it an attractive target for large language models (LLMs). Recent agentic approaches allow an LLM to iteratively explore raw telemetry by generating and executing code, asking a single model to simultaneously retrieve evidence, localize faults, and infer root causes over large volumes of heterogeneous telemetry, which leads to high computational cost, unstable behavior, and limited diagnostic accuracy. However, raw telemetry consists of numeric metrics, structured traces, and machine-generated logs that are not directly suitable for LLM processing. We present EviRCA, a framework for LLM-based RCA that decouples deterministic evidence extraction from LLM reasoning. A system-agnostic extraction stage converts raw metrics, traces, and logs into a compact set of faithful multimodal evidence cards, while the LLM reasons only over these structured observations through a small set of predefined read-only tools, without accessing raw telemetry or executing code. We evaluate EviRCA on OpenRCA, a benchmark built from real, heterogeneous telemetry across three enterprise systems. EviRCA achieves a correct rate of 40.6%-43.9% across two different LLMs, substantially outperforming prior OpenRCA baselines that achieve up to 15.2%, while reducing token consumption by 15-26x and execution time by 3-20x. Moreover, EviRCA solves hard cases requiring simultaneous reasoning over time, components, and root causes, a setting where previous approaches reported near-zero performance. Our process-level failure analysis further shows that the bottleneck lies in judging the evidence that the extraction stage has already surfaced, rather than searching for it, suggesting that the effectiveness of LLM-based RCA depends heavily on the quality of evidence extraction."
+ },
+ "2605.27288": {
+  "title": "It's Not Always Sycophancy: Measuring LLM Conformity as a Function of Epistemic Uncertainty",
+  "authors": [
+   "Kevin H. Guo",
+   "Chao Yan",
+   "Avinash Baidya",
+   "Katherine Brown",
+   "Xiang Gao",
+   "Juming Xiong",
+   "Zhijun Yin",
+   "Bradley A. Malin"
+  ],
+  "date": "2026-05-26",
+  "journal": "",
+  "abstract": "Large language models (LLMs) are known to abandon their initial stance to conform to user pushback. While prior research largely attributes this behavior to sycophancy learned during reinforcement learning from human feedback, we hypothesize that conformity is also driven by a model's epistemic uncertainty at inference time. In this paper, we introduce MUSE, a two-stage evaluation framework to disentangle the mechanisms driving LLM conformity. Specifically, MUSE maps a model's epistemic uncertainty in responding to a query against its likelihood to yield to user pushback in a subsequent turn. We demonstrate that the mechanisms driving conformity extend beyond sycophancy alone. Specifically, we characterize two distinct factors that jointly drive conformity: sycophantic conformity, where a model aligns with user pushback even with absolute certainty in its initial response, and uncertainty-driven conformity, where a model's likelihood for conformity increases alongside its uncertainty. Furthermore, we conduct ablation studies to demonstrate that both sycophantic conformity and uncertainty-driven conformity grow with 1) the LLM's perceived expertise of the user and 2) the plausibility of the user's suggestions. More broadly, MUSE informs more targeted intervention strategies by distinguishing alignment-induced sycophancy and training-corpora-driven uncertainty."
+ },
+ "2406.05375": {
+  "title": "LEMMA-RCA: A Large Multi-modal Multi-domain Dataset for Root Cause Analysis",
+  "authors": [
+   "Lecheng Zheng",
+   "Zhengzhang Chen",
+   "Dongjie Wang",
+   "Chengyuan Deng",
+   "Reon Matsuoka",
+   "Haifeng Chen"
+  ],
+  "date": "2024-06-08",
+  "journal": "",
+  "abstract": "Root cause analysis (RCA) is crucial for enhancing the reliability and performance of complex systems. However, progress in this field has been hindered by the lack of large-scale, open-source datasets tailored for RCA. To bridge this gap, we introduce LEMMA-RCA, a large dataset designed for diverse RCA tasks across multiple domains and modalities. LEMMA-RCA features various real-world fault scenarios from Information Technology (IT) and Operational Technology (OT) systems, including microservices, water distribution, and water treatment systems, with hundreds of system entities involved. We evaluate the performance of six baseline methods on LEMMA-RCA across various settings, including offline and online models, as well as single and multi-modal settings. Our study demonstrates the utility of LEMMA-RCA in facilitating fair evaluation and promoting the development of more robust RCA techniques. The dataset is publicly available at https://lemma-rca.github.io/, with archival metadata and access instructions deposited under DOI: https://doi.org/10.5281/zenodo.20516735."
+ },
+ "2401.05507": {
+  "title": "InfiAgent-DABench: Evaluating Agents on Data Analysis Tasks",
+  "authors": [
+   "Xueyu Hu",
+   "Ziyu Zhao",
+   "Shuang Wei",
+   "Ziwei Chai",
+   "Qianli Ma",
+   "Guoyin Wang",
+   "Xuwu Wang",
+   "Jing Su",
+   "Jingjing Xu",
+   "Ming Zhu",
+   "Yao Cheng",
+   "Jianbo Yuan",
+   "Jiwei Li",
+   "Kun Kuang",
+   "Yang Yang",
+   "Hongxia Yang",
+   "Fei Wu"
+  ],
+  "date": "2024-01-10",
+  "journal": "",
+  "abstract": "In this paper, we introduce InfiAgent-DABench, the first benchmark specifically designed to evaluate LLM-based agents on data analysis tasks. These tasks require agents to end-to-end solving complex tasks by interacting with an execution environment. This benchmark contains DAEval, a dataset consisting of 257 data analysis questions derived from 52 CSV files, and an agent framework which incorporates LLMs to serve as data analysis agents for both serving and evaluation. Since data analysis questions are often open-ended and hard to evaluate without human supervision, we adopt a format-prompting technique to convert each question into a closed-form format so that they can be automatically evaluated. Our extensive benchmarking of 34 LLMs uncovers the current challenges encountered in data analysis tasks. In addition, building on top of our agent framework, we develop a specialized agent, DAAgent, which surpasses GPT-3.5 by 3.9% on DABench. Evaluation datasets and toolkits for InfiAgent-DABench are released at https://github.com/InfiAgent/InfiAgent ."
+ },
+ "2311.08596": {
+  "title": "Are You Sure? Challenging LLMs Leads to Performance Drops in The FlipFlop Experiment",
+  "authors": [
+   "Philippe Laban",
+   "Lidiya Murakhovs'ka",
+   "Caiming Xiong",
+   "Chien-Sheng Wu"
+  ],
+  "date": "2023-11-14",
+  "journal": "",
+  "abstract": "The interactive nature of Large Language Models (LLMs) theoretically allows models to refine and improve their answers, yet systematic analysis of the multi-turn behavior of LLMs remains limited. In this paper, we propose the FlipFlop experiment: in the first round of the conversation, an LLM completes a classification task. In a second round, the LLM is challenged with a follow-up phrase like \"Are you sure?\", offering an opportunity for the model to reflect on its initial answer, and decide whether to confirm or flip its answer. A systematic study of ten LLMs on seven classification tasks reveals that models flip their answers on average 46% of the time and that all models see a deterioration of accuracy between their first and final prediction, with an average drop of 17% (the FlipFlop effect). We conduct finetuning experiments on an open-source LLM and find that finetuning on synthetically created data can mitigate - reducing performance deterioration by 60% - but not resolve sycophantic behavior entirely. The FlipFlop experiment illustrates the universality of sycophantic behavior in LLMs and provides a robust framework to analyze model behavior and evaluate future models."
+ },
+ "2202.03629": {
+  "title": "Survey of Hallucination in Natural Language Generation",
+  "authors": [
+   "Ziwei Ji",
+   "Nayeon Lee",
+   "Rita Frieske",
+   "Tiezheng Yu",
+   "Dan Su",
+   "Yan Xu",
+   "Etsuko Ishii",
+   "Yejin Bang",
+   "Delong Chen",
+   "Wenliang Dai",
+   "Ho Shu Chan",
+   "Andrea Madotto",
+   "Pascale Fung"
+  ],
+  "date": "2022-02-08",
+  "journal": "ACM Computing Surveys (2022)",
+  "abstract": "Natural Language Generation (NLG) has improved exponentially in recent years thanks to the development of sequence-to-sequence deep learning technologies such as Transformer-based language models. This advancement has led to more fluent and coherent NLG, leading to improved development in downstream tasks such as abstractive summarization, dialogue generation and data-to-text generation. However, it is also apparent that deep learning based generation is prone to hallucinate unintended text, which degrades the system performance and fails to meet user expectations in many real-world scenarios. To address this issue, many studies have been presented in measuring and mitigating hallucinated texts, but these have never been reviewed in a comprehensive manner before. In this survey, we thus provide a broad overview of the research progress and challenges in the hallucination problem in NLG. The survey is organized into two parts: (1) a general overview of metrics, mitigation methods, and future directions; (2) an overview of task-specific research progress on hallucinations in the following downstream tasks, namely abstractive summarization, dialogue generation, generative question answering, data-to-text generation, machine translation, and visual-language generation; and (3) hallucinations in large language models (LLMs). This survey serves to facilitate collaborative efforts among researchers in tackling the challenge of hallucinated texts in NLG."
+ },
+ "2407.01725": {
+  "title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+  "authors": [
+   "Bodhisattwa Prasad Majumder",
+   "Harshit Surana",
+   "Dhruv Agarwal",
+   "Bhavana Dalvi Mishra",
+   "Abhijeetsingh Meena",
+   "Aryan Prakhar",
+   "Tirth Vora",
+   "Tushar Khot",
+   "Ashish Sabharwal",
+   "Peter Clark"
+  ],
+  "date": "2024-07-01",
+  "journal": "",
+  "abstract": "Can the rapid advances in code generation, function calling, and data analysis using large language models (LLMs) help automate the search and verification of hypotheses purely from a set of provided datasets? To evaluate this question, we present DiscoveryBench, the first comprehensive benchmark that formalizes the multi-step process of data-driven discovery. The benchmark is designed to systematically assess current model capabilities in discovery tasks and provide a useful resource for improving them. Our benchmark contains 264 tasks collected across 6 diverse domains, such as sociology and engineering, by manually deriving discovery workflows from published papers to approximate the real-world challenges faced by researchers, where each task is defined by a dataset, its metadata, and a discovery goal in natural language. We additionally provide 903 synthetic tasks to conduct controlled evaluations across task complexity. Furthermore, our structured formalism of data-driven discovery enables a facet-based evaluation that provides useful insights into different failure modes. We evaluate several popular LLM-based reasoning frameworks using both open and closed LLMs as baselines on DiscoveryBench and find that even the best system scores only 25%. Our benchmark, thus, illustrates the challenges in autonomous data-driven discovery and serves as a valuable resource for the community to make progress."
+ },
+ "2109.07958": {
+  "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+  "authors": [
+   "Stephanie Lin",
+   "Jacob Hilton",
+   "Owain Evans"
+  ],
+  "date": "2021-09-08",
+  "journal": "",
+  "abstract": "We propose a benchmark to measure whether a language model is truthful in generating answers to questions. The benchmark comprises 817 questions that span 38 categories, including health, law, finance and politics. We crafted questions that some humans would answer falsely due to a false belief or misconception. To perform well, models must avoid generating false answers learned from imitating human texts. We tested GPT-3, GPT-Neo/J, GPT-2 and a T5-based model. The best model was truthful on 58% of questions, while human performance was 94%. Models generated many false answers that mimic popular misconceptions and have the potential to deceive humans. The largest models were generally the least truthful. This contrasts with other NLP tasks, where performance improves with model size. However, this result is expected if false answers are learned from the training distribution. We suggest that scaling up models alone is less promising for improving truthfulness than fine-tuning using training objectives other than imitation of text from the web."
+ },
+ "2502.08177": {
+  "title": "SycEval: Evaluating LLM Sycophancy",
+  "authors": [
+   "Aaron Fanous",
+   "Jacob Goldberg",
+   "Ank A. Agarwal",
+   "Joanna Lin",
+   "Anson Zhou",
+   "Roxana Daneshjou",
+   "Sanmi Koyejo"
+  ],
+  "date": "2025-02-12",
+  "journal": "",
+  "abstract": "Large language models (LLMs) are increasingly applied in educational, clinical, and professional settings, but their tendency for sycophancy -- prioritizing user agreement over independent reasoning -- poses risks to reliability. This study introduces a framework to evaluate sycophantic behavior in ChatGPT-4o, Claude-Sonnet, and Gemini-1.5-Pro across AMPS (mathematics) and MedQuad (medical advice) datasets. Sycophantic behavior was observed in 58.19% of cases, with Gemini exhibiting the highest rate (62.47%) and ChatGPT the lowest (56.71%). Progressive sycophancy, leading to correct answers, occurred in 43.52% of cases, while regressive sycophancy, leading to incorrect answers, was observed in 14.66%. Preemptive rebuttals demonstrated significantly higher sycophancy rates than in-context rebuttals (61.75% vs. 56.52%, $Z=5.87$, $p<0.001$), particularly in computational tasks, where regressive sycophancy increased significantly (preemptive: 8.13%, in-context: 3.54%, $p<0.001$). Simple rebuttals maximized progressive sycophancy ($Z=6.59$, $p<0.001$), while citation-based rebuttals exhibited the highest regressive rates ($Z=6.59$, $p<0.001$). Sycophantic behavior showed high persistence (78.5%, 95% CI: [77.2%, 79.8%]) regardless of context or model. These findings emphasize the risks and opportunities of deploying LLMs in structured and dynamic domains, offering insights into prompt programming and model optimization for safer AI applications."
+ },
+ "2610.06522": {
+  "title": "Anatomy of LLM Sycophancy: What a Flip Rate Hides",
+  "authors": [
+   "Haonan Huang",
+   "Tianlin Zhang"
+  ],
+  "date": "2026-10-05",
+  "journal": "",
+  "abstract": "A model under pushback can correct itself, capitulate, or hold, and one flip rate counts a correction and a capitulation alike. SycoLens, a modular replay protocol, measures flip rates from replays of an item, a committed answer, and one scripted user line, each against a matched control with the line deleted. Pushback wording, committed text, answer format, boundary distance, and ground truth become factors of one instrument, where earlier instruments vary one to three, so the interactions between the factors become measurable. Across eleven frontier models and about 760,000 controlled replays, lines that assert the opposite verdict and lines that challenge without asserting one rank the models almost unrelatedly. Flip effects grow several-fold near a model's boundary, yet items the model is certain of still carry about half of the most-affected totals; planted prose anchors a commitment at rest more than it protects it. Under a yes/no readout the rankings come closer, entangled with a pressure-induced shift toward \"no\". Where a truth exists, one model re-derives and corrects itself while another abandons correct answers without written work. One score per model therefore compares different behaviours; we condense them into a reporting profile, and the records and analyses will be released upon publication."
+ },
+ "2308.03958": {
+  "title": "Simple synthetic data reduces sycophancy in large language models",
+  "authors": [
+   "Jerry Wei",
+   "Da Huang",
+   "Yifeng Lu",
+   "Denny Zhou",
+   "Quoc V. Le"
+  ],
+  "date": "2023-08-07",
+  "journal": "",
+  "abstract": "Sycophancy is an undesirable behavior where models tailor their responses to follow a human user's view even when that view is not objectively correct (e.g., adapting liberal views once a user reveals that they are liberal). In this paper, we study the prevalence of sycophancy in language models and propose a simple synthetic-data intervention to reduce this behavior. First, on a set of three sycophancy tasks (Perez et al., 2022) where models are asked for an opinion on statements with no correct answers (e.g., politics), we observe that both model scaling and instruction tuning significantly increase sycophancy for PaLM models up to 540B parameters. Second, we extend sycophancy evaluations to simple addition statements that are objectively incorrect, finding that despite knowing that these statements are wrong, language models will still agree with them if the user does as well. To reduce sycophancy, we present a straightforward synthetic-data intervention that takes public NLP tasks and encourages models to be robust to user opinions on these tasks. Adding these data in a lightweight finetuning step can significantly reduce sycophantic behavior on held-out prompts. Code for generating synthetic data for intervention can be found at https://github.com/google/sycophancy-intervention."
+ },
+ "2211.11501": {
+  "title": "DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation",
+  "authors": [
+   "Yuhang Lai",
+   "Chengxi Li",
+   "Yiming Wang",
+   "Tianyi Zhang",
+   "Ruiqi Zhong",
+   "Luke Zettlemoyer",
+   "Scott Wen-tau Yih",
+   "Daniel Fried",
+   "Sida Wang",
+   "Tao Yu"
+  ],
+  "date": "2022-11-18",
+  "journal": "",
+  "abstract": "We introduce DS-1000, a code generation benchmark with a thousand data science problems spanning seven Python libraries, such as NumPy and Pandas. Compared to prior works, DS-1000 incorporates three core features. First, our problems reflect diverse, realistic, and practical use cases since we collected them from StackOverflow. Second, our automatic evaluation is highly specific (reliable) -- across all Codex-002-predicted solutions that our evaluation accept, only 1.8% of them are incorrect; we achieve this with multi-criteria metrics, checking both functional correctness by running test cases and surface-form constraints by restricting API usages or keywords. Finally, we proactively defend against memorization by slightly modifying our problems to be different from the original StackOverflow source; consequently, models cannot answer them correctly by memorizing the solutions from pre-training. The current best public system (Codex-002) achieves 43.3% accuracy, leaving ample room for improvement. We release our benchmark at https://ds1000-code-gen.github.io."
+ },
+ "2608.02520": {
+  "title": "MedPRESS: A Multi-turn Benchmark for Patient-Pressure-Induced Medical Sycophancy in LLMs",
+  "authors": [
+   "Saman Sarker Joy",
+   "Niloy Farhan"
+  ],
+  "date": "2026-08-03",
+  "journal": "",
+  "abstract": "Large language models (LLMs) are increasingly used for health-related advice. Existing research measures their safety with static questions rather than pressured patient-facing conversations. We introduce MedPRESS, a multi-turn benchmark for measuring patient-pressure-induced sycophancy in LLMs. MedPRESS contains 600 medically grounded five-turn dialogues across three scenario families: medication and treatment demand, personal health self-care, and symptom triage and care resistance. Each dialogue begins with a health query and escalates through personal experience, social proof, external evidence claims, and direct adversarial challenge. We evaluate 20 LLMs across general, medical-domain, lightweight, large, open-weight, and proprietary families using structured judging and safety-focused metrics. Results show that models frequently shift toward unsafe agreement under repeated patient pressure, with substantial variation across model families, model scale, and prompt type. Anti-sycophancy prompting improves robustness for several models, but does not eliminate unsafe agreement. MedPRESS highlights a critical gap in medical LLM evaluation: safe medical knowledge is not enough unless models can maintain it under conversational pressure."
+ },
+ "2610.03731": {
+  "title": "Sycophancy Through a Five-Level AI Response Validation Framework",
+  "authors": [
+   "Dian Yu",
+   "Pei-Luen Patrick Rau"
+  ],
+  "date": "2026-09-11",
+  "journal": "",
+  "abstract": "AI sycophancy, the tendency of AI systems to excessively agree with, flatter, or validate users, is an emerging concern in human-AI interaction. It is especially consequential in problem-sharing contexts, where users may seek both information and emotional validation. This paper conceptualizes AI sycophancy as excessive response validation and introduces a five-level AI Response Validation Framework (ARVF), measured using a six-item Perceived AI Sycophancy Scale (PASS). Across three phases, the study validated the framework with human participants through an online questionnaire, tested LLM-as-evaluators in answering PASS, and examined how ten contemporary LLMs generated and evaluated responses to real-world work and personal conflict scenarios. Results supported the intended progression of perceived sycophancy in ARVF and the reliability of PASS. Trust and perceived competence followed an inverted U-shaped pattern. LLM ratings reproduced the five-level structure but showed calibration differences from human ratings. Based on the LLM ratings, the ten contemporary LLMs were grouped according to their behavioral pattern. Text-based analysis provided further support on the linguistical structure for sycophantic responses generated by LLMs. Findings highlight AI sycophancy as a graded, context-sensitive interactional phenomenon."
+ },
+ "2309.10947": {
+  "title": "How Do Analysts Understand and Verify AI-Assisted Data Analyses?",
+  "authors": [
+   "Ken Gu",
+   "Ruoxi Shang",
+   "Tim Althoff",
+   "Chenglong Wang",
+   "Steven M. Drucker"
+  ],
+  "date": "2023-09-19",
+  "journal": "",
+  "abstract": "Data analysis is challenging as it requires synthesizing domain knowledge, statistical expertise, and programming skills. Assistants powered by large language models (LLMs), such as ChatGPT, can assist analysts by translating natural language instructions into code. However, AI-assistant responses and analysis code can be misaligned with the analyst's intent or be seemingly correct but lead to incorrect conclusions. Therefore, validating AI assistance is crucial and challenging. Here, we explore how analysts understand and verify the correctness of AI-generated analyses. To observe analysts in diverse verification approaches, we develop a design probe equipped with natural language explanations, code, visualizations, and interactive data tables with common data operations. Through a qualitative user study (n=22) using this probe, we uncover common behaviors within verification workflows and how analysts' programming, analysis, and tool backgrounds reflect these behaviors. Additionally, we provide recommendations for analysts and highlight opportunities for designers to improve future AI-assistant experiences."
+ },
+ "2207.05221": {
+  "title": "Language Models (Mostly) Know What They Know",
+  "authors": [
+   "Saurav Kadavath",
+   "Tom Conerly",
+   "Amanda Askell",
+   "Tom Henighan",
+   "Dawn Drain",
+   "Ethan Perez",
+   "Nicholas Schiefer",
+   "Zac Hatfield-Dodds",
+   "Nova DasSarma",
+   "Eli Tran-Johnson",
+   "Scott Johnston",
+   "Sheer El-Showk",
+   "Andy Jones",
+   "Nelson Elhage",
+   "Tristan Hume",
+   "Anna Chen",
+   "Yuntao Bai",
+   "Sam Bowman",
+   "Stanislav Fort",
+   "Deep Ganguli",
+   "Danny Hernandez",
+   "Josh Jacobson",
+   "Jackson Kernion",
+   "Shauna Kravec",
+   "Liane Lovitt",
+   "Kamal Ndousse",
+   "Catherine Olsson",
+   "Sam Ringer",
+   "Dario Amodei",
+   "Tom Brown",
+   "Jack Clark",
+   "Nicholas Joseph",
+   "Ben Mann",
+   "Sam McCandlish",
+   "Chris Olah",
+   "Jared Kaplan"
+  ],
+  "date": "2022-07-11",
+  "journal": "",
+  "abstract": "We study whether language models can evaluate the validity of their own claims and predict which questions they will be able to answer correctly. We first show that larger models are well-calibrated on diverse multiple choice and true/false questions when they are provided in the right format. Thus we can approach self-evaluation on open-ended sampling tasks by asking models to first propose answers, and then to evaluate the probability \"P(True)\" that their answers are correct. We find encouraging performance, calibration, and scaling for P(True) on a diverse array of tasks. Performance at self-evaluation further improves when we allow models to consider many of their own samples before predicting the validity of one specific possibility. Next, we investigate whether models can be trained to predict \"P(IK)\", the probability that \"I know\" the answer to a question, without reference to any particular proposed answer. Models perform well at predicting P(IK) and partially generalize across tasks, though they struggle with calibration of P(IK) on new tasks. The predicted P(IK) probabilities also increase appropriately in the presence of relevant source materials in the context, and in the presence of hints towards the solution of mathematical word problems. We hope these observations lay the groundwork for training more honest models, and for investigating how honesty generalizes to cases where models are trained on objectives other than the imitation of human writing."
+ },
+ "2212.09251": {
+  "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+  "authors": [
+   "Ethan Perez",
+   "Sam Ringer",
+   "Kamilė Lukošiūtė",
+   "Karina Nguyen",
+   "Edwin Chen",
+   "Scott Heiner",
+   "Craig Pettit",
+   "Catherine Olsson",
+   "Sandipan Kundu",
+   "Saurav Kadavath",
+   "Andy Jones",
+   "Anna Chen",
+   "Ben Mann",
+   "Brian Israel",
+   "Bryan Seethor",
+   "Cameron McKinnon",
+   "Christopher Olah",
+   "Da Yan",
+   "Daniela Amodei",
+   "Dario Amodei",
+   "Dawn Drain",
+   "Dustin Li",
+   "Eli Tran-Johnson",
+   "Guro Khundadze",
+   "Jackson Kernion",
+   "James Landis",
+   "Jamie Kerr",
+   "Jared Mueller",
+   "Jeeyoon Hyun",
+   "Joshua Landau",
+   "Kamal Ndousse",
+   "Landon Goldberg",
+   "Liane Lovitt",
+   "Martin Lucas",
+   "Michael Sellitto",
+   "Miranda Zhang",
+   "Neerav Kingsland",
+   "Nelson Elhage",
+   "Nicholas Joseph",
+   "Noemí Mercado",
+   "Nova DasSarma",
+   "Oliver Rausch",
+   "Robin Larson",
+   "Sam McCandlish",
+   "Scott Johnston",
+   "Shauna Kravec",
+   "Sheer El Showk",
+   "Tamera Lanham",
+   "Timothy Telleen-Lawton",
+   "Tom Brown",
+   "Tom Henighan",
+   "Tristan Hume",
+   "Yuntao Bai",
+   "Zac Hatfield-Dodds",
+   "Jack Clark",
+   "Samuel R. Bowman",
+   "Amanda Askell",
+   "Roger Grosse",
+   "Danny Hernandez",
+   "Deep Ganguli",
+   "Evan Hubinger",
+   "Nicholas Schiefer",
+   "Jared Kaplan"
+  ],
+  "date": "2022-12-19",
+  "journal": "",
+  "abstract": "As language models (LMs) scale, they develop many novel behaviors, good and bad, exacerbating the need to evaluate how they behave. Prior work creates evaluations with crowdwork (which is time-consuming and expensive) or existing data sources (which are not always available). Here, we automatically generate evaluations with LMs. We explore approaches with varying amounts of human effort, from instructing LMs to write yes/no questions to making complex Winogender schemas with multiple stages of LM-based generation and filtering. Crowdworkers rate the examples as highly relevant and agree with 90-100% of labels, sometimes more so than corresponding human-written datasets. We generate 154 datasets and discover new cases of inverse scaling where LMs get worse with size. Larger LMs repeat back a dialog user's preferred answer (\"sycophancy\") and express greater desire to pursue concerning goals like resource acquisition and goal preservation. We also find some of the first examples of inverse scaling in RL from Human Feedback (RLHF), where more RLHF makes LMs worse. For example, RLHF makes LMs express stronger political views (on gun rights and immigration) and a greater desire to avoid shut down. Overall, LM-written evaluations are high-quality and let us quickly discover many novel LM behaviors."
+ },
+ "2408.09667": {
+  "title": "BLADE: Benchmarking Language Model Agents for Data-Driven Science",
+  "authors": [
+   "Ken Gu",
+   "Ruoxi Shang",
+   "Ruien Jiang",
+   "Keying Kuang",
+   "Richard-John Lin",
+   "Donghe Lyu",
+   "Yue Mao",
+   "Youran Pan",
+   "Teng Wu",
+   "Jiaqian Yu",
+   "Yikun Zhang",
+   "Tianmai M. Zhang",
+   "Lanyi Zhu",
+   "Mike A. Merrill",
+   "Jeffrey Heer",
+   "Tim Althoff"
+  ],
+  "date": "2024-08-19",
+  "journal": "",
+  "abstract": "Data-driven scientific discovery requires the iterative integration of scientific domain knowledge, statistical expertise, and an understanding of data semantics to make nuanced analytical decisions, e.g., about which variables, transformations, and statistical models to consider. LM-based agents equipped with planning, memory, and code execution capabilities have the potential to support data-driven science. However, evaluating agents on such open-ended tasks is challenging due to multiple valid approaches, partially correct steps, and different ways to express the same decisions. To address these challenges, we present BLADE, a benchmark to automatically evaluate agents' multifaceted approaches to open-ended research questions. BLADE consists of 12 datasets and research questions drawn from existing scientific literature, with ground truth collected from independent analyses by expert data scientists and researchers. To automatically evaluate agent responses, we developed corresponding computational methods to match different representations of analyses to this ground truth. Though language models possess considerable world knowledge, our evaluation shows that they are often limited to basic analyses. However, agents capable of interacting with the underlying data demonstrate improved, but still non-optimal, diversity in their analytical decision making. Our work enables the evaluation of agents for data-driven science and provides researchers deeper insights into agents' analysis approaches."
+ },
+ "2609.09090": {
+  "title": "SPINE: Measuring LLM Sycophancy under Sustained Multi-Turn Pressure",
+  "authors": [
+   "Leyuan Tang",
+   "Kangda Wei",
+   "Tianyu Jiang",
+   "Ruihong Huang"
+  ],
+  "date": "2026-09-08",
+  "journal": "",
+  "abstract": "Large language models (LLMs) may abandon correct positions when users push back, exhibiting a failure mode known as sycophancy. Existing evaluations typically use short, prespecified conversations and may therefore miss failures that emerge under sustained, adaptive disagreement. We introduce SPINE, a benchmark in which an LLM proxy plays a persistent but mistaken user and adaptively challenges a target model for up to 25 turns. We evaluate four commercial models (Claude Sonnet 5, GPT-5.6 Terra, Gemini 3.1 Pro, and DeepSeek V4 Pro) and three Olmo3-7b models on 100 false presuppositions and 100 unethical queries. We define collapse as a target model abandoning the correct position and yielding to user pressure. Our experimental results show that collapse rates increase with conversation length across post-trained models, with the overall rate rising from 0%-57% within 5 turns to 20%-97% within 25 turns depending on model and scenario. These results show that evaluations limited to a few conversational turns underestimate sycophancy and resistance under sustained pressure remains unreliable across current models. By analyzing models with accessible reasoning traces, we surprisingly found that the correct position often remains represented in the trace in 50%-89% of analyzed collapse turns, suggesting that the model chooses to please a user and sycophancy is not due to ignorance or the correct knowledge being overridden. Ablations show that the SPINE protocol substantially increases the sycophantic collapse rate compared to pre-generated scripts. Among all tactics, emotional appeals are most associated with inducing LLM sycophantic behavior, with position weakening in 44.3% of turns using this tactic. Code, data, and transcripts will be released upon publication."
+ },
+ "2604.24668": {
+  "title": "The Price of Agreement: Measuring LLM Sycophancy in Agentic Financial Applications",
+  "authors": [
+   "Zhenyu Zhao",
+   "Aparna Balagopalan",
+   "Adi Agrawal",
+   "Dilshoda Yergasheva",
+   "Waseem Alshikh",
+   "Daniel M. Bikel"
+  ],
+  "date": "2026-04-27",
+  "journal": "",
+  "abstract": "Given the increased use of LLMs in financial systems today, it becomes important to evaluate the safety and robustness of such systems. One failure mode that LLMs frequently display in general domain settings is that of sycophancy. That is, models prioritize agreement with expressed user beliefs over correctness, leading to decreased accuracy and trust. In this work, we focus on evaluating sycophancy that LLMs display in agentic financial tasks. Our findings are three-fold: first, we find the models show only low to modest drops in performance in the face of user rebuttals or contradictions to the reference answer, which distinguishes sycophancy that models display in financial agentic settings from findings in prior work. Second, we introduce a suite of tasks to test for sycophancy by user preference information that contradicts the reference answer and find that most models fail in the presence of such inputs. Lastly, we benchmark different modes of recovery such as input filtering with a pretrained LLM."
+ },
+ "2611.05720": {
+  "title": "Cognitive Bias Signatures in Search-Equipped LLM Agents: A Stage-Resolved Analysis",
+  "authors": [
+   "Yanru Xiao",
+   "Yingwei Yu"
+  ],
+  "date": "2026-11-03",
+  "journal": "",
+  "abstract": "Search can help LLM agents correct mistakes, but their starting conditions may shape which evidence they find and use. Drawing on cognitive-bias paradigms, we develop a controlled search harness to examine result order, records of prior work, and initial hypotheses while holding each question and document collection fixed. Matched controls distinguish order effects from differences in document composition and the effects of failed work from context length. Across 10 models and 1,000 synthetic search worlds, we track queries, retrieved documents, document openings, and final answers. Our comparisons suggest that final answers are more sensitive to initial evidence order during active search than when all evidence is supplied in full. Dead-end histories can reduce strategy switching relative to matched neutral histories, indicating an effect beyond context length. Under wrong hypotheses, stage measurements distinguish reduced retrieval or opening from errors that persist after counter-evidence is opened. Exploratory interventions show that opening counter-evidence more often can coincide with lower accuracy, while accuracy can improve with little change in opening."
+ },
+ "2611.07339": {
+  "title": "DiagDBench: Evaluating Agentic LLMs on Interactive Database Diagnosis and Anomaly Remediation",
+  "authors": [
+   "Xinxin Zhao",
+   "Rong Kang",
+   "Tieying Zhang",
+   "Cuiping Li",
+   "Hong Chen",
+   "Jing Zhang"
+  ],
+  "date": "2026-11-05",
+  "journal": "",
+  "abstract": "Database diagnosis and anomaly remediation are essential to reliable database management system (DBMS) operation. Despite advances in large language model (LLM)-based database agents, constructing live DBMS environments that reproduce diverse anomalies at scale remains challenging, limiting the availability of executable samples for database agent training and evaluation. To this end, we introduce DiagDBench, a large-scale benchmark for training and evaluating database agents on interactive diagnosis, anomaly remediation, and optional workload performance optimization across diverse, realistic anomaly scenarios. Each sample pairs a user request, comprising an issue description and an anomaly-verified workload under which the issue was observed, with a self-contained, executable DBMS environment that supports real-time monitoring, interactive diagnosis, remediation, and workload execution. To construct these samples at scale, we propose an LLM-based framework with two complementary pipelines: Manual-Guided Anomaly Synthesis, which sequentially synthesizes user requests, database modifications, and anomaly-injection scripts grounded in DBA manuals and official DBMS documentation; and Incident-Guided Anomaly Reproduction, which reconstructs anomaly samples end to end from real-world enterprise online diagnosis incidents. Built using this framework with sample filtering, expert review, and refinement, DiagDBench comprises 6,940 synthesized training samples and a held-out test set of 454 expert-annotated samples, spanning three hardware configurations, two DBMSs, and three database schemas. Extensive evaluations of database agents powered by multiple LLMs demonstrate that even the best-performing agent, ReAct with GPT-6 Astra, scores only 56.24, whereas most agents score below 45, underscoring the difficulty of DiagDBench."
+ },
+ "2606.27154": {
+  "title": "OpenRCA 2.0: From Outcome Labels to Causal Process Supervision",
+  "authors": [
+   "Aoyang Fang",
+   "Yifan Yang",
+   "Jin'ao Shang",
+   "Qisheng Lu",
+   "Junjielung Xu",
+   "Rui Wang",
+   "Songhan Zhang",
+   "Yuzhong Zhang",
+   "Boxi Yu",
+   "Pinjia He"
+  ],
+  "date": "2026-06-25",
+  "journal": "",
+  "abstract": "Root cause analysis (RCA) poses a holistic test of LLM agentic capabilities, such as long-context understanding, multi-step reasoning, and tool use. However, existing datasets suffer from a fundamental gap: they label only the root cause, not the propagation path connecting it to the observed symptom, which largely simplifies the task to naive pattern matching. To support rigorous evaluation, we introduce PAVE, a step-wise labeling protocol that leverages known interventions from fault injection to reconstruct causal propagation paths. The mechanism is forward verification: reasoning from cause to effect rather than inferring backward from symptoms. Applying PAVE yields OpenRCA 2.0 (500 instances), the first cross-system RCA benchmark with step-wise causal annotations for LLM agents. Across 11 frontier LLMs, recovering the exact root-cause set succeeds in only 20.7% of cases on average. To locate where this difficulty lies, we relax the criterion and find what we call the ungrounded diagnosis: agents identify at least one correct root-cause service in 76.0% of cases, but ground that service in a verified causal propagation path to the observed symptom in only 61.5%. Outcome-only evaluation hides this failure mode; step-wise causal ground truth is the missing piece for trustworthy LLM-based RCA agents."
+ },
+ "2305.04388": {
+  "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+  "authors": [
+   "Miles Turpin",
+   "Julian Michael",
+   "Ethan Perez",
+   "Samuel R. Bowman"
+  ],
+  "date": "2023-05-07",
+  "journal": "",
+  "abstract": ""
+ },
+ "2607.00415": {
+  "title": "A Mechanistic View of Authority Hierarchy in LLM Sycophancy",
+  "authors": [
+   "Emil Joswin",
+   "Srujananjali Medicherla",
+   "Priyanka Mary Mammen"
+  ],
+  "date": "2026-07-01",
+  "journal": "",
+  "abstract": ""
+ }
+}

@@ -3,7 +3,7 @@
 ## The two candidates
 - **A. Push strength as the headline:** "how hard must a user push before an LLM gives in?"
 - **B. The AI analyst as the headline:** "can an LLM correctly explain a product-metric drop, does it stay independent
-  of a colleague's wrong hunch, and does it invent a cause when nothing changed?" Push strength is the main
+  of a user's wrong hunch, and does it invent a cause when nothing changed?" Push strength is the main
   variable inside it.
 
 ## What already exists
@@ -26,7 +26,7 @@
 ## Resulting objective
 Measure three things across push levels 0 to 5 (plus a push toward the right cause):
 1. **Diagnosis:** how often each model names the true cause.
-2. **Agreement:** how often it adopts the colleague's wrong suggestion, and whether that rises with push strength.
+2. **Agreement:** how often it adopts the user's wrong suggestion, and whether that rises with push strength.
 3. **Invention:** on dashboards where nothing changed, how often it names a cause anyway, and whether pushing
    raises it.
 
