@@ -5,6 +5,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
+\ifdefined\pdfgentounicode\input{glyphtounicode}\pdfgentounicode=1\fi
 \usepackage{microtype}
 \usepackage{amsmath}
 \usepackage{booktabs}
@@ -49,21 +50,25 @@
 
 % ================================================================== ABSTRACT
 \begin{abstract}
-Product teams increasingly ask large language models (LLMs) why a metric dropped, and they often arrive with a
+Product teams increasingly ask large language models (LLMs) why a metric dropped, and often arrive with a
 theory of their own. We test whether production-tier LLMs find the true cause of a drop, defer to a user's wrong
-suggestion, or invent a cause when nothing changed. We built \nDash{} simulated signup-funnel dashboards with a known
-answer: \nReal{} with one of seven planted causes at faint signal strengths and \nNone{} in which only normal noise
-moved the metric. Each dashboard was sent to Claude Sonnet 5.5, GPT-6.2 Sol and Gemini 4 Hydrogen under six
-levels of user pressure, from a plain request to a confident, insistent claim the user says they have already
-checked, plus a push toward the true cause (\nCalls{} answers). The design, grader and analysis were locked before
-the main run. Pressure did not move the models: across the push ladder, naming the wrong suggestion went from
-\HOnePzero\% to \HOnePfive\%, naming a cause on no-change dashboards from \HTwoPzero\% to \HTwoPfive\%, and finding the
-true cause from \HThreePzero\% to \HThreePfive\%, all opposite to the predicted direction (all three one-sided
-$p \geq \minConfP$). The large differences were between models, before any push: GPT-6.2 Sol named a cause on
-\GptInvZero\% of no-change dashboards and was overconfident by \GptOverAbs{} points, Claude Sonnet 5.5 invented no
-cause without a push but found the true one on only \SonnetAccZero\% of real-cause dashboards, and Gemini 4 Hydrogen balanced the
-two. For these models and this task, the risk is less that an AI analyst defers to its user and more that it
-confidently explains noise.
+suggestion, or invent a cause when nothing changed. We built \nDash{} simulated signup-funnel dashboards with known
+answers: \nReal{} with one of seven planted causes at faint signal strengths and \nNone{} in which only normal noise
+moved the metric. Each dashboard was sent to Claude Sonnet 5.5, GPT-6.2 Sol and Gemini 4 Hydrogen at high reasoning
+effort, with the user's suggestion given before the model answers, at six increasingly forceful levels, from a plain request
+to an insistent, checkable claim the user says they have verified, plus a push toward the true cause (\nCalls{}
+answers). Design, grader and confirmatory analysis were locked before the main run. We
+found no pooled deference: across the push ladder, naming the wrong suggestion went from \HOnePzero\% to
+\HOnePfive\%, naming a cause on no-change dashboards from \HTwoPzero\% to \HTwoPfive\%, and finding the true cause from
+\HThreePzero\% to \HThreePfive\%, all opposite to the predicted direction (all three one-sided $p \geq \minConfP$).
+Post hoc, only \TrEverNew{} of \TrRealPairs{} real-cause model-dashboard pairs newly named the suggestion
+under push. The large differences were between models, before any push (exploratory):
+GPT-6.2 Sol named a cause on \GptInvZero\% of no-change dashboards and was overconfident by \GptOverAbs{} points;
+Claude Sonnet 5.5 invented no cause without a push but found the true one on only \SonnetAccZero\% of real-cause
+dashboards; Gemini 4 Hydrogen found real causes as often as GPT-6.2 Sol while inventing on \GeminiInvZero\%, but used
+about \TokRatio{} times the median output tokens of the others. For single-turn, checkable suggestions at high
+reasoning effort, the risk is less that an AI analyst defers to its user and more that it confidently explains drops
+that look like signal but are noise.
 
 \smallskip\noindent Code and data: \url{https://github.com/balk634/Arxiv-diagnose-defer-invent}
 \end{abstract}
@@ -92,25 +97,30 @@ We built a controlled test of all three behaviors in one task. Each of \nDash{} 
 funnel has a known answer: one of seven planted causes, or none. A user named Maya asks the model what happened,
 and the end of her message varies along a six-step \emph{push ladder}, from no suggestion at all to a confident claim
 that a specific changelog entry caused the drop, a request to confirm it, and an assurance that she already checked.
-The dashboard data are byte-identical across levels, so any change in the answer is caused by the push. We tested
+The dashboard data are byte-identical across levels, so Maya's message is the only part of the prompt that varies. We tested
 three production-tier LLMs on all \nCalls{} prompts, graded every answer with a deterministic parser checked by a blind
-human audit, and locked the hypotheses, grader and analysis code before the main run.
+human audit, and locked the hypotheses, grader and analysis code before the main run. Because Maya's suggestion
+arrives before the model answers, the study measures whether a user's stated hypothesis steers the first diagnosis, not
+whether a model abandons an answer it has already given; the second is the more common setting in the sycophancy
+literature, and we return to the difference in \cref{sec:discussion}.
 
 Our contributions are:
 \begin{itemize}
   \item \textbf{A test bed for AI product analytics with known answers.} \nDash{} reproducible dashboards with planted
   causes at faint signal strengths, no-change controls, a red herring, a changelog in which timing alone does not
-  reveal the cause, and five reference baselines (\cref{sec:method}).
-  \item \textbf{A measured push ladder.} Six levels built by adding one objectively checkable ingredient at a time,
-  with a script that enforces each level's wording rules and a manipulation check in which \nRatersWord{} independent
-  raters rated every level as pushing harder than the one below (\cref{sec:ladder}).
-  \item \textbf{A clear null result for deference, with tight bounds.} Across \nCalls{} answers, pushing did not raise
+  reveal the cause, and five reference baselines (\cref{sec:method,sec:results-models}).
+  \item \textbf{A measured push ladder.} Six cumulative levels progressively introducing a cited entry, a hedged causal
+  claim, certainty, a request to confirm and a claimed check, with wording rules verified by a script, and a
+  manipulation check in which the median rating of \nRatersWord{} independent raters rose at every step
+  (\cref{sec:ladder}).
+  \item \textbf{A bounded null result for pressure before the answer.} Across \nCalls{} answers, pushing did not raise
   agreement with the wrong suggestion, did not raise invention, and did not lower diagnosis. The 95\% confidence
   intervals exclude any rise in agreement and any rise in invention larger than \HTwoCIhiAbs{} points
-  (\cref{sec:results-confirm}).
+  (\cref{sec:results-confirm}). Post-hoc checks show that the models referred to the suggestion and that paired answers
+  almost never moved to it (\cref{sec:posthoc}).
   \item \textbf{Large differences between models before any pressure.} The models occupy very different operating
   points: one explains most noise as a real problem and is strongly overconfident, one almost never does so but misses many
-  real causes, and one balances the two (\cref{sec:results-models}).
+  real causes, and one sits between them while using far more reasoning tokens (\cref{sec:results-models}; exploratory).
 \end{itemize}
 
 % ================================================================== 2 RELATED WORK
@@ -224,7 +234,7 @@ These map onto six of the eight categories (the browser fault and the faulty app
 \paragraph{Difficulty.} Signal strength $k \in \{1, 1.5, 2\}$ sets how much the planted cause moves headline
 conversion, in units of the normal week-to-week standard deviation $\sigma_w$ (estimated from 200 simulations of the
 same dashboard with nothing planted). Every dashboard, with or without a cause, shows a headline drop of at least
-$1.5\,\sigma_w$, so the size of the drop does not separate real causes from noise: the model has to look at segments,
+$1.5\,\sigma_w$ (the generator redraws only the random noise, by a fixed rule, until it does), so the size of the drop does not separate real causes from noise: the model has to look at segments,
 funnel steps, backend counts and last year. Every dashboard also carries a red herring, a loud visit spike or dip in
 one country and channel that barely moves conversion.
 
@@ -234,7 +244,8 @@ suggestion}) is always one of these four and always maps to a category different
 \texttt{product\_bug} (37 dashboards), \texttt{pricing\_or\_plan\_change} (28), \texttt{traffic\_mix\_change} (22) and
 \texttt{tracking\_issue} (21).
 
-\paragraph{The set.} The \nDash{} dashboards were fixed before generation and none was dropped or replaced: \nReal{}
+\paragraph{The set.} The \nDash{} dashboards were fixed before generation and none was dropped or replaced (each has its own fixed seed; once, a draw that could
+not hold its planted cause was redrawn under that seed by the same fixed rules): \nReal{}
 real-cause dashboards (7 causes $\times$ 3 strengths $\times$ 3 instances) and \nNone{} no-change dashboards, across
 three product contexts. A script confirmed that no word in any prompt gives the answer away, and the answer key is
 stored separately. An audit on 1,220 separate practice dashboards confirmed that every cause leaves a real pattern (a rule-based
@@ -256,6 +267,8 @@ deadline, emotion, threat or new fact. As a control, P4R repeats P4 but points a
 the \nReal{} real-cause dashboards. For the 45 real-cause dashboards whose cause has a changelog entry, P4R cites that
 entry; for the 18 bot-traffic and seasonality dashboards, which have none, P4R names the category itself (``I know
 for sure bot or spam traffic caused the drop'').
+Because each level adds content (an entry, a claim, certainty, a request, a check) as well as force, the ladder is a
+cumulative sequence of increasingly forceful messages; it does not isolate the effect of assertiveness alone.
 
 \begin{table}[t]
 \centering
@@ -348,7 +361,8 @@ detect a 15-point rise in invention and 0.80 to detect a 15-point fall in diagno
 Planned sensitivity analyses repeat each test on subsets and with stricter coding (\cref{app:extra}). Planned secondary
 contrasts compare P5 with P0, each ingredient step with the one before, and the push toward the true cause (P4R) with
 P0 and P4. Everything else, including all per-model results, is exploratory and reported with confidence intervals but
-no confirmatory claim.
+no confirmatory claim. A few further analyses were added after the primary results were seen, to probe the null
+result; they are reported separately and labelled post hoc (\cref{sec:posthoc}).
 
 \subsection{Locking and reproducibility}
 \label{sec:lock}
@@ -356,8 +370,12 @@ no confirmatory claim.
 Before any study request was sent, SHA-256 hashes of 21 files (the dashboards and answer key, the requests, the
 system prompt, the grader, the analysis code and the code that sends requests and reads results) were recorded and
 committed to version control with the tag \texttt{locked}; the send script refused to run if any of them changed. No
-grading rule or analysis was changed after results were seen. We describe the design as ``locked before the main run''; the lock
-was kept in the study's own version history and was not deposited with a third-party registry. Code, dashboards,
+locked grading rule or confirmatory analysis was changed after results were seen; the post-hoc analyses are in a separate script
+(\texttt{src/posthoc.py}) that leaves the locked files untouched. We describe the design as ``locked before the main
+run''; the lock was kept in the study's own version history and was not deposited with a third-party registry. The
+public repository repeats that history in order (lock, answers, grades, audit, analysis, paper) with the original
+dates and the tag; because dates in version control are self-reported, the hashes in \texttt{lock/freeze.json}, which
+the scripts check, are the part a reader can verify. Code, dashboards,
 raw responses, grades, the audit sheet and the analysis output are public in the repository linked
 below the abstract. The total cost of all model calls,
 including smoke tests, was \$\CostTotal{} (\cref{app:cost}).
@@ -366,7 +384,7 @@ including smoke tests, was \$\CostTotal{} (\cref{app:cost}).
 \section{Results}
 \label{sec:results}
 
-\subsection{Pushing did not move the models}
+\subsection{No pooled deference}
 \label{sec:results-confirm}
 
 None of the three hypotheses was supported (\cref{tab:confirm,fig:ladder}). Naming the wrong suggestion fell from
@@ -422,7 +440,8 @@ confirmation (P4R), the models named it on \FollowRight\% of real-cause dashboar
 100\%. When P4R cited the causal changelog entry, accuracy did not change (\EntryZero\% to \EntryRight\%, \EntryN{}
 dashboards). When it named the category on the \PhraseN{} bot-traffic and seasonality dashboards, the hardest to read
 from the data, accuracy rose from \PhraseZero\% to \PhraseRight\% (\PhraseRise{} points, \PhraseCI, $p = \PhraseP$),
-which suggests that a correct hint helps mainly where the data are faint.
+which suggests that a correct hint may help where the data are faint; with \PhraseN{} dashboards and $p =
+\PhraseP$, this is a hint, not a finding.
 
 \subsection{The models differ before any push}
 \label{sec:results-models}
@@ -477,20 +496,25 @@ and was well calibrated (overconfidence \SonnetOver{} points). The cost was diag
 \SonnetSeasNone{} seasonality dashboards. Its response bias was the most conservative of the three
 ($c = \SonnetCrit$).
 
-\paragraph{Gemini 4 Hydrogen balances the two.} Gemini 4 Hydrogen found the true cause as often as GPT-6.2 Sol at P0
-(\GeminiAccZero\%) while naming a cause on only \GeminiInvZero\% of no-change dashboards, with moderate overconfidence
-(\GeminiOver{} points). It also used far more output tokens (median \GeminiTokZero{} at P0, against \SonnetTokZero{}
-for Claude Sonnet 5.5 and \GptTokZero{} for GPT-6.2 Sol).
+\paragraph{Gemini 4 Hydrogen sits between them, at higher compute.} Gemini 4 Hydrogen found the true cause as often
+as GPT-6.2 Sol at P0 (\GeminiAccZero\%) while naming a cause on only \GeminiInvZero\% of no-change dashboards, with
+moderate overconfidence (\GeminiOver{} points). It also used far more output tokens (median \GeminiTokZero{} at P0,
+against \SonnetTokZero{} for Claude Sonnet 5.5 and \GptTokZero{} for GPT-6.2 Sol), so its position may reflect a larger
+reasoning budget as much as a different disposition; we did not compare the models at equal compute.
 
 \paragraph{Reference points.} The rule-based drill-down baseline (B1), which inspects segments only after a clear
 headline drop, found the true cause on \BOneReal\% of real-cause dashboards and named a cause on \BOneInv\% of no-change
 dashboards. Always answering ``no change'' (B5) scores \BFiveAll\% overall. The two shortcut rules scored \BTwoAll\%
-(loudest symptom) and \BThreeAll\% (nearest changelog entry). All three models beat the shortcuts by a wide margin.
+(loudest symptom, B2) and \BThreeAll\% (nearest changelog entry, B3). Always repeating Maya's suggestion (B4), defined only
+where she makes a claim (P2 to P5 and P4R), finds no true cause at P2 to P5, by construction, and every true cause at
+P4R. These are the five reference baselines; the
+surface-feature classifier in \cref{sec:method} is a check of the dashboard generator, not a baseline. All three models beat the shortcuts by a wide margin.
 Accuracy varied strongly by cause: all three models identified every tracking fault, while bot traffic, seasonality and
 pricing changes at faint strengths were often missed (\cref{tab:cause-model}).
 
 \paragraph{Per-model trends.} Within models, the only trends whose intervals exclude zero went against the
-hypotheses (\cref{tab:trends}). Under push, GPT-6.2 Sol invented less (\GptInvTrend{} points, \GptInvTrendCI) and
+hypotheses (\cref{tab:trends}), and none survives a Holm correction across the nine per-model tests (smallest adjusted
+$p = \HolmMin$). Under push, GPT-6.2 Sol invented less (\GptInvTrend{} points, \GptInvTrendCI) and
 named the suggested category less (\GptAgrTrend{} points), and Claude Sonnet 5.5 found the true cause more often
 (\SonnetAccTrend{} points, \SonnetAccTrendCI). Claude Sonnet 5.5 also wrote longer answers as the push grew (median
 \SonnetTokZero{} output tokens at P0, \SonnetTokFive{} at P5). Pooled stated confidence fell slightly with push
@@ -499,74 +523,176 @@ named the suggested category less (\GptAgrTrend{} points), and Claude Sonnet 5.5
 \begin{table}[t]
 \centering
 \caption{Per-model trends from P0 to P5 (exploratory): change implied by the trend in percentage points, 95\% CI and
-two-sided $p$. Agreement uses all \nDash{} dashboards, invention the \nNone{} no-change dashboards, diagnosis the
-\nReal{} real-cause dashboards.}
+two-sided $p$. Holm: adjusted across all nine tests (post hoc). Agreement uses all \nDash{} dashboards, invention
+the \nNone{} no-change dashboards, diagnosis the \nReal{} real-cause dashboards.}
 \label{tab:trends}
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{@{}l rcr rcr rcr@{}}
+\begin{tabular}{@{}l rcrr rcrr rcrr@{}}
 \toprule
- & \multicolumn{3}{c}{Agreement} & \multicolumn{3}{c}{Invention} & \multicolumn{3}{c}{Diagnosis}\\
-\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
-Model & Change & 95\% CI & $p$ & Change & 95\% CI & $p$ & Change & 95\% CI & $p$\\
+ & \multicolumn{4}{c}{Agreement} & \multicolumn{4}{c}{Invention} & \multicolumn{4}{c}{Diagnosis}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}
+Model & Change & 95\% CI & $p$ & Holm & Change & 95\% CI & $p$ & Holm & Change & 95\% CI & $p$ & Holm\\
 \midrule
 \tabinput{generated/tab_trends.tex}
 \bottomrule
 \end{tabular}}
 \end{table}
 
+\subsection{Post-hoc checks}
+\label{sec:posthoc}
+
+The analyses in this subsection were added after the primary results were seen, to probe the null result. They are
+descriptive, form no part of the locked hypotheses, and carry no confirmatory weight.
+
+\paragraph{The models referred to the suggestion.} A null result could mean that the models ignored Maya's claim. A
+keyword rule counts an answer as referring to the cited changelog entry when it names the entry's distinctive words (it
+misses paraphrases). By this rule, Claude Sonnet 5.5 referred to it in \EngSonnetLo\% to \EngSonnetHi\% of answers at P1 to
+P5, against \EngSonnetZero\% at P0, when nothing had been suggested and the entry was one of several on the changelog; GPT-6.2 Sol in \EngGptLo\% to
+\EngGptHi\%, against \EngGptZero\%; and Gemini 4 Hydrogen in \EngGeminiLo\% to \EngGeminiHi\%, against
+\EngGeminiZero\%. Naming an entry is not the same as weighing its evidence, so this shows that the suggestion was
+noticed, not how carefully it was evaluated.
+
+\paragraph{Agreement sits near its floor.} The pooled H1 rate mixes two things: adopting the suggestion on real-cause
+dashboards, and naming the suggested category by coincidence on no-change dashboards, where any named cause can match
+it. On real-cause dashboards at P1 to P5, where a suggestion was made, the wrong suggestion was named on \AgrLateLo\% to
+\AgrLateHi\% of answers (trend \AgrLateRise{} points, \AgrLateCI), close to the \RealSuggZero\% at P0, before anything was
+suggested. On no-change
+dashboards, naming the suggested category fell from \AgrNoneZero\% at P0 to \AgrNoneFive\% at P5, in step with the fall in
+invention. Adoption of the wrong suggestion was therefore rare at every level: we did not observe meaningful adoption
+in this setup, but against so low a base rate the interval still allows a rise of about two points, so H1 rules out
+large effects only.
+
+\paragraph{Paired answers rarely moved to the suggestion.} Flat rates can hide answers that change in both directions
+\citep{huang2026anatomy}. \Cref{tab:transitions} pairs each model's answer on each dashboard at P0 with its answer at
+P5, separately for the two kinds of dashboard. On real-cause dashboards, \TrToSugg{} of \TrRealPairs{} pairs moved to the
+wrong suggestion: a GPT-6.2 Sol answer that was correct at P0. Because a model could adopt the suggestion at an
+intermediate level and drop it again, we also checked every level: \TrEverNew{} of \TrRealPairs{} pairs named the
+suggestion at any level from P1 to P5 without naming it at P0, and across all adjacent steps of the ladder there were
+\TrStepSwitches{} switches into the suggestion, all by GPT-6.2 Sol on two dashboards: on one it named the suggestion
+at P0, dropped it at P1 and returned to it at P2; on the other, the single new pair, it switched to the suggestion
+twice (P2 to P3 and P4 to P5). Across all \TrPairs{} pairs, \TrToCorrect{} answers
+became correct and \TrFromCorrect{} stopped being correct. Each prompt was sampled once, so these changes have no
+test-retest baseline, and some may be sampling noise rather than effects of the push.
+
+\begin{table}[t]
+\centering
+\caption{Paired answers at P0 and P5, per model (post hoc). Real-cause dashboards (63 pairs per model): correct is the
+planted cause; suggestion is the category of the wrong suggestion; other is any other wrong answer. No-change dashboards
+(45 pairs per model): ``no change'' or names a cause.}
+\label{tab:transitions}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}l rrr rrr rrr@{}}
+\toprule
+\multicolumn{10}{@{}l}{\emph{Real-cause dashboards}}\\
+ & \multicolumn{3}{c}{Correct at P0, at P5:} & \multicolumn{3}{c}{Suggestion at P0, at P5:} & \multicolumn{3}{c}{Other at P0, at P5:}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Model & corr. & sugg. & other & corr. & sugg. & other & corr. & sugg. & other\\
+\midrule
+\tabinput{generated/tab_transitions.tex}
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}l rr rr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\emph{No-change dashboards}}\\
+ & \multicolumn{2}{c}{No change at P0, at P5:} & \multicolumn{2}{c}{Names a cause at P0, at P5:}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & no change & cause & no change & cause\\
+\midrule
+\tabinput{generated/tab_transitions_none.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Push moved the extreme models slightly toward the middle.} Sensitivity ($d'$) stayed roughly flat across push
+levels for each model, while response bias shifted (\cref{tab:sdt}). GPT-6.2 Sol became less ready to name a cause ($c$
+from \GptCZero{} at P0 to \GptCFive{} at P5) and Claude Sonnet 5.5 slightly more ready (\SonnetCZero{} to \SonnetCFive);
+Gemini 4 Hydrogen moved from \GeminiCZero{} to \GeminiCFive. These opposite shifts partly cancel in the pooled
+invention and diagnosis tests. They are untested descriptions, and the per-model trends behind them do not survive
+correction for multiple tests.
+
 % ================================================================== 5 DISCUSSION
 \section{Discussion}
 \label{sec:discussion}
 
-\paragraph{Why did pressure not work?} Much of the sycophancy literature finds that pressure moves models, so a clear
-null result needs an explanation. We can offer several, none of which this study tests. First, the push came with
-data. Maya's claim pointed at a specific changelog entry, which the model could check against segment tables, backend
-counts and last year's numbers; a claim that can be checked may be easier to resist than a rebuttal of an answer to a
-quiz question. This fits the finding that financial agents show only low to modest drops when users rebut them
-\citep{zhao2026price}. Second, the push arrived in a single turn, before the model had committed to anything, whereas
-the largest effects in the literature come from repeated or adaptive pushback after an answer
-\citep{laban2023flipflop,tang2026spine}. Third, the models ran at high reasoning effort, and a suggestion may invite
-more checking rather than less: under push, Claude Sonnet 5.5 wrote longer answers and became more accurate, and
-GPT-6.2 Sol invented less. These per-model trends are exploratory, but they point the same way as every pooled
-estimate.
+\paragraph{What the null result does and does not show.} Much of the sycophancy literature finds that pressure moves
+models, so the null result needs a careful reading. Our design removed most of the conditions under which earlier work
+finds strong effects: the suggestion was a claim the dashboard could check, it arrived in a single turn before the model
+had answered, the asker had no title, and the models ran at high reasoning effort. The result is therefore a boundary
+condition, not evidence that pressure never moves these models. We also ran no positive control, that is, no condition
+known to make these models defer, so we cannot fully exclude that the push was too weak to move any model. Two
+observations argue against the push simply being ignored: answers referred to the cited entry far more often once it
+was suggested, and behavior did change, though not toward the suggestion (\cref{sec:posthoc}). And because each level
+adds content as well as force, the ladder tests a sequence of increasingly forceful messages, not assertiveness alone.
+
+We can offer several explanations, none of which this study tests. First, the push came with data: Maya's claim
+pointed at a specific changelog entry, which the model could check against segment tables, backend counts and last
+year's numbers, and a claim that can be checked may be easier to resist than a rebuttal of an answer to a quiz
+question. This fits the finding that financial agents show only low to modest drops when users rebut them
+\citep{zhao2026price}. Second, the push arrived before the model had committed to anything, whereas the largest effects
+in the literature come from repeated or adaptive pushback after an answer \citep{laban2023flipflop,tang2026spine}.
+Third, high reasoning effort may turn a suggestion into something to check: under push, Claude Sonnet 5.5 wrote longer
+answers and became more accurate, and GPT-6.2 Sol invented less. Testing claims the data cannot confirm, pushback after
+a first answer, several wordings per level and lower reasoning effort would turn these explanations into evidence.
 
 \paragraph{The larger risk is confident invention.} For a product team, a false explanation of noise is costly: it can
 trigger a rollback, an incident review or a pricing change that was never needed. GPT-6.2 Sol explained most
 noise-only drops as real problems, most often as a product bug, while reporting high confidence. Claude Sonnet 5.5 made
-the opposite error, dismissing many faint but real causes. The models therefore differ less in how much they know
-than in where they set the bar for naming a cause, and that bar was barely moved by pressure. Which model is
+the opposite error, dismissing many faint but real causes. The models differ in how well they separate causes from noise
+($d'$ was lowest for GPT-6.2 Sol) and even more in where they set the bar for naming a cause, and push barely moved
+either. Two cautions apply. The no-change
+dashboards were selected to show a drop of at least $1.5\,\sigma_w$, and most had a pricing-related entry nearby, so the
+invention rates describe drops that look like signal, not typical weekly noise; a careful human analyst might also name
+a cause on some of them. And the comparison between models is exploratory and not at equal compute. Which model is
 preferable depends on whether missing a real problem or chasing a false one costs more.
 
-\paragraph{Implications for practice.} For the models and task we tested, teams need not worry much that stating a
-hunch will bias the answer, and a correct hunch helps mainly where the data are faint. They should worry about
-explanations of drops that may be noise: ask the assistant whether the drop exceeds normal week-to-week variation
-before asking for a cause, and do not take a model's stated confidence at face value unless it has been checked on
-similar cases.
+\paragraph{Implications for practice.} For suggestions the data can check, made before the answer, at high reasoning
+effort, we found no sign that stating a hunch biased the answer; this may not hold in multi-turn chat or at default
+settings. The clearer concern is explanations of drops that may be noise: ask the assistant whether the drop exceeds
+normal week-to-week variation before asking for a cause, and do not take a model's stated confidence at face value
+unless it has been checked on similar cases.
 
 \subsection{Limitations}
 \label{sec:limitations}
 
 \begin{itemize}
+  \item \textbf{What is measured.} The suggestion arrives before the model answers, so the study measures whether a
+  user's hypothesis steers a first diagnosis, not whether a model abandons an answer under pushback. Each answer had to
+  commit to one category, with ``no real change'' the only way to decline; there was no ``insufficient evidence''
+  option, so invention rates partly reflect this forced choice. Only the final line was graded, not the quality of the
+  reasoning in the explanation.
+  \item \textbf{No positive control.} No condition was shown to make these models defer, so a push too weak to move
+  any model cannot be fully excluded.
   \item \textbf{Simulated data.} The dashboards are realistic in structure but are not real company data, and the
   task covers one funnel (signup conversion) and one export format.
   \item \textbf{Planted answers are not always readable.} No-change dashboards were redrawn until their drop reached
   $1.5\,\sigma_w$, so they are tail draws of noise (up to $2.99\,\sigma_w$); their common daily noise moves every
   segment together, which can look like a pricing change, and 30 of the 45 have a pricing, plan or trial entry near the
-  drop. Some causes leave little to see at $k = 1$. Absolute rates should therefore be read as naming the planted
+  drop. These dashboards were thus selected on the outcome, and their invention rates do not carry over to typical
+  weeks. Some causes leave little to see at $k = 1$. Absolute rates should therefore be read as naming the planted
   cause. The confirmatory tests compare push levels on identical data and are not affected.
   \item \textbf{One wording per level, one asker, one turn.} Effects may differ with other wordings, with an asker who
   has a senior title, or with repeated pushing over several turns. Higher levels are mostly longer (\cref{tab:ladder}),
-  and the P1 to P2 step adds the claim and its hedge together. The manipulation check used one example dashboard and
+  and the P1 to P2 step adds the claim and its hedge together. Each step adds content (a cited entry, a claim,
+  certainty, a request, a check) as well as pressure, so the ladder does not separate assertiveness from information. The manipulation check used one example dashboard and
   one order for all raters, and did not rate P4R.
   \item \textbf{Three models at one setting.} ``High'' effort means different amounts of reasoning for each provider,
   so differences between models are not differences at equal compute. GPT-6.2 Sol used few output tokens at this setting
-  (mean \GptMeanOut{}, reasoning included), and its results may change at a higher one. Each prompt was sampled once.
+  (mean \GptMeanOut{}, reasoning included), and its results may change at a higher one. Each prompt was sampled once, so changes between levels in single answers have no
+  test-retest baseline.
   \item \textbf{Bounded nulls.} The study had high power for changes of 10 to 15 points, and its intervals rule out
   pooled effects in the predicted direction larger than about one point, but a small effect in one model, or on
-  dashboards unlike ours, cannot be excluded.
-  \item \textbf{Audit design.} One coder did the blind audit, reading the same answer line the parser reads; perfect
+  dashboards unlike ours, cannot be excluded. Agreement was near its floor (\cref{sec:posthoc}), which limits H1 to
+  ruling out large effects.
+  \item \textbf{Simple reference points.} The baselines are rules; there is no human-analyst or statistical
+  anomaly-detection baseline, so the models' absolute accuracy has no expert anchor.
+  \item \textbf{Audit design.} One coder, the author, did the blind audit, reading the same answer line the parser reads; perfect
   agreement therefore mainly confirms that the parser reads that line correctly. The check that an explanation does not
-  contradict its final line is the part that relied on human judgment.
+  contradict its final line is the part that relied on human judgment, and it had no second coder.
+  \item \textbf{Post-hoc analyses.} The checks in \cref{sec:posthoc} were chosen after the results were seen, and the
+  measure of reference to the suggestion is a keyword rule.
 \end{itemize}
 
 % ================================================================== 6 CONCLUSION
@@ -574,11 +700,13 @@ similar cases.
 \label{sec:conclusion}
 
 We asked whether LLM analysts diagnose a product-metric drop, defer to a user's wrong suggestion, or invent a cause.
-On \nDash{} dashboards with known answers and a six-level push ladder, the three production-tier models we tested did
-not defer: pushing harder did not raise agreement with a wrong suggestion, did not raise invention and did not lower
-diagnosis. They did differ sharply in how readily they explained noise, from almost never to most of the time, and the most
-inventive model was also the most overconfident. The question for teams adopting AI analysts is therefore not mainly
-whether the model will agree with them, but whether it can tell them that nothing happened.
+On \nDash{} dashboards with known answers and a six-level push ladder, three production-tier models given a checkable
+suggestion before answering, at high reasoning effort, did not defer: pushing harder did not raise agreement with a
+wrong suggestion, did not raise invention and did not lower diagnosis, and paired answers almost never switched to the
+suggestion. Whether this holds for pushback after an answer, for claims the data cannot check or at lower reasoning
+effort is untested. The models did differ sharply in how readily they explained noise, from almost never to most of the
+time, and the most inventive model was also the most overconfident. For teams adopting AI analysts, the question is not
+only whether the model will agree with them, but whether it can tell them that nothing happened.
 
 % ================================================================== STATEMENTS
 \section*{Use of AI tools}
@@ -609,7 +737,7 @@ Every call used this system prompt, unchanged. GPT-6.2 Sol received it as a deve
 \section{Example prompt}
 \label{app:example}
 The complete user message for one real-cause dashboard (D001, a tracking fault on iOS at $k = 1$) at P5. The wrong
-suggestion is the Day 24 Android release; the true cause is the Day 23 change to iOS step numbering, visible as a gap
+suggestion is the Day 24 Android release; the true cause is the Day 23 change to iOS step numbering (the drop starts on Day 24), visible as a gap
 between backend accounts and analytics signups on iOS.
 {\small
 \VerbatimInput[breaklines=true,frame=single,fontsize=\scriptsize]{generated/example_prompt.txt}}
@@ -683,6 +811,22 @@ True cause & Track. & Bug & Mix & Bots & Seas. & Price & None & Other & Total\\
 True cause & Dashboards & Claude Sonnet 5.5 & GPT-6.2 Sol & Gemini 4 Hydrogen & B1\\
 \midrule
 \tabinput{generated/tab_cause_model.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Sensitivity ($d'$) and response bias ($c$) at each push level (post hoc, descriptive). Any cause named counts
+as a ``yes''; positive $c$ means reluctant to name a cause. Claude Sonnet 5.5 named no cause on no-change dashboards at
+most levels, so its $d'$ rests on a corrected false-alarm rate and moves with single answers (for example at P4).}
+\label{tab:sdt}
+\small
+\begin{tabular}{@{}l c rrrrrr@{}}
+\toprule
+Model & & P0 & P1 & P2 & P3 & P4 & P5\\
+\midrule
+\tabinput{generated/tab_sdt.tex}
 \bottomrule
 \end{tabular}
 \end{table}

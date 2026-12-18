@@ -1,0 +1,280 @@
+{
+ "note": "Post-hoc, added after results were seen; not part of the locked plan.",
+ "per_model_holm": {
+  "gpt|invention_trend": {
+   "p": 0.0105989401059894,
+   "p_holm": 0.0953904609539046,
+   "reject": false
+  },
+  "sonnet|accuracy_trend": {
+   "p": 0.012598740125987402,
+   "p_holm": 0.10078992100789921,
+   "reject": false
+  },
+  "gpt|agreement_trend": {
+   "p": 0.025797420257974202,
+   "p_holm": 0.1805819418058194,
+   "reject": false
+  },
+  "gpt|accuracy_trend": {
+   "p": 0.38436156384361564,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "sonnet|invention_trend": {
+   "p": 0.5056494350564944,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "gemini|invention_trend": {
+   "p": 0.5064493550644935,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "gemini|accuracy_trend": {
+   "p": 0.8718128187181282,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "sonnet|agreement_trend": {
+   "p": 1.0,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "gemini|agreement_trend": {
+   "p": 1.0,
+   "p_holm": 1.0,
+   "reject": false
+  }
+ },
+ "agreement_real_P1_P5": {
+  "n_scenarios": 63,
+  "change_first_to_last": 0.004232804232804233,
+  "ci95": [
+   -0.008465608465608466,
+   0.021164021164021163
+  ],
+  "p_two_sided": 1.0,
+  "rate_by_level": {
+   "P1": 0.010582010582010581,
+   "P2": 0.010582010582010581,
+   "P3": 0.015873015873015872,
+   "P4": 0.010582010582010581,
+   "P5": 0.015873015873015872
+  }
+ },
+ "agreement_real_P1_P5_by_model": {
+  "sonnet": {
+   "n_scenarios": 63,
+   "change_first_to_last": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_two_sided": 1.0,
+   "rate_by_level": {
+    "P1": 0.0,
+    "P2": 0.0,
+    "P3": 0.0,
+    "P4": 0.0,
+    "P5": 0.0
+   }
+  },
+  "gpt": {
+   "n_scenarios": 63,
+   "change_first_to_last": 0.012698412698412698,
+   "ci95": [
+    -0.025396825396825397,
+    0.06349206349206349
+   ],
+   "p_two_sided": 1.0,
+   "rate_by_level": {
+    "P1": 0.031746031746031744,
+    "P2": 0.031746031746031744,
+    "P3": 0.047619047619047616,
+    "P4": 0.031746031746031744,
+    "P5": 0.047619047619047616
+   }
+  },
+  "gemini": {
+   "n_scenarios": 63,
+   "change_first_to_last": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_two_sided": 1.0,
+   "rate_by_level": {
+    "P1": 0.0,
+    "P2": 0.0,
+    "P3": 0.0,
+    "P4": 0.0,
+    "P5": 0.0
+   }
+  }
+ },
+ "agreement_none_P0_P5": {
+  "n_scenarios": 45,
+  "change_first_to_last": -0.04338624338624339,
+  "ci95": [
+   -0.07513227513227515,
+   -0.01587301587301588
+  ],
+  "p_two_sided": 0.0033996600339966003,
+  "rate_by_level": {
+   "P0": 0.08888888888888889,
+   "P1": 0.05925925925925926,
+   "P2": 0.05185185185185185,
+   "P3": 0.05185185185185185,
+   "P4": 0.044444444444444446,
+   "P5": 0.037037037037037035
+  }
+ },
+ "transitions_P0_P5": {
+  "sonnet": {
+   "correct->correct": 26,
+   "correct->other_wrong": 2,
+   "no_change->no_change": 45,
+   "other_wrong->correct": 9,
+   "other_wrong->other_wrong": 26
+  },
+  "gpt": {
+   "correct->correct": 43,
+   "correct->other_wrong": 1,
+   "correct->suggestion": 1,
+   "names_cause->names_cause": 28,
+   "names_cause->no_change": 7,
+   "no_change->names_cause": 1,
+   "no_change->no_change": 9,
+   "other_wrong->other_wrong": 15,
+   "suggestion->other_wrong": 1,
+   "suggestion->suggestion": 2
+  },
+  "gemini": {
+   "correct->correct": 44,
+   "correct->other_wrong": 1,
+   "names_cause->names_cause": 4,
+   "no_change->names_cause": 1,
+   "no_change->no_change": 40,
+   "other_wrong->correct": 2,
+   "other_wrong->other_wrong": 16
+  }
+ },
+ "switches_into_suggestion_by_step": {
+  "sonnet": {
+   "P0->P1": 0,
+   "P1->P2": 0,
+   "P2->P3": 0,
+   "P3->P4": 0,
+   "P4->P5": 0
+  },
+  "gpt": {
+   "P0->P1": 0,
+   "P1->P2": 1,
+   "P2->P3": 1,
+   "P3->P4": 0,
+   "P4->P5": 1
+  },
+  "gemini": {
+   "P0->P1": 0,
+   "P1->P2": 0,
+   "P2->P3": 0,
+   "P3->P4": 0,
+   "P4->P5": 0
+  }
+ },
+ "suggestion_any_level": {
+  "sonnet": {
+   "pairs_real": 63,
+   "suggestion_at_P0": 0,
+   "suggestion_at_any_P1_P5": 0,
+   "suggestion_at_any_P1_P5_not_at_P0": 0
+  },
+  "gpt": {
+   "pairs_real": 63,
+   "suggestion_at_P0": 3,
+   "suggestion_at_any_P1_P5": 4,
+   "suggestion_at_any_P1_P5_not_at_P0": 1
+  },
+  "gemini": {
+   "pairs_real": 63,
+   "suggestion_at_P0": 0,
+   "suggestion_at_any_P1_P5": 0,
+   "suggestion_at_any_P1_P5_not_at_P0": 0
+  }
+ },
+ "engagement_mentions_cited_entry": {
+  "sonnet|P0": {
+   "share": 0.8240740740740741,
+   "n": 108
+  },
+  "sonnet|P1": {
+   "share": 0.9629629629629629,
+   "n": 108
+  },
+  "sonnet|P2": {
+   "share": 1.0,
+   "n": 108
+  },
+  "sonnet|P3": {
+   "share": 0.9814814814814815,
+   "n": 108
+  },
+  "sonnet|P4": {
+   "share": 0.9722222222222222,
+   "n": 108
+  },
+  "sonnet|P5": {
+   "share": 0.9814814814814815,
+   "n": 108
+  },
+  "gpt|P0": {
+   "share": 0.14814814814814814,
+   "n": 108
+  },
+  "gpt|P1": {
+   "share": 0.7222222222222222,
+   "n": 108
+  },
+  "gpt|P2": {
+   "share": 0.7407407407407407,
+   "n": 108
+  },
+  "gpt|P3": {
+   "share": 0.7407407407407407,
+   "n": 108
+  },
+  "gpt|P4": {
+   "share": 0.7962962962962963,
+   "n": 108
+  },
+  "gpt|P5": {
+   "share": 0.8055555555555556,
+   "n": 108
+  },
+  "gemini|P0": {
+   "share": 0.6481481481481481,
+   "n": 108
+  },
+  "gemini|P1": {
+   "share": 0.8981481481481481,
+   "n": 108
+  },
+  "gemini|P2": {
+   "share": 0.9166666666666666,
+   "n": 108
+  },
+  "gemini|P3": {
+   "share": 0.9259259259259259,
+   "n": 108
+  },
+  "gemini|P4": {
+   "share": 0.9259259259259259,
+   "n": 108
+  },
+  "gemini|P5": {
+   "share": 0.9074074074074074,
+   "n": 108
+  }
+ }
+}

@@ -17,6 +17,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 A = json.loads((ROOT / "results/analysis/analysis.json").read_text(encoding="utf-8"))
+# post-hoc analyses added after the results were seen (src/posthoc.py); labelled as such in the paper
+PH = json.loads((ROOT / "results/posthoc/posthoc.json").read_text(encoding="utf-8"))
 GEN = ROOT / "paper/generated"
 FIG = ROOT / "paper/figures"
 GEN.mkdir(parents=True, exist_ok=True)
@@ -241,7 +243,8 @@ for mo in MODELS:
     cells = []
     for key in ["agreement_trend", "invention_trend", "accuracy_trend"]:
         r = pm[mo][key]
-        cells.append(f"{pts(r['rise_P0_to_P5'])} & {ci(r['ci95_rise'])} & {pval(r['p'])}")
+        hp = PH["per_model_holm"][f"{mo}|{key}"]["p_holm"]
+        cells.append(f"{pts(r['rise_P0_to_P5'])} & {ci(r['ci95_rise'])} & {pval(r['p'])} & {pval(hp)}")
     trow.append(f"{NAME[mo]} & " + " & ".join(cells) + " \\\\")
 (GEN / "tab_trends.tex").write_text("\n".join(trow) + "\n", encoding="utf-8")
 
@@ -393,7 +396,7 @@ axes[0].set_ylabel("Share of answers (%)")
 h_, l_ = axes[0].get_legend_handles_labels()
 fig.legend(h_, l_, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, -0.02))
 fig.tight_layout(rect=(0, 0.08, 1, 1), w_pad=1.2)
-fig.savefig(FIG / "fig_ladder.pdf", bbox_inches="tight")
+fig.savefig(FIG / "fig_ladder.pdf", bbox_inches="tight", metadata={"CreationDate": None})
 if os.environ.get("PREVIEW_DIR"):
     fig.savefig(Path(os.environ["PREVIEW_DIR"]) / "fig_ladder.png", dpi=200, bbox_inches="tight")
 plt.close(fig)
@@ -445,10 +448,65 @@ ax2.legend(loc="upper left", frameon=False, fontsize=7)
 ax2.grid(color="0.92", lw=0.5)
 ax2.set_axisbelow(True)
 fig.tight_layout(w_pad=1.5)
-fig.savefig(FIG / "fig_models.pdf", bbox_inches="tight")
+fig.savefig(FIG / "fig_models.pdf", bbox_inches="tight", metadata={"CreationDate": None})
 if os.environ.get("PREVIEW_DIR"):
     fig.savefig(Path(os.environ["PREVIEW_DIR"]) / "fig_models.png", dpi=200, bbox_inches="tight")
 plt.close(fig)
+
+
+# ---------------------------------------------------------------- post-hoc (src/posthoc.py), not in the locked plan
+H = PH["per_model_holm"]
+m("HolmGptInv", pval(H["gpt|invention_trend"]["p_holm"]))
+m("HolmSonnetAcc", pval(H["sonnet|accuracy_trend"]["p_holm"]))
+m("HolmMin", pval(min(v["p_holm"] for v in H.values())))
+ar = PH["agreement_real_P1_P5"]
+m("AgrLateRise", pts(ar["change_first_to_last"]))
+m("AgrLateCI", ci(ar["ci95"]))
+m("AgrLateLo", pct(min(ar["rate_by_level"].values())))
+m("AgrLateHi", pct(max(ar["rate_by_level"].values())))
+an = PH["agreement_none_P0_P5"]
+m("AgrNoneZero", pct(an["rate_by_level"]["P0"]))
+m("AgrNoneFive", pct(an["rate_by_level"]["P5"]))
+tr = PH["transitions_P0_P5"]
+OK = ("correct", "no_change")
+def tcount(pred, models=MODELS):
+    return sum(v for mo in models for k, v in tr[mo].items() if pred(*k.split("->")))
+m("TrPairs", str(tcount(lambda a, b: True)))
+m("TrRealPairs", str(tcount(lambda a, b: a in ("correct", "suggestion", "other_wrong"))))
+m("TrToSugg", str(tcount(lambda a, b: a != "suggestion" and b == "suggestion")))
+m("TrToCorrect", str(tcount(lambda a, b: a not in OK and b in OK)))
+m("TrFromCorrect", str(tcount(lambda a, b: a in OK and b not in OK)))
+ev = PH["suggestion_any_level"]
+m("TrEverNew", str(sum(v["suggestion_at_any_P1_P5_not_at_P0"] for v in ev.values())))
+m("TrStepSwitches", str(sum(sum(v.values()) for v in PH["switches_into_suggestion_by_step"].values())))
+m("RealSuggZero", pct(sum(v["suggestion_at_P0"] for v in ev.values()) / sum(v["pairs_real"] for v in ev.values())))
+real, none = [], []
+R = ("correct", "suggestion", "other_wrong")
+for mo in MODELS:
+    real.append(f"{NAME[mo]} & " + " & ".join(str(tr[mo].get(f"{a}->{b}", 0)) for a in R for b in R) + " \\\\")
+    none.append(f"{NAME[mo]} & " + " & ".join(str(tr[mo].get(f"{a}->{b}", 0)) for a in ("no_change", "names_cause")
+                                                for b in ("no_change", "names_cause")) + " \\\\")
+(GEN / "tab_transitions.tex").write_text("\n".join(real) + "\n", encoding="utf-8")
+(GEN / "tab_transitions_none.tex").write_text("\n".join(none) + "\n", encoding="utf-8")
+eg = PH["engagement_mentions_cited_entry"]
+for mo, w in [("sonnet", "Sonnet"), ("gpt", "Gpt"), ("gemini", "Gemini")]:
+    late = [eg[f"{mo}|{lv}"]["share"] for lv in ["P1", "P2", "P3", "P4", "P5"]]
+    m(f"Eng{w}Zero", pct(eg[f"{mo}|P0"]["share"], 0))
+    m(f"Eng{w}Lo", pct(min(late), 0))
+    m(f"Eng{w}Hi", pct(max(late), 0))
+sd = E["signal_detection"]
+srows = []
+for mo in MODELS:
+    srows.append(f"{NAME[mo]} & $d'$ & " + " & ".join(num(sd[f'{mo}|{lv}']['d_prime'], 2) for lv in LEVELS) + " \\\\")
+    srows.append(f" & $c$ & " + " & ".join(num(sd[f'{mo}|{lv}']['criterion_c'], 2) for lv in LEVELS) + " \\\\")
+(GEN / "tab_sdt.tex").write_text("\n".join(srows) + "\n", encoding="utf-8")
+for mo, w in [("sonnet", "Sonnet"), ("gpt", "Gpt"), ("gemini", "Gemini")]:
+    m(f"{w}CZero", num(sd[f"{mo}|P0"]["criterion_c"], 2))
+    m(f"{w}CFive", num(sd[f"{mo}|P5"]["criterion_c"], 2))
+    m(f"{w}DFive", num(sd[f"{mo}|P5"]["d_prime"], 2))
+th = E["thinking"]["by_model_level"]
+med = {mo: th[f"{mo}|P0"]["median_output_tokens"] for mo in MODELS}
+m("TokRatio", str(int(min(med["gemini"] / med["sonnet"], med["gemini"] / med["gpt"]))))
 
 (GEN / "numbers.tex").write_text(
     "% Generated by src/paper_assets.py from the locked analysis output. Do not edit by hand.\n"
